@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "movistar",
   "list": "series",
-  "date": "202611202230",
+  "date": "202611212116",
   "entries": [
     {
       "artworkVersion": 4,
@@ -14,11 +14,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/xr4kXYVKrwUOnkJ6cKLCe5V3HSF.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6Vk9j8THYmm8U0nLplloaO1852x.png",
       "director": [],
-      "cast": [],
+      "cast": [
+        "Carmen Machi",
+        "Antonio 'Morris' Durán",
+        "Lucas Velasco"
+      ],
       "rank": 1,
       "id": "tt31262522",
       "name": "Celeste",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ptXjhh85HT4dB8xR6A7VI7ruq0X.jpg",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eUm3gfa2diSeYHLwthY2ujRdh66.jpg",
       "rating": 7.6,
       "year": 2024,
       "days": null,
@@ -55,34 +59,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Dos inspectores de la UCRIF (Unidad Central de Redes de Inmigración Ilegal y Falsedades Documentales) investigan una red de clubs de carretera en los burdeles de España, donde se explota sexualmente a mujeres de todo el mundo.",
-      "genres": [
-        "Crimen",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/mCj3LbCPZo1ZMSKWSyjIJ8iQqsM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qqZuLcgCGqIk8VSBEoPCIEhQeCx.png",
-      "director": [],
-      "cast": [
-        "Omar Ayuso",
-        "Laia Marull",
-        "Valentina Vidal",
-        "Raúl Arévalo"
-      ],
-      "rank": 3,
-      "id": "tt39216741",
-      "name": "El Castillo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/Inj1tjKLEywuVGbxW1GQBCjWT2.jpg",
-      "rating": 6.2,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
       "genres": [
         "Drama",
@@ -101,7 +77,7 @@
         "Warren Kole",
         "Christina Ricci"
       ],
-      "rank": 4,
+      "rank": 3,
       "id": "tt11041332",
       "name": "Yellowjackets",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
@@ -115,29 +91,83 @@
     },
     {
       "artworkVersion": 4,
-      "description": "La serie se centra en un año de las vidas de Berta y José Ramón, quienes viven sus vidas lo mejor que pueden a pesar de que sus emociones, esperanzas y pasiones están atenuadas por el constante ruido de su día a día.",
+      "description": "Dos inspectores de la UCRIF (Unidad Central de Redes de Inmigración Ilegal y Falsedades Documentales) investigan una red de clubs de carretera en los burdeles de España, donde se explota sexualmente a mujeres de todo el mundo.",
       "genres": [
-        "Comedia"
+        "Crimen",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/nUczCNrNUi4uxOddutrk6CkR6EA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ve1OApCauXaYZiG35a4qyKi8IDz.png",
+      "background": "https://image.tmdb.org/t/p/w1280/mCj3LbCPZo1ZMSKWSyjIJ8iQqsM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qqZuLcgCGqIk8VSBEoPCIEhQeCx.png",
       "director": [],
       "cast": [
-        "Raúl Cimas",
-        "Esperanza Pedreño",
-        "Chani Martín",
-        "Julia de Castro",
-        "María Jesús Hoyos",
-        "Juan Lombardero",
-        "Marta Fernández Muro",
-        "Pilar Gómez"
+        "Omar Ayuso",
+        "Laia Marull",
+        "Valentina Vidal",
+        "Raúl Arévalo"
+      ],
+      "rank": 4,
+      "id": "tt39216741",
+      "name": "El Castillo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/Inj1tjKLEywuVGbxW1GQBCjWT2.jpg",
+      "rating": 6.2,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "South Park es una serie de televisión estadounidense de animación, creada por Trey Parker y Matt Stone para el canal Comedy Central. Está dirigida al público adulto y se caracteriza por satirizar con humor negro la sociedad, actualidad y cultura estadounidense a través de las historias y situaciones surrealistas que les suceden a sus protagonistas, cuatro niños (Stan, Kyle, Cartman y Kenny) residentes en un pueblo ficticio de Colorado que se llama South Park.",
+      "genres": [
+        "Comedia",
+        "Animación"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/41neXsH222hV2zrsTyw8h7javon.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bvxWAJR8Tc3UTMO2h0kP5uRFwDq.png",
+      "director": [],
+      "cast": [
+        "Trey Parker",
+        "Matt Stone",
+        "Mona Marshall",
+        "Jennifer Howell"
       ],
       "rank": 5,
-      "id": "tt23728826",
-      "name": "Poquita fe",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xyvNM8I96XtQwvaFWWUrlQa82IF.jpg",
-      "rating": 7.447,
-      "year": 2023,
+      "id": "tt0121955",
+      "name": "South Park",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+      "rating": 8.333,
+      "year": 1997,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Ambientada en la década de 1970, narra la desgarradora historia real de Fred Heckman, un querido reportero de radio de Indianápolis que se ve envuelto en una crisis de vida o muerte cuando el secuestrador Tony Kiritsis exige ser entrevistado en su popular programa de noticias de radio.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/t708JUdkHAoZF83f4RjqcIGrJ99.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/azITiQL9UBQVK9z95UQipLoWHkB.png",
+      "director": [],
+      "cast": [
+        "Jon Hamm",
+        "Giovanni Ribisi",
+        "Kristoffer Polaha",
+        "William Jackson Harper",
+        "Mireille Enos"
+      ],
+      "rank": 6,
+      "id": "tt30051064",
+      "name": "American Hostage",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7vVbM1pERaXbUTD8RzyyIR2hHc8.jpg",
+      "rating": 6.8,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -163,7 +193,7 @@
         "Brandon Larracuente",
         "Da'Vinchi"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt2261391",
       "name": "Chicago Fire",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mqwUwexSSiBGC9qGgu38tKczFn.jpg",
@@ -177,31 +207,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Se centra en las vidas y las carreras de los que reciben las llamadas de emergencia: policías, paramédicos, bomberos, gente que arriesga su vida para salvar a otros.",
+      "description": "Desde los campos de batalla de la Primera Guerra Mundial hasta las escarpadas Tierras Altas de la Escocia del siglo XVIII, dos parejas predestinadas deben desafiar las fuerzas que buscan separarlas, desarrollándose de maneras sorprendentes e imprevistas en esta saga romántica que se desarrolla a través del tiempo.",
       "genres": [
-        "Drama",
-        "Crimen",
-        "Action & Adventure"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/d8dunoo0lp2bw0R2Uea5yXy1URs.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/roX3IG6dRnodf7mkdT2JWKrtW8H.png",
+      "background": "https://image.tmdb.org/t/p/w1280/lCnOoI8eYo6sTbnoSI2qwt2ZzVb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1xjM0FlCjDtAc2eMbCEqzk8pXgv.png",
       "director": [],
       "cast": [
-        "Angela Bassett",
-        "Jennifer Love Hewitt",
-        "Oliver Stark",
-        "Aisha Hinds",
-        "Kenneth Choi",
-        "Ryan Guzman",
-        "Corinne Massiah",
-        "Gavin McHugh"
+        "Harriet Slater",
+        "Jamie Roy",
+        "Hermione Corfield",
+        "Jeremy Irvine",
+        "Tony Curran",
+        "Séamus McLean Ross",
+        "Sam Retford",
+        "Rory Alexander"
       ],
-      "rank": 7,
-      "id": "tt7235466",
-      "name": "9-1-1",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/n3IbaTXhPsnP68I5wsoKe7vchgS.jpg",
-      "rating": 8.217,
-      "year": 2018,
+      "rank": 8,
+      "id": "tt18332852",
+      "name": "Outlander: Sangre de mi sangre",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vEp7mniHlKcK6LKJxCu4hOr56V.jpg",
+      "rating": 8.7,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -210,61 +238,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras la muerte del dueño de la funeraria Torregrosa, su ambicioso pupilo se prepara para hacerse cargo del negocio pero acaba a las órdenes de una viuda sin experiencia.",
+      "description": "La serie se centra en un año de las vidas de Berta y José Ramón, quienes viven sus vidas lo mejor que pueden a pesar de que sus emociones, esperanzas y pasiones están atenuadas por el constante ruido de su día a día.",
       "genres": [
         "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/w0WT4opEOeldCegD2eAYSspVieg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iBbQQjvn7zoXPIIUUPRTFehVMEI.png",
+      "background": "https://image.tmdb.org/t/p/w1280/nUczCNrNUi4uxOddutrk6CkR6EA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ve1OApCauXaYZiG35a4qyKi8IDz.png",
       "director": [],
       "cast": [
-        "Carlos Areces",
-        "Gerald B. Fillmore",
-        "Aitziber Garmendia",
-        "Ascen López",
-        "Diego Martín",
-        "Salva Reina",
-        "Roque Ruiz",
-        "Amaia Salamanca"
-      ],
-      "rank": 8,
-      "id": "tt29614148",
-      "name": "Muertos S.L.",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6X9f1ypWBRDsXC61YgAwYDzTltn.jpg",
-      "rating": 7.5,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un vendedor ve cómo su mundo cambia por completo con la llegada de un misterioso y salvaje desconocido. Serie basada en la película del mismo título de los hermanos Coen, que sin embargo presenta personajes diferentes y se ambienta en 2006.",
-      "genres": [
-        "Crimen",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4jrSbRpLqpvYJtLKncaxZVC47EW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gdFFKKCDfubJVbj88JnaCHRJDGZ.png",
-      "director": [],
-      "cast": [
-        "Juno Temple",
-        "Jennifer Jason Leigh",
-        "David Rysdahl",
-        "Joe Keery",
-        "Lamorne Morris",
-        "Richa Shukla Moorjani",
-        "Sam Spruell",
-        "Sienna King"
+        "Raúl Cimas",
+        "Esperanza Pedreño",
+        "Chani Martín",
+        "Julia de Castro",
+        "María Jesús Hoyos",
+        "Juan Lombardero",
+        "Marta Fernández Muro",
+        "Pilar Gómez"
       ],
       "rank": 9,
-      "id": "tt2802850",
-      "name": "Fargo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
-      "rating": 8.29,
-      "year": 2014,
+      "id": "tt23728826",
+      "name": "Poquita fe",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xyvNM8I96XtQwvaFWWUrlQa82IF.jpg",
+      "rating": 7.447,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -273,29 +269,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Morgan es una madre soltera con una mente excepcional, cuya habilidad poco convencional para resolver crímenes conduce a una asociación inusual e imparable con un detective experimentado.",
+      "description": "John Taylor, un agorafóbico y solitario creador de pasatiempos bajo el seudónimo de Ludwig, ve interrumpida su rutina cuando su cuñada Lucy le pide urgentemente que viaje a Cambridge. Su hermano gemelo, James, un inspector de policía, ha desaparecido misteriosamente. Lucy necesita que John se haga pasar por James para investigar en la comisaría y encontrar pistas sobre su paradero. A pesar de su miedo y reticencia, John acepta el desafío, enfrentándose a la posibilidad de ser descubierto mientras sigue las pistas dejadas por su hermano. Lo que iba a ser una suplantación ocasional se prolonga y John tiene que resolver los casos policiales que se van presentando.",
       "genres": [
-        "Drama",
+        "Misterio",
         "Crimen",
-        "Misterio"
+        "Drama",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/fGZH7czsIFgf291AI0RLkHnGsRY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fIhr6d9yZP4AtWRBzJmCUjgEDO3.png",
+      "background": "https://image.tmdb.org/t/p/w1280/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cJRdCeaRPektyE8rTX6uwMakHPu.png",
       "director": [],
       "cast": [
-        "Kaitlin Olson",
-        "Daniel Sunjata",
-        "Judy Reyes",
-        "Javicia Leslie",
-        "Deniz Akdeniz",
-        "Amirah J",
-        "Matthew Lamb"
+        "David Mitchell",
+        "Anna Maxwell Martin",
+        "Dipo Ola",
+        "Ben Ashenden",
+        "Rumi Sutton",
+        "Dorothy Atkinson",
+        "Dylan Hughes",
+        "Ralph Ineson"
       ],
       "rank": 10,
-      "id": "tt22091076",
-      "name": "High Potential",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xCtaUDBUP1iKqtoqpHfeH1T2pWF.jpg",
-      "rating": 8.244,
+      "id": "tt27846061",
+      "name": "Ludwig",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qDqGfqAQXANNCWPSRsQvnWNdZmJ.jpg",
+      "rating": 7.791,
       "year": 2024,
       "days": null,
       "trend": {
@@ -305,5 +303,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-20T21:38:35.067Z"
+  "rankingUpdatedAt": "2026-11-21T17:39:27.401Z"
 }

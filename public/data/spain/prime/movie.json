@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "prime",
   "list": "movie",
-  "date": "202611202230",
+  "date": "202611212116",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,7 +31,7 @@
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ntCTvyVYx8SM216RkoNy1yqusR6.jpg",
-      "rating": 7,
+      "rating": 6.949,
       "year": 2023,
       "days": null,
       "trend": {
@@ -91,19 +91,16 @@
       ],
       "cast": [
         "Irene Balmes",
-        "Gleb Abrosimov",
+        "Глеб Абросимов",
         "Pau Simon",
         "Pablo Scapigliati",
-        "Asier Etxeandia",
-        "Silvia Kal",
-        "Irene Ferreiro",
-        "Manuela Calle"
+        "Asier Etxeandia"
       ],
       "rank": 3,
       "id": "tt18351090",
       "name": "Perfectos mentirosos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1amYmUeoBi23kGcR2pWQclEzXk2.jpg",
-      "rating": null,
+      "rating": 7.2,
       "year": 2026,
       "days": null,
       "trend": {
@@ -139,43 +136,8 @@
       "id": "tt1951264",
       "name": "Los Juegos del Hambre: En llamas",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
-      "rating": 7.4,
+      "rating": 7.426,
       "year": 2013,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Biopic del célebre chef Anthony Bourdain durante un verano en sus primeros años en la cocina mucho antes de la fama.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bOqTOVkHAL4z87P0Opf6q5mIeRy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2FxtH9oC4p2ZUaO8Q656MSe0YD6.png",
-      "runtime": "107 min",
-      "director": [
-        "Matt Johnson"
-      ],
-      "cast": [
-        "Dominic Sessa",
-        "Antonio Banderas",
-        "Emilia Jones",
-        "Stavros Halkias",
-        "Leo Woodall",
-        "Monica Raymund",
-        "Michael Jibrin",
-        "Rich Sommer"
-      ],
-      "rank": 5,
-      "id": "tt33095251",
-      "name": "Tony",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
-      "rating": 7.3,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -206,12 +168,48 @@
         "Philip Seymour Hoffman",
         "Jeffrey Wright"
       ],
-      "rank": 6,
+      "rank": 5,
       "id": "tt1951266",
       "name": "Los Juegos del Hambre: Sinsajo - Parte 2",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3qQPBc7JVGXJGo0Av5jrqndcdTm.jpg",
       "rating": 6.9,
       "year": 2015,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
+      "runtime": "156 min",
+      "director": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Sandra Hüller",
+        "James Ortiz",
+        "Lionel Boyce",
+        "Milana Vayntrub",
+        "Ken Leung",
+        "Priya Kansara",
+        "Mia Soteriou"
+      ],
+      "rank": 6,
+      "id": "tt12042730",
+      "name": "Proyecto Salvación",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+      "rating": 8.622,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -226,7 +224,7 @@
         "Historia",
         "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/iNKyRudHcd2oXV5eaWE0LbixkX3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jNbyhCjMpaTuofzIGiUvsjJs2eI.png",
       "runtime": "112 min",
       "director": [
@@ -246,7 +244,7 @@
       "id": "tt24818230",
       "name": "Madden",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
-      "rating": 7.648,
+      "rating": 7.227,
       "year": 2026,
       "days": null,
       "trend": {
@@ -256,71 +254,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Maya, una enfermera de Boston de 26 años, abandona su vida y su matrimonio con Charlie tras la pandemia. Convertida en nómada digital en Portugal, conoce a Felix, con quien se muda a Inglaterra mientras afronta su identidad, sus deseos y la opción de volver a amar.",
+      "description": "Biopic del célebre chef Anthony Bourdain durante un verano en sus primeros años en la cocina mucho antes de la fama.",
       "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/mqYqKvrKTgMvK50VtEDZlYFsnHz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5bYU2SrOmhLlcuRd0GZg4HFq4GW.png",
-      "runtime": "109 min",
-      "director": [
-        "Rachel Morrison"
-      ],
-      "cast": [
-        "Margaret Qualley",
-        "Gabriel Basso",
-        "Aaron Pierre",
-        "Patrick Schwarzenegger",
-        "Catherine Keener",
-        "Tamara Lawrance",
-        "Corey Johnson",
-        "Michael Shelford"
-      ],
-      "rank": 8,
-      "id": "tt34384900",
-      "name": "El amor de tu vida",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dL3Tcv4FU2K85bgnGRBgLjFSrLr.jpg",
-      "rating": 6.694,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Los adolescentes Jens y Lisa están a punto de experimentar su primera relación sexual. Dentro del cuerpo de Jens, el Spermageddon se acerca, un evento para el que el espermatozoide Simon el Semen y sus amigos han estado preparándose duramente. En esta carrera donde solo puede ganar uno, deberán sortear todo tipo de obstáculos inesperados que les harán la vida imposible.",
-      "genres": [
-        "Animación",
-        "Aventura",
-        "Fantasía",
+        "Drama",
         "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/vuqVYUKAFbRe49Fqe53fvcubPNm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bKEvmbCNDcxhGkrTYYcbQg8x4Um.png",
-      "runtime": "80 min",
+      "background": "https://image.tmdb.org/t/p/w1280/bOqTOVkHAL4z87P0Opf6q5mIeRy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2FxtH9oC4p2ZUaO8Q656MSe0YD6.png",
+      "runtime": "107 min",
       "director": [
-        "Tommy Wirkola",
-        "Rasmus A. Sivertsen"
+        "Matt Johnson"
       ],
       "cast": [
-        "Christian Mikkelsen",
-        "Nasrin Khusrawi",
-        "Aksel Hennie",
-        "Mathilde Storm",
-        "Christian Rubeck",
-        "Bjørn Sundquist",
-        "John Brungot",
-        "Gustav Nilsen"
+        "Dominic Sessa",
+        "Antonio Banderas",
+        "Emilia Jones",
+        "Stavros Halkias",
+        "Leo Woodall",
+        "Monica Raymund",
+        "Michael Jibrin",
+        "Rich Sommer"
       ],
-      "rank": 9,
-      "id": "tt14828040",
-      "name": "Spermageddon",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jYJJDtrGBAr1U9WBVuq809FyYQj.jpg",
-      "rating": 6.364,
-      "year": 2024,
+      "rank": 8,
+      "id": "tt33095251",
+      "name": "Tony",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+      "rating": 7.333,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -329,34 +289,69 @@
     },
     {
       "artworkVersion": 4,
-      "description": "La primera misión del agente británico James Bond como agente 007 lo lleva hasta Le Chiffre, banquero de los terroristas de todo el mundo. Para detenerlo y desmantelar la red terrorista, Bond debe derrotarlo en una arriesgada partida de póquer en el Casino Royale. Al principio a Bond le disgusta Vesper Lynd, la hermosa oficial del Tesoro que debe vigilar el dinero del gobierno. Pero, a medida que Bond y Vesper se ven obligados a defenderse juntos de los mortales ataques de Le Chiffre y sus secuaces, nace entre ellos una atracción mutua.",
+      "description": "En una aldea remota donde dos hermanos encuentran a un hombre infectado por un demonio que está a punto de dar a luz al mal mismo. En un momento en que el exorcismo parece ser de poca utilidad para protegerse del mal, después de advertir a los vecinos de la ciudad, deciden deshacerse del hombre, pero simplemente logran ayudarlo a librar el infierno.",
       "genres": [
-        "Aventura",
-        "Acción",
+        "Terror",
         "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/kjC48HRQpojr3FHx5pZF7Ro9xFg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pxvf5usDNAzPEc9j0yluQA2I2Ud.png",
-      "runtime": "144 min",
+      "background": "https://image.tmdb.org/t/p/w1280/92LX2nflnkxHtmV2WRb4I4lSXsY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/A6TCApVFBHZEWdXcRd56tCnNTLg.png",
+      "runtime": "100 min",
       "director": [
-        "Martin Campbell"
+        "Demián Rugna"
       ],
       "cast": [
-        "Daniel Craig",
-        "Eva Green",
-        "Mads Mikkelsen",
-        "Judi Dench",
-        "Jeffrey Wright",
-        "Giancarlo Giannini",
-        "Caterina Murino",
-        "Simon Abkarian"
+        "Ezequiel Rodríguez",
+        "Demián Salomón",
+        "Silvina Sabater",
+        "Luis Ziembrowski",
+        "Marcelo Michinaux",
+        "Emilio Vodanovich",
+        "Virginia Garófalo",
+        "Paula Rubinsztein"
+      ],
+      "rank": 9,
+      "id": "tt16300962",
+      "name": "Cuando acecha la maldad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/AukMMYYHYWaj5G3TPkmgKg7Qr96.jpg",
+      "rating": 7.2,
+      "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La noche del 2 de marzo de 1953 murió un hombre. Ese hombre es Josef Stalin, dictador, tirano, carnicero y Secretario General de la URSS. Y si juegas tus cartas bien, el puesto ahora puede ser tuyo. Una sátira sobre los días previos al funeral del padre de la nación. Dos jornadas de duras peleas por el poder absoluto a través de manipulaciones, lujurias y traiciones.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Historia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tx5TFMF85qU2Ug4TRIGQZbDpzFA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xsvnjs0JggmPf7aTBSR7djahKgx.png",
+      "runtime": "116 min",
+      "director": [
+        "Armando Iannucci"
+      ],
+      "cast": [
+        "Steve Buscemi",
+        "Simon Russell Beale",
+        "Jeffrey Tambor",
+        "Jason Isaacs",
+        "Michael Palin",
+        "Rupert Friend",
+        "Andrea Riseborough",
+        "Dermot Crowley"
       ],
       "rank": 10,
-      "id": "tt0381061",
-      "name": "Casino Royale",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qplE2N7QWTO6w7X8zW46X3cGUBZ.jpg",
-      "rating": 7.581,
-      "year": 2006,
+      "id": "tt4686844",
+      "name": "La muerte de Stalin",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1f1zi3RFvzG1otZPsmTovnF9YKk.jpg",
+      "rating": 7.026,
+      "year": 2017,
       "days": null,
       "trend": {
         "dir": "same",
@@ -365,5 +360,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-20T17:40:13.447Z"
+  "rankingUpdatedAt": "2026-11-21T17:39:27.401Z"
 }

@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "apple",
   "list": "movie",
-  "date": "202611202230",
+  "date": "202611212116",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,8 +32,43 @@
       "id": "tt6262770",
       "name": "Tenzing",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5i3qw2aDNQP6SWl2hNQaiIoUYHE.jpg",
-      "rating": 8.2,
+      "rating": 8.147,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El mítico piloto Sonny Hayes vuelve de su retiro, persuadido para liderar un equipo de Fórmula 1 en apuros y guiar a su joven promesa, en busca de una nueva oportunidad de éxito.",
+      "genres": [
+        "Acción",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rZWkXnIyTLzUJpHSUpOb7vgB0BL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xOB0YAN0Z50TMY5EydztrVZ5spR.png",
+      "runtime": "155 min",
+      "director": [
+        "Joseph Kosinski"
+      ],
+      "cast": [
+        "Brad Pitt",
+        "Damson Idris",
+        "Javier Bardem",
+        "Kerry Condon",
+        "Tobias Menzies",
+        "Kim Bodnia",
+        "Sarah Niles",
+        "Will Merrick"
+      ],
+      "rank": 2,
+      "id": "tt16311594",
+      "name": "F1 la película",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xq3AcnU8FF4GoBTMf2Y9pqBqdfu.jpg",
+      "rating": 7.831,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -63,48 +98,12 @@
         "Antwan Tolliver",
         "Ray Fisher"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt15095848",
       "name": "Siendo Heumann",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2NcNYzSD436UlV7Ar8D2Fr5790.jpg",
-      "rating": 7.068,
+      "rating": 6.938,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando el creador de una realidad virtual llamada OASIS muere, lanza un reto póstumo a todos sus usuarios para que busquen un huevo de pascua, que dará al que lo encuentre su fortuna y el control de su mundo.",
-      "genres": [
-        "Aventura",
-        "Acción",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/q7fXcrDPJcf6t3rzutaNwTzuKP1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wdiisVU4A6qMsncRI64awp9TrwK.png",
-      "runtime": "140 min",
-      "director": [
-        "Steven Spielberg"
-      ],
-      "cast": [
-        "Tye Sheridan",
-        "Olivia Cooke",
-        "Ben Mendelsohn",
-        "Lena Waithe",
-        "T.J. Miller",
-        "Simon Pegg",
-        "Mark Rylance",
-        "Philip Zhao"
-      ],
-      "rank": 3,
-      "id": "tt1677720",
-      "name": "Ready Player One",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2iuVrtC5IpwLtSFSgkIIIKLs0Zq.jpg",
-      "rating": 7.583,
-      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -139,7 +138,7 @@
       "id": "tt16431870",
       "name": "Plan en familia",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7mEX07jWRYrjarW84sBeFghGMfa.jpg",
-      "rating": 7.2,
+      "rating": 7.199,
       "year": 2023,
       "days": null,
       "trend": {
@@ -149,18 +148,34 @@
     },
     {
       "artworkVersion": 4,
-      "genres": [],
-      "runtime": "15 min",
-      "director": [
-        "Florencia García Viera"
+      "description": "Cuando el creador de una realidad virtual llamada OASIS muere, lanza un reto póstumo a todos sus usuarios para que busquen un huevo de pascua, que dará al que lo encuentre su fortuna y el control de su mundo.",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Ciencia ficción"
       ],
-      "cast": [],
+      "background": "https://image.tmdb.org/t/p/w1280/q7fXcrDPJcf6t3rzutaNwTzuKP1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wdiisVU4A6qMsncRI64awp9TrwK.png",
+      "runtime": "140 min",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "cast": [
+        "Tye Sheridan",
+        "Olivia Cooke",
+        "Ben Mendelsohn",
+        "Lena Waithe",
+        "T.J. Miller",
+        "Simon Pegg",
+        "Mark Rylance",
+        "Philip Zhao"
+      ],
       "rank": 5,
-      "id": "tmdb:1455755",
-      "name": "Lobos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7y2QqVCWJlmkSeqSQkEtfiV1Gwd.jpg",
-      "rating": null,
-      "year": 2024,
+      "id": "tt1677720",
+      "name": "Ready Player One",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2iuVrtC5IpwLtSFSgkIIIKLs0Zq.jpg",
+      "rating": 7.582,
+      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -194,77 +209,8 @@
       "id": "tt0795421",
       "name": "Mamma Mia! La película",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4QthG4HsSQ30Uit2CpOz6YRikX1.jpg",
-      "rating": 7,
+      "rating": 6.955,
       "year": 2008,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El mítico piloto Sonny Hayes vuelve de su retiro, persuadido para liderar un equipo de Fórmula 1 en apuros y guiar a su joven promesa, en busca de una nueva oportunidad de éxito.",
-      "genres": [
-        "Acción",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rZWkXnIyTLzUJpHSUpOb7vgB0BL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xOB0YAN0Z50TMY5EydztrVZ5spR.png",
-      "runtime": "155 min",
-      "director": [
-        "Joseph Kosinski"
-      ],
-      "cast": [
-        "Brad Pitt",
-        "Damson Idris",
-        "Javier Bardem",
-        "Kerry Condon",
-        "Tobias Menzies",
-        "Kim Bodnia",
-        "Sarah Niles",
-        "Will Merrick"
-      ],
-      "rank": 7,
-      "id": "tt16311594",
-      "name": "F1 la película",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xq3AcnU8FF4GoBTMf2Y9pqBqdfu.jpg",
-      "rating": 7.832,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El ejecutivo publicitario Ted Kramer consigue la mejor cuenta de la agencia el mismo día en que su mujer decide divorciarse, dejándole solo con su hijo de 7 años. Comienza así una dura etapa en la que tendrá que ejercer de padre soltero de un niño que echa de menos a su madre y, al mismo tiempo, no descuidar su carrera profesional. Cuando tras un tiempo parece que la relación con su hijo va mejorando, la madre aparece para pedir la custodia del pequeño.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9pUh1fC8TqVtYPeKpdfNyVK0qnn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qQsPvQHObqWi2fbbNnuU7c3tAzx.png",
-      "runtime": "104 min",
-      "director": [
-        "Robert Benton"
-      ],
-      "cast": [
-        "Dustin Hoffman",
-        "Meryl Streep",
-        "Jane Alexander",
-        "Justin Henry",
-        "Howard Duff",
-        "George Coe",
-        "JoBeth Williams",
-        "Bill Moor"
-      ],
-      "rank": 8,
-      "id": "tt0079417",
-      "name": "Kramer contra Kramer",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/btdZ6vSOqQ3zI3ftEm2QTF9yiId.jpg",
-      "rating": 7.6,
-      "year": 1979,
       "days": null,
       "trend": {
         "dir": "same",
@@ -295,12 +241,50 @@
         "Wendy Crewson",
         "Louis Cancelmi"
       ],
-      "rank": 9,
+      "rank": 7,
       "id": "tt28014327",
       "name": "Mayday",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i3bkXZa5Ut1uuhKa0f0GmtXdLD3.jpg",
-      "rating": 7.8,
+      "rating": 7.805,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Pavo, arándanos, pastel de calabaza... y la pandilla Peanuts para compartirlos. ¡Este va a ser el mejor Día de Acción de Gracias de todos los tiempos! La diversión comienza cuando Peppermint Patty se invita a sí misma y a sus amigos a la casa de Charlie Brown para una GRAN fiesta de pavo. ¡Caramba! Todo lo que nuestro héroe puede cocinar es cereal frío y tal vez tostadas. ¿Charlie Brown está condenado? No cuando Linus, Snoopy y Woodstock colaboran para salvar el Día (de Acción de Gracias). Con tan buenos amigos, Charlie Brown, y todos nosotros, tenemos muchas razones para estar agradecidos.",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Película de TV"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xCTW6uzOWasbTivZIeQc2AsEIWr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/i1ibVD1WdMNcut7l1gsa6GF7fyv.png",
+      "runtime": "25 min",
+      "director": [
+        "Bill Melendez",
+        "Phil Roman"
+      ],
+      "cast": [
+        "Todd Barbee",
+        "Robin Kohn",
+        "Stephen Shea",
+        "Hilary Momberger-Powers",
+        "Christopher DeFaria",
+        "Jimmy Ahrens",
+        "Bill Melendez",
+        "Robin Reed"
+      ],
+      "rank": 8,
+      "id": "tt0068359",
+      "name": "Es Acción de Gracias, Charlie Brown",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xmtGJz3uMqYmA6pEpZgDWMzbX2E.jpg",
+      "rating": 7.279,
+      "year": 1973,
       "days": null,
       "trend": {
         "dir": "same",
@@ -331,7 +315,7 @@
         "James Marlowe",
         "Julianna Kurokawa"
       ],
-      "rank": 10,
+      "rank": 9,
       "id": "tt13654226",
       "name": "El abismo secreto",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bJToUFSmdyDR1qx2hmjXFJld5vK.jpg",
@@ -342,8 +326,44 @@
         "dir": "same",
         "delta": null
       }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una mirada personal a los orígenes del líder militar francés y su rápido y despiadado ascenso a emperador. La historia se ve a través de la lente de la relación adictiva y volátil de Napoleón Bonaparte con su esposa y único amor verdadero, Josefina.",
+      "genres": [
+        "Historia",
+        "Bélica",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/f1AQhx6ZfGhPZFTVKgxG91PhEYc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cDPvAwiRLT5FyzfTksSkgLnzzNu.png",
+      "runtime": "158 min",
+      "director": [
+        "Ridley Scott"
+      ],
+      "cast": [
+        "Joaquin Phoenix",
+        "Vanessa Kirby",
+        "Tahar Rahim",
+        "Rupert Everett",
+        "Mark Bonnar",
+        "Paul Rhys",
+        "Ben Miles",
+        "Riana Duce"
+      ],
+      "rank": 10,
+      "id": "tt13287846",
+      "name": "Napoleón",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/opn1o3OClYWOHgsJ0QWA74ytwBx.jpg",
+      "rating": 6.3,
+      "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-20T17:40:13.447Z"
+  "rankingUpdatedAt": "2026-11-21T17:39:27.401Z"
 }

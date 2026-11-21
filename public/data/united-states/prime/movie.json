@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "prime",
   "list": "movie",
-  "date": "202611202230",
+  "date": "202611212116",
   "entries": [
     {
       "artworkVersion": 4,
@@ -12,7 +12,7 @@
         "Historia",
         "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/iNKyRudHcd2oXV5eaWE0LbixkX3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jNbyhCjMpaTuofzIGiUvsjJs2eI.png",
       "runtime": "112 min",
       "director": [
@@ -32,7 +32,7 @@
       "id": "tt24818230",
       "name": "Madden",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
-      "rating": 7.648,
+      "rating": 7.227,
       "year": 2026,
       "days": null,
       "trend": {
@@ -68,7 +68,77 @@
       "id": "tt12042730",
       "name": "Proyecto Salvación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.6,
+      "rating": 8.622,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Rocky Balboa es un desconocido boxeador a quien se le ofrece la posibilidad de pelear por el título mundial de los pesos pesados. Con mucha fuerza de voluntad, Rocky se preparará concienzudamente para este combate, y también para los cambios que producirá en su vida.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wC36tEU7AqP5llAvjXkZhZ248tX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4ZMlbEpP1gY7QkW5UdeoVwk814x.png",
+      "runtime": "119 min",
+      "director": [
+        "John G. Avildsen"
+      ],
+      "cast": [
+        "Sylvester Stallone",
+        "Talia Shire",
+        "Burt Young",
+        "Carl Weathers",
+        "Burgess Meredith",
+        "Thayer David",
+        "Joe Spinell",
+        "Jimmy Gambina"
+      ],
+      "rank": 3,
+      "id": "tt0075148",
+      "name": "Rocky",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yyoGappf3WxXRrHz23yNbH2MffI.jpg",
+      "rating": 7.803,
+      "year": 1976,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una mujer acepta un trabajo como ama de llaves en un rascacielos de Nueva York, sin conocer el historial de desapariciones del edificio. Pronto se da cuenta de que la comunidad está rodeada de misterio.",
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Terror"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/q05WV8DwEiyLbCgSVtg55RbUzou.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wZRGb8m28Da6mNIK6iFN158jSv2.png",
+      "runtime": "94 min",
+      "director": [
+        "Кирилл Соколов"
+      ],
+      "cast": [
+        "Zazie Beetz",
+        "Patricia Arquette",
+        "Myha'la",
+        "Paterson Joseph",
+        "Tom Felton",
+        "Heather Graham",
+        "Willie Ludik",
+        "David Viviers"
+      ],
+      "rank": 4,
+      "id": "tt31728330",
+      "name": "Te van a matar",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9dEn8a12dqkQw48zxQhPcpQ7D5W.jpg",
+      "rating": 6.867,
       "year": 2026,
       "days": null,
       "trend": {
@@ -100,152 +170,12 @@
         "Julia Butters",
         "Austin Butler"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt7131622",
       "name": "Érase una vez en… Hollywood",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
-      "rating": 7.4,
+      "rating": 7.417,
       "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Rocky Balboa es un desconocido boxeador a quien se le ofrece la posibilidad de pelear por el título mundial de los pesos pesados. Con mucha fuerza de voluntad, Rocky se preparará concienzudamente para este combate, y también para los cambios que producirá en su vida.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wC36tEU7AqP5llAvjXkZhZ248tX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4ZMlbEpP1gY7QkW5UdeoVwk814x.png",
-      "runtime": "119 min",
-      "director": [
-        "John G. Avildsen"
-      ],
-      "cast": [
-        "Sylvester Stallone",
-        "Talia Shire",
-        "Burt Young",
-        "Carl Weathers",
-        "Burgess Meredith",
-        "Thayer David",
-        "Joe Spinell",
-        "Jimmy Gambina"
-      ],
-      "rank": 4,
-      "id": "tt0075148",
-      "name": "Rocky",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yyoGappf3WxXRrHz23yNbH2MffI.jpg",
-      "rating": 7.803,
-      "year": 1976,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La primera misión del agente británico James Bond como agente 007 lo lleva hasta Le Chiffre, banquero de los terroristas de todo el mundo. Para detenerlo y desmantelar la red terrorista, Bond debe derrotarlo en una arriesgada partida de póquer en el Casino Royale. Al principio a Bond le disgusta Vesper Lynd, la hermosa oficial del Tesoro que debe vigilar el dinero del gobierno. Pero, a medida que Bond y Vesper se ven obligados a defenderse juntos de los mortales ataques de Le Chiffre y sus secuaces, nace entre ellos una atracción mutua.",
-      "genres": [
-        "Aventura",
-        "Acción",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kjC48HRQpojr3FHx5pZF7Ro9xFg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pxvf5usDNAzPEc9j0yluQA2I2Ud.png",
-      "runtime": "144 min",
-      "director": [
-        "Martin Campbell"
-      ],
-      "cast": [
-        "Daniel Craig",
-        "Eva Green",
-        "Mads Mikkelsen",
-        "Judi Dench",
-        "Jeffrey Wright",
-        "Giancarlo Giannini",
-        "Caterina Murino",
-        "Simon Abkarian"
-      ],
-      "rank": 5,
-      "id": "tt0381061",
-      "name": "Casino Royale",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qplE2N7QWTO6w7X8zW46X3cGUBZ.jpg",
-      "rating": 7.581,
-      "year": 2006,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una mujer acepta un trabajo como ama de llaves en un rascacielos de Nueva York, sin conocer el historial de desapariciones del edificio. Pronto se da cuenta de que la comunidad está rodeada de misterio.",
-      "genres": [
-        "Acción",
-        "Comedia",
-        "Terror"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/q05WV8DwEiyLbCgSVtg55RbUzou.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wZRGb8m28Da6mNIK6iFN158jSv2.png",
-      "runtime": "94 min",
-      "director": [
-        "Кирилл Соколов"
-      ],
-      "cast": [
-        "Zazie Beetz",
-        "Patricia Arquette",
-        "Myha'la",
-        "Paterson Joseph",
-        "Tom Felton",
-        "Heather Graham",
-        "Willie Ludik",
-        "David Viviers"
-      ],
-      "rank": 6,
-      "id": "tt31728330",
-      "name": "Te van a matar",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9dEn8a12dqkQw48zxQhPcpQ7D5W.jpg",
-      "rating": 6.867,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En esta secuela de After Porn Ends se entrevista a un nuevo grupo de ex-estrellas del porno para ser testigos de cómo son sus vidas después de abandonar la industria del cine para adultos. Entre las entrevistadas, leyendas del género como Ginger Lynn (Ten Little Maidens) o Georgina Spelvin (Devil in Miss Jones).",
-      "genres": [
-        "Documental"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/uO6ZUez70Twan92pqoV60T9kiGH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7vvL2cLw3kUXkT8VwQejSaxWRZE.png",
-      "runtime": "90 min",
-      "director": [
-        "Bryce Wagoner"
-      ],
-      "cast": [
-        "Ginger Lynn Allen",
-        "Lisa Ann",
-        "Janine Lindemulder",
-        "Chasey Lain",
-        "Tabitha Stevens",
-        "Georgina Spelvin",
-        "Brittany Andrews",
-        "Aubrey Gold"
-      ],
-      "rank": 7,
-      "id": "tt5168832",
-      "name": "Cuando se acaba el porno 2",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eLYKLIIJDBhbXEtmagkHCcDt8eD.jpg",
-      "rating": 5.345,
-      "year": 2017,
       "days": null,
       "trend": {
         "dir": "same",
@@ -276,11 +206,11 @@
         "Daniel Tay",
         "Faizon Love"
       ],
-      "rank": 8,
+      "rank": 6,
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-      "rating": 6.7,
+      "rating": 6.672,
       "year": 2003,
       "days": null,
       "trend": {
@@ -290,30 +220,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Dos mujeres huyen al desierto de Nuevo México para escapar de las garras de una secta. Consumidos por el miedo y la paranoia, no pueden evitar la sensación de que están siendo seguidos por el líder de la secta, un hombre tan seductor como controlador. Con sus suministros disminuyendo y sus sentidos comenzando a fallarles, se enfrentan a una pregunta aterradora: ¿Cómo huir de un enemigo que vive dentro de tu cabeza?",
+      "description": "Han pasado 30 años desde los acontecimientos ocurridos en Blade Runner (1982). El oficial K, un blade runner caza-replicantes del Departamento de Policía de Los Ángeles, descubre un secreto que ha estado enterrado durante mucho tiempo y que tiene el potencial de llevar a la sociedad al caos. Su investigación le conducirá a la búsqueda del legendario Rick Deckard, un antiguo blade runner en paradero desconocido, que lleva desaparecido 30 años.",
       "genres": [
-        "Suspense",
+        "Ciencia ficción",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/CFQrVcs8Uh4Ztwfo1BGkoMHrxd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pSKUNW8T6dGJv918sWgE2XNm2u3.png",
-      "runtime": "95 min",
+      "background": "https://image.tmdb.org/t/p/w1280/mVr0UiqyltcfqxbAUcLl9zWL8ah.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ojKJKVgQ1S4ycPILfTLN5S79Fc1.png",
+      "runtime": "164 min",
       "director": [
-        "Jennifer Raite",
-        "Chris Cullari"
+        "Denis Villeneuve"
       ],
       "cast": [
-        "Malin Akerman",
-        "Lorenza Izzo",
-        "Chris Messina",
-        "Sandrine Holt"
+        "Ryan Gosling",
+        "Harrison Ford",
+        "Ana de Armas",
+        "Dave Bautista",
+        "Robin Wright",
+        "Sylvia Hoeks",
+        "Mackenzie Davis",
+        "Jared Leto"
       ],
-      "rank": 9,
-      "id": "tt17372462",
-      "name": "El Aviario",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kodmbHuzHZs6UOdvz6zvHYrDlt0.jpg",
-      "rating": 5.227,
-      "year": 2022,
+      "rank": 7,
+      "id": "tt1856101",
+      "name": "Blade Runner 2049",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg",
+      "rating": 7.615,
+      "year": 2017,
       "days": null,
       "trend": {
         "dir": "same",
@@ -322,32 +255,103 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Dos estadounidenses acaban en Dakar, Senegal, con bombas atadas al pecho y diez horas para averiguar por qué.",
+      "description": "La primera misión del agente británico James Bond como agente 007 lo lleva hasta Le Chiffre, banquero de los terroristas de todo el mundo. Para detenerlo y desmantelar la red terrorista, Bond debe derrotarlo en una arriesgada partida de póquer en el Casino Royale. Al principio a Bond le disgusta Vesper Lynd, la hermosa oficial del Tesoro que debe vigilar el dinero del gobierno. Pero, a medida que Bond y Vesper se ven obligados a defenderse juntos de los mortales ataques de Le Chiffre y sus secuaces, nace entre ellos una atracción mutua.",
       "genres": [
+        "Aventura",
         "Acción",
         "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/8h3Ev1xf3WBrzHD4fNOGs790GWZ.jpg",
-      "runtime": "86 min",
+      "background": "https://image.tmdb.org/t/p/w1280/kjC48HRQpojr3FHx5pZF7Ro9xFg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pxvf5usDNAzPEc9j0yluQA2I2Ud.png",
+      "runtime": "144 min",
       "director": [
-        "Jean Luc Herbulot"
+        "Martin Campbell"
       ],
       "cast": [
-        "Hus Miller",
-        "Cam McHarg",
-        "Gary Dourdan",
-        "Roger Felmont Sallah",
-        "Moran Rosenblatt",
-        "Annabelle Lengronne",
-        "Angelique Mendes",
-        "Willem Dafoe"
+        "Daniel Craig",
+        "Eva Green",
+        "Mads Mikkelsen",
+        "Judi Dench",
+        "Jeffrey Wright",
+        "Giancarlo Giannini",
+        "Caterina Murino",
+        "Simon Abkarian"
+      ],
+      "rank": 8,
+      "id": "tt0381061",
+      "name": "Casino Royale",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qplE2N7QWTO6w7X8zW46X3cGUBZ.jpg",
+      "rating": 7.581,
+      "year": 2006,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pxUKcVqingenVyNcHu0XwxnmYYF.jpg",
+      "runtime": "106 min",
+      "director": [
+        "Jaron Lockridge"
+      ],
+      "cast": [
+        "Ketrick \"Jazz\" Copeland",
+        "Shi Smith",
+        "Jeremy Shaw",
+        "Jalen Moffitt",
+        "Timberly Hope",
+        "Jeff Haltom",
+        "Tymika Chambliss",
+        "Steve Haltom"
+      ],
+      "rank": 9,
+      "id": "tt27553457",
+      "name": "Betray",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ujzvLe6qDo5byYotIGLhJhrS05O.jpg",
+      "rating": 4.8,
+      "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cada noche, un pastor lee en voz alta un asesinato misterioso, fingiendo que sus ovejas pueden entenderlo. Cuando lo encuentran muerto, las ovejas se dan cuenta enseguida de que ha sido un asesinato y creen saber cómo resolverlo.",
+      "genres": [
+        "Comedia",
+        "Crimen",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/t6O6XWelu27BD0OmIDCCufZZT6d.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/894d6p2irr8iM3M75p8q48nIH8h.png",
+      "runtime": "109 min",
+      "director": [
+        "Kyle Balda"
+      ],
+      "cast": [
+        "Hugh Jackman",
+        "Nicholas Braun",
+        "Nicholas Galitzine",
+        "Molly Gordon",
+        "Julia Louis-Dreyfus",
+        "Bryan Cranston",
+        "Chris O'Dowd",
+        "Regina Hall"
       ],
       "rank": 10,
-      "id": "tt13598080",
-      "name": "Zero",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5bo30pUJGUpvNP8XS75T3Al8V1R.jpg",
-      "rating": 5.8,
-      "year": 2025,
+      "id": "tt32565993",
+      "name": "Las ovejas detectives",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3RpiAGjwlV517P3L378QzEVFBP4.jpg",
+      "rating": 7.876,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -356,5 +360,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-20T17:40:13.447Z"
+  "rankingUpdatedAt": "2026-11-21T17:39:27.401Z"
 }

@@ -2,40 +2,8 @@
   "country": "spain",
   "key": "global",
   "list": "series",
-  "date": "202611202230",
+  "date": "202611212116",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "El poder está en juego cuando los Harrigan y los Stevenson, dos familias criminales londinenses en guerra, se enfrentan en una batalla de matar o morir que amenaza con derribar imperios y arruinar vidas. Atrapado en el fuego cruzado está Harry Da Souza, el astuto \"solucionador\" tan peligroso como atractivo, que sabe muy bien dónde están las lealtades cuando las fuerzas opuestas chocan. A medida que los reinos se enfrentan, se cruzarán las líneas, y la única gracia salvadora es una garantía de vida o muerte: la familia por encima de todo.",
-      "genres": [
-        "Crimen",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6tKY8AvGrO5zh2WdaQyQf610Cf8.png",
-      "director": [],
-      "cast": [
-        "Tom Hardy",
-        "Pierce Brosnan",
-        "Paddy Considine",
-        "Joanne Froggatt",
-        "Lara Pulver",
-        "Anson Boon",
-        "Mandeep Dhillon",
-        "Jasmine Jobson"
-      ],
-      "rank": 1,
-      "id": "tt31510819",
-      "name": "Tierra de mafiosos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xOBnonAeHiZuiTPOLBFMFSPI6jy.jpg",
-      "rating": 8.673,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "Dos niñas desaparecieron hace veinte años. Ahora, la búsqueda de Emma amenaza a quienes creían haber enterrado la verdad.",
@@ -56,12 +24,44 @@
         "Eva Llorach",
         "Asier Oruesagasti"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt40225961",
       "name": "Infamia",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngq8DgkTahjjMM4UGbfmPIopjUX.jpg",
-      "rating": 8.375,
+      "rating": 8.4,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El poder está en juego cuando los Harrigan y los Stevenson, dos familias criminales londinenses en guerra, se enfrentan en una batalla de matar o morir que amenaza con derribar imperios y arruinar vidas. Atrapado en el fuego cruzado está Harry Da Souza, el astuto \"solucionador\" tan peligroso como atractivo, que sabe muy bien dónde están las lealtades cuando las fuerzas opuestas chocan. A medida que los reinos se enfrentan, se cruzarán las líneas, y la única gracia salvadora es una garantía de vida o muerte: la familia por encima de todo.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6tKY8AvGrO5zh2WdaQyQf610Cf8.png",
+      "director": [],
+      "cast": [
+        "Tom Hardy",
+        "Pierce Brosnan",
+        "Paddy Considine",
+        "Joanne Froggatt",
+        "Lara Pulver",
+        "Anson Boon",
+        "Mandeep Dhillon",
+        "Jasmine Jobson"
+      ],
+      "rank": 2,
+      "id": "tt31510819",
+      "name": "Tierra de mafiosos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xOBnonAeHiZuiTPOLBFMFSPI6jy.jpg",
+      "rating": 8.676,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -78,11 +78,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/xr4kXYVKrwUOnkJ6cKLCe5V3HSF.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6Vk9j8THYmm8U0nLplloaO1852x.png",
       "director": [],
-      "cast": [],
+      "cast": [
+        "Carmen Machi",
+        "Antonio 'Morris' Durán",
+        "Lucas Velasco"
+      ],
       "rank": 3,
       "id": "tt31262522",
       "name": "Celeste",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ptXjhh85HT4dB8xR6A7VI7ruq0X.jpg",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eUm3gfa2diSeYHLwthY2ujRdh66.jpg",
       "rating": 7.6,
       "year": 2024,
       "days": null,
@@ -115,7 +119,7 @@
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-      "rating": 8,
+      "rating": 7.934,
       "year": 2026,
       "days": null,
       "trend": {
@@ -157,39 +161,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En el tranquilo pueblo de Pazos, Aniceto y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo, lo que le lleva al hospital a luchar por su vida. Elías, un sargento de la Guardia Civil, está convencido de que Aniceto es el autor del crimen.",
-      "genres": [
-        "Crimen",
-        "Misterio",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/93KTDcYWWcDmzayWig9qPKq5J9z.png",
-      "director": [],
-      "cast": [
-        "Tristán Ulloa",
-        "Carlos Blanco",
-        "Fer Fraga",
-        "Miguel Borines",
-        "Marta Nieto",
-        "Verónica Sánchez",
-        "Fernando Guillén Cuervo",
-        "Nacho Fresneda"
-      ],
-      "rank": 6,
-      "id": "tt38707741",
-      "name": "El crimen de Pazos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
-      "rating": 6.4,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
       "genres": [
         "Crimen",
@@ -209,11 +180,11 @@
         "Poorna Jagannathan",
         "Landon Valentin"
       ],
-      "rank": 7,
+      "rank": 6,
       "id": "tt26598805",
       "name": "Nocturno",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
-      "rating": 7.635,
+      "rating": 7.641,
       "year": 2026,
       "days": null,
       "trend": {
@@ -223,26 +194,58 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Esta ficción en clave de humor afronta las aventuras y conflictos cotidianos de los vecinos de un edificio de nueva construcción en las periferias de una gran ciudad. Mirador de Montepinar es un inmueble que consta de un total de diez viviendas y de cuatro locales. Sus residentes y empleados conforman un singular y heterogéneo grupo.",
+      "description": "En el tranquilo pueblo de Pazos, Aniceto y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo, lo que le lleva al hospital a luchar por su vida. Elías, un sargento de la Guardia Civil, está convencido de que Aniceto es el autor del crimen.",
       "genres": [
-        "Comedia"
+        "Crimen",
+        "Misterio",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/6hGjXUpDLAtkMYrqL3Ai1pZmj1c.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jCZfk4d0eYcQV4Yn53gM9tr1e7m.png",
+      "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/93KTDcYWWcDmzayWig9qPKq5J9z.png",
       "director": [],
       "cast": [
-        "Pablo Chiapella",
-        "Nacho Guerreros",
-        "Eva Isanta",
-        "Jordi Sánchez",
-        "Nathalie Seseña"
+        "Tristán Ulloa",
+        "Carlos Blanco",
+        "Fer Fraga",
+        "Miguel Borines",
+        "Marta Nieto",
+        "Verónica Sánchez",
+        "Fernando Guillén Cuervo",
+        "Nacho Fresneda"
+      ],
+      "rank": 7,
+      "id": "tt38707741",
+      "name": "El crimen de Pazos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
+      "rating": 6.4,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Gènesi narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
+      "director": [],
+      "cast": [
+        "Ivan Massagué",
+        "Mónica López",
+        "Miquel Fernández",
+        "Carlos Cuevas",
+        "Joana Vilapuig"
       ],
       "rank": 8,
-      "id": "tt0922037",
-      "name": "La que se avecina",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ceoJyZgsHBaenUxhobHUA6mXXf0.jpg",
-      "rating": 8.1,
-      "year": 2007,
+      "id": "tt38483587",
+      "name": "Génesis",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg",
+      "rating": 8.3,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -251,29 +254,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Traicionado por la Casa Blanca, el congresista Frank Underwood emprende su implacable ascenso al poder. El chantaje, la seducción y la ambición serán sus armas.",
+      "description": "Un oscuro drama psicológico donde Idris Elba interpreta a Luther, un hombre que lucha contra sus propios demonios terribles, que podría ser tan peligroso como los depravados asesinos que caza.",
       "genres": [
-        "Drama"
+        "Crimen",
+        "Drama",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ex4kvQb0Ski5KL2fsnKQU2hV3oo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/17KtWi75BhP6aTgtUuDHyLpRI9s.png",
+      "background": "https://image.tmdb.org/t/p/w1280/A2qdFRq9oJDC5E7fbgSS4POUMDF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/h3UtLxMY7EYa2m4uFW14q3gz6El.png",
       "director": [],
       "cast": [
-        "Robin Wright",
-        "Michael Kelly",
-        "Constance Zimmer",
-        "Patricia Clarkson",
-        "Derek Cecil",
-        "Boris McGiver",
-        "Lars Mikkelsen",
-        "Cody Fern"
+        "Idris Elba",
+        "Dermot Crowley",
+        "Hermione Norris",
+        "Michael Smiley",
+        "Ruth Wilson",
+        "Patrick Malahide",
+        "Wunmi Mosaku",
+        "Enzo Cilenti"
       ],
       "rank": 9,
-      "id": "tt1856010",
-      "name": "House of Cards",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hKWxWjFwnMvkWQawbhvC0Y7ygQ8.jpg",
-      "rating": 8.004,
-      "year": 2013,
+      "id": "tt1474684",
+      "name": "Luther",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hDxOMX8zzH1FiqKWVBzNaYGBkle.jpg",
+      "rating": 7.844,
+      "year": 2010,
       "days": null,
       "trend": {
         "dir": "same",
@@ -282,30 +287,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras reiniciarse, Visión ha estado huyendo de quienes pretenden convertirlo en un arma y ahora se encuentra escondido. Buscando un nuevo propósito, pide consejo a las distintas IA que están integradas en su programación, incluidos Friday, Edith, Jarvis y el infame Ultrón. Su discreta existencia llega a su fin cuando una recompensa por su cabeza le obliga a huir junto a Thomas Shepard, un misterioso joven que podría ser la reencarnación de su hijo. Mientras evita ser capturado, Visión tendrá que enfrentarse a su propia naturaleza, resistirse a la influencia de Ultrón y desentrañar el misterio que rodea a su joven compañero si quiere sobrevivir.",
+      "description": "Inspirado por las aventuras de Arsène Lupin, el ladrón de guante blanco Assane Diop se propone vengar la injusticia sufrida por su padre a manos de una familia rica.",
       "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama"
+        "Crimen",
+        "Drama",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/skoYQABun0gdw4VpN85ZbTIclmT.png",
+      "background": "https://image.tmdb.org/t/p/w1280/aY7zv2pfk9H0QxaaL3PBjvalbKQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o01qTKBWHyYmXDaszRoDoKyA4Is.png",
       "director": [],
       "cast": [
-        "Paul Bettany",
-        "James Spader",
-        "Ruaridh Mollica",
-        "Todd Stashwick",
-        "Lauren Morais",
-        "T'Nia Miller",
-        "Orla Brady",
-        "Henry Lewis"
+        "Omar Sy",
+        "Ludivine Sagnier",
+        "Antoine Gouy",
+        "Soufiane Guerrab",
+        "Shirine Boutella",
+        "Théo Christine",
+        "Laïka Blanc-Francard"
       ],
       "rank": 10,
-      "id": "tt23112594",
-      "name": "VisionQuest",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
-      "rating": 8.2,
-      "year": 2026,
+      "id": "tt2531336",
+      "name": "Lupin",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg",
+      "rating": 7.679,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -314,5 +319,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-20T17:40:13.447Z"
+  "rankingUpdatedAt": "2026-11-21T17:39:27.401Z"
 }

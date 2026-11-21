@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "movie",
-  "date": "202611202230",
+  "date": "202611212116",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,43 +31,8 @@
       "id": "tt6611324",
       "name": "Guardaespaldas por navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/baYwDjfwRQud2Eibpay4XgvYSmv.jpg",
-      "rating": 7.3,
+      "rating": 6.968,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Howard Inlet (Will Smith) es un exitoso ejecutivo de publicidad de Nueva York. Su situación cambia drásticamente cuando una tragedia personal le golpea con fuerza, lo que le lleva a caer en una profunda espiral de depresión. Sus colegas más cercanos intentarán animarle y sacarle de su letargo. Para ello pondrán en marcha un plan poco convencional, para obligarle a afrontar su sufrimiento de una manera sorprendente y profundamente humana. Pero este plan traerá consigo resultados imprevistos.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/iovi35nPfjbYTw2gRo7uImWblRU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/Ejq3qUiIEM9laUXQucrInBkRC2.png",
-      "runtime": "96 min",
-      "director": [
-        "David Frankel"
-      ],
-      "cast": [
-        "Will Smith",
-        "Edward Norton",
-        "Kate Winslet",
-        "Michael Peña",
-        "Helen Mirren",
-        "Jacob Latimore",
-        "Keira Knightley",
-        "Naomie Harris"
-      ],
-      "rank": 2,
-      "id": "tt4682786",
-      "name": "Belleza oculta",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xuLU16v6fkaXHhnWcSYHlyIJaVi.jpg",
-      "rating": 7.2,
-      "year": 2016,
       "days": null,
       "trend": {
         "dir": "same",
@@ -98,7 +63,7 @@
         "Luz Valdenebro",
         "Víctor Duplá"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt38793125",
       "name": "Colisión",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sMPIiaOoyTr5o6s602KIVMJX3P2.jpg",
@@ -112,33 +77,71 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Dos hermanas que son como la noche y el día se ven obligadas a intercambiar sus vidas unas semanas antes de Navidad. En su nuevo entorno, ambas lidian con lo que han hecho hasta ahora y encuentran el amor donde menos se lo esperan.",
+      "description": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
       "genres": [
-        "Romance",
-        "Comedia"
+        "Animación",
+        "Familia",
+        "Comedia",
+        "Aventura",
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/4BsOLok9WaTTTcSpmoMtCLERScS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/znOrr5xogCgGTAZ86hEGptTYL8v.png",
-      "runtime": "103 min",
+      "background": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jvyG7hSjMWGRJ7QVKVHKXaKyKvj.png",
+      "runtime": "106 min",
       "director": [
-        "Adam Pålsson"
+        "Alyce Tzue"
       ],
       "cast": [
-        "Felice Jankell",
-        "Happy Jankell",
-        "Christian Fandango Sundgren",
-        "Celie Sparre",
-        "Anastasios Soulis",
-        "Maria Kulle",
-        "Dag Malmberg",
-        "Bengt Braskered"
+        "Ali Wong",
+        "Amanda Seyfried",
+        "Stephanie Hsu",
+        "Nikki Glaser",
+        "Daniel Radcliffe",
+        "Young Mazino",
+        "Peter Dinklage",
+        "Bette Midler"
+      ],
+      "rank": 3,
+      "id": "tt14413964",
+      "name": "Hermanastras",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
+      "rating": 6.271,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Howard Inlet (Will Smith) es un exitoso ejecutivo de publicidad de Nueva York. Su situación cambia drásticamente cuando una tragedia personal le golpea con fuerza, lo que le lleva a caer en una profunda espiral de depresión. Sus colegas más cercanos intentarán animarle y sacarle de su letargo. Para ello pondrán en marcha un plan poco convencional, para obligarle a afrontar su sufrimiento de una manera sorprendente y profundamente humana. Pero este plan traerá consigo resultados imprevistos.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/iovi35nPfjbYTw2gRo7uImWblRU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/Ejq3qUiIEM9laUXQucrInBkRC2.png",
+      "runtime": "96 min",
+      "director": [
+        "David Frankel"
+      ],
+      "cast": [
+        "Will Smith",
+        "Edward Norton",
+        "Kate Winslet",
+        "Michael Peña",
+        "Helen Mirren",
+        "Jacob Latimore",
+        "Keira Knightley",
+        "Naomie Harris"
       ],
       "rank": 4,
-      "id": "tt39313557",
-      "name": "El intercambio navideño",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xKhsKS0VY21uHXTBk5Wyrx9VfPZ.jpg",
-      "rating": 6.476,
-      "year": 2026,
+      "id": "tt4682786",
+      "name": "Belleza oculta",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xuLU16v6fkaXHhnWcSYHlyIJaVi.jpg",
+      "rating": 7.211,
+      "year": 2016,
       "days": null,
       "trend": {
         "dir": "same",
@@ -172,115 +175,8 @@
       "id": "tt0137523",
       "name": "El club de la lucha",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sgTAWJFaB2kBvdQxRGabYFiQqEK.jpg",
-      "rating": 8.437,
+      "rating": 8.4,
       "year": 1999,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La antigua estrella del country Misty Jones sale de su retiro de 20 años para investigar la desaparición de su sobrina, Charlie Heart, una prometedora cantante, y acaba enfrentándose tanto a su propio pasado como al lado más turbio de Nashville. Su búsqueda la lleva a descubrir una ciudad donde nadie, ni siquiera ella, es quien parece ser.",
-      "genres": [
-        "Suspense",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rKJfXPDkWPsGRuk3axzTAdANZdn.png",
-      "runtime": "114 min",
-      "director": [
-        "Shana Feste"
-      ],
-      "cast": [
-        "Jessica Chastain",
-        "Carter Faith",
-        "Ross Lynch",
-        "John Hawkes",
-        "Garrett Hedlund",
-        "Norbert Leo Butz",
-        "Hill Harper",
-        "Ben Dickey"
-      ],
-      "rank": 6,
-      "id": "tt38213251",
-      "name": "Heartland",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zhxlzxBlO1sWB1rPn7RmAoeQ2na.jpg",
-      "rating": 6.252,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tom el gato y Jerry el ratón son expulsados de su casa y se trasladan a un elegante hotel de Nueva York, donde una empleada descuidada llamada Kayla perderá su trabajo si no puede desalojar a Jerry antes de una boda de clase alta en el hotel. ¿Su solución? Contratar a Tom para deshacerse del molesto ratón.",
-      "genres": [
-        "Comedia",
-        "Familia",
-        "Animación"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/t8wJB7BebGYck8hgbNiZXCvBgxQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/89FCwnN14VFGLIRWqB3OiIedTto.png",
-      "runtime": "101 min",
-      "director": [
-        "Tim Story"
-      ],
-      "cast": [
-        "Chloë Grace Moretz",
-        "Michael Peña",
-        "Colin Jost",
-        "Rob Delaney",
-        "Ken Jeong",
-        "Pallavi Sharda",
-        "Jordan Bolger",
-        "Patsy Ferran"
-      ],
-      "rank": 7,
-      "id": "tt1361336",
-      "name": "Tom y Jerry",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/orzPlWUbf0S5HeWmpP3TeHvduwn.jpg",
-      "rating": 6.7,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El Asesino del Zodiaco mató, entre 1966 y 1978, a numerosas personas en San Francisco, al tiempo que enviaba a los medios de comunicación cartas con pistas. La acción se centra en las largas pesquisas de dos detectives que intentaron darle caza y en las investigaciones de dos periodistas que trataron de averiguar su identidad...",
-      "genres": [
-        "Crimen",
-        "Misterio",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jP2htGBHE7vKq4MLeC75UeC0sZH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5h6mucS4CvaiNs8aXIvcCG3HfhC.png",
-      "runtime": "158 min",
-      "director": [
-        "David Fincher"
-      ],
-      "cast": [
-        "Jake Gyllenhaal",
-        "Mark Ruffalo",
-        "Anthony Edwards",
-        "Robert Downey Jr.",
-        "Chloë Sevigny",
-        "Elias Koteas",
-        "John Carroll Lynch",
-        "Brian Cox"
-      ],
-      "rank": 8,
-      "id": "tt0443706",
-      "name": "Zodiac",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmoypdRU7rCJZZrZFKGirONbgrI.jpg",
-      "rating": 7.536,
-      "year": 2007,
       "days": null,
       "trend": {
         "dir": "same",
@@ -310,11 +206,11 @@
         "Peter Stormare",
         "Tibor Szauerwein"
       ],
-      "rank": 9,
+      "rank": 6,
       "id": "tt30955489",
       "name": "Until Dawn",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/exgfubqSbF4veI4uXFOdbV66gEf.jpg",
-      "rating": 6.234,
+      "rating": 6.237,
       "year": 2025,
       "days": null,
       "trend": {
@@ -324,32 +220,135 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando Charlotte, de 27 años, se encuentra con su hermano Henrik, de 35 años, por primera vez, dos personas que no saben lo que es una familia normal comienzan un encuentro sin límites. ¿Cómo el amor entre hermanos se manifiesta si nunca lo has experimentado antes? (FILMAFFINITY)",
+      "description": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
       "genres": [
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/swcQcBI1ZBBvYvbq7wf4QZ0knM0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2i5ge4y2Yf8hu6mDWKcMblbDola.png",
-      "runtime": "106 min",
+      "background": "https://image.tmdb.org/t/p/w1280/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ckzfDl27l5UThXy1GUO5G3PQmlq.png",
+      "runtime": "126 min",
       "director": [
-        "Anne Sewitsky"
+        "Gus Van Sant"
       ],
       "cast": [
-        "Ine Marie Wilmann",
-        "Simon J. Berger",
-        "Silje Storstein",
-        "Anneke von der Lippe",
-        "Oddgeir Thune",
-        "Kari Onstad Winge",
-        "Terje Strømdahl",
-        "Ida Marianne Vassbotn Klasson"
+        "Matt Damon",
+        "Robin Williams",
+        "Ben Affleck",
+        "Stellan Skarsgård",
+        "Minnie Driver",
+        "Casey Affleck",
+        "Cole Hauser",
+        "Vik Sahay"
+      ],
+      "rank": 7,
+      "id": "tt0119217",
+      "name": "El indomable Will Hunting",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
+      "rating": 8.169,
+      "year": 1997,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Los investigadores de lo paranormal Ed y Lorraine Warren se enfrentan a un último caso aterrador en el que están implicadas entidades misteriosas a las que deben enfrentarse.",
+      "genres": [
+        "Terror"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9DYFYhmbXRGsMhfUgXM3VSP9uLX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zb3uyouM8gdEqzuhhGEGvwT8WSf.png",
+      "runtime": "136 min",
+      "director": [
+        "Michael Chaves"
+      ],
+      "cast": [
+        "Patrick Wilson",
+        "Vera Farmiga",
+        "Mia Tomlinson",
+        "Ben Hardy",
+        "Rebecca Calder",
+        "Tilly Walker",
+        "Elliot Cowan",
+        "Shannon Kook"
+      ],
+      "rank": 8,
+      "id": "tt22898462",
+      "name": "Expediente Warren: El último rito",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vrfti9ycF4mlA5WuIyfgCf1LJQG.jpg",
+      "rating": 6.9,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Vicentina lucha por sobrellevar la muerte de su hijo Wesley tras un trágico accidente de autobús que él mismo conducía. A medida que avanza la investigación, los indicios sugieren que las acciones de Wesley pudieron haber sido suicidas. Vicentina emprende entonces un viaje para buscar a las familias de las víctimas y pedirles perdón, mientras se enfrenta a su propio duelo y a la incertidumbre.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tTevcc0y0EQLeEyg4aMsrGyy7NO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/u4Kik19IGHSEebJEs0U1JP2J4BG.png",
+      "runtime": "148 min",
+      "director": [
+        "Gabriel Martins"
+      ],
+      "cast": [
+        "Rejane Faria",
+        "Maíra Azevedo",
+        "Thalma de Freitas",
+        "Grace Passô",
+        "Giovanna Heliodoro",
+        "Renato Novaes",
+        "Karine Teles",
+        "Flávio Bauraqui"
+      ],
+      "rank": 9,
+      "id": "tt33402927",
+      "name": "Las disculpas de Vicentina",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vdjmlH6UXpMffEBa4qRQq8Xj0Lo.jpg",
+      "rating": 8.375,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La antigua estrella del country Misty Jones sale de su retiro de 20 años para investigar la desaparición de su sobrina, Charlie Heart, una prometedora cantante, y acaba enfrentándose tanto a su propio pasado como al lado más turbio de Nashville. Su búsqueda la lleva a descubrir una ciudad donde nadie, ni siquiera ella, es quien parece ser.",
+      "genres": [
+        "Suspense",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rKJfXPDkWPsGRuk3axzTAdANZdn.png",
+      "runtime": "114 min",
+      "director": [
+        "Shana Feste"
+      ],
+      "cast": [
+        "Jessica Chastain",
+        "Carter Faith",
+        "Ross Lynch",
+        "John Hawkes",
+        "Garrett Hedlund",
+        "Norbert Leo Butz",
+        "Hill Harper",
+        "Ben Dickey"
       ],
       "rank": 10,
-      "id": "tt3166500",
-      "name": "Homesick",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/cuO7fTeecF5ngAVOvGmKFKd3W7H.jpg",
-      "rating": 5.2,
-      "year": 2015,
+      "id": "tt38213251",
+      "name": "Heartland",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zhxlzxBlO1sWB1rPn7RmAoeQ2na.jpg",
+      "rating": 6.252,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -358,5 +357,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-20T17:40:13.447Z"
+  "rankingUpdatedAt": "2026-11-21T17:39:27.401Z"
 }
