@@ -2,34 +2,8 @@
   "country": "spain",
   "key": "disney",
   "list": "movie",
-  "date": "202611212116",
+  "date": "202611222123",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "genres": [
-        "Documental"
-      ],
-      "logo": "https://image.tmdb.org/t/p/w500/eT8FWQpqgiHLEqwy8qkSshjWZAO.png",
-      "director": [],
-      "cast": [
-        "Doriane Pin",
-        "Maya Weug",
-        "Chloe Chambers",
-        "Alisha Palmowski",
-        "Susie Wolff"
-      ],
-      "rank": 1,
-      "id": "tt49813814",
-      "name": "The Pursuit: F1 ACADEMY",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uVTEtFV01czYnVziWoR1QfoW9Wu.jpg",
-      "rating": 1,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
@@ -42,8 +16,8 @@
       "logo": "https://image.tmdb.org/t/p/w500/pfhSNFSTFZyTgl52npRg4eszH5U.png",
       "runtime": "181 min",
       "director": [
-        "Joe Russo",
-        "Anthony Russo"
+        "Anthony Russo",
+        "Joe Russo"
       ],
       "cast": [
         "Robert Downey Jr.",
@@ -55,7 +29,7 @@
         "Josh Brolin",
         "Don Cheadle"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt4154796",
       "name": "Vengadores: Endgame",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
@@ -90,118 +64,12 @@
         "Angela Goethals",
         "Devin Ratray"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.472,
+      "rating": 7.5,
       "year": 1990,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Mildred Hayes, una mujer de 50 años cuya hija adolescente ha sido violada y asesinada, decide iniciar por su cuenta una guerra contra la policía de su pueblo, Ebbing, al considerar que no hacen lo suficiente para resolver el caso y que se haga justicia. Su primer paso será contratar unas vallas publicitarias denunciando la situación y señalando al jefe de policía, William Willoughby, como responsable principal de la pasividad policial.",
-      "genres": [
-        "Crimen",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/huz4SOpcd2XjJiLVX6xmQZYiiDA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xb3n3zvORlCdndljQpt1uEsmyRY.png",
-      "runtime": "115 min",
-      "director": [
-        "Martin McDonagh"
-      ],
-      "cast": [
-        "Frances McDormand",
-        "Woody Harrelson",
-        "Sam Rockwell",
-        "Abbie Cornish",
-        "Lucas Hedges",
-        "Željko Ivanek",
-        "Caleb Landry Jones",
-        "Clarke Peters"
-      ],
-      "rank": 4,
-      "id": "tt5027774",
-      "name": "Tres anuncios en las afueras",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5VtVgiwgQ2DOIS1EtIPpvXLOOmG.jpg",
-      "rating": 8.049,
-      "year": 2017,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando Jack Skellington, el Señor de Halloween, descubre la Navidad, se queda fascinado y decide mejorarla. Sin embargo, su visión de la festividad es totalmente contraria al espíritu navideño. Sus planes incluyen el secuestro de Santa Claus y la introducción de cambios bastante macabros. Sólo su novia Sally es consciente del error que está cometiendo.",
-      "genres": [
-        "Fantasía",
-        "Animación",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xWT5F1DNxciNLEMXRl49iq8zvN7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3wkTp790LofLcOfHBzjFxscsy50.png",
-      "runtime": "75 min",
-      "director": [
-        "Henry Selick"
-      ],
-      "cast": [
-        "Danny Elfman",
-        "Chris Sarandon",
-        "Catherine O'Hara",
-        "William Hickey",
-        "Glenn Shadix",
-        "Paul Reubens",
-        "Ken Page",
-        "Edward Ivory"
-      ],
-      "rank": 5,
-      "id": "tt0107688",
-      "name": "Pesadilla antes de Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pqFPpQ77VZ0moRgRRsxx7p39CS3.jpg",
-      "rating": 7.86,
-      "year": 1993,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Pádraic y Colm son dos amigos de toda la vida que se encuentran en un callejón sin salida cuando Colm pone inesperadamente fin a su amistad. Un aturdido Pádraic, ayudado por su hermana Siobhán y el problemático joven isleño Dominic se esfuerza por reparar la relación, negándose a aceptar un no por respuesta. Pero los repetidos esfuerzos de Pádraic no hacen más que reforzar la determinación de su antiguo amigo, y cuando Colm le da un ultimátum desesperado los acontecimientos se intensifican rápidamente, con consecuencias impactantes.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Md4CqzUGDtK5oEkRRvozLkGc9d.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/600TOYGkzcFBj8lzf2Si8onrPdE.png",
-      "runtime": "114 min",
-      "director": [
-        "Martin McDonagh"
-      ],
-      "cast": [
-        "Colin Farrell",
-        "Brendan Gleeson",
-        "Kerry Condon",
-        "Barry Keoghan",
-        "Gary Lydon",
-        "Pat Shortt",
-        "Sheila Flitton",
-        "Bríd Ní Neachtain"
-      ],
-      "rank": 6,
-      "id": "tt11813216",
-      "name": "Almas en pena de Inisherin",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/24zHdUTv3dHOB9VLsPPvx0WGntA.jpg",
-      "rating": 7.465,
-      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -231,7 +99,7 @@
         "Owen Wilson",
         "James Rebhorn"
       ],
-      "rank": 7,
+      "rank": 3,
       "id": "tt0212338",
       "name": "Los padres de ella",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bRMTF8DS5UlWTQk7eEHR3W44Ga1.jpg",
@@ -245,33 +113,130 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En la época de la Gran Depresión, un joven estudiante de veterinaria se ve obligado a dejar sus estudios tras la muerte de sus padres. Empieza entonces a trabajar para el circo de los hermanos Benzini como veterinario y encargado de los animales. El joven se enamora de Marlena, una amazona que está casada con August, el dueño del circo, un hombre tan carismático como retorcido... Adaptación del aclamado best-seller homónimo de Sara Gruen",
       "genres": [
-        "Drama",
-        "Romance"
+        "Documental"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/uwj5X4gtXkimRG6LmoOcyVTK3KQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eRvuix9DXnpVVuOyurzodu0lHlK.png",
-      "runtime": "120 min",
+      "logo": "https://image.tmdb.org/t/p/w500/eT8FWQpqgiHLEqwy8qkSshjWZAO.png",
+      "director": [],
+      "cast": [
+        "Doriane Pin",
+        "Maya Weug",
+        "Chloe Chambers",
+        "Alisha Palmowski",
+        "Susie Wolff"
+      ],
+      "rank": 4,
+      "id": "tt49813814",
+      "name": "The Pursuit: F1 ACADEMY",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uVTEtFV01czYnVziWoR1QfoW9Wu.jpg",
+      "rating": 1,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El Imperio ha caído y los señores de la guerra imperiales siguen dispersos por toda la galaxia. Mientras la incipiente Nueva República trabaja para proteger todo por lo que luchó la Rebelión, ha reclutado la ayuda del legendario cazarrecompensas mandaloriano Din Djarin y su joven aprendiz Grogu.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6zg7A9ICOthNR2TSXlT51KvXrsA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kGa2EEs8oKQtNACtQsD273ZmP35.png",
+      "runtime": "132 min",
       "director": [
-        "Francis Lawrence"
+        "Jon Favreau"
       ],
       "cast": [
-        "Robert Pattinson",
-        "Reese Witherspoon",
-        "Christoph Waltz",
-        "Paul Schneider",
-        "Jim Norton",
-        "Hal Holbrook",
-        "Donna W. Scott",
-        "Richard Brake"
+        "Pedro Pascal",
+        "Jeremy Allen White",
+        "Sigourney Weaver",
+        "Brendan Wayne",
+        "Lateef Crowder",
+        "Steve Blum",
+        "Jonny Coyne",
+        "Matthew Willig"
       ],
-      "rank": 8,
-      "id": "tt1067583",
-      "name": "Agua para elefantes",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ujtG1bbCZzbTZpZJQ4utoy9zHmh.jpg",
-      "rating": 6.9,
-      "year": 2011,
+      "rank": 5,
+      "id": "tt30825738",
+      "name": "The Mandalorian and Grogu",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sWitU9IjgFwf6y1OrI0zUaL3GNa.jpg",
+      "rating": 7.445,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un grupo de estudiantes es perseguido por un extraño durante sus vacaciones de navidad. Remake de la película homónima aparecida en 1974.",
+      "genres": [
+        "Terror",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/izmMzCvPnZMRyzK0cWU3zweqzbP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2xNip2sOth6o7aASPDqGvCpSiWf.png",
+      "runtime": "95 min",
+      "director": [
+        "Sophia Takal"
+      ],
+      "cast": [
+        "Imogen Poots",
+        "Aleyse Shannon",
+        "Lily Donoghue",
+        "Brittany O'Grady",
+        "Caleb Eberhardt",
+        "Cary Elwes",
+        "Simon Mead",
+        "Madeleine Adams"
+      ],
+      "rank": 6,
+      "id": "tt10481868",
+      "name": "Navidad sangrienta",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1CQBfLyWRFdTa3uryLI05N6TtXI.jpg",
+      "rating": 4.531,
+      "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Ambientada en el Tokio actual, sigue a un actor estadounidense que lucha por encontrar un propósito en la vida hasta que consigue un trabajo inusual: trabajar para una agencia japonesa de \"familias de alquiler\", interpretando papeles de suplente para desconocidos. A medida que se sumerge en el mundo de sus clientes, comienza a establecer vínculos genuinos que difuminan las líneas entre la actuación y la realidad. Al enfrentarse a las complejidades morales de su trabajo, redescubre el propósito, la pertenencia y la tranquila belleza de las relaciones humanas.",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ufuabtiOem0kHeYz6b8x8MjBb2L.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/r2cRzSTZBv76ZcH2h3gqReVqtgt.png",
+      "runtime": "110 min",
+      "director": [
+        "Hikari"
+      ],
+      "cast": [
+        "Brendan Fraser",
+        "Takehiro Hira",
+        "Mari Yamamoto",
+        "Shannon Mahina Gorman",
+        "柄本明",
+        "Paolo Andrea Di Pietro",
+        "尾関伸嗣",
+        "キンタカオ"
+      ],
+      "rank": 7,
+      "id": "tt14142060",
+      "name": "Rental Family (Familia de alquiler)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/tqNMl8WfOFSfxFgznVOH5Ekm84P.jpg",
+      "rating": 7.681,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -303,11 +268,11 @@
         "Shelby Rabara",
         "Mykal-Michelle Harris"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt29355505",
       "name": "Toy Story 5",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-      "rating": 8.241,
+      "rating": 8.239,
       "year": 2026,
       "days": null,
       "trend": {
@@ -317,34 +282,68 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Una mujer y su hijo reclutan a un variopinto grupo de expertos espirituales para que les ayuden a liberar su hogar de unos ocupantes sobrenaturales.",
+      "description": "Evelyn y Lee Abbott son una pareja con tres hijos que vive en una granja aislada de toda civilización al norte de Nueva York. Esta familia ha sobrevivido durante meses en un mundo invadido y amenazado por mortales criaturas extraterrestres que se guían por el sonido para cazar. En este contexto en el que una palabra puede significar la muerte, la familia Abbott vive silenciosamente, andan descalzos y se comunican por medio del lenguaje de señas.",
       "genres": [
-        "Comedia",
+        "Terror",
         "Drama",
-        "Fantasía"
+        "Ciencia ficción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/Als2QyqbLgT5G3rwTGJta8QQfqP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3Ur7B9pEUuo9JW9AflVpl5CayMM.png",
-      "runtime": "123 min",
+      "background": "https://image.tmdb.org/t/p/w1280/roYyPiQDQKmIKUEhO912693tSja.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1gHb79kZi2HMJqDAte0CN5GFOGP.png",
+      "runtime": "91 min",
       "director": [
-        "Justin Simien"
+        "John Krasinski"
       ],
       "cast": [
-        "Rosario Dawson",
-        "Chase W. Dillon",
-        "LaKeith Stanfield",
-        "Owen Wilson",
-        "Tiffany Haddish",
-        "Danny DeVito",
-        "Jared Leto",
-        "Jamie Lee Curtis"
+        "Emily Blunt",
+        "John Krasinski",
+        "Millicent Simmonds",
+        "Noah Jupe",
+        "Cade Woodward",
+        "Leon Russom",
+        "Rhoda Pell"
+      ],
+      "rank": 9,
+      "id": "tt6644200",
+      "name": "Un lugar tranquilo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5pairI20KJs1SEa4Z8yAsPR779m.jpg",
+      "rating": 7.394,
+      "year": 2018,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Mildred Hayes, una mujer de 50 años cuya hija adolescente ha sido violada y asesinada, decide iniciar por su cuenta una guerra contra la policía de su pueblo, Ebbing, al considerar que no hacen lo suficiente para resolver el caso y que se haga justicia. Su primer paso será contratar unas vallas publicitarias denunciando la situación y señalando al jefe de policía, William Willoughby, como responsable principal de la pasividad policial.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/huz4SOpcd2XjJiLVX6xmQZYiiDA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xb3n3zvORlCdndljQpt1uEsmyRY.png",
+      "runtime": "115 min",
+      "director": [
+        "Martin McDonagh"
+      ],
+      "cast": [
+        "Frances McDormand",
+        "Woody Harrelson",
+        "Sam Rockwell",
+        "Abbie Cornish",
+        "Lucas Hedges",
+        "Željko Ivanek",
+        "Caleb Landry Jones",
+        "Clarke Peters"
       ],
       "rank": 10,
-      "id": "tt1695843",
-      "name": "Mansión encantada (Haunted Mansion)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3EuVUPGihWXfwTt3myKVKOydPVW.jpg",
-      "rating": 6.428,
-      "year": 2023,
+      "id": "tt5027774",
+      "name": "Tres anuncios en las afueras",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5VtVgiwgQ2DOIS1EtIPpvXLOOmG.jpg",
+      "rating": 8.049,
+      "year": 2017,
       "days": null,
       "trend": {
         "dir": "same",
@@ -353,5 +352,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-21T17:39:27.401Z"
+  "rankingUpdatedAt": "2026-11-22T17:39:56.033Z"
 }

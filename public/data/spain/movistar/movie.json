@@ -2,14 +2,15 @@
   "country": "spain",
   "key": "movistar",
   "list": "movie",
-  "date": "202611212116",
+  "date": "202611222123",
   "entries": [
     {
       "artworkVersion": 4,
       "description": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
       "genres": [
         "Ciencia ficción",
-        "Acción"
+        "Acción",
+        "Aventura"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/8GnWDLn2AhnmkQ7hlQ9NJUYobSS.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/1oxJNGQCEA1vw0nO0xWsqFU56nn.png",
@@ -30,7 +31,7 @@
       "rank": 1,
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ntCTvyVYx8SM216RkoNy1yqusR6.jpg",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
       "rating": 6.949,
       "year": 2023,
       "days": null,
@@ -41,33 +42,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando su amada esposa Kathryn es sospechosa de traicionar a la nación, el legendario agente de inteligencia George Woodhouse se enfrenta a la prueba definitiva: la lealtad a su matrimonio o a su país.",
+      "description": "Robin Hood intenta lidiar con sus demonios tras una larga vida de crímenes y asesinatos. Cuando en una sangrienta batalla resulta herido de gravedad, es enviado a un misterioso castillo para que curen sus heridas. Allí conocerá a una mujer que le ofrecerá una última oportunidad de redención.",
       "genres": [
-        "Misterio",
-        "Suspense"
+        "Aventura",
+        "Drama",
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/9ctmJLf3uUngYkwHbRttukm2n5l.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/p5xYPx2eFuhBGGmX68sWVCVANPG.png",
-      "runtime": "94 min",
+      "background": "https://image.tmdb.org/t/p/w1280/pwTMQFylIJ2pFJV0yJpcAoihcNI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1Pr3QdRyUJGiHOZ5pEByAiXLGSo.png",
+      "runtime": "123 min",
       "director": [
-        "Steven Soderbergh"
+        "Michael Sarnoski"
       ],
       "cast": [
-        "Cate Blanchett",
-        "Michael Fassbender",
-        "Tom Burke",
-        "Marisa Abela",
-        "Regé-Jean Page",
-        "Naomie Harris",
-        "Gustaf Skarsgård",
-        "Kae Alexander"
+        "Hugh Jackman",
+        "Jodie Comer",
+        "Bill Skarsgård",
+        "Murray Bartlett",
+        "Noah Jupe",
+        "Jade Croot",
+        "Faith Delaney",
+        "Tabitha Smyth"
       ],
       "rank": 2,
-      "id": "tt30988739",
-      "name": "Confidencial (Black Bag)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1MTMK7xcZECsUir3EptGGI1fE2n.jpg",
-      "rating": 6.372,
-      "year": 2025,
+      "id": "tt32273171",
+      "name": "La muerte de Robin Hood",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/13MmRwmG5NmaMfU8qNrtgGXisiD.jpg",
+      "rating": 6.684,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -101,7 +103,7 @@
       "id": "tt31514146",
       "name": "Incontrolable (I Swear)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zKv4nZRFg84yuBtnaY8MdNf67Zr.jpg",
-      "rating": 8.297,
+      "rating": 8.288,
       "year": 2025,
       "days": null,
       "trend": {
@@ -111,29 +113,33 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Cuando su amada esposa Kathryn es sospechosa de traicionar a la nación, el legendario agente de inteligencia George Woodhouse se enfrenta a la prueba definitiva: la lealtad a su matrimonio o a su país.",
       "genres": [
-        "Drama"
+        "Misterio",
+        "Suspense"
       ],
-      "runtime": "75 min",
+      "background": "https://image.tmdb.org/t/p/w1280/9ctmJLf3uUngYkwHbRttukm2n5l.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/p5xYPx2eFuhBGGmX68sWVCVANPG.png",
+      "runtime": "94 min",
       "director": [
-        "Leonardo Peña"
+        "Steven Soderbergh"
       ],
       "cast": [
-        "Amparo Noguera",
-        "Diego Casanueva",
-        "Julio Jung",
-        "Daniela Urra Balcazar",
-        "Eusebio Arenas",
-        "Diego Ruiz",
-        "Arantxa Bodenhöfer",
-        "Pablo Krögh"
+        "Cate Blanchett",
+        "Michael Fassbender",
+        "Tom Burke",
+        "Marisa Abela",
+        "Regé-Jean Page",
+        "Naomie Harris",
+        "Gustaf Skarsgård",
+        "Kae Alexander"
       ],
       "rank": 4,
-      "id": "tmdb:545996",
-      "name": "Silencio",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eHUvXiKauOGGROpxdLwyYH2fdLG.jpg",
-      "rating": null,
-      "year": 2017,
+      "id": "tt30988739",
+      "name": "Confidencial (Black Bag)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1MTMK7xcZECsUir3EptGGI1fE2n.jpg",
+      "rating": 6.372,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -166,7 +172,7 @@
       "id": "tt22898462",
       "name": "Expediente Warren: El último rito",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vrfti9ycF4mlA5WuIyfgCf1LJQG.jpg",
-      "rating": 6.9,
+      "rating": 6.948,
       "year": 2025,
       "days": null,
       "trend": {
@@ -212,34 +218,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
+      "description": "Un capo de la droga con un marcado estilo británico intenta vender su imperio a una dinastía de multimillonarios procedentes de Oklahoma.",
       "genres": [
         "Comedia",
-        "Drama",
-        "Suspense"
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/yB2hTgz9CTVYjlMWPSl3LPx5nWj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iGI91eIha7BV5qeHI3hIqY2bcIh.png",
-      "runtime": "162 min",
+      "background": "https://image.tmdb.org/t/p/w1280/9Qfawg9WT3cSbBXQgDRuWbYS9lj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/x7bVL113mPO6RI0oiMsPVrW6Jdc.png",
+      "runtime": "110 min",
       "director": [
-        "Quentin Tarantino"
+        "Guy Ritchie"
       ],
       "cast": [
-        "Leonardo DiCaprio",
-        "Brad Pitt",
-        "Margot Robbie",
-        "Emile Hirsch",
-        "Margaret Qualley",
-        "Timothy Olyphant",
-        "Julia Butters",
-        "Austin Butler"
+        "Matthew McConaughey",
+        "Charlie Hunnam",
+        "Michelle Dockery",
+        "Jeremy Strong",
+        "Lyne Renee",
+        "Colin Farrell",
+        "Henry Golding",
+        "Tom Wu"
       ],
       "rank": 7,
-      "id": "tt7131622",
-      "name": "Érase una vez en… Hollywood",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
-      "rating": 7.417,
-      "year": 2019,
+      "id": "tt8367814",
+      "name": "The Gentlemen: Los señores de la mafia",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nC27YUVYDF2J1GEB9IIqmh3jIvc.jpg",
+      "rating": 7.66,
+      "year": 2020,
       "days": null,
       "trend": {
         "dir": "same",
@@ -248,32 +253,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un relato del Kalevala sobre un héroe trágico, lleno de tormento y venganza.",
+      "description": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
       "genres": [
-        "Drama",
-        "Acción"
+        "Comedia",
+        "Romance",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/kIQtEiPdyAIoypGNHxJrYSA6r5w.jpg",
-      "runtime": "143 min",
+      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2XMBZCDjHRShdEhUC5btOJazCos.png",
+      "runtime": "135 min",
       "director": [
-        "Antti J. Jokinen"
+        "Richard Curtis"
       ],
       "cast": [
-        "Elias Salonen",
-        "Eero Aho",
-        "Ilkka Koivula",
-        "Ronja Kuoppamäki",
-        "Olli Rahkonen",
-        "Krista Kosonen",
-        "Johannes Holopainen",
-        "Janne Hyytiäinen"
+        "Hugh Grant",
+        "Alan Rickman",
+        "Emma Thompson",
+        "Liam Neeson",
+        "Martine McCutcheon",
+        "Colin Firth",
+        "Bill Nighy",
+        "Laura Linney"
       ],
       "rank": 8,
-      "id": "tt33086020",
-      "name": "La venganza de Kalevala",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5XfXTPDwsNbh9Avw6G9ohiV0tzN.jpg",
-      "rating": 6.731,
-      "year": 2026,
+      "id": "tt0314331",
+      "name": "Love Actually",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+      "rating": 7.098,
+      "year": 2003,
       "days": null,
       "trend": {
         "dir": "same",
@@ -282,73 +289,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Película de animación en la que se nos cuenta la historia de Coraline, una jovencita que descubre en su nueva casa una puerta secreta y decide abrirla. Al hacerlo, descubre una segunda versión de su vida, una vida paralela a la que ella tiene. A primera vista, la realidad paralela es curiosamente parecida a su vida de verdad, aunque mucho mejor. Pero cuando su increíble y maravillosa aventura empieza a tomar un cariz peligroso, su otra madre intenta mantenerla a su lado para siempre. Coraline deberá recurrir a su determinación y coraje, a la ayuda de los vecinos y a un gato negro con el don del habla para salvar a sus auténticos padres, a unos niños fantasmas y regresar a casa.",
+      "description": "Jeanne y Simon Marwan son dos mellizos cuya madre, que lleva mucho tiempo sin hablar, está a punto de morir. Pero, antes del fatal desenlace, les da dos cartas que deben ser entregadas a un padre al que creían muerto y a un hermano cuya existencia desconocían. Ambos emprenderán un viaje al Líbano para localizarlos y encontrar respuestas a su existencia. Basada en una obra de teatro de Wajdi Mouawad.",
       "genres": [
-        "Animación",
-        "Familia",
-        "Fantasía",
-        "Terror"
+        "Drama",
+        "Bélica",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hofnlIyF6bePkgQOpcuRWLvzf15.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/quxALlwYhgQjDO05nusMqUO99J9.png",
-      "runtime": "100 min",
+      "background": "https://image.tmdb.org/t/p/w1280/f3ATwil5vmUeTsogBaMEKbBYBth.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hZNpAbwQE1HayPhYenDw69yMa8g.png",
+      "runtime": "131 min",
       "director": [
-        "Henry Selick"
+        "Denis Villeneuve"
       ],
       "cast": [
-        "Dakota Fanning",
-        "Teri Hatcher",
-        "Jennifer Saunders",
-        "Dawn French",
-        "Keith David",
-        "John Hodgman",
-        "Robert Bailey Jr.",
-        "Ian McShane"
+        "Lubna Azabal",
+        "Mélissa Désormeaux-Poulin",
+        "Maxim Gaudette",
+        "Rémy Girard",
+        "Allen Altman",
+        "Abdelghafour Elaaziz",
+        "Dominique Briand",
+        "Frédéric Paquet"
       ],
       "rank": 9,
-      "id": "tt0327597",
-      "name": "Los mundos de Coraline",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sYXXUeSrx9TBbFpbgtLklW5kmVR.jpg",
-      "rating": 7.951,
-      "year": 2009,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Los adolescentes Jens y Lisa están a punto de experimentar su primera relación sexual. Dentro del cuerpo de Jens, el Spermageddon se acerca, un evento para el que el espermatozoide Simon el Semen y sus amigos han estado preparándose duramente. En esta carrera donde solo puede ganar uno, deberán sortear todo tipo de obstáculos inesperados que les harán la vida imposible.",
-      "genres": [
-        "Animación",
-        "Aventura",
-        "Fantasía",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vuqVYUKAFbRe49Fqe53fvcubPNm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bKEvmbCNDcxhGkrTYYcbQg8x4Um.png",
-      "runtime": "80 min",
-      "director": [
-        "Tommy Wirkola",
-        "Rasmus A. Sivertsen"
-      ],
-      "cast": [
-        "Christian Mikkelsen",
-        "Nasrin Khusrawi",
-        "Aksel Hennie",
-        "Mathilde Storm",
-        "Christian Rubeck",
-        "Bjørn Sundquist",
-        "John Brungot",
-        "Gustav Nilsen"
-      ],
-      "rank": 10,
-      "id": "tt14828040",
-      "name": "Spermageddon",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jYJJDtrGBAr1U9WBVuq809FyYQj.jpg",
-      "rating": 6.364,
-      "year": 2024,
+      "id": "tt1255953",
+      "name": "Incendios",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rA40sUH6bHD5pAJ1jOcJFZPhlOe.jpg",
+      "rating": 8.106,
+      "year": 2010,
       "days": null,
       "trend": {
         "dir": "same",
@@ -357,5 +325,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-21T17:39:27.401Z"
+  "rankingUpdatedAt": "2026-11-22T17:39:56.033Z"
 }
