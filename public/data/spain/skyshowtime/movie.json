@@ -2,37 +2,147 @@
   "country": "spain",
   "key": "skyshowtime",
   "list": "movie",
-  "date": "202611222123",
+  "date": "202611240239",
   "entries": [
     {
       "artworkVersion": 4,
-      "description": "Descubre la poderosa historia de amor que inspiró la creación de Hamlet, la intemporal obra maestra de Shakespeare.  La historia de Agnes, la esposa de William Shakespeare, en su lucha por superar la tragedia familiar que irrumpe en su vida. Una historia con el telón de fondo de la creación de una de las más conocidas e importantes obras de Shakespeare, 'Hamlet'.",
+      "description": "En mayo de 2020, la disputa entre el sheriff de un pequeño pueblo y su alcalde prende un auténtico polvorín al enfrentar a los vecinos de Eddington, Nuevo México.",
       "genres": [
-        "Drama",
-        "Romance"
+        "Western",
+        "Comedia",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/73BClq9FOcrWrutnpiqhCNEWEwJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/x7pKcnJHGHEJQteBpEXbuNklf79.png",
-      "runtime": "125 min",
+      "background": "https://image.tmdb.org/t/p/w1280/znr3SYHph3FtTLpcFTeuMAAJ5mP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dAjrByJ3ZLoBxSn2xlCFgMkQUsl.png",
+      "runtime": "148 min",
       "director": [
-        "Chloé Zhao"
+        "Ari Aster"
       ],
       "cast": [
-        "Jessie Buckley",
-        "Paul Mescal",
-        "Emily Watson",
-        "Joe Alwyn",
-        "Jacobi Jupe",
-        "Noah Jupe",
-        "Olivia Lynes",
-        "Justine Mitchell"
+        "Joaquin Phoenix",
+        "Deirdre O'Connell",
+        "Emma Stone",
+        "Micheal Ward",
+        "Pedro Pascal",
+        "Cameron Mann",
+        "Matt Gomez Hidaka",
+        "Luke Grimes"
       ],
       "rank": 1,
-      "id": "tt14905854",
-      "name": "Hamnet",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qXF968t2LfHZJ8Zrq2NgMGNomnE.jpg",
-      "rating": 7.729,
+      "id": "tt31176520",
+      "name": "Eddington",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uB5UFi0ZMpFglg0QhMAVKCf27X.jpg",
+      "rating": 6.453,
       "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Ava intenta retomar su vida después de prisión, pero su gemela es asesinada y, al ser testigo del tiroteo, se ve obligada a huir para salvar su vida.",
+      "genres": [
+        "Suspense",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/AmTImtiEa13vujOEgTbqgzGcfyK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kgD9rSiVemPO8KrlXiEhCiQipuI.png",
+      "runtime": "96 min",
+      "director": [
+        "Maxime Giroux"
+      ],
+      "cast": [
+        "Maika Monroe",
+        "Troy Kotsur",
+        "Allan Hawco",
+        "Helen Hunt",
+        "Jesse Irving",
+        "Noah Parker",
+        "Patrick Sabongui",
+        "David Haysom"
+      ],
+      "rank": 2,
+      "id": "tt27497165",
+      "name": "Contra las cuerdas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rnrrZfFiUIpL00wUh15OBKStnDD.jpg",
+      "rating": 5.9,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El viaje de Michael Jackson más allá de la música, desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta convertirse en una visionaria estrella cuya ambición creativa despertó un incansable afán por consagrarse como el mayor icono de la industria del entretenimiento.",
+      "genres": [
+        "Música",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wJHlHY0t6iBq6JRyCZNCH7cKzl1.png",
+      "runtime": "128 min",
+      "director": [
+        "Antoine Fuqua"
+      ],
+      "cast": [
+        "Jaafar Jackson",
+        "Colman Domingo",
+        "Nia Long",
+        "Juliano Krue Valdi",
+        "KeiLyn Durrel Jones",
+        "Miles Teller",
+        "Larenz Tate",
+        "Laura Harrier"
+      ],
+      "rank": 3,
+      "id": "tt11378946",
+      "name": "Michael",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uK36ujoDXOfNiJ5Yp3raVprB51.jpg",
+      "rating": 8.568,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Secuela de 'Super Mario Bros: La película', basada en la saga 'Mario Galaxy'. Los hermanos Mario y Luigi y la princesa Peach emprenden una aventura hasta los confines del espacio y a través de la galaxia.",
+      "genres": [
+        "Familia",
+        "Comedia",
+        "Aventura",
+        "Fantasía",
+        "Animación"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9Z2uDYXqJrlmePznQQJhL6d92Rq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6iBGJAaGKJ0xDhsnowxKDROLqyK.png",
+      "runtime": "98 min",
+      "director": [
+        "Michael Jelenic",
+        "Aaron Horvath"
+      ],
+      "cast": [
+        "Chris Pratt",
+        "Charlie Day",
+        "Anya Taylor-Joy",
+        "Jack Black",
+        "Keegan-Michael Key",
+        "Benny Safdie",
+        "Donald Glover",
+        "Glen Powell"
+      ],
+      "rank": 4,
+      "id": "tt28650488",
+      "name": "Super Mario Galaxy la película",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg",
+      "rating": 8.174,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -62,7 +172,7 @@
         "Owen Wilson",
         "James Rebhorn"
       ],
-      "rank": 2,
+      "rank": 5,
       "id": "tt0212338",
       "name": "Los padres de ella",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bRMTF8DS5UlWTQk7eEHR3W44Ga1.jpg",
@@ -76,216 +186,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Dos jóvenes obsesionados con las conspiraciones secuestran a la directora ejecutiva de una reconocida empresa porque están convencidos de que es un alienígena decidido a destruir la Tierra.",
+      "description": "Descubre la poderosa historia de amor que inspiró la creación de Hamlet, la intemporal obra maestra de Shakespeare.  La historia de Agnes, la esposa de William Shakespeare, en su lucha por superar la tragedia familiar que irrumpe en su vida. Una historia con el telón de fondo de la creación de una de las más conocidas e importantes obras de Shakespeare, 'Hamlet'.",
       "genres": [
-        "Ciencia ficción",
-        "Suspense",
-        "Comedia"
+        "Drama",
+        "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/jihTSrMksmU5ujqRZnc6SBFSyfq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yGau2y7CWTRZi07oAO5XxSJdUzx.png",
-      "runtime": "118 min",
-      "director": [
-        "Yorgos Lánthimos"
-      ],
-      "cast": [
-        "Emma Stone",
-        "Jesse Plemons",
-        "Aidan Delbis",
-        "Stavros Halkias",
-        "Alicia Silverstone",
-        "J. Carmen Galindez Barrera",
-        "Marc T. Lewis",
-        "Vanessa Eng"
-      ],
-      "rank": 3,
-      "id": "tt12300742",
-      "name": "Bugonia",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gaplD9IEUxez3GeX16SkgLXQJEb.jpg",
-      "rating": 7.288,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Secuela de 'Super Mario Bros: La película', basada en la saga 'Mario Galaxy'. Los hermanos Mario y Luigi y la princesa Peach emprenden una aventura hasta los confines del espacio y a través de la galaxia.",
-      "genres": [
-        "Familia",
-        "Comedia",
-        "Aventura",
-        "Fantasía",
-        "Animación"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Z2uDYXqJrlmePznQQJhL6d92Rq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6iBGJAaGKJ0xDhsnowxKDROLqyK.png",
-      "runtime": "98 min",
-      "director": [
-        "Aaron Horvath",
-        "Michael Jelenic"
-      ],
-      "cast": [
-        "Chris Pratt",
-        "Charlie Day",
-        "Anya Taylor-Joy",
-        "Jack Black",
-        "Keegan-Michael Key",
-        "Benny Safdie",
-        "Donald Glover",
-        "Glen Powell"
-      ],
-      "rank": 4,
-      "id": "tt28650488",
-      "name": "Super Mario Galaxy la película",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg",
-      "rating": 8.177,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En la escarpada isla de Mema, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se desmarca desafiando siglos de tradición cuando entabla amistad con Desdentao, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones y desafía los cimientos de la sociedad vikinga.",
-      "genres": [
-        "Fantasía",
-        "Familia",
-        "Acción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7HqLLVjdjhXS0Qoz1SgZofhkIpE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mgCsc0k8GvgRC97XITQ6GNPM2uB.png",
+      "background": "https://image.tmdb.org/t/p/w1280/73BClq9FOcrWrutnpiqhCNEWEwJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/x7pKcnJHGHEJQteBpEXbuNklf79.png",
       "runtime": "125 min",
       "director": [
-        "Dean DeBlois"
+        "Chloé Zhao"
       ],
       "cast": [
-        "Mason Thames",
-        "Nico Parker",
-        "Gerard Butler",
-        "Nick Frost",
-        "Gabriel Howell",
-        "Julian Dennison",
-        "Bronwyn James",
-        "Harry Trevaldwyn"
-      ],
-      "rank": 5,
-      "id": "tt26743210",
-      "name": "Cómo entrenar a tu dragón",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9Zr7ZyiMpgMhhxJQi1tQJp9LGho.jpg",
-      "rating": 7.922,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ckzfDl27l5UThXy1GUO5G3PQmlq.png",
-      "runtime": "126 min",
-      "director": [
-        "Gus Van Sant"
-      ],
-      "cast": [
-        "Matt Damon",
-        "Robin Williams",
-        "Ben Affleck",
-        "Stellan Skarsgård",
-        "Minnie Driver",
-        "Casey Affleck",
-        "Cole Hauser",
-        "Vik Sahay"
+        "Jessie Buckley",
+        "Paul Mescal",
+        "Emily Watson",
+        "Joe Alwyn",
+        "Jacobi Jupe",
+        "Noah Jupe",
+        "Olivia Lynes",
+        "Justine Mitchell"
       ],
       "rank": 6,
-      "id": "tt0119217",
-      "name": "El indomable Will Hunting",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
-      "rating": 8.169,
-      "year": 1997,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Narra la historia de dos asesinos a sueldo en Londres que, debido a una operación que termina mal, reciben la orden de exiliarse por un tiempo en la ciudad de Brujas, en Bélgica.",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/88atstNUnf3AHnnCn4DW2rNJnfW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/loqkFAOZ8egRaue7xcK6iQCcrVg.png",
-      "runtime": "108 min",
-      "director": [
-        "Martin McDonagh"
-      ],
-      "cast": [
-        "Colin Farrell",
-        "Brendan Gleeson",
-        "Ralph Fiennes",
-        "Clémence Poésy",
-        "Thekla Reuten",
-        "Jordan Prentice",
-        "Elizabeth Berrington",
-        "Jérémie Renier"
-      ],
-      "rank": 7,
-      "id": "tt0780536",
-      "name": "Escondidos en Brujas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i5xoTabhskqM6syMY2CDCb5WFDm.jpg",
-      "rating": 7.501,
-      "year": 2008,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La trama de la película gira en torno a un joven llamado Tim Lake. El protagonista y su familia tienen el curioso don de poder viajar a través del tiempo. Al descubrir esta cualidad, Tim empieza a beneficiarse de ello para cambiar diferentes aspectos de su vida. Se enamora de una chica, Mary, a la que conoce tras transladarse a vivir a Londres por motivos de trabajo. Su historia de amor se verá beneficiada gracias al don de Tim, sin embargo, el protagonista no tardará en darse cuenta de que su habilidad no es capaz de ampararle en algunos problemas y cuestiones familiares.",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rc1IUET1dg6GUAwyhcjBIpZtzGW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mrBcBP9Uc8h1USzJoYwgPBT3FFX.png",
-      "runtime": "123 min",
-      "director": [
-        "Richard Curtis"
-      ],
-      "cast": [
-        "Domhnall Gleeson",
-        "Rachel McAdams",
-        "Bill Nighy",
-        "Tom Hollander",
-        "Margot Robbie",
-        "Lydia Wilson",
-        "Lindsay Duncan",
-        "Richard Cordery"
-      ],
-      "rank": 8,
-      "id": "tt2194499",
-      "name": "Una cuestión de tiempo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dsop3YIrZJvDBwwCLplsB9PFuTQ.jpg",
-      "rating": 7.896,
-      "year": 2013,
+      "id": "tt14905854",
+      "name": "Hamnet",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qXF968t2LfHZJ8Zrq2NgMGNomnE.jpg",
+      "rating": 7.727,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -315,11 +242,11 @@
         "Rufus Sewell",
         "Miffy Englefield"
       ],
-      "rank": 9,
+      "rank": 7,
       "id": "tt0457939",
       "name": "The Holiday (Vacaciones)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.099,
+      "rating": 7.1,
       "year": 2006,
       "days": null,
       "trend": {
@@ -329,33 +256,104 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Después de más de 30 años de servicio como uno de los mejores aviadores de la Armada, Pete \"Maverick\" Mitchell se encuentra dónde siempre quiso estar, empujando los límites como un valiente piloto de prueba y esquivando el alcance en su rango, que no le dejaría volar emplazándolo en tierra. Cuando se encuentra entrenando a un destacamento de graduados de Top Gun para una misión especializada, Maverick se encuentra allí con el teniente Bradley Bradshaw, el hijo de su difunto amigo \"Goose\".",
+      "description": "Han tenido que pasar diez años, dos pequeños Fockers con su mujer, Pam (Polo) e incontables obstáculos para que Greg consiga finalmente entenderse con su exigente suegro Jack. Tras los problemas económicos, Greg consigue un segundo empleo en una compañía farmacéutica. Sin embargo, los recelos de Jack hacia su enfermero favorito regresan con más fuerza que nunca.",
       "genres": [
-        "Acción",
+        "Comedia",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xjD6BJVjzJH5661byL2TQ0liRxj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5iPUEbcltH7d04br5fJA4dUJhWa.png",
+      "runtime": "98 min",
+      "director": [
+        "Paul Weitz"
+      ],
+      "cast": [
+        "Ben Stiller",
+        "Robert De Niro",
+        "Owen Wilson",
+        "Dustin Hoffman",
+        "Barbra Streisand",
+        "Blythe Danner",
+        "Teri Polo",
+        "Jessica Alba"
+      ],
+      "rank": 8,
+      "id": "tt0970866",
+      "name": "Ahora los padres son ellos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/c2dwe7H0jrDKEAxNxZONp8E3ITm.jpg",
+      "rating": 5.663,
+      "year": 2010,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
+      "genres": [
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/odJ4hx6g6vBt4lBWKFD1tI8WS4x.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w6dMatJzyyVtmE8JVGnNjviapnv.png",
-      "runtime": "131 min",
+      "background": "https://image.tmdb.org/t/p/w1280/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ckzfDl27l5UThXy1GUO5G3PQmlq.png",
+      "runtime": "126 min",
+      "director": [
+        "Gus Van Sant"
+      ],
+      "cast": [
+        "Matt Damon",
+        "Robin Williams",
+        "Ben Affleck",
+        "Stellan Skarsgård",
+        "Minnie Driver",
+        "Casey Affleck",
+        "Cole Hauser",
+        "Vik Sahay"
+      ],
+      "rank": 9,
+      "id": "tt0119217",
+      "name": "El indomable Will Hunting",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
+      "rating": 8.169,
+      "year": 1997,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un veterano asignado a extraer los recursos restantes de la Tierra comienza a cuestionar lo que sabe sobre su misión y sobre sí mismo.",
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Aventura",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/19AqfWi8S99tDmp7hskCeDQuwLU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dZmN2zjB1ehI6GxHs2DgXeSBeA6.png",
+      "runtime": "126 min",
       "director": [
         "Joseph Kosinski"
       ],
       "cast": [
         "Tom Cruise",
-        "Miles Teller",
-        "Jennifer Connelly",
-        "Bashir Salahuddin",
-        "Jon Hamm",
-        "Charles Parnell",
-        "Monica Barbaro",
-        "Lewis Pullman"
+        "Morgan Freeman",
+        "Ольга Куриленко",
+        "Andrea Riseborough",
+        "Nikolaj Coster-Waldau",
+        "Melissa Leo",
+        "Zoë Bell",
+        "Abigail Lowe"
       ],
       "rank": 10,
-      "id": "tt1745960",
-      "name": "Top Gun: Maverick",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/AlWpEpQq0RgZIXVHAHZtFhEvRgd.jpg",
-      "rating": 8.154,
-      "year": 2022,
+      "id": "tt1483013",
+      "name": "Oblivion",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eO3r38fwnhb58M1YgcjQBd3VNcp.jpg",
+      "rating": 6.701,
+      "year": 2013,
       "days": null,
       "trend": {
         "dir": "same",
@@ -364,5 +362,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-22T17:39:56.033Z"
+  "rankingUpdatedAt": "2026-11-23T21:40:47.867Z"
 }

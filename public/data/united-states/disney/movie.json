@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "disney",
   "list": "movie",
-  "date": "202611222123",
+  "date": "202611240239",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,8 +31,45 @@
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.5,
+      "rating": 7.473,
       "year": 1990,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
+      "genres": [
+        "Aventura",
+        "Ciencia ficción",
+        "Acción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pfhSNFSTFZyTgl52npRg4eszH5U.png",
+      "runtime": "181 min",
+      "director": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "cast": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Mark Ruffalo",
+        "Chris Hemsworth",
+        "Scarlett Johansson",
+        "Jeremy Renner",
+        "Josh Brolin",
+        "Don Cheadle"
+      ],
+      "rank": 2,
+      "id": "tt4154796",
+      "name": "Vengadores: Endgame",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
+      "rating": 8.246,
+      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -64,111 +101,11 @@
         "Shelby Rabara",
         "Mykal-Michelle Harris"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt29355505",
       "name": "Toy Story 5",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-      "rating": 8.239,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
-      "genres": [
-        "Aventura",
-        "Ciencia ficción",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pfhSNFSTFZyTgl52npRg4eszH5U.png",
-      "runtime": "181 min",
-      "director": [
-        "Anthony Russo",
-        "Joe Russo"
-      ],
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Mark Ruffalo",
-        "Chris Hemsworth",
-        "Scarlett Johansson",
-        "Jeremy Renner",
-        "Josh Brolin",
-        "Don Cheadle"
-      ],
-      "rank": 3,
-      "id": "tt4154796",
-      "name": "Vengadores: Endgame",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
-      "rating": 8.247,
-      "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Después de buscar fortuna durante cinco años, Westley retorna a su tierra para casarse con su amada, la bella Buttercup, a la que había jurado amor eterno. Sin embargo, para recuperarla habrá de enfrentarse a Vizzini y sus esbirros. Una vez derrotados éstos, tendrá que superar el peor de los obstáculos: el príncipe Humperdinck pretende desposar a la desdichada Buttercup, pese a que ella no lo ama, ya que sigue enamorada de Westley.",
-      "genres": [
-        "Fantasía",
-        "Comedia",
-        "Romance",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/aQ2ZbNqIaecoQsryNe33UmDtms.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qXFpMxTlPJ7kztOPCAAiPOSjL1V.png",
-      "runtime": "98 min",
-      "director": [
-        "Rob Reiner"
-      ],
-      "cast": [
-        "Cary Elwes",
-        "Robin Wright",
-        "Mandy Patinkin",
-        "Chris Sarandon",
-        "Christopher Guest",
-        "Wallace Shawn",
-        "André Roussimoff",
-        "Fred Savage"
-      ],
-      "rank": 4,
-      "id": "tt0093779",
-      "name": "La princesa prometida",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nHDpaLB6gMKyD8hMtSthtV7yPt9.jpg",
-      "rating": 7.711,
-      "year": 1987,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "genres": [
-        "Documental"
-      ],
-      "logo": "https://image.tmdb.org/t/p/w500/eT8FWQpqgiHLEqwy8qkSshjWZAO.png",
-      "director": [],
-      "cast": [
-        "Doriane Pin",
-        "Maya Weug",
-        "Chloe Chambers",
-        "Alisha Palmowski",
-        "Susie Wolff"
-      ],
-      "rank": 5,
-      "id": "tt49813814",
-      "name": "The Pursuit: F1 ACADEMY",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uVTEtFV01czYnVziWoR1QfoW9Wu.jpg",
-      "rating": 1,
+      "rating": 8.238,
       "year": 2026,
       "days": null,
       "trend": {
@@ -200,12 +137,86 @@
         "Jonny Coyne",
         "Matthew Willig"
       ],
-      "rank": 6,
+      "rank": 4,
       "id": "tt30825738",
       "name": "The Mandalorian and Grogu",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sWitU9IjgFwf6y1OrI0zUaL3GNa.jpg",
-      "rating": 7.445,
+      "rating": 7.443,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un astuto zorro llamado Fox (voz original de George Clooney) parece llevar una vida idílica con su esposa (Meryl Streep) y con su hijo Ash (Jason Schwartzman). Pero, por las noches, el señor Fox se dedica a robar gallinas, patos y pavos en las granjas vecinas. Los granjeros deciden acabar con la situación cazando a Mr. Fox. Basada en el famoso libro para niños de Roald Dahl.",
+      "genres": [
+        "Aventura",
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zWeN6tQPRYztSyUDeo1FfrXg6Ta.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8DqsLbYeD98VRsRNqercXCoT2qJ.png",
+      "runtime": "87 min",
+      "director": [
+        "Wes Anderson"
+      ],
+      "cast": [
+        "George Clooney",
+        "Meryl Streep",
+        "Jason Schwartzman",
+        "Eric Chase Anderson",
+        "Wallace Wolodarsky",
+        "Willem Dafoe",
+        "Michael Gambon",
+        "Robin Hurlstone"
+      ],
+      "rank": 5,
+      "id": "tt0432283",
+      "name": "Fantástico Sr. Fox",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2B2IcoSMpOa64Yw8DDtGzXdS4vl.jpg",
+      "rating": 7.829,
+      "year": 2009,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Después de buscar fortuna durante cinco años, Westley retorna a su tierra para casarse con su amada, la bella Buttercup, a la que había jurado amor eterno. Sin embargo, para recuperarla habrá de enfrentarse a Vizzini y sus esbirros. Una vez derrotados éstos, tendrá que superar el peor de los obstáculos: el príncipe Humperdinck pretende desposar a la desdichada Buttercup, pese a que ella no lo ama, ya que sigue enamorada de Westley.",
+      "genres": [
+        "Fantasía",
+        "Comedia",
+        "Romance",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/aQ2ZbNqIaecoQsryNe33UmDtms.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qXFpMxTlPJ7kztOPCAAiPOSjL1V.png",
+      "runtime": "98 min",
+      "director": [
+        "Rob Reiner"
+      ],
+      "cast": [
+        "Cary Elwes",
+        "Robin Wright",
+        "Mandy Patinkin",
+        "Chris Sarandon",
+        "Christopher Guest",
+        "Wallace Shawn",
+        "André Roussimoff",
+        "Fred Savage"
+      ],
+      "rank": 6,
+      "id": "tt0093779",
+      "name": "La princesa prometida",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nHDpaLB6gMKyD8hMtSthtV7yPt9.jpg",
+      "rating": 7.712,
+      "year": 1987,
       "days": null,
       "trend": {
         "dir": "same",
@@ -242,7 +253,7 @@
       "id": "tt0104940",
       "name": "Los Teleñecos en Cuento de Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lgYHWsO9g9reG9RXiXbVhoQ5DZW.jpg",
-      "rating": 7.5,
+      "rating": 7.458,
       "year": 1992,
       "days": null,
       "trend": {
@@ -252,33 +263,60 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Momentos después de sobrevivir a un ataque de la familia Le Domas, Grace descubre que ha alcanzado el siguiente nivel del juego, y esta vez acompañada por su hermana Faith, con quien mantiene una relación distante. Grace tiene una oportunidad para sobrevivir, mantener con vida a su hermana y reclamar el Alto Trono del Consejo que controla el mundo. Cuatro familias rivales la persiguen para hacerse con el trono, y quien gane lo gobernará todo.",
+      "description": "Austria, 1938. Maria es una alegre novicia que abandona la abadía de Salzburgo para convertirse en la institutriz de los siete hijos de un militar retirado, el capitán Von Trapp, viudo desde hace poco tiempo. La casa de los Von Trapp funciona como un cuartel, pero Maria consigue devolver la alegría a los niños y ganarse su respeto y cariño.",
       "genres": [
-        "Terror",
-        "Comedia"
+        "Drama",
+        "Familia",
+        "Música",
+        "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/fx2cEuadZK28VHKkc0F1nFR96i0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3DAVQj43XCHS8w16qV6t9hE08jk.png",
-      "runtime": "108 min",
+      "background": "https://image.tmdb.org/t/p/w1280/m5n1nguLC3pTJLPKhN5Ek0aNT6E.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tmBP9Z6XwWApOpFCKYH47cotqde.png",
+      "runtime": "174 min",
       "director": [
-        "Matt Bettinelli-Olpin",
-        "Tyler Gillett"
+        "Robert Wise"
       ],
       "cast": [
-        "Samara Weaving",
-        "Kathryn Newton",
-        "Sarah Michelle Gellar",
-        "Shawn Hatosy",
-        "Elijah Wood",
-        "Nestor Carbonell",
-        "Maia Jae",
-        "Juan Pablo Romero"
+        "Julie Andrews",
+        "Christopher Plummer",
+        "Eleanor Parker",
+        "Charmian Carr",
+        "Nicholas Hammond",
+        "Heather Menzies",
+        "Angela Cartwright",
+        "Debbie Turner"
       ],
       "rank": 8,
-      "id": "tt33978029",
-      "name": "Noche de bodas 2",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qxVUkNjXjYg63uQkTqM5ES8Ahaw.jpg",
-      "rating": 7.484,
+      "id": "tt0059742",
+      "name": "Sonrisas y lágrimas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3mYxH1mwSmNoyZF4xvDvcEpH18F.jpg",
+      "rating": 7.7,
+      "year": 1965,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Documental"
+      ],
+      "logo": "https://image.tmdb.org/t/p/w500/eT8FWQpqgiHLEqwy8qkSshjWZAO.png",
+      "director": [],
+      "cast": [
+        "Doriane Pin",
+        "Maya Weug",
+        "Chloe Chambers",
+        "Alisha Palmowski",
+        "Susie Wolff"
+      ],
+      "rank": 9,
+      "id": "tt49813814",
+      "name": "The Pursuit: F1 ACADEMY",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uVTEtFV01czYnVziWoR1QfoW9Wu.jpg",
+      "rating": 1,
       "year": 2026,
       "days": null,
       "trend": {
@@ -288,72 +326,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Scott Calvin es el padre divorciado de Charlie. La relación entre ellos se ha vuelto insoportable, pero en Nochebuena Santa Claus muere al caer del techo de su casa. Con la ayuda de Charlie, Scott será capaz de reemplazarle temporalmente.",
+      "description": "Willams es padre y esposo. Sus hijos lo consideran un padre maravilloso, pero su mujer está cansada de que se comporte como si también él fuera un niño. Tras un accidentado divorcio, aunque lucha con todas sus fuerzas para conseguir la custodia de los niños, el juez no se la concede. Decide entonces hacerse pasar por una señora mayor para poder ser, al menos, la canguro de sus hijos.",
       "genres": [
-        "Fantasía",
+        "Comedia",
         "Drama",
-        "Comedia",
         "Familia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rcQZmnhcb6P4mkgJAHnCYp3c1gp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/32bN5Gjac28xiAfF6FOZ12d1esu.png",
-      "runtime": "97 min",
+      "background": "https://image.tmdb.org/t/p/w1280/xAWx1UGc6LEMpao5FaNxgTNljay.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7aTZIcwVrAFOUkbM1JfsLpYdxvm.png",
+      "runtime": "125 min",
       "director": [
-        "John Pasquin"
+        "Chris Columbus"
       ],
       "cast": [
-        "Tim Allen",
-        "Judge Reinhold",
-        "Wendy Crewson",
-        "Eric Lloyd",
-        "David Krumholtz",
-        "Larry Brandenburg",
-        "Mary Gross",
-        "Paige Tamada"
-      ],
-      "rank": 9,
-      "id": "tt0111070",
-      "name": "¡Vaya Santa Claus!",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MeuzcdtXtZtrggxq53ew5p1Ekb.jpg",
-      "rating": 6.535,
-      "year": 1994,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un astuto zorro llamado Fox (voz original de George Clooney) parece llevar una vida idílica con su esposa (Meryl Streep) y con su hijo Ash (Jason Schwartzman). Pero, por las noches, el señor Fox se dedica a robar gallinas, patos y pavos en las granjas vecinas. Los granjeros deciden acabar con la situación cazando a Mr. Fox. Basada en el famoso libro para niños de Roald Dahl.",
-      "genres": [
-        "Aventura",
-        "Animación",
-        "Comedia",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zWeN6tQPRYztSyUDeo1FfrXg6Ta.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8DqsLbYeD98VRsRNqercXCoT2qJ.png",
-      "runtime": "87 min",
-      "director": [
-        "Wes Anderson"
-      ],
-      "cast": [
-        "George Clooney",
-        "Meryl Streep",
-        "Jason Schwartzman",
-        "Eric Chase Anderson",
-        "Wallace Wolodarsky",
-        "Willem Dafoe",
-        "Michael Gambon",
-        "Robin Hurlstone"
+        "Robin Williams",
+        "Sally Field",
+        "Lisa Jakub",
+        "Matthew Lawrence",
+        "Mara Wilson",
+        "Pierce Brosnan",
+        "Robert Prosky",
+        "Anne Haney"
       ],
       "rank": 10,
-      "id": "tt0432283",
-      "name": "Fantástico Sr. Fox",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2B2IcoSMpOa64Yw8DDtGzXdS4vl.jpg",
-      "rating": 7.828,
-      "year": 2009,
+      "id": "tt0107614",
+      "name": "Señora Doubtfire: Papá de por vida",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8GcpLdN9aiIBH5rnu8VRI4iPxbM.jpg",
+      "rating": 7.195,
+      "year": 1993,
       "days": null,
       "trend": {
         "dir": "same",
@@ -362,5 +362,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-22T17:39:56.033Z"
+  "rankingUpdatedAt": "2026-11-24T01:38:13.215Z"
 }

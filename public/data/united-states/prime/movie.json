@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "prime",
   "list": "movie",
-  "date": "202611222123",
+  "date": "202611240239",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,42 @@
       "id": "tt24818230",
       "name": "Madden",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
-      "rating": 6.9,
+      "rating": 6.6,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Dos editores rivales, Ryan Michell y Hannah Hendricks, se quedan tirados por una nevada navideña y se ven obligados a alquilar un coche para viajar a Nueva York, donde podrán salvar su carrera. Conforme se acumulan los percances en carretera y los desvíos hacia pueblecitos, el espíritu navideño consigue que su gran rivalidad se convierta en algo inesperado.",
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zXUYAIEO90v1GLvIa7PMaevRxNp.png",
+      "runtime": "110 min",
+      "director": [
+        "Carlson Young"
+      ],
+      "cast": [
+        "Christopher Briney",
+        "Michelle Randolph",
+        "Lukas Gage",
+        "Paris Hilton",
+        "Julia Fox",
+        "P.J. Byrne",
+        "Andrew Schulz",
+        "Jake Shane"
+      ],
+      "rank": 2,
+      "id": "tt39316936",
+      "name": "Bronca Navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ftCr0HXk945B19kJw3fO2L9n8yI.jpg",
+      "rating": 7.111,
       "year": 2026,
       "days": null,
       "trend": {
@@ -64,11 +99,11 @@
         "Priya Kansara",
         "Mia Soteriou"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt12042730",
       "name": "Proyecto Salvación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.621,
+      "rating": 8.619,
       "year": 2026,
       "days": null,
       "trend": {
@@ -98,11 +133,11 @@
         "Joe Spinell",
         "Jimmy Gambina"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt0075148",
       "name": "Rocky",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yyoGappf3WxXRrHz23yNbH2MffI.jpg",
-      "rating": 7.8,
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pPUCBcsRyuMSoYLm1lUdpMEOknS.jpg",
+      "rating": 7.803,
       "year": 1976,
       "days": null,
       "trend": {
@@ -134,11 +169,11 @@
         "Daniel Tay",
         "Faizon Love"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-      "rating": 6.7,
+      "rating": 6.672,
       "year": 2003,
       "days": null,
       "trend": {
@@ -170,109 +205,12 @@
         "Julia Butters",
         "Austin Butler"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt7131622",
       "name": "Érase una vez en… Hollywood",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
       "rating": 7.417,
       "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La primera misión del agente británico James Bond como agente 007 lo lleva hasta Le Chiffre, banquero de los terroristas de todo el mundo. Para detenerlo y desmantelar la red terrorista, Bond debe derrotarlo en una arriesgada partida de póquer en el Casino Royale. Al principio a Bond le disgusta Vesper Lynd, la hermosa oficial del Tesoro que debe vigilar el dinero del gobierno. Pero, a medida que Bond y Vesper se ven obligados a defenderse juntos de los mortales ataques de Le Chiffre y sus secuaces, nace entre ellos una atracción mutua.",
-      "genres": [
-        "Aventura",
-        "Acción",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kjC48HRQpojr3FHx5pZF7Ro9xFg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pxvf5usDNAzPEc9j0yluQA2I2Ud.png",
-      "runtime": "144 min",
-      "director": [
-        "Martin Campbell"
-      ],
-      "cast": [
-        "Daniel Craig",
-        "Eva Green",
-        "Mads Mikkelsen",
-        "Judi Dench",
-        "Jeffrey Wright",
-        "Giancarlo Giannini",
-        "Caterina Murino",
-        "Simon Abkarian"
-      ],
-      "rank": 6,
-      "id": "tt0381061",
-      "name": "Casino Royale",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qplE2N7QWTO6w7X8zW46X3cGUBZ.jpg",
-      "rating": 7.581,
-      "year": 2006,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "genres": [
-        "Documental",
-        "Música"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zC0Ky9JQckD7wruIQru77Dej7a4.jpg",
-      "runtime": "96 min",
-      "director": [
-        "Julie Simone"
-      ],
-      "cast": [],
-      "rank": 8,
-      "id": "tt5618318",
-      "name": "Fiddlin'",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xgUjmcK0UKq9ObUxBYJzqqoda76.jpg",
-      "rating": null,
-      "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cada noche, un pastor lee en voz alta un asesinato misterioso, fingiendo que sus ovejas pueden entenderlo. Cuando lo encuentran muerto, las ovejas se dan cuenta enseguida de que ha sido un asesinato y creen saber cómo resolverlo.",
-      "genres": [
-        "Comedia",
-        "Crimen",
-        "Misterio",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/t6O6XWelu27BD0OmIDCCufZZT6d.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/894d6p2irr8iM3M75p8q48nIH8h.png",
-      "runtime": "109 min",
-      "director": [
-        "Kyle Balda"
-      ],
-      "cast": [
-        "Hugh Jackman",
-        "Nicholas Braun",
-        "Nicholas Galitzine",
-        "Molly Gordon",
-        "Julia Louis-Dreyfus",
-        "Bryan Cranston",
-        "Chris O'Dowd",
-        "Regina Hall"
-      ],
-      "rank": 9,
-      "id": "tt32565993",
-      "name": "Las ovejas detectives",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3RpiAGjwlV517P3L378QzEVFBP4.jpg",
-      "rating": 7.871,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -302,12 +240,99 @@
         "Mackenzie Davis",
         "Jared Leto"
       ],
-      "rank": 10,
+      "rank": 7,
       "id": "tt1856101",
       "name": "Blade Runner 2049",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg",
-      "rating": 7.616,
+      "rating": 7.615,
       "year": 2017,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Estamos en la Granja Manor, en la Inglaterra de los años cincuenta. Hartos de los maltratos que les da el brutal granjero Jones, todos los animales se unen en una violenta rebelión que excluye a todos los humanos: ha nacido la Granja Animal. Pero el entusiasmo se torna en decepción cuando los cerdos, con el dictatorial Napoleón a la cabeza, asuman el control de la revolución.",
+      "genres": [
+        "Animación",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nZBbVRyNO8uf7M5G0Ux46N9ioNC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9aKE22uBvD3h8Ycu5GmAffMsPN4.png",
+      "runtime": "73 min",
+      "director": [
+        "Joy Batchelor",
+        "John Halas"
+      ],
+      "cast": [
+        "Gordon Heath",
+        "Maurice Denham"
+      ],
+      "rank": 8,
+      "id": "tt0047834",
+      "name": "Rebelión en la granja",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qkwoN87Dbos41yPEC2QUwpRyu8R.jpg",
+      "rating": 7.073,
+      "year": 1954,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Documental",
+        "Música"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zC0Ky9JQckD7wruIQru77Dej7a4.jpg",
+      "runtime": "96 min",
+      "director": [
+        "Julie Simone"
+      ],
+      "cast": [],
+      "rank": 9,
+      "id": "tt5618318",
+      "name": "Fiddlin'",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xgUjmcK0UKq9ObUxBYJzqqoda76.jpg",
+      "rating": null,
+      "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pxUKcVqingenVyNcHu0XwxnmYYF.jpg",
+      "runtime": "106 min",
+      "director": [
+        "Jaron Lockridge"
+      ],
+      "cast": [
+        "Ketrick \"Jazz\" Copeland",
+        "Shi Smith",
+        "Jeremy Shaw",
+        "Jalen Moffitt",
+        "Timberly Hope",
+        "Jeff Haltom",
+        "Tymika Chambliss",
+        "Steve Haltom"
+      ],
+      "rank": 10,
+      "id": "tt27553457",
+      "name": "Betray",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ujzvLe6qDo5byYotIGLhJhrS05O.jpg",
+      "rating": 4.8,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -316,5 +341,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-22T17:39:56.033Z"
+  "rankingUpdatedAt": "2026-11-24T01:38:13.215Z"
 }

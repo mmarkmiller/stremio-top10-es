@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "movie",
-  "date": "202611222123",
+  "date": "202611240239",
   "entries": [
     {
       "artworkVersion": 4,
@@ -30,7 +30,7 @@
       "id": "tt38984184",
       "name": "418",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1UUwomcPXFMLW3JT9JNFjQAGkKk.jpg",
-      "rating": 7.2,
+      "rating": 6.375,
       "year": 2026,
       "days": null,
       "trend": {
@@ -65,7 +65,7 @@
       "id": "tt6611324",
       "name": "Guardaespaldas por navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/baYwDjfwRQud2Eibpay4XgvYSmv.jpg",
-      "rating": 6.971,
+      "rating": 6.912,
       "year": 2026,
       "days": null,
       "trend": {
@@ -101,42 +101,8 @@
       "id": "tt38793125",
       "name": "Colisión",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sMPIiaOoyTr5o6s602KIVMJX3P2.jpg",
-      "rating": 6.329,
+      "rating": 6.4,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Los investigadores de lo paranormal Ed y Lorraine Warren se enfrentan a un último caso aterrador en el que están implicadas entidades misteriosas a las que deben enfrentarse.",
-      "genres": [
-        "Terror"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9DYFYhmbXRGsMhfUgXM3VSP9uLX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zb3uyouM8gdEqzuhhGEGvwT8WSf.png",
-      "runtime": "136 min",
-      "director": [
-        "Michael Chaves"
-      ],
-      "cast": [
-        "Patrick Wilson",
-        "Vera Farmiga",
-        "Mia Tomlinson",
-        "Ben Hardy",
-        "Rebecca Calder",
-        "Tilly Walker",
-        "Elliot Cowan",
-        "Shannon Kook"
-      ],
-      "rank": 4,
-      "id": "tt22898462",
-      "name": "Expediente Warren: El último rito",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vrfti9ycF4mlA5WuIyfgCf1LJQG.jpg",
-      "rating": 6.948,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -157,7 +123,8 @@
       "logo": "https://image.tmdb.org/t/p/w500/4qRfyGSCfPTHp9AC9ppcrfWNWdP.png",
       "runtime": "107 min",
       "director": [
-        "Alyce Tzue"
+        "Alyce Tzue",
+        "John Ripa"
       ],
       "cast": [
         "Ali Wong",
@@ -169,118 +136,12 @@
         "Peter Dinklage",
         "Bette Midler"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt14413964",
       "name": "Hermanastras",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
-      "rating": 6.781,
+      "rating": 6.8,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Jong Soo es un trabajador a tiempo parcial, un día se encuentra con Hae Mi mientras hace una entrega, ellos solían vivir en el mismo vecindario. Hae Mi le pide que cuide de su gato mientras ella está en un viaje a África. Cuando Hae Mi regresa, ella le presenta a Jong Soo a un hombre misterioso que conoció en África, Ben. Después de algunos días Ben y Hae Mi visitan a Jong Soo y le confiesan su pasatiempo secreto.",
-      "genres": [
-        "Misterio",
-        "Drama",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/v6eOq707lwWFIG96Rv9sSR6lnnT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bILH1xVdtoAPt087S0Of3dWmQma.png",
-      "runtime": "148 min",
-      "director": [
-        "Lee Chang-dong"
-      ],
-      "cast": [
-        "유아인",
-        "Steven Yeun",
-        "전종서",
-        "김수경",
-        "최승호",
-        "문성근",
-        "민복기",
-        "이수정"
-      ],
-      "rank": 6,
-      "id": "tt7282468",
-      "name": "Burning",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ipSjmdgDb9RzORoJlCslh9ueRON.jpg",
-      "rating": 7.379,
-      "year": 2018,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un hombre consumido por el insomnio y una vida sin sentido conoce a Tyler Durden, un carismático anarquista que lo arrastra a un club secreto donde el dolor despierta algo dormido. Lo que comienza como liberación pronto se convierte en una guerra contra el sistema…",
-      "genres": [
-        "Drama",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hZkgoQYus5vegHoetLkCJzb17zJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5bqbW2Ktz3GjMHD3KYkSBRb5IAk.png",
-      "runtime": "139 min",
-      "director": [
-        "David Fincher"
-      ],
-      "cast": [
-        "Edward Norton",
-        "Brad Pitt",
-        "Helena Bonham Carter",
-        "Meat Loaf",
-        "Jared Leto",
-        "Zach Grenier",
-        "Holt McCallany",
-        "Eion Bailey"
-      ],
-      "rank": 7,
-      "id": "tt0137523",
-      "name": "El club de la lucha",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sgTAWJFaB2kBvdQxRGabYFiQqEK.jpg",
-      "rating": 8.437,
-      "year": 1999,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un año después de la misteriosa desaparición de su hermana Melanie, Clover y sus amigas se dirigen al remoto valle donde desapareció en busca de respuestas. Mientras exploran un centro de visitantes abandonado, son acechadas por un asesino enmascarado que las mata una a una de forma horrible… para después despertar y encontrarse de nuevo al principio de la misma noche.",
-      "genres": [
-        "Terror",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/z5gEVVNjvCbz3lT33fnQNYgQKak.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uOKq9fQUttyJ75JgxFqdLBqFMMZ.png",
-      "runtime": "103 min",
-      "director": [
-        "David F. Sandberg"
-      ],
-      "cast": [
-        "Ella Rubin",
-        "Michael Cimino",
-        "Odessa A'zion",
-        "Ji-young Yoo",
-        "Belmont Cameli",
-        "Maia Mitchell",
-        "Peter Stormare",
-        "Tibor Szauerwein"
-      ],
-      "rank": 8,
-      "id": "tt30955489",
-      "name": "Until Dawn",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/exgfubqSbF4veI4uXFOdbV66gEf.jpg",
-      "rating": 6.2,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -311,11 +172,11 @@
         "Kuranosuke Sasaki",
         "永谷咲笑"
       ],
-      "rank": 9,
+      "rank": 5,
       "id": "tt23289160",
       "name": "Godzilla Minus One",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
-      "rating": 7.63,
+      "rating": 7.631,
       "year": 2023,
       "days": null,
       "trend": {
@@ -325,33 +186,140 @@
     },
     {
       "artworkVersion": 4,
-      "description": "La antigua estrella del country Misty Jones sale de su retiro de 20 años para investigar la desaparición de su sobrina, Charlie Heart, una prometedora cantante, y acaba enfrentándose tanto a su propio pasado como al lado más turbio de Nashville. Su búsqueda la lleva a descubrir una ciudad donde nadie, ni siquiera ella, es quien parece ser.",
+      "description": "Clare (Rachel McAdams) ha estado siempre enamorada de Henry (Eric Bana), un bibliotecario de Chicago. Está convencida de que están destinados a vivir juntos, aunque no sepa cuándo tendrán que volver a separarse: Henry es un viajero del tiempo, con una rara anomalía genética que lo condena a vivir su vida en una escala de tiempo cambiante, avanzando y retrocediendo a través de los años sin ningún control. A pesar de que los viajes de Henry son tan imprevisibles que Clare nunca sabe cuándo volverán a verse, intenta desesperadamente adaptarse a esa vida, pues lo que sí sabe es que no podría vivir sin Henry.",
       "genres": [
-        "Suspense",
-        "Misterio"
+        "Drama",
+        "Romance",
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rKJfXPDkWPsGRuk3axzTAdANZdn.png",
-      "runtime": "114 min",
+      "background": "https://image.tmdb.org/t/p/w1280/4BCbim8Zbd3V0vKPMzieGwpE7Rp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q64OFhWBxWBwkPhe5gxKjziDhgy.png",
+      "runtime": "107 min",
       "director": [
-        "Shana Feste"
+        "Robert Schwentke"
       ],
       "cast": [
-        "Jessica Chastain",
-        "Carter Faith",
-        "Ross Lynch",
-        "John Hawkes",
-        "Garrett Hedlund",
-        "Norbert Leo Butz",
-        "Hill Harper",
-        "Ben Dickey"
+        "Eric Bana",
+        "Rachel McAdams",
+        "Arliss Howard",
+        "Ron Livingston",
+        "Stephen Tobolowsky",
+        "Michelle Nolden",
+        "Jane McLean",
+        "Hailey McCann"
+      ],
+      "rank": 6,
+      "id": "tt0452694",
+      "name": "Más allá del tiempo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4GtFVW8MIx6DQ1p7FmXbEMSWwzd.jpg",
+      "rating": 6.976,
+      "year": 2009,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
+      "genres": [
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/imOYO9i6sWcpkfNPVuFuBL4WsLN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fql5HO5YFe3eafqOhMWwbelWiMl.png",
+      "runtime": "97 min",
+      "director": [
+        "Jon Favreau"
+      ],
+      "cast": [
+        "Will Ferrell",
+        "James Caan",
+        "Bob Newhart",
+        "Ed Asner",
+        "Mary Steenburgen",
+        "Zooey Deschanel",
+        "Daniel Tay",
+        "Faizon Love"
+      ],
+      "rank": 8,
+      "id": "tt0319343",
+      "name": "Elf",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
+      "rating": 6.672,
+      "year": 2003,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Los investigadores de lo paranormal Ed y Lorraine Warren se enfrentan a un último caso aterrador en el que están implicadas entidades misteriosas a las que deben enfrentarse.",
+      "genres": [
+        "Terror"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9DYFYhmbXRGsMhfUgXM3VSP9uLX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zb3uyouM8gdEqzuhhGEGvwT8WSf.png",
+      "runtime": "136 min",
+      "director": [
+        "Michael Chaves"
+      ],
+      "cast": [
+        "Patrick Wilson",
+        "Vera Farmiga",
+        "Mia Tomlinson",
+        "Ben Hardy",
+        "Rebecca Calder",
+        "Tilly Walker",
+        "Elliot Cowan",
+        "Shannon Kook"
+      ],
+      "rank": 9,
+      "id": "tt22898462",
+      "name": "Expediente Warren: El último rito",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vrfti9ycF4mlA5WuIyfgCf1LJQG.jpg",
+      "rating": 6.9,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tratando de dejar atrás sus problemáticas vidas, dos hermanos gemelos regresan a su pueblo natal para empezar de nuevo, solo para descubrir que un mal aún mayor les espera para darles la bienvenida.",
+      "genres": [
+        "Terror",
+        "Acción",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nAxGnGHOsfzufThz20zgmRwKur3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bZJu9gI33snO5F0l7UoaRlLClhT.png",
+      "runtime": "138 min",
+      "director": [
+        "Ryan Coogler"
+      ],
+      "cast": [
+        "Michael B. Jordan",
+        "Hailee Steinfeld",
+        "Miles Caton",
+        "Jack O'Connell",
+        "Wunmi Mosaku",
+        "Jayme Lawson",
+        "Omar Benson Miller",
+        "Delroy Lindo"
       ],
       "rank": 10,
-      "id": "tt38213251",
-      "name": "Heartland",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zhxlzxBlO1sWB1rPn7RmAoeQ2na.jpg",
-      "rating": 6.261,
-      "year": 2026,
+      "id": "tt31193180",
+      "name": "Los pecadores",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zdClwqpYQXBSCGGDMdtvsuggwec.jpg",
+      "rating": 7.521,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -360,5 +328,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-22T17:39:56.033Z"
+  "rankingUpdatedAt": "2026-11-24T01:38:13.215Z"
 }
