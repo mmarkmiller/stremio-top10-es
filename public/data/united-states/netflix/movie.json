@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202611250013",
+  "date": "202611252351",
   "entries": [
     {
       "artworkVersion": 4,
@@ -77,41 +77,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "La saga de terror vuelve a sus raíces sobrenaturales. Una nueva protagonista se enfrenta a misteriosas apariciones que van mucho más allá de los fenómenos de embrujamiento clásicos. El mal encuentra nuevos caminos en la realidad. Un trío de acechadores se infiltra en un tranquilo suburbio obligando a una nueva familia a entrar en el plano astral, donde descubren una aterradora verdad: el Más Allá está sangrando en el mundo real",
-      "genres": [
-        "Terror",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hD8y787ciNWQ2bn396YrSsOIzdN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7Hl53bdUsDm7rfEjKNQsg5BNQbS.png",
-      "runtime": "106 min",
-      "director": [
-        "Jacob Chase"
-      ],
-      "cast": [
-        "Amelia Eve",
-        "Island Austin",
-        "Brandon Perea",
-        "Lin Shaye",
-        "Maisie Richardson-Sellers",
-        "Sam Spruell",
-        "Joseph Lopez",
-        "Robina Beard"
-      ],
-      "rank": 3,
-      "id": "tt32393988",
-      "name": "Insidious: Fuera del más allá",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uIMddTcnM9P6PrJiDjsXIeYp902.jpg",
-      "rating": 7.662,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "En el Japón de la posguerra, Godzilla trae una nueva devastación a un paisaje ya abrasado. Sin intervención militar ni ayuda gubernamental a la vista, los supervivientes deben unirse frente a la desesperación y luchar contra un horror implacable.",
       "genres": [
         "Ciencia ficción",
@@ -134,12 +99,47 @@
         "Kuranosuke Sasaki",
         "永谷咲笑"
       ],
-      "rank": 4,
+      "rank": 3,
       "id": "tt23289160",
       "name": "Godzilla Minus One",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
       "rating": 7.631,
       "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La saga de terror vuelve a sus raíces sobrenaturales. Una nueva protagonista se enfrenta a misteriosas apariciones que van mucho más allá de los fenómenos de embrujamiento clásicos. El mal encuentra nuevos caminos en la realidad. Un trío de acechadores se infiltra en un tranquilo suburbio obligando a una nueva familia a entrar en el plano astral, donde descubren una aterradora verdad: el Más Allá está sangrando en el mundo real",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/hD8y787ciNWQ2bn396YrSsOIzdN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7Hl53bdUsDm7rfEjKNQsg5BNQbS.png",
+      "runtime": "106 min",
+      "director": [
+        "Jacob Chase"
+      ],
+      "cast": [
+        "Amelia Eve",
+        "Island Austin",
+        "Brandon Perea",
+        "Lin Shaye",
+        "Maisie Richardson-Sellers",
+        "Sam Spruell",
+        "Joseph Lopez",
+        "Robina Beard"
+      ],
+      "rank": 4,
+      "id": "tt32393988",
+      "name": "Insidious: Fuera del más allá",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uIMddTcnM9P6PrJiDjsXIeYp902.jpg",
+      "rating": 7.662,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -184,6 +184,59 @@
     },
     {
       "artworkVersion": 4,
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/d7iRfSCWnJZpB05wLEvedMMNDzA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xzYcD4sV9WSqK7qFJLDcnIABUPZ.png",
+      "runtime": "61 min",
+      "director": [
+        "Ryan Polito"
+      ],
+      "cast": [
+        "Nate Bargatze"
+      ],
+      "rank": 6,
+      "id": "tt50828463",
+      "name": "Nate Bargatze: Good for Nathan",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fho1KwBlnQZjnup5LYNLxEGkGpn.jpg",
+      "rating": null,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En este documental, Rob Lowe, una de las figuras más prominentes de Hollywood, reconstruye décadas de fama, obstáculos y nuevos comienzos.",
+      "genres": [
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/2sT2NlSqz7J0vyyOYkuB2ejZpRT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/apwBZohKtcm8yrHVAdnZSBT40IG.png",
+      "runtime": "91 min",
+      "director": [
+        "Chris Smith"
+      ],
+      "cast": [
+        "Rob Lowe"
+      ],
+      "rank": 7,
+      "id": "tt47597255",
+      "name": "Rob Lowe: El marginado",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/y3XuUpU1MTuropNrTkg5CAbnkN7.jpg",
+      "rating": 6.8,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
       "genres": [
         "Romance",
@@ -205,7 +258,7 @@
         "Phil Brooks",
         "Ava Max"
       ],
-      "rank": 6,
+      "rank": 8,
       "id": "tt6611324",
       "name": "Guardaespaldas por navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/baYwDjfwRQud2Eibpay4XgvYSmv.jpg",
@@ -219,73 +272,25 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Una joven se une a un encantador estafador a la fuga, dejando un rastro de crimen y pasión mientras recorren el sudeste en busca de su distanciada madre.",
+      "description": "Desde su ventanilla de autoservicio en una hamburguesería, una mujer contagió alegría durante décadas. En este documental, la comunidad despide con amor a este ícono.",
       "genres": [
-        "Crimen",
-        "Drama",
-        "Romance",
-        "Suspense"
+        "Documental"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/112sW296vEx3d71C8fzOqoFIomN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o8mAdF9zI3QfbSTVBGOtxs8UAUe.png",
-      "runtime": "107 min",
+      "background": "https://image.tmdb.org/t/p/w1280/7zhe6tkQVV8npDIMBQGxD9v45uY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wiE90SAWpWC8TrxlzbPfGqnzGL3.png",
+      "runtime": "20 min",
       "director": [
-        "Adam Rehmeier"
+        "Lauren DeFilippo",
+        "Sam Soko"
       ],
       "cast": [
-        "Samara Weaving",
-        "Kyle Gallner",
-        "Kyra Sedgwick",
-        "Jon Gries",
-        "Tommy G. Kendrick",
-        "P.J. Sosko",
-        "Gregg Gilmore",
-        "Jamald Gardner"
+        "Sighle Williams"
       ],
-      "rank": 7,
-      "id": "tt33365126",
-      "name": "Carolina Caroline",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg",
-      "rating": 6.724,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
-      "genres": [
-        "Animación",
-        "Familia",
-        "Comedia",
-        "Aventura",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4qRfyGSCfPTHp9AC9ppcrfWNWdP.png",
-      "runtime": "107 min",
-      "director": [
-        "Alyce Tzue",
-        "John Ripa"
-      ],
-      "cast": [
-        "Ali Wong",
-        "Amanda Seyfried",
-        "Stephanie Hsu",
-        "Nikki Glaser",
-        "Daniel Radcliffe",
-        "Young Mazino",
-        "Peter Dinklage",
-        "Bette Midler"
-      ],
-      "rank": 8,
-      "id": "tt14413964",
-      "name": "Hermanastras",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
-      "rating": 7.109,
+      "rank": 9,
+      "id": "tt39646510",
+      "name": "Un último pedido",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eBahQpANw6ntVefRpP2NKOO1Kv4.jpg",
+      "rating": 7,
       "year": 2026,
       "days": null,
       "trend": {
@@ -317,7 +322,7 @@
         "Macon Blair",
         "Mark Webber"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt4062536",
       "name": "Green Room",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/srdbLfgqQeTsp0hFOqGzK2xqyCw.jpg",
@@ -328,44 +333,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El joven karateka Daniel Larusso libra su batalla mas difícil cuando el malvado Kreese le arrastra a una complicada situacion, al obligarle a defender su título de campeón del torneo del Valley. Su maestro Miyagi no está de acuerdo y el joven rompe con él. Daniel tendra un nuevo profesor, que más que como karateka realmente le entrena como si fuera un asesino. Cuando Daniel comprende que el kárate sólo debe usarse para defender el honor y la vida, regresa a las enseñanzas de su viejo maestro.",
-      "genres": [
-        "Acción",
-        "Familia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/c0wCncsu9qk9KNihJ6G4Kc2W667.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jqiS1TjEzkLPmvEdvQ04nXZlH4G.png",
-      "runtime": "111 min",
-      "director": [
-        "John G. Avildsen"
-      ],
-      "cast": [
-        "Ralph Macchio",
-        "Pat Morita",
-        "Robyn Lively",
-        "Thomas Ian Griffith",
-        "Martin Kove",
-        "Sean Kanan",
-        "Jonathan Avildsen",
-        "William Christopher Ford"
-      ],
-      "rank": 10,
-      "id": "tt0097647",
-      "name": "Karate Kid III. El desafío final",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1vpDcoILmWHuqd2HNFMncSEuIyV.jpg",
-      "rating": 5.917,
-      "year": 1989,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-24T21:38:13.842Z"
+  "rankingUpdatedAt": "2026-11-25T21:38:53.62Z"
 }
