@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202611240239",
+  "date": "202611250013",
   "entries": [
     {
       "artworkVersion": 4,
@@ -102,44 +102,8 @@
       "id": "tt32393988",
       "name": "Insidious: Fuera del más allá",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uIMddTcnM9P6PrJiDjsXIeYp902.jpg",
-      "rating": 7.7,
+      "rating": 7.662,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando un equipo de mercenarios irrumpe en Nochebuena dentro de un complejo familiar adinerado y toma como rehenes a todos los que están dentro, no estaban preparados para un defensor sorpresa: Santa Claus (David Harbour) está en el edificio y a punto de demostrar por qué este Santa Claus, no es ningún santo.",
-      "genres": [
-        "Acción",
-        "Comedia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sBOenwOZGRN5nZZGw4TxwtnfrEf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fuJyE2qVxL5ihvAt5WNH5FolGQm.png",
-      "runtime": "112 min",
-      "director": [
-        "Tommy Wirkola"
-      ],
-      "cast": [
-        "David Harbour",
-        "John Leguizamo",
-        "Beverly D'Angelo",
-        "Alex Hassell",
-        "Alexis Louder",
-        "Edi Patterson",
-        "Cam Gigandet",
-        "Leah Brady"
-      ],
-      "rank": 4,
-      "id": "tt12003946",
-      "name": "Noche de paz",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
-      "rating": 7.194,
-      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -170,12 +134,48 @@
         "Kuranosuke Sasaki",
         "永谷咲笑"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt23289160",
       "name": "Godzilla Minus One",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
       "rating": 7.631,
       "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando un equipo de mercenarios irrumpe en Nochebuena dentro de un complejo familiar adinerado y toma como rehenes a todos los que están dentro, no estaban preparados para un defensor sorpresa: Santa Claus (David Harbour) está en el edificio y a punto de demostrar por qué este Santa Claus, no es ningún santo.",
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sBOenwOZGRN5nZZGw4TxwtnfrEf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fuJyE2qVxL5ihvAt5WNH5FolGQm.png",
+      "runtime": "112 min",
+      "director": [
+        "Tommy Wirkola"
+      ],
+      "cast": [
+        "David Harbour",
+        "John Leguizamo",
+        "Beverly D'Angelo",
+        "Alex Hassell",
+        "Alexis Louder",
+        "Edi Patterson",
+        "Cam Gigandet",
+        "Leah Brady"
+      ],
+      "rank": 5,
+      "id": "tt12003946",
+      "name": "Noche de paz",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
+      "rating": 7.2,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -209,7 +209,7 @@
       "id": "tt6611324",
       "name": "Guardaespaldas por navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/baYwDjfwRQud2Eibpay4XgvYSmv.jpg",
-      "rating": 6.912,
+      "rating": 6.9,
       "year": 2026,
       "days": null,
       "trend": {
@@ -219,32 +219,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Lucy y Philip son felices: acaban de mudarse con su hijo a una casa de campo cerca de Múnich. Una mañana, su vida da un vuelco cuando la policía se presenta en su domicilio para detener a Philip y confiscar sus ordenadores. Conmocionada, Lucy busca la verdad sobre su marido. ¿Quién es realmente? ¿Debe alejarlo de su hijo?",
+      "description": "Una joven se une a un encantador estafador a la fuga, dejando un rastro de crimen y pasión mientras recorren el sudeste en busca de su distanciada madre.",
       "genres": [
+        "Crimen",
         "Drama",
+        "Romance",
         "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ldJGJ6Wy0hTMls2f0j6NTrXlUIF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yUZDqNwWMHTeA95pMJqRLQLSxk0.png",
-      "runtime": "114 min",
+      "background": "https://image.tmdb.org/t/p/w1280/112sW296vEx3d71C8fzOqoFIomN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o8mAdF9zI3QfbSTVBGOtxs8UAUe.png",
+      "runtime": "107 min",
       "director": [
-        "Marie Kreutzer"
+        "Adam Rehmeier"
       ],
       "cast": [
-        "Léa Seydoux",
-        "Laurence Rupp",
-        "Malo Blanchet",
-        "Jella Haase",
-        "Catherine Deneuve",
-        "Anton Rubtsov",
-        "Nils Strunk",
-        "Sylvester Groth"
+        "Samara Weaving",
+        "Kyle Gallner",
+        "Kyra Sedgwick",
+        "Jon Gries",
+        "Tommy G. Kendrick",
+        "P.J. Sosko",
+        "Gregg Gilmore",
+        "Jamald Gardner"
       ],
       "rank": 7,
-      "id": "tt37020296",
-      "name": "Un monstruo amable",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/tZg30lLnTwXFayKbVdgtk69zMim.jpg",
-      "rating": 6.825,
+      "id": "tt33365126",
+      "name": "Carolina Caroline",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg",
+      "rating": 6.724,
       "year": 2026,
       "days": null,
       "trend": {
@@ -283,7 +285,7 @@
       "id": "tt14413964",
       "name": "Hermanastras",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
-      "rating": 6.8,
+      "rating": 7.109,
       "year": 2026,
       "days": null,
       "trend": {
@@ -293,69 +295,70 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Gail Daughtry, una peluquera de un pequeño pueblo, está prometida con Tom, su novio de toda la vida. Su vida da un vuelco cuando él conoce y acaba acostándose con la famosa que figuraba en su 'lista de permitidos'. Impulsivamente, Gail viaja a Los Ángeles con su amigo Otto, donde una vidente la convence de que la única forma de salvar su matrimonio es 'equilibrar la balanza' acostándose con el famoso de su propia lista: Jon Hamm. Así comienza una disparatada aventura por Hollywood en la que Gail y Otto unen fuerzas con más gente, entre ellos el actor John Slattery, para encontrar a Hamm. En el camino se cruzan con numerosas celebridades y son perseguidos por un grupo de asesinos a medida que se acercan al esquivo actor.",
+      "description": "Los miembros de una banda de música punk, tras ser los únicos testigos de un asesinato en un bar, son encerrados en una habitación del local por los autores del homicidio: una pandilla aterradora de skinheads, neonazis de supremacía blanca, liderados por el dueño del bar (Patrick Stewart), un tipo que no quiere dejar testigos de lo sucedido.",
       "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bXbGmoSlfLRi7IIlmxMpqy89tsL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/l8v0vBTZ6hLp0W94Gtio7GSJcon.png",
-      "runtime": "94 min",
-      "director": [
-        "David Wain"
-      ],
-      "cast": [
-        "Zoey Deutch",
-        "John Slattery",
-        "Ken Marino",
-        "Miles Gutierrez-Riley",
-        "Ben Wang",
-        "Sabrina Impacciatore",
-        "Jon Hamm",
-        "Joe Lo Truglio"
-      ],
-      "rank": 9,
-      "id": "tt36834010",
-      "name": "Gail Daughtry y el vale por un rollo VIP",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9izcOArtiNWM3Uywt0rz1kX55U0.jpg",
-      "rating": 6.3,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una joven se une a un encantador estafador a la fuga, dejando un rastro de crimen y pasión mientras recorren el sudeste en busca de su distanciada madre.",
-      "genres": [
+        "Terror",
         "Crimen",
-        "Drama",
-        "Romance",
         "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/112sW296vEx3d71C8fzOqoFIomN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o8mAdF9zI3QfbSTVBGOtxs8UAUe.png",
-      "runtime": "107 min",
+      "background": "https://image.tmdb.org/t/p/w1280/wODo55zAJPauWXVPX63FK2UmTJO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eB2DL3pQtXj70MhU11iw1IafUgi.png",
+      "runtime": "95 min",
       "director": [
-        "Adam Rehmeier"
+        "Jeremy Saulnier"
       ],
       "cast": [
-        "Samara Weaving",
-        "Kyle Gallner",
-        "Kyra Sedgwick",
-        "Jon Gries",
-        "Tommy G. Kendrick",
-        "P.J. Sosko",
-        "Gregg Gilmore",
-        "Jamald Gardner"
+        "Anton Yelchin",
+        "Imogen Poots",
+        "Patrick Stewart",
+        "Alia Shawkat",
+        "Joe Cole",
+        "Callum Turner",
+        "Macon Blair",
+        "Mark Webber"
+      ],
+      "rank": 9,
+      "id": "tt4062536",
+      "name": "Green Room",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/srdbLfgqQeTsp0hFOqGzK2xqyCw.jpg",
+      "rating": 6.727,
+      "year": 2016,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El joven karateka Daniel Larusso libra su batalla mas difícil cuando el malvado Kreese le arrastra a una complicada situacion, al obligarle a defender su título de campeón del torneo del Valley. Su maestro Miyagi no está de acuerdo y el joven rompe con él. Daniel tendra un nuevo profesor, que más que como karateka realmente le entrena como si fuera un asesino. Cuando Daniel comprende que el kárate sólo debe usarse para defender el honor y la vida, regresa a las enseñanzas de su viejo maestro.",
+      "genres": [
+        "Acción",
+        "Familia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/c0wCncsu9qk9KNihJ6G4Kc2W667.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jqiS1TjEzkLPmvEdvQ04nXZlH4G.png",
+      "runtime": "111 min",
+      "director": [
+        "John G. Avildsen"
+      ],
+      "cast": [
+        "Ralph Macchio",
+        "Pat Morita",
+        "Robyn Lively",
+        "Thomas Ian Griffith",
+        "Martin Kove",
+        "Sean Kanan",
+        "Jonathan Avildsen",
+        "William Christopher Ford"
       ],
       "rank": 10,
-      "id": "tt33365126",
-      "name": "Carolina Caroline",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg",
-      "rating": 6.739,
-      "year": 2026,
+      "id": "tt0097647",
+      "name": "Karate Kid III. El desafío final",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1vpDcoILmWHuqd2HNFMncSEuIyV.jpg",
+      "rating": 5.917,
+      "year": 1989,
       "days": null,
       "trend": {
         "dir": "same",
@@ -364,5 +367,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-24T01:38:13.215Z"
+  "rankingUpdatedAt": "2026-11-24T21:38:13.842Z"
 }

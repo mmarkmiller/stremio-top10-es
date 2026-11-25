@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "global",
   "list": "movie",
-  "date": "202611240239",
+  "date": "202611250013",
   "entries": [
     {
       "artworkVersion": 4,
@@ -43,6 +43,43 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Después de que el robo chapucero de un banco acabe con su hermano pequeño en prisión, Constantine Nikas se embarca en una odisea a través del mundo subterráneo de la ciudad en un intento, tan desesperado como peligroso, por conseguir el dinero de la fianza para poder sacar a su hermano de la cárcel.",
+      "genres": [
+        "Crimen",
+        "Suspense",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nrrdw7hS8VOxz4Kqh0EtJpbIgu0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3STqJu7o7zM2Pgxh3MxpKI9pgAE.png",
+      "runtime": "102 min",
+      "director": [
+        "Josh Safdie",
+        "Benny Safdie"
+      ],
+      "cast": [
+        "Robert Pattinson",
+        "Benny Safdie",
+        "Buddy Duress",
+        "Taliah Webster",
+        "Jennifer Jason Leigh",
+        "Barkhad Abdi",
+        "Necro",
+        "Peter Verby"
+      ],
+      "rank": 2,
+      "id": "tt4846232",
+      "name": "Good Time: Viviendo al límite",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1UWumNfHLu2yxzlJHziaUcd4mam.jpg",
+      "rating": 7.203,
+      "year": 2017,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
       "genres": [
         "Ciencia ficción",
@@ -65,49 +102,12 @@
         "Viola Davis",
         "Fionnula Flanagan"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.95,
+      "rating": 6.952,
       "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Después de que el robo chapucero de un banco acabe con su hermano pequeño en prisión, Constantine Nikas se embarca en una odisea a través del mundo subterráneo de la ciudad en un intento, tan desesperado como peligroso, por conseguir el dinero de la fianza para poder sacar a su hermano de la cárcel.",
-      "genres": [
-        "Crimen",
-        "Suspense",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/nrrdw7hS8VOxz4Kqh0EtJpbIgu0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3STqJu7o7zM2Pgxh3MxpKI9pgAE.png",
-      "runtime": "102 min",
-      "director": [
-        "Benny Safdie",
-        "Josh Safdie"
-      ],
-      "cast": [
-        "Robert Pattinson",
-        "Benny Safdie",
-        "Buddy Duress",
-        "Taliah Webster",
-        "Jennifer Jason Leigh",
-        "Barkhad Abdi",
-        "Necro",
-        "Peter Verby"
-      ],
-      "rank": 3,
-      "id": "tt4846232",
-      "name": "Good Time: Viviendo al límite",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1UWumNfHLu2yxzlJHziaUcd4mam.jpg",
-      "rating": 7.203,
-      "year": 2017,
       "days": null,
       "trend": {
         "dir": "same",
@@ -131,17 +131,52 @@
         "Christopher Briney",
         "Michelle Randolph",
         "Lukas Gage",
-        "Paris Hilton",
         "Julia Fox",
-        "P.J. Byrne",
-        "Andrew Schulz",
-        "Jake Shane"
+        "Paris Hilton",
+        "Zarna Garg",
+        "Tan France",
+        "P.J. Byrne"
       ],
       "rank": 4,
       "id": "tt39316936",
       "name": "Bronca Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ftCr0HXk945B19kJw3fO2L9n8yI.jpg",
-      "rating": 7.111,
+      "rating": 6.409,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El viaje de Michael Jackson más allá de la música, desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta convertirse en una visionaria estrella cuya ambición creativa despertó un incansable afán por consagrarse como el mayor icono de la industria del entretenimiento.",
+      "genres": [
+        "Música",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wJHlHY0t6iBq6JRyCZNCH7cKzl1.png",
+      "runtime": "128 min",
+      "director": [
+        "Antoine Fuqua"
+      ],
+      "cast": [
+        "Jaafar Jackson",
+        "Colman Domingo",
+        "Nia Long",
+        "Juliano Krue Valdi",
+        "KeiLyn Durrel Jones",
+        "Miles Teller",
+        "Larenz Tate",
+        "Laura Harrier"
+      ],
+      "rank": 5,
+      "id": "tt11378946",
+      "name": "Michael",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uK36ujoDXOfNiJ5Yp3raVprB51.jpg",
+      "rating": 8.566,
       "year": 2026,
       "days": null,
       "trend": {
@@ -173,120 +208,12 @@
         "Philip Seymour Hoffman",
         "Jeffrey Wright"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt1951265",
       "name": "Los Juegos del Hambre: Sinsajo - Parte 1",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wfLsciidZamFPeOb4FD8ywk1Q9c.jpg",
       "rating": 6.816,
       "year": 2014,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La última entrega de 'Los Juegos del Hambre' nos muestra a una nación en guerra, en la que Katniss se enfrenta con uñas y dientes al presidente Snow. Con la ayuda de algunos amigos, entre ellos Gale, Finnick y Peeta, arriesgará la vida para salir del Distrito 13 y eliminar al presidente Snow.",
-      "genres": [
-        "Acción",
-        "Aventura",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9zWWAL8LciOBXvAArLn9mtGvRzQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vxhnQ8AisOER6bUTa4Qb3qDDXiW.png",
-      "runtime": "137 min",
-      "director": [
-        "Francis Lawrence"
-      ],
-      "cast": [
-        "Jennifer Lawrence",
-        "Josh Hutcherson",
-        "Liam Hemsworth",
-        "Woody Harrelson",
-        "Elizabeth Banks",
-        "Julianne Moore",
-        "Philip Seymour Hoffman",
-        "Jeffrey Wright"
-      ],
-      "rank": 6,
-      "id": "tt1951266",
-      "name": "Los Juegos del Hambre: Sinsajo - Parte 2",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3qQPBc7JVGXJGo0Av5jrqndcdTm.jpg",
-      "rating": 6.9,
-      "year": 2015,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En mayo de 2020, la disputa entre el sheriff de un pequeño pueblo y su alcalde prende un auténtico polvorín al enfrentar a los vecinos de Eddington, Nuevo México.",
-      "genres": [
-        "Western",
-        "Comedia",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/znr3SYHph3FtTLpcFTeuMAAJ5mP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dAjrByJ3ZLoBxSn2xlCFgMkQUsl.png",
-      "runtime": "148 min",
-      "director": [
-        "Ari Aster"
-      ],
-      "cast": [
-        "Joaquin Phoenix",
-        "Deirdre O'Connell",
-        "Emma Stone",
-        "Micheal Ward",
-        "Pedro Pascal",
-        "Cameron Mann",
-        "Matt Gomez Hidaka",
-        "Luke Grimes"
-      ],
-      "rank": 7,
-      "id": "tt31176520",
-      "name": "Eddington",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uB5UFi0ZMpFglg0QhMAVKCf27X.jpg",
-      "rating": 6.453,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
-      "genres": [
-        "Ciencia ficción",
-        "Misterio",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/mJDCrEFKHUqoZe4xyI8CE47pw7P.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3v2tqcDJmJRYrsMYJ1dregKCpdo.png",
-      "runtime": "100 min",
-      "director": [
-        "David Robert Mitchell"
-      ],
-      "cast": [
-        "Anne Hathaway",
-        "Ewan McGregor",
-        "Maisy Stella",
-        "Christian Convery",
-        "Jordan Alexa Davis",
-        "P.J. Byrne",
-        "Hudson Meek",
-        "Anne Gee Byrd"
-      ],
-      "rank": 8,
-      "id": "tt27165187",
-      "name": "El final de Oak Street",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-      "rating": 6.994,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -317,12 +244,84 @@
         "Lenny Kravitz",
         "Philip Seymour Hoffman"
       ],
-      "rank": 9,
+      "rank": 7,
       "id": "tt1951264",
       "name": "Los Juegos del Hambre: En llamas",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
       "rating": 7.427,
       "year": 2013,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La última entrega de 'Los Juegos del Hambre' nos muestra a una nación en guerra, en la que Katniss se enfrenta con uñas y dientes al presidente Snow. Con la ayuda de algunos amigos, entre ellos Gale, Finnick y Peeta, arriesgará la vida para salir del Distrito 13 y eliminar al presidente Snow.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9zWWAL8LciOBXvAArLn9mtGvRzQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vxhnQ8AisOER6bUTa4Qb3qDDXiW.png",
+      "runtime": "137 min",
+      "director": [
+        "Francis Lawrence"
+      ],
+      "cast": [
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Liam Hemsworth",
+        "Woody Harrelson",
+        "Elizabeth Banks",
+        "Julianne Moore",
+        "Philip Seymour Hoffman",
+        "Jeffrey Wright"
+      ],
+      "rank": 8,
+      "id": "tt1951266",
+      "name": "Los Juegos del Hambre: Sinsajo - Parte 2",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3qQPBc7JVGXJGo0Av5jrqndcdTm.jpg",
+      "rating": 6.901,
+      "year": 2015,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
+      "genres": [
+        "Ciencia ficción",
+        "Misterio",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/b9q9VmbXDvJmTziRqkwdEmFdwhr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3v2tqcDJmJRYrsMYJ1dregKCpdo.png",
+      "runtime": "100 min",
+      "director": [
+        "David Robert Mitchell"
+      ],
+      "cast": [
+        "Anne Hathaway",
+        "Ewan McGregor",
+        "Maisy Stella",
+        "Christian Convery",
+        "Jordan Alexa Davis",
+        "P.J. Byrne",
+        "Hudson Meek",
+        "Anne Gee Byrd"
+      ],
+      "rank": 9,
+      "id": "tt27165187",
+      "name": "El final de Oak Street",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
+      "rating": 6.991,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -342,20 +341,20 @@
         "Kiran Nadagouda"
       ],
       "cast": [
-        "Chaithra J Achar",
+        "Surya Raj Veerabathini",
         "Charan Lakkaraju",
         "Preethi Pagadala",
+        "Chaithra J Achar",
         "Ramesh Indira",
         "Shashank Patil",
         "Shree Vaishnav",
-        "Shrikanth Ganesh",
-        "Surya Raj"
+        "Shrikanth Ganesh"
       ],
       "rank": 10,
       "id": "tt38984184",
       "name": "418",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1UUwomcPXFMLW3JT9JNFjQAGkKk.jpg",
-      "rating": 6.375,
+      "rating": 6.4,
       "year": 2026,
       "days": null,
       "trend": {
@@ -365,5 +364,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-24T01:38:13.215Z"
+  "rankingUpdatedAt": "2026-11-24T21:38:13.842Z"
 }

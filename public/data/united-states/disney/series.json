@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "disney",
   "list": "series",
-  "date": "202611240239",
+  "date": "202611250013",
   "entries": [
     {
       "artworkVersion": 4,
@@ -12,7 +12,7 @@
         "Drama"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1SEW33fQb4RfXQ6hWeuo7j2d5sR.png",
+      "logo": "https://image.tmdb.org/t/p/w500/skoYQABun0gdw4VpN85ZbTIclmT.png",
       "director": [],
       "cast": [
         "Paul Bettany",
@@ -28,39 +28,8 @@
       "id": "tt23112594",
       "name": "VisionQuest",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
-      "rating": 8.2,
+      "rating": 8.223,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hospital Grace de Seattle, el programa de prácticas más duro de la Facultad de Medicina de Harvard. Y ella lo va a comprobar. Pero no estará sola. Un elenco de compañeros de promoción tendrán que superar la misma prueba. Ahora están en el mundo real, son doctores del hospital. Y en un mundo donde la experiencia en el trabajo puede ser un factor de vida o muerte, todos ellos tendrán que lidiar con los altibajos de sus vidas personales.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/nmg2lY4QuyXQrAnrC2lRblK5rT6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/diEU9IVkTyPrSUQdBDZcpEWu3gi.png",
-      "director": [],
-      "cast": [
-        "Ellen Pompeo",
-        "Chandra Wilson",
-        "James Pickens Jr.",
-        "Caterina Scorsone",
-        "Camilla Luddington",
-        "Jason George",
-        "Chris Carmack",
-        "Anthony Hill"
-      ],
-      "rank": 2,
-      "id": "tt0413573",
-      "name": "Anatomía de Grey",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qn9yYUX73MqHRoivOiq1sAhcdbG.jpg",
-      "rating": 8.2,
-      "year": 2005,
       "days": null,
       "trend": {
         "dir": "same",
@@ -85,7 +54,7 @@
         "Hank Azaria",
         "Harry Shearer"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt0096697",
       "name": "Los Simpson",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9hmoEmntaYrrlb4HKSFisWUQnqy.jpg",
@@ -118,12 +87,73 @@
         "Corinne Massiah",
         "Gavin McHugh"
       ],
-      "rank": 4,
+      "rank": 3,
       "id": "tt7235466",
       "name": "9-1-1",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/n3IbaTXhPsnP68I5wsoKe7vchgS.jpg",
       "rating": 8.219,
       "year": 2018,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hospital Grace de Seattle, el programa de prácticas más duro de la Facultad de Medicina de Harvard. Y ella lo va a comprobar. Pero no estará sola. Un elenco de compañeros de promoción tendrán que superar la misma prueba. Ahora están en el mundo real, son doctores del hospital. Y en un mundo donde la experiencia en el trabajo puede ser un factor de vida o muerte, todos ellos tendrán que lidiar con los altibajos de sus vidas personales.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nmg2lY4QuyXQrAnrC2lRblK5rT6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/diEU9IVkTyPrSUQdBDZcpEWu3gi.png",
+      "director": [],
+      "cast": [
+        "Ellen Pompeo",
+        "Chandra Wilson",
+        "James Pickens Jr.",
+        "Caterina Scorsone",
+        "Camilla Luddington",
+        "Jason George",
+        "Chris Carmack",
+        "Anthony Hill"
+      ],
+      "rank": 4,
+      "id": "tt0413573",
+      "name": "Anatomía de Grey",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qn9yYUX73MqHRoivOiq1sAhcdbG.jpg",
+      "rating": 8.2,
+      "year": 2005,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Loki es llevado ante la misteriosa organización llamada AVT (Autoridad de Variación Temporal) después de los acontecimientos  ocurridos en  \"Avengers: Endgame (2019)\" y  se le da a elegir  enfrentarse a ser borrado de la existencia debido a que es una \"variante de tiempo\" o ayudar a arreglar la línea de tiempo y detener una amenaza mayor.",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/Afp8OhiO0Ajb3NPoCBvfu2pqaeO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6yb7XUr6l7ctCwf8OJ9NN5brQ53.png",
+      "director": [],
+      "cast": [
+        "Tom Hiddleston",
+        "Sophia Di Martino",
+        "Wunmi Mosaku",
+        "Eugene Cordero",
+        "Ke Huy Quan",
+        "Owen Wilson"
+      ],
+      "rank": 5,
+      "id": "tt9140554",
+      "name": "Loki",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mLNTzVTF6lREjMWYaCVrhdvnF3C.jpg",
+      "rating": 8.182,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -146,11 +176,11 @@
         "Martin Short",
         "Selena Gómez"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt11691774",
       "name": "Solo asesinatos en el edificio",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iuKPf10Wj6YA8yw3ct9hAereaaM.jpg",
-      "rating": 8.389,
+      "rating": 8.388,
       "year": 2021,
       "days": null,
       "trend": {
@@ -178,12 +208,36 @@
         "Liza Colón-Zayas",
         "Edwin Lee Gibson"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt14452776",
       "name": "The Bear",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
-      "rating": 8.151,
+      "rating": 8.2,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Después de haber vivido en un viaje constante debido al trabajo de sus padres, la adolescente Sofía anhela un poco de estabilidad: ir al colegio y tener amigos. Cumple su sueño cuando la familia se muda a Río Vivo, una pequeña ciudad perdida entre las montañas. Sin embargo, todo se complica cuando un poder extraño relacionado con el agua empieza a amenazar la vida adolescente y la normalidad que tanto le ha costado conseguir.",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3zYzO62ps6WhtdR39BGKlQr50mQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lwHy8VR6fJMTooGLqNsrilSDYuq.png",
+      "director": [],
+      "cast": [],
+      "rank": 8,
+      "id": "tt15675338",
+      "name": "Selenkay",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2oCXH9pDFfU7bpyxyusCjYIgeGO.jpg",
+      "rating": 7.7,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -207,42 +261,12 @@
         "Daiki Yamashita",
         "Kenyu Horiuchi"
       ],
-      "rank": 7,
+      "rank": 9,
       "id": "tt0168366",
       "name": "Pokémon",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/w57GROjoeTJktLIlINOMYjMJmnZ.jpg",
       "rating": 7.984,
       "year": 1997,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Loki es llevado ante la misteriosa organización llamada AVT (Autoridad de Variación Temporal) después de los acontecimientos  ocurridos en  \"Avengers: Endgame (2019)\" y  se le da a elegir  enfrentarse a ser borrado de la existencia debido a que es una \"variante de tiempo\" o ayudar a arreglar la línea de tiempo y detener una amenaza mayor.",
-      "genres": [
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/Afp8OhiO0Ajb3NPoCBvfu2pqaeO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6yb7XUr6l7ctCwf8OJ9NN5brQ53.png",
-      "director": [],
-      "cast": [
-        "Tom Hiddleston",
-        "Sophia Di Martino",
-        "Wunmi Mosaku",
-        "Eugene Cordero",
-        "Ke Huy Quan",
-        "Owen Wilson"
-      ],
-      "rank": 8,
-      "id": "tt9140554",
-      "name": "Loki",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mLNTzVTF6lREjMWYaCVrhdvnF3C.jpg",
-      "rating": 8.182,
-      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -266,7 +290,7 @@
         "Cobie Smulders",
         "Cristin Milioti"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt0460649",
       "name": "Cómo conocí a vuestra madre",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/82DxDd43B7F1JunSlbZ7vkWFgej.jpg",
@@ -277,38 +301,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Los hermanos Wirt y Greg, se encuentran perdidos en Lo Desconocido: un bosque misterioso a la deriva en el tiempo. Con la ayuda de un sombrío leñador y una pájaro azul de nombre Beatriz, Wirt y Greg deben viajar a través de este extraño lugar con la esperanza de regresar a casa.\n\nMás allá del jardín (título original en inglés: Over the Garden Wall) es una miniserie animada estadounidense de 10 episodios, creada por Patrick McHale, y transmitida en Cartoon Network. El show está basado en un cortometraje del mismo McHale titulado como Tome of the unknown, que fue producido como parte de los cortos para programas en desarrollo de Cartoon Network Studios. McHale concibió la idea para esta serie en 2004, y la propuso para la cadena en 2006. Después de trabajar en Las maravillosas desventuras de Flapjack y Hora de aventura, la cadena le expresó su interés a McHale y crearon un piloto, el cual se convirtió en el catalizador para Más allá del jardín.",
-      "genres": [
-        "Misterio",
-        "Sci-Fi & Fantasy",
-        "Animación",
-        "Familia",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/nQ0EZKbC2YtczfVLwyU5Hm9ESGe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ySQF6z2Jxr9yOcR7HD465zNCJ4K.png",
-      "director": [],
-      "cast": [
-        "Elijah Wood",
-        "Collin Dean",
-        "Melanie Lynskey"
-      ],
-      "rank": 10,
-      "id": "tt3718778",
-      "name": "Más allá del jardín",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/69Wxg9xJjynDViaf0SNhk3PnCn9.jpg",
-      "rating": 8.6,
-      "year": 2014,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-24T01:38:13.215Z"
+  "rankingUpdatedAt": "2026-11-24T21:38:13.842Z"
 }

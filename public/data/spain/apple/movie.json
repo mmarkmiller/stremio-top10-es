@@ -2,8 +2,43 @@
   "country": "spain",
   "key": "apple",
   "list": "movie",
-  "date": "202611240239",
+  "date": "202611250013",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Tras varios fracasos sentimentales, una mujer decide encontrarse a sí misma a través de un viaje por Italia, la India, Bali e Indonesia. Liz Gilbert (Julia Roberts) tenía todo lo que una mujer puede soñar, un marido, una casa y una brillante carrera, pero se encontraba perdida, confusa, insatisfecha. Una vez divorciada, y tras un periodo de reflexión, decide abandonar su acomodada vida y lo arriesga todo, emprendiendo un viaje alrededor del mundo. La historia se basa en el best-seller autobiográfico de Elizabeth Gilbert.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/elzrIY3nfzWz4AXh0lxxBsXLCGI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ivfS3oKcNxYjPSsjxgAXnA7gg8l.png",
+      "runtime": "146 min",
+      "director": [
+        "Ryan Murphy"
+      ],
+      "cast": [
+        "Julia Roberts",
+        "Javier Bardem",
+        "James Franco",
+        "Billy Crudup",
+        "Richard Jenkins",
+        "Viola Davis",
+        "I. Gusti Ayu Puspawati",
+        "Hadi Subiyanto"
+      ],
+      "rank": 1,
+      "id": "tt0879870",
+      "name": "Come, reza, ama",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dHvxdzwUyHajBqcmx4EgfFDA7Qm.jpg",
+      "rating": 6.2,
+      "year": 2010,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Dan Morgan es muchas cosas: un marido devoto, un padre cariñoso, un reputado vendedor de coches. También es un exasesino. Y, cuando su pasado alcanza su presente, se ve obligado a embarcar a su ingenua familia en un viaje por carretera sin igual.",
@@ -28,48 +63,12 @@
         "Kellen Boyle",
         "Saïd Taghmaoui"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt16431870",
       "name": "Plan en familia",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7mEX07jWRYrjarW84sBeFghGMfa.jpg",
       "rating": 7.199,
       "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un hombre se embarca en una arriesgada expedición para, contra todo pronóstico, intentar cumplir el sueño de ser el primero en alcanzar la cima del Everest.",
-      "genres": [
-        "Drama",
-        "Historia",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6GXqVvL20Y0MpyVP30WoI2NPK69.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oGcjxm8gwgOgRvZ5TAsrCiwdLoS.png",
-      "runtime": "126 min",
-      "director": [
-        "Jennifer Peedom"
-      ],
-      "cast": [
-        "更登彭措",
-        "Tom Hiddleston",
-        "Willem Dafoe",
-        "Samdrup Dorje Lama",
-        "Bhuchung Kata",
-        "Johnny Flynn",
-        "Lhakpa Tsamchoe",
-        "Jampa Kalsang Tamang"
-      ],
-      "rank": 2,
-      "id": "tt6262770",
-      "name": "Tenzing",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5i3qw2aDNQP6SWl2hNQaiIoUYHE.jpg",
-      "rating": 8.127,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -113,33 +112,69 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Versión cinematográfica del popular musical de ABBA. Una joven que ha crecido en una pequeña isla griega, ha sido educada por una madre rebelde y poco convencional, que siempre se ha negado a revelarle la identidad de su padre. Cuando, por fin, parece que la joven está a punto de saberlo, aparecen tres posibles candidatos.",
+      "description": "Un hombre se embarca en una arriesgada expedición para, contra todo pronóstico, intentar cumplir el sueño de ser el primero en alcanzar la cima del Everest.",
       "genres": [
-        "Comedia",
-        "Romance"
+        "Drama",
+        "Historia",
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ns9T8glyF7mYwxrcUHXm22nMf9t.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/Av6kk0uREzac952vLV58kqr2oDv.png",
-      "runtime": "110 min",
+      "background": "https://image.tmdb.org/t/p/w1280/6GXqVvL20Y0MpyVP30WoI2NPK69.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oGcjxm8gwgOgRvZ5TAsrCiwdLoS.png",
+      "runtime": "126 min",
       "director": [
-        "Phyllida Lloyd"
+        "Jennifer Peedom"
       ],
       "cast": [
-        "Amanda Seyfried",
-        "Meryl Streep",
-        "Pierce Brosnan",
-        "Colin Firth",
-        "Stellan Skarsgård",
-        "Christine Baranski",
-        "Julie Walters",
-        "Dominic Cooper"
+        "更登彭措",
+        "Tom Hiddleston",
+        "Willem Dafoe",
+        "Samdrup Dorje Lama",
+        "Bhuchung Kata",
+        "Johnny Flynn",
+        "Lhakpa Tsamchoe",
+        "Jampa Kalsang Tamang"
       ],
       "rank": 4,
-      "id": "tt0795421",
-      "name": "Mamma Mia! La película",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4QthG4HsSQ30Uit2CpOz6YRikX1.jpg",
-      "rating": 6.955,
-      "year": 2008,
+      "id": "tt6262770",
+      "name": "Tenzing",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5i3qw2aDNQP6SWl2hNQaiIoUYHE.jpg",
+      "rating": 8.142,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El mítico piloto Sonny Hayes vuelve de su retiro, persuadido para liderar un equipo de Fórmula 1 en apuros y guiar a su joven promesa, en busca de una nueva oportunidad de éxito.",
+      "genres": [
+        "Acción",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rZWkXnIyTLzUJpHSUpOb7vgB0BL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xOB0YAN0Z50TMY5EydztrVZ5spR.png",
+      "runtime": "155 min",
+      "director": [
+        "Joseph Kosinski"
+      ],
+      "cast": [
+        "Brad Pitt",
+        "Damson Idris",
+        "Javier Bardem",
+        "Kerry Condon",
+        "Tobias Menzies",
+        "Kim Bodnia",
+        "Sarah Niles",
+        "Will Merrick"
+      ],
+      "rank": 5,
+      "id": "tt16311594",
+      "name": "F1 la película",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xq3AcnU8FF4GoBTMf2Y9pqBqdfu.jpg",
+      "rating": 7.832,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -172,11 +207,11 @@
         "Bill Melendez",
         "Robin Reed"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt0068359",
       "name": "Es Acción de Gracias, Charlie Brown",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xmtGJz3uMqYmA6pEpZgDWMzbX2E.jpg",
-      "rating": 7.279,
+      "rating": 7.281,
       "year": 1973,
       "days": null,
       "trend": {
@@ -208,7 +243,7 @@
         "Zoë Kravitz",
         "Rosie Huntington-Whiteley"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt1392190",
       "name": "Mad Max: Furia en la carretera",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fnY0VRsb31A5RLVCBjuR6EFUlo2.jpg",
@@ -222,33 +257,68 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El mítico piloto Sonny Hayes vuelve de su retiro, persuadido para liderar un equipo de Fórmula 1 en apuros y guiar a su joven promesa, en busca de una nueva oportunidad de éxito.",
+      "description": "Versión cinematográfica del popular musical de ABBA. Una joven que ha crecido en una pequeña isla griega, ha sido educada por una madre rebelde y poco convencional, que siempre se ha negado a revelarle la identidad de su padre. Cuando, por fin, parece que la joven está a punto de saberlo, aparecen tres posibles candidatos.",
       "genres": [
-        "Acción",
-        "Drama"
+        "Comedia",
+        "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rZWkXnIyTLzUJpHSUpOb7vgB0BL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xOB0YAN0Z50TMY5EydztrVZ5spR.png",
-      "runtime": "155 min",
+      "background": "https://image.tmdb.org/t/p/w1280/ns9T8glyF7mYwxrcUHXm22nMf9t.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/Av6kk0uREzac952vLV58kqr2oDv.png",
+      "runtime": "110 min",
       "director": [
-        "Joseph Kosinski"
+        "Phyllida Lloyd"
       ],
       "cast": [
-        "Brad Pitt",
-        "Damson Idris",
-        "Javier Bardem",
-        "Kerry Condon",
-        "Tobias Menzies",
-        "Kim Bodnia",
-        "Sarah Niles",
-        "Will Merrick"
+        "Amanda Seyfried",
+        "Meryl Streep",
+        "Pierce Brosnan",
+        "Colin Firth",
+        "Stellan Skarsgård",
+        "Christine Baranski",
+        "Julie Walters",
+        "Dominic Cooper"
       ],
-      "rank": 7,
-      "id": "tt16311594",
-      "name": "F1 la película",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xq3AcnU8FF4GoBTMf2Y9pqBqdfu.jpg",
-      "rating": 7.831,
-      "year": 2025,
+      "rank": 8,
+      "id": "tt0795421",
+      "name": "Mamma Mia! La película",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4QthG4HsSQ30Uit2CpOz6YRikX1.jpg",
+      "rating": 6.955,
+      "year": 2008,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Judy Heumann, luchadora, desafiante y harta de que la traten como a una carga, convierte su indignación en una revolución. En 1977, junto con más de 100 manifestantes por los derechos de las personas con discapacidad, manda un mensaje muy firme: El sistema está dañado, no nosotros.",
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1KBVvL6MEAiWXpMv9YkczEgTXIP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1IIQcADzsnKBEBGecnyAnQBU4Pf.png",
+      "runtime": "127 min",
+      "director": [
+        "Sian Heder"
+      ],
+      "cast": [
+        "Ruth Madeley",
+        "Mark Ruffalo",
+        "Dylan O'Brien",
+        "Madeline Delp",
+        "Roberta Colindrez",
+        "Jon Beavers",
+        "Antwan Tolliver",
+        "Ray Fisher"
+      ],
+      "rank": 9,
+      "id": "tt15095848",
+      "name": "Siendo Heumann",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2NcNYzSD436UlV7Ar8D2Fr5790.jpg",
+      "rating": 6.917,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -279,7 +349,7 @@
         "John Lithgow",
         "Jean Smart"
       ],
-      "rank": 8,
+      "rank": 10,
       "id": "tt2140479",
       "name": "El contable",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1Bd9ItSLT13u8Na0PApQAMcW1Jw.jpg",
@@ -290,79 +360,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Margaret es una poderosa y estricta editora de gran éxito de Nueva York que, por un problema con su visado, de repente se enfrenta a ser deportada a Canadá, su país de origen. Para evitarlo y poder mantener su visa en Estados Unidos, la astuta ejecutiva declara que está comprometida con su joven asistente Andrew, al que lleva torturando durante años. Andrew acepta participar en la farsa, pero con algunas condiciones. La \"pareja\" se dirige entonces a Alaska a conocer la peculiar familia de él, y la ejecutiva de ciudad, acostumbrada a tener todo bajo control, se encuentra inmersa en situaciones surrealistas que escapan a cualquier lógica conocida. Con planes de boda en camino y un agente de inmigración tras sus pasos, Margaret y Andrew se comprometen a seguir con el plan previsto pese a las consecuencias.",
-      "genres": [
-        "Comedia",
-        "Romance",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ojgXOhVi9Yk8irDpRfDkIzdD1LK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rCEkIqB1qnSJWJFCGIDNfvi7gap.png",
-      "runtime": "107 min",
-      "director": [
-        "Anne Fletcher"
-      ],
-      "cast": [
-        "Sandra Bullock",
-        "Ryan Reynolds",
-        "Malin Akerman",
-        "Craig T. Nelson",
-        "Mary Steenburgen",
-        "Betty White",
-        "Denis O'Hare",
-        "Óscar Núñez"
-      ],
-      "rank": 9,
-      "id": "tt1041829",
-      "name": "La proposición",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bkbzlLA8HCEHRDxsTKGthII0BpW.jpg",
-      "rating": 7.179,
-      "year": 2009,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Judy Heumann, luchadora, desafiante y harta de que la traten como a una carga, convierte su indignación en una revolución. En 1977, junto con más de 100 manifestantes por los derechos de las personas con discapacidad, manda un mensaje muy firme: El sistema está dañado, no nosotros.",
-      "genres": [
-        "Drama",
-        "Historia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1KBVvL6MEAiWXpMv9YkczEgTXIP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1IIQcADzsnKBEBGecnyAnQBU4Pf.png",
-      "runtime": "127 min",
-      "director": [
-        "Sian Heder"
-      ],
-      "cast": [
-        "Ruth Madeley",
-        "Mark Ruffalo",
-        "Dylan O'Brien",
-        "Madeline Delp",
-        "Roberta Colindrez",
-        "Jon Beavers",
-        "Antwan Tolliver",
-        "Ray Fisher"
-      ],
-      "rank": 10,
-      "id": "tt15095848",
-      "name": "Siendo Heumann",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2NcNYzSD436UlV7Ar8D2Fr5790.jpg",
-      "rating": 6.917,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-24T01:38:13.215Z"
+  "rankingUpdatedAt": "2026-11-24T21:38:13.842Z"
 }

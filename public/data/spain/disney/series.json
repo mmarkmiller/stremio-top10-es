@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "disney",
   "list": "series",
-  "date": "202611240239",
+  "date": "202611250013",
   "entries": [
     {
       "artworkVersion": 4,
@@ -14,16 +14,19 @@
       "logo": "https://image.tmdb.org/t/p/w500/jCZfk4d0eYcQV4Yn53gM9tr1e7m.png",
       "director": [],
       "cast": [
+        "María Adánez",
+        "Carlos Areces",
+        "Ana Arias",
         "Pablo Chiapella",
-        "Nacho Guerreros",
-        "Eva Isanta",
-        "Jordi Sánchez",
-        "Nathalie Seseña"
+        "Mamen García",
+        "Félix Gómez",
+        "Macarena Gómez",
+        "Nacho Guerreros"
       ],
       "rank": 1,
       "id": "tt0922037",
       "name": "La que se avecina",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ceoJyZgsHBaenUxhobHUA6mXXf0.jpg",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jTIK9JdLffUbRirQ6O29J4aAdOI.jpg",
       "rating": 8.1,
       "year": 2007,
       "days": null,
@@ -40,7 +43,7 @@
         "Drama"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1SEW33fQb4RfXQ6hWeuo7j2d5sR.png",
+      "logo": "https://image.tmdb.org/t/p/w500/skoYQABun0gdw4VpN85ZbTIclmT.png",
       "director": [],
       "cast": [
         "Paul Bettany",
@@ -56,41 +59,8 @@
       "id": "tt23112594",
       "name": "VisionQuest",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
-      "rating": 8.2,
+      "rating": 8.223,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece.",
-      "genres": [
-        "Action & Adventure",
-        "Comedia",
-        "Animación"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4Mt7WHox67uJ1yErwTBFcV8KWgG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9gpPRqhgPzxdhvgixODD8ox2JkS.png",
-      "director": [],
-      "cast": [
-        "Mayumi Tanaka",
-        "Kazuya Nakai",
-        "Akemi Okamura",
-        "Kappei Yamaguchi",
-        "Hiroaki Hirata",
-        "Ikue Otani",
-        "Yuriko Yamaguchi",
-        "Kazuki Yao"
-      ],
-      "rank": 3,
-      "id": "tt0388629",
-      "name": "One Piece",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/revXibqFO4JrwmLe34MKth1GVrd.jpg",
-      "rating": 8.8,
-      "year": 1999,
       "days": null,
       "trend": {
         "dir": "same",
@@ -118,12 +88,44 @@
         "Gabourey Sidibe",
         "Leslie Grossman"
       ],
-      "rank": 4,
+      "rank": 3,
       "id": "tt1844624",
       "name": "American Horror Story",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
-      "rating": 8.1,
+      "rating": 8.079,
       "year": 2011,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nI8uQAU8KFXYIIRz6jdL0pmC3eL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/j3mAw57sf2zI0RzBdcm2M9CEF1e.png",
+      "director": [],
+      "cast": [
+        "Walker Scobell",
+        "Leah Sava Jeffries",
+        "Aryan Simhadri",
+        "Charlie Bushnell",
+        "Tamara Smart",
+        "Levi Chrisopulos"
+      ],
+      "rank": 4,
+      "id": "tt12324366",
+      "name": "Percy Jackson y los dioses del Olimpo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
+      "rating": 7.3,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -182,7 +184,7 @@
       "id": "tt0386676",
       "name": "The Office",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5uwetbr0X8BPRy3Wmh63S9EhsiY.jpg",
-      "rating": 8.58,
+      "rating": 8.581,
       "year": 2005,
       "days": null,
       "trend": {
@@ -192,30 +194,25 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
+      "description": "Expediente X es una serie de televisión estadounidense de ciencia ficción y misterio, que emitió la cadena FOX y fue creada por Chris Carter, centrada en los casos que investigan dos agentes del FBI, clasificados como \"Expedientes X\": fenómenos paranormales, avistamiento de ovnis, criaturas extrañas, etc.\n\nLa serie ha sido uno de los mayores éxitos de la cadena FOX. Sus personajes y frases se han convertido en iconos de la cultura popular al explotar e inspirar una gran cantidad de teorías sobre conspiraciones y existencia de vida extraterrestre.",
       "genres": [
-        "Action & Adventure",
+        "Misterio",
         "Sci-Fi & Fantasy",
-        "Drama",
-        "Familia"
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/nI8uQAU8KFXYIIRz6jdL0pmC3eL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/j3mAw57sf2zI0RzBdcm2M9CEF1e.png",
+      "background": "https://image.tmdb.org/t/p/w1280/1vpmGGDaW4aUGKCfQTV0ygAPtBu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/NOf87HJ18I5mYEUiPSNAUCVr4d.png",
       "director": [],
       "cast": [
-        "Walker Scobell",
-        "Leah Sava Jeffries",
-        "Aryan Simhadri",
-        "Charlie Bushnell",
-        "Tamara Smart",
-        "Levi Chrisopulos"
+        "David Duchovny",
+        "Gillian Anderson"
       ],
       "rank": 7,
-      "id": "tt12324366",
-      "name": "Percy Jackson y los dioses del Olimpo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-      "rating": 7.264,
-      "year": 2023,
+      "id": "tt0106179",
+      "name": "Expediente X",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/73FcOklRmfmf76WflkeVTO1MAwJ.jpg",
+      "rating": 8.367,
+      "year": 1993,
       "days": null,
       "trend": {
         "dir": "same",
@@ -224,24 +221,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un librero en Tulsa (Arizona) se convierte en periodista de investigación para destapar la corrupción local. Cuando sus pesquisas dan con conexiones siniestras, tendrá que proteger tanto a su familia como a la verdad.",
+      "description": "La serie sigue a Sonny, un adolescente que despierta en el hospital después de sufrir un accidente de coche y descubre que su madre, su única figura parental y su mejor amiga, parece haber sido sustituida por una impostora.",
       "genres": [
         "Comedia",
-        "Crimen",
-        "Drama"
+        "Drama",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/TMfV5xdAEZhzGN9MYXYomuhePz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sonyBptmsZNhHnCXPJZCZBHo85S.png",
+      "background": "https://image.tmdb.org/t/p/w1280/kVf3qP9DHfiW7H9ZzFmE1XrNpJ4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4HAwYxni0ZiisQXmcQRRJITyhDK.png",
       "director": [],
       "cast": [
-        "Ethan Hawke"
+        "Connie Britton",
+        "Sam Nivola",
+        "Grace Brennan",
+        "Maliq Johnson",
+        "Meera Syal",
+        "Colter Lee",
+        "Mahaela Park"
       ],
       "rank": 8,
-      "id": "tt31289994",
-      "name": "Verdades ocultas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jgfHT7oLJtBDlRABiTTEp2AEret.jpg",
-      "rating": 7,
-      "year": 2025,
+      "id": "tt21952924",
+      "name": "Farsante",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bTVmNxsVAKzZVx6nU2KEJ3ulHS.jpg",
+      "rating": 7.2,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -250,28 +253,22 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Ray Shoesmith es un padre, ex esposo, novio y mejor amigo: papeles difíciles de hacer en la era moderna. Aún más difícil cuando eres un criminal de alquiler.",
+      "description": "Después de haber vivido en un viaje constante debido al trabajo de sus padres, la adolescente Sofía anhela un poco de estabilidad: ir al colegio y tener amigos. Cumple su sueño cuando la familia se muda a Río Vivo, una pequeña ciudad perdida entre las montañas. Sin embargo, todo se complica cuando un poder extraño relacionado con el agua empieza a amenazar la vida adolescente y la normalidad que tanto le ha costado conseguir.",
       "genres": [
-        "Crimen",
-        "Drama"
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rucyQtv3le8Aj4V9U3Zfp0zKHpU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/a0HLWV7etxmTHEYdZv1PY4dc2O7.png",
+      "background": "https://image.tmdb.org/t/p/w1280/3zYzO62ps6WhtdR39BGKlQr50mQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lwHy8VR6fJMTooGLqNsrilSDYuq.png",
       "director": [],
-      "cast": [
-        "Scott Ryan",
-        "Chika Yasumura",
-        "Brooke Satchwell",
-        "Jeremy Sims",
-        "Damon Herriman",
-        "Justin Rosniak"
-      ],
+      "cast": [],
       "rank": 9,
-      "id": "tt7472896",
-      "name": "Mr. Inbetween",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1FkONly4j7hxi6Pz5CmuhRN1Ops.jpg",
-      "rating": 8.3,
-      "year": 2018,
+      "id": "tt15675338",
+      "name": "Selenkay",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2oCXH9pDFfU7bpyxyusCjYIgeGO.jpg",
+      "rating": 7.7,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -280,23 +277,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Dinero. Amor. Tragedia. Engaño. De la mano de la productora ejecutiva Elizabeth Meriwether, \"The Dropout: Auge y caída de Elizabeth Holmes\" es la historia de Elizabeth Holmes y Theranos, una increíble historia de ambición y fama que salió tremendamente mal. ¿Cómo la mujer multimillonaria más joven del mundo lo perdió todo en un abrir y cerrar de ojos?",
+      "description": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece.",
       "genres": [
-        "Drama"
+        "Action & Adventure",
+        "Comedia",
+        "Animación"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/969nC6k30OnMLCWyaa0d2FO0uTc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8k8UY9XK4tts5VfijEsf7uVrNvu.png",
+      "background": "https://image.tmdb.org/t/p/w1280/4Mt7WHox67uJ1yErwTBFcV8KWgG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9gpPRqhgPzxdhvgixODD8ox2JkS.png",
       "director": [],
       "cast": [
-        "Amanda Seyfried",
-        "Naveen Andrews"
+        "Mayumi Tanaka",
+        "Kazuya Nakai",
+        "Akemi Okamura",
+        "Kappei Yamaguchi",
+        "Hiroaki Hirata",
+        "Ikue Otani",
+        "Yuriko Yamaguchi",
+        "Kazuki Yao"
       ],
       "rank": 10,
-      "id": "tt10166622",
-      "name": "The Dropout: Auge y caída de Elizabeth Holmes",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qh325jz8pfSMbW88lzeg1Ikb7JK.jpg",
-      "rating": 7.395,
-      "year": 2022,
+      "id": "tt0388629",
+      "name": "One Piece",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/revXibqFO4JrwmLe34MKth1GVrd.jpg",
+      "rating": 8.8,
+      "year": 1999,
       "days": null,
       "trend": {
         "dir": "same",
@@ -305,5 +310,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-24T01:38:13.215Z"
+  "rankingUpdatedAt": "2026-11-24T21:38:13.842Z"
 }
