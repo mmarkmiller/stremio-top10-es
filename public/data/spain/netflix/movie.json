@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "movie",
-  "date": "202611270009",
+  "date": "202611272348",
   "entries": [
     {
       "artworkVersion": 4,
@@ -41,6 +41,40 @@
     },
     {
       "artworkVersion": 4,
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nJjd0EHP5VPWTdGsere75SaSY4j.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6CeykE8UiFqF6KxtI8ub4juS6fs.png",
+      "runtime": "157 min",
+      "director": [
+        "Kiran Nadagouda"
+      ],
+      "cast": [
+        "Surya Raj Veerabathini",
+        "Charan Lakkaraju",
+        "Preethi Pagadala",
+        "Chaithra J Achar",
+        "Ramesh Indira",
+        "Shashank Patil",
+        "Shree Vaishnav",
+        "Shrikanth Ganesh"
+      ],
+      "rank": 2,
+      "id": "tt38984184",
+      "name": "418",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1UUwomcPXFMLW3JT9JNFjQAGkKk.jpg",
+      "rating": 6.4,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
       "genres": [
         "Romance",
@@ -62,45 +96,11 @@
         "Rachael Ancheril",
         "Phil Brooks"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt6611324",
       "name": "Guardaespaldas por navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/baYwDjfwRQud2Eibpay4XgvYSmv.jpg",
       "rating": 6.809,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "genres": [
-        "Terror",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/nJjd0EHP5VPWTdGsere75SaSY4j.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6CeykE8UiFqF6KxtI8ub4juS6fs.png",
-      "runtime": "157 min",
-      "director": [
-        "Kiran Nadagouda"
-      ],
-      "cast": [
-        "Surya Raj Veerabathini",
-        "Charan Lakkaraju",
-        "Preethi Pagadala",
-        "Chaithra J Achar",
-        "Ramesh Indira",
-        "Shashank Patil",
-        "Shree Vaishnav",
-        "Shrikanth Ganesh"
-      ],
-      "rank": 3,
-      "id": "tt38984184",
-      "name": "418",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1UUwomcPXFMLW3JT9JNFjQAGkKk.jpg",
-      "rating": 6.4,
       "year": 2026,
       "days": null,
       "trend": {
@@ -146,32 +146,37 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
+      "description": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
       "genres": [
-        "Drama"
+        "Animación",
+        "Familia",
+        "Comedia",
+        "Aventura",
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ckzfDl27l5UThXy1GUO5G3PQmlq.png",
-      "runtime": "126 min",
+      "background": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4qRfyGSCfPTHp9AC9ppcrfWNWdP.png",
+      "runtime": "107 min",
       "director": [
-        "Gus Van Sant"
+        "Alyce Tzue",
+        "John Ripa"
       ],
       "cast": [
-        "Matt Damon",
-        "Robin Williams",
-        "Ben Affleck",
-        "Stellan Skarsgård",
-        "Minnie Driver",
-        "Casey Affleck",
-        "Cole Hauser",
-        "Vik Sahay"
+        "Ali Wong",
+        "Amanda Seyfried",
+        "Stephanie Hsu",
+        "Nikki Glaser",
+        "Daniel Radcliffe",
+        "Young Mazino",
+        "Peter Dinklage",
+        "Bette Midler"
       ],
       "rank": 5,
-      "id": "tt0119217",
-      "name": "El indomable Will Hunting",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
-      "rating": 8.168,
-      "year": 1997,
+      "id": "tt14413964",
+      "name": "Hermanastras",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
+      "rating": 7.102,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -180,104 +185,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Evelyn y Lee Abbott son una pareja con tres hijos que vive en una granja aislada de toda civilización al norte de Nueva York. Esta familia ha sobrevivido durante meses en un mundo invadido y amenazado por mortales criaturas extraterrestres que se guían por el sonido para cazar. En este contexto en el que una palabra puede significar la muerte, la familia Abbott vive silenciosamente, andan descalzos y se comunican por medio del lenguaje de señas.",
+      "description": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
       "genres": [
-        "Terror",
-        "Drama",
-        "Ciencia ficción"
+        "Familia",
+        "Comedia",
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/roYyPiQDQKmIKUEhO912693tSja.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1gHb79kZi2HMJqDAte0CN5GFOGP.png",
-      "runtime": "91 min",
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/87Gk6cCexvE0VVRF25ppQ2STubX.png",
+      "runtime": "105 min",
       "director": [
-        "John Krasinski"
+        "Ron Howard"
       ],
       "cast": [
-        "Emily Blunt",
-        "John Krasinski",
-        "Millicent Simmonds",
-        "Noah Jupe",
-        "Cade Woodward",
-        "Leon Russom",
-        "Rhoda Pell"
+        "Jim Carrey",
+        "Taylor Momsen",
+        "Jeffrey Tambor",
+        "Christine Baranski",
+        "Bill Irwin",
+        "Molly Shannon",
+        "Clint Howard",
+        "Josh Ryan Evans"
       ],
       "rank": 6,
-      "id": "tt6644200",
-      "name": "Un lugar tranquilo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5pairI20KJs1SEa4Z8yAsPR779m.jpg",
-      "rating": 7.393,
-      "year": 2018,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En el Japón de la posguerra, Godzilla trae una nueva devastación a un paisaje ya abrasado. Sin intervención militar ni ayuda gubernamental a la vista, los supervivientes deben unirse frente a la desesperación y luchar contra un horror implacable.",
-      "genres": [
-        "Ciencia ficción",
-        "Terror",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fY3lD0jM5AoHJMunjGWqJ0hRteI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1B3JuDMFWqk0MmILq7UP70fYNsa.png",
-      "runtime": "125 min",
-      "director": [
-        "Takashi Yamazaki"
-      ],
-      "cast": [
-        "Ryunosuke Kamiki",
-        "Minami Hamabe",
-        "山田裕貴",
-        "Munetaka Aoki",
-        "吉岡秀隆",
-        "Sakura Ando",
-        "Kuranosuke Sasaki",
-        "永谷咲笑"
-      ],
-      "rank": 7,
-      "id": "tt23289160",
-      "name": "Godzilla Minus One",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
-      "rating": 7.632,
-      "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando todos los alumnos de una misma clase, salvo uno, desaparecen misteriosamente la misma noche y exactamente a la misma hora, la pequeña ciudad donde viven se pregunta quién o qué está detrás de su desaparición.",
-      "genres": [
-        "Terror",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wJ20rOZ1VgkCqv1jeOQB2Brny9k.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mU8Cf2LYGNZazwPBItkxolcEHNV.png",
-      "runtime": "129 min",
-      "director": [
-        "Zach Cregger"
-      ],
-      "cast": [
-        "Julia Garner",
-        "Josh Brolin",
-        "Alden Ehrenreich",
-        "Austin Abrams",
-        "Benedict Wong",
-        "Amy Madigan",
-        "Cary Christopher",
-        "Toby Huss"
-      ],
-      "rank": 8,
-      "id": "tt26581740",
-      "name": "Weapons",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nYqEQ3ltw0hHc1kBaNWr7Rb8WNZ.jpg",
-      "rating": 7.251,
-      "year": 2025,
+      "id": "tt0170016",
+      "name": "El Grinch",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
+      "rating": 6.782,
+      "year": 2000,
       "days": null,
       "trend": {
         "dir": "same",
@@ -307,7 +242,7 @@
         "Holt McCallany",
         "Eion Bailey"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt0137523",
       "name": "El club de la lucha",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sgTAWJFaB2kBvdQxRGabYFiQqEK.jpg",
@@ -321,33 +256,69 @@
     },
     {
       "artworkVersion": 4,
-      "description": "La antigua estrella del country Misty Jones sale de su retiro de 20 años para investigar la desaparición de su sobrina, Charlie Heart, una prometedora cantante, y acaba enfrentándose tanto a su propio pasado como al lado más turbio de Nashville. Su búsqueda la lleva a descubrir una ciudad donde nadie, ni siquiera ella, es quien parece ser.",
+      "description": "Biopic sobre Richard Williams, un padre inasequible que ayudó a formar a dos de las deportistas más extraordinarias de todos los tiempos, dos atletas que acabarían marcando época en el deporte del tenis. Richard tenía una visión muy clara del futuro de sus hijas, y sirviéndose de métodos arriesgados y poco convencionales, elaboró un plan que llevaría a Venus y Serena Williams de las calles de Compton, California, al olimpo del deporte, convirtiéndolas en iconos del tenis.",
       "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4kb7uR1UmXa33U6GB6F9xckFlhn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rwQeCX5ngKsDXMsd801N9Tzyl8C.png",
+      "runtime": "144 min",
+      "director": [
+        "Reinaldo Marcus Green"
+      ],
+      "cast": [
+        "Will Smith",
+        "Aunjanue Ellis-Taylor",
+        "Saniyya Sidney",
+        "Demi Singleton",
+        "Jon Bernthal",
+        "Mikayla LaShae Bartholomew",
+        "Tony Goldwyn",
+        "Susie Abromeit"
+      ],
+      "rank": 9,
+      "id": "tt9620288",
+      "name": "El método Williams",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/p9v8y0f95KG2gxNiNckRQ22AeV7.jpg",
+      "rating": 7.589,
+      "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Verano de 1954. Los agentes judiciales Teddy Daniels y Chuck Aule son destinados a una remota isla del puerto de Boston para investigar la desaparición de una peligrosa asesina recluida en el hospital psiquiátrico Ashecliffe, un centro penitenciario para criminales perturbados dirigido por el siniestro doctor John Cawley. Pronto descubrirán que el centro guarda muchos secretos, y que la isla esconde algo más peligroso que los pacientes.",
+      "genres": [
+        "Drama",
         "Suspense",
         "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rKJfXPDkWPsGRuk3axzTAdANZdn.png",
-      "runtime": "114 min",
+      "background": "https://image.tmdb.org/t/p/w1280/8xt8AMb1OKC63AdhNSaYBWxB4Iq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hRtb8ju7S4xNP3s6RtDqyR1wn8j.png",
+      "runtime": "138 min",
       "director": [
-        "Shana Feste"
+        "Martin Scorsese"
       ],
       "cast": [
-        "Jessica Chastain",
-        "Carter Faith",
-        "Ross Lynch",
-        "John Hawkes",
-        "Garrett Hedlund",
-        "Norbert Leo Butz",
-        "Hill Harper",
-        "Ben Dickey"
+        "Leonardo DiCaprio",
+        "Mark Ruffalo",
+        "Ben Kingsley",
+        "Max von Sydow",
+        "Michelle Williams",
+        "Emily Mortimer",
+        "Patricia Clarkson",
+        "Jackie Earle Haley"
       ],
       "rank": 10,
-      "id": "tt38213251",
-      "name": "Heartland",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
-      "rating": 6.164,
-      "year": 2026,
+      "id": "tt1130884",
+      "name": "Shutter Island",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/56utveUWJwmG12YU7c2zKw6pbRZ.jpg",
+      "rating": 8.194,
+      "year": 2010,
       "days": null,
       "trend": {
         "dir": "same",
@@ -356,5 +327,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-26T21:38:27.818Z"
+  "rankingUpdatedAt": "2026-11-27T21:39:24.725Z"
 }

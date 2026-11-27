@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "hbo",
   "list": "movie",
-  "date": "202611270009",
+  "date": "202611272348",
   "entries": [
     {
       "artworkVersion": 4,
@@ -42,39 +42,6 @@
     },
     {
       "artworkVersion": 4,
-      "genres": [
-        "Documental"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/65P2rjBi89U4qsFLdzUxeYecgS1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8XXJciQCd2OGOxrDeDtflH9vS2m.png",
-      "runtime": "36 min",
-      "director": [
-        "Ben Proudfoot"
-      ],
-      "cast": [
-        "Jeffrey Spengler",
-        "Paaché Spikes-Redding",
-        "Jimmy Bessing",
-        "Maria Alessi Bessing",
-        "Tan Zhao",
-        "Lili Zhao",
-        "Lyndon Hayles",
-        "Derek Westbrook"
-      ],
-      "rank": 2,
-      "id": "tt45117594",
-      "name": "The Buffalo Miracle",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lBc1li9qDpMetPGfYcVcWIHeywD.jpg",
-      "rating": 1.5,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "A principios del siglo XXI, la Tyrell Corporation desarrolló un nuevo tipo de robot llamado Nexus, un ser virtualmente idéntico al hombre y conocido como Replicante.  Los Replicantes Nexus-6 eran superiores en fuerza y agilidad, y al menos iguales en inteligencia, a los ingenieros de genética que los crearon.  En el espacio exterior, los Replicantes fueron usados como trabajadores esclavos en la arriesgada exploración y colonización de otros planetas.  Después de la sangrienta rebelión de un equipo de combate de Nexus-6 en una colonia sideral, los Replicantes fueron declarados proscritos en la Tierra bajo pena de muerte.  Brigadas de policías especiales, con el nombre de Unidades de Blade Runners, tenían órdenes de tirar a matar al ver a cualquier Replicante invasor.  A esto no se le llamó ejecución, se le llamó retiro.",
       "genres": [
         "Ciencia ficción",
@@ -97,7 +64,7 @@
         "William Sanderson",
         "Brion James"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt0083658",
       "name": "Blade Runner",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pBA2J6iQMiP5Zd4ewMKdOWfq1HV.jpg",
@@ -111,34 +78,70 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sam Childers creció con un padre violento y una madre muy devota, quizá por ello su vida es una contradicción. Adicto a las drogas y a las mujeres, acabó convirtiéndose en un motorista narcotraficante. Algunos años después, Sam se incorpora al ejército y forma parte de un equipo cuya misión consiste en recorrer las zonas más peligrosas de Sudán y de Uganda para rescatar a los niños huérfanos y a los niños-soldado.",
+      "description": "Una pareja, en los días previos a su boda, se enfrenta a una crisis cuando unas inesperadas revelaciones desbaratan lo que uno de ellos creía saber sobre el otro.",
       "genres": [
-        "Acción",
-        "Suspense",
-        "Crimen"
+        "Romance",
+        "Comedia",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/eUqdBXJsYV71kt6tocosbUoICiP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qLpSuY9hBHhxyY0R8AlJz5dHEqC.png",
-      "runtime": "129 min",
+      "background": "https://image.tmdb.org/t/p/w1280/rw1WmxUvmbwRsbAX12m6toIg04j.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3fiYjPPJFtfBSdrwg25Mr9MXWUT.png",
+      "runtime": "105 min",
       "director": [
-        "Marc Forster"
+        "Kristoffer Borgli"
       ],
       "cast": [
-        "Gerard Butler",
-        "Michelle Monaghan",
-        "Kathy Baker",
-        "Richard Goteri",
-        "Peter Carey",
-        "Barbara Coven",
-        "Michael Shannon",
-        "Ryann Campos"
+        "Zendaya",
+        "Robert Pattinson",
+        "Alana Haim",
+        "Mamoudou Athie",
+        "Hailey Benton Gates",
+        "Sydney Lemmon",
+        "Hannah Gross",
+        "Anna Baryshnikov"
+      ],
+      "rank": 3,
+      "id": "tt33071426",
+      "name": "El drama",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zgfBYGYCNcOZ51JDbr6tm45H8y0.jpg",
+      "rating": 6.911,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una extraña puerta aparece en el sótano de una tienda de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para intentar rescatarlo.",
+      "genres": [
+        "Terror",
+        "Misterio",
+        "Ciencia ficción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dqmMWNWfLnExDRpMtIMqI97GQFR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dIXAzWjRJC01j8yp3iRbcJYv8xE.png",
+      "runtime": "111 min",
+      "director": [
+        "Kane Parsons"
+      ],
+      "cast": [
+        "Chiwetel Ejiofor",
+        "Renate Reinsve",
+        "Finn Bennett",
+        "Lukita Maxwell",
+        "Mark Duplass",
+        "Avan Jogia",
+        "Robert Bobroczkyi",
+        "Ember Ambrose"
       ],
       "rank": 4,
-      "id": "tt1586752",
-      "name": "El soldado de Dios",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ztTnfnqAX8O0ik1ZhZrjJPGjtnd.jpg",
-      "rating": 6.709,
-      "year": 2011,
+      "id": "tt26657236",
+      "name": "Backrooms",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
+      "rating": 7,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -182,6 +185,75 @@
     },
     {
       "artworkVersion": 4,
+      "genres": [
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/65P2rjBi89U4qsFLdzUxeYecgS1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8XXJciQCd2OGOxrDeDtflH9vS2m.png",
+      "runtime": "36 min",
+      "director": [
+        "Ben Proudfoot"
+      ],
+      "cast": [
+        "Jeffrey Spengler",
+        "Paaché Spikes-Redding",
+        "Jimmy Bessing",
+        "Maria Alessi Bessing",
+        "Tan Zhao",
+        "Lili Zhao",
+        "Lyndon Hayles",
+        "Derek Westbrook"
+      ],
+      "rank": 6,
+      "id": "tt45117594",
+      "name": "The Buffalo Miracle",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lBc1li9qDpMetPGfYcVcWIHeywD.jpg",
+      "rating": 1.5,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sam Childers creció con un padre violento y una madre muy devota, quizá por ello su vida es una contradicción. Adicto a las drogas y a las mujeres, acabó convirtiéndose en un motorista narcotraficante. Algunos años después, Sam se incorpora al ejército y forma parte de un equipo cuya misión consiste en recorrer las zonas más peligrosas de Sudán y de Uganda para rescatar a los niños huérfanos y a los niños-soldado.",
+      "genres": [
+        "Acción",
+        "Suspense",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/eUqdBXJsYV71kt6tocosbUoICiP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qLpSuY9hBHhxyY0R8AlJz5dHEqC.png",
+      "runtime": "129 min",
+      "director": [
+        "Marc Forster"
+      ],
+      "cast": [
+        "Gerard Butler",
+        "Michelle Monaghan",
+        "Kathy Baker",
+        "Richard Goteri",
+        "Peter Carey",
+        "Barbara Coven",
+        "Michael Shannon",
+        "Ryann Campos"
+      ],
+      "rank": 7,
+      "id": "tt1586752",
+      "name": "El soldado de Dios",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ztTnfnqAX8O0ik1ZhZrjJPGjtnd.jpg",
+      "rating": 6.709,
+      "year": 2011,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
       "genres": [
         "Aventura",
@@ -203,7 +275,7 @@
         "Robbie Coltrane",
         "Maggie Smith"
       ],
-      "rank": 7,
+      "rank": 9,
       "id": "tt0241527",
       "name": "Harry Potter y la piedra filosofal",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
@@ -217,105 +289,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Una extraña puerta aparece en el sótano de una tienda de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para intentar rescatarlo.",
+      "description": "Jules y Vincent, dos asesinos a sueldo con muy pocas luces, trabajan para Marsellus Wallace. Vincent le confiesa a Jules que Marsellus le ha pedido que cuide de Mia, su mujer. Jules le recomienda prudencia porque es muy peligroso sobrepasarse con la novia del jefe. Cuando llega la hora de trabajar, ambos deben ponerse manos a la obra. Su misión: recuperar un misterioso maletín.",
       "genres": [
-        "Terror",
-        "Misterio",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/dqmMWNWfLnExDRpMtIMqI97GQFR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dIXAzWjRJC01j8yp3iRbcJYv8xE.png",
-      "runtime": "111 min",
-      "director": [
-        "Kane Parsons"
-      ],
-      "cast": [
-        "Chiwetel Ejiofor",
-        "Renate Reinsve",
-        "Finn Bennett",
-        "Lukita Maxwell",
-        "Mark Duplass",
-        "Avan Jogia",
-        "Robert Bobroczkyi",
-        "Ember Ambrose"
-      ],
-      "rank": 8,
-      "id": "tt26657236",
-      "name": "Backrooms",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
-      "rating": 7,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Las meticulosas habilidades de un talentoso afinador de pianos le llevan a descubrir una inesperada aptitud para abrir cajas fuertes, lo que pone su vida patas arriba.",
-      "genres": [
+        "Suspense",
         "Crimen",
-        "Romance",
-        "Música"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4JmGZIWUQfCGvxT1ueKeVz0707c.png",
-      "runtime": "109 min",
+      "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wfHK380gK8XNKY7Xps4X1IhDE71.png",
+      "runtime": "154 min",
       "director": [
-        "Daniel Roher"
+        "Quentin Tarantino"
       ],
       "cast": [
-        "Leo Woodall",
-        "Dustin Hoffman",
-        "ליאור רז",
-        "Havana Rose Liu",
-        "Tovah Feldshuh",
-        "Gil Cohen",
-        "Nissan Sakira",
-        "Alisen Richmond-Peck"
-      ],
-      "rank": 9,
-      "id": "tt33296751",
-      "name": "Un talento único",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9cKbuFsddhNR6C8ZshNWqqVj3di.jpg",
-      "rating": 7.54,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
-      "runtime": "167 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Rebecca Ferguson",
-        "Javier Bardem",
-        "Josh Brolin",
-        "Austin Butler",
-        "Florence Pugh",
-        "Dave Bautista"
+        "John Travolta",
+        "Samuel L. Jackson",
+        "Uma Thurman",
+        "Bruce Willis",
+        "Ving Rhames",
+        "Harvey Keitel",
+        "Eric Stoltz",
+        "Tim Roth"
       ],
       "rank": 10,
-      "id": "tt15239678",
-      "name": "Dune: Parte dos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "rating": 8.142,
-      "year": 2024,
+      "id": "tt0110912",
+      "name": "Pulp Fiction",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hNcQAuquJxTxl2fJFs1R42DrWcf.jpg",
+      "rating": 8.479,
+      "year": 1994,
       "days": null,
       "trend": {
         "dir": "same",
@@ -324,5 +325,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-26T21:38:27.818Z"
+  "rankingUpdatedAt": "2026-11-27T21:39:24.725Z"
 }

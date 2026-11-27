@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "prime",
   "list": "movie",
-  "date": "202611270009",
+  "date": "202611272348",
   "entries": [
     {
       "artworkVersion": 4,
@@ -149,6 +149,41 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Un niño presencia el asesinato de sus padres por de hombre disfrazado de Papá Noel. Años más tarde, ya adulto, se pone él mismo un disfraz de Papá Noel y se embarca en una violenta búsqueda de venganza contra los responsables.",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bOHF8j3A5FadUl1eDaVpWW1w3xY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/71WfyFgeYCkufTjHZ9vDvq4hNwI.png",
+      "runtime": "96 min",
+      "director": [
+        "Mike P. Nelson"
+      ],
+      "cast": [
+        "Rohan Campbell",
+        "Ruby Modine",
+        "Mark Acheson",
+        "David Lawrence Brown",
+        "David Tomlinson",
+        "Logan Sawyer",
+        "Erik Athavale",
+        "Rick Skene"
+      ],
+      "rank": 5,
+      "id": "tt34508974",
+      "name": "Noche de Paz, Noche de Horror",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xCdSd7NnRdnL8DGLVhI95WhUNoi.jpg",
+      "rating": 6.5,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "A principios del siglo XXI, la Tyrell Corporation desarrolló un nuevo tipo de robot llamado Nexus, un ser virtualmente idéntico al hombre y conocido como Replicante.  Los Replicantes Nexus-6 eran superiores en fuerza y agilidad, y al menos iguales en inteligencia, a los ingenieros de genética que los crearon.  En el espacio exterior, los Replicantes fueron usados como trabajadores esclavos en la arriesgada exploración y colonización de otros planetas.  Después de la sangrienta rebelión de un equipo de combate de Nexus-6 en una colonia sideral, los Replicantes fueron declarados proscritos en la Tierra bajo pena de muerte.  Brigadas de policías especiales, con el nombre de Unidades de Blade Runners, tenían órdenes de tirar a matar al ver a cualquier Replicante invasor.  A esto no se le llamó ejecución, se le llamó retiro.",
       "genres": [
         "Ciencia ficción",
@@ -171,7 +206,7 @@
         "William Sanderson",
         "Brion James"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt0083658",
       "name": "Blade Runner",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pBA2J6iQMiP5Zd4ewMKdOWfq1HV.jpg",
@@ -206,7 +241,7 @@
         "Mackenzie Davis",
         "Jared Leto"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt1856101",
       "name": "Blade Runner 2049",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg",
@@ -220,69 +255,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sam Childers creció con un padre violento y una madre muy devota, quizá por ello su vida es una contradicción. Adicto a las drogas y a las mujeres, acabó convirtiéndose en un motorista narcotraficante. Algunos años después, Sam se incorpora al ejército y forma parte de un equipo cuya misión consiste en recorrer las zonas más peligrosas de Sudán y de Uganda para rescatar a los niños huérfanos y a los niños-soldado.",
-      "genres": [
-        "Acción",
-        "Suspense",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eUqdBXJsYV71kt6tocosbUoICiP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qLpSuY9hBHhxyY0R8AlJz5dHEqC.png",
-      "runtime": "129 min",
-      "director": [
-        "Marc Forster"
-      ],
-      "cast": [
-        "Gerard Butler",
-        "Michelle Monaghan",
-        "Kathy Baker",
-        "Richard Goteri",
-        "Peter Carey",
-        "Barbara Coven",
-        "Michael Shannon",
-        "Ryann Campos"
-      ],
-      "rank": 7,
-      "id": "tt1586752",
-      "name": "El soldado de Dios",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ztTnfnqAX8O0ik1ZhZrjJPGjtnd.jpg",
-      "rating": 6.709,
-      "year": 2011,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+      "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
       "genres": [
         "Ciencia ficción",
         "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
-      "runtime": "155 min",
+      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
+      "runtime": "156 min",
       "director": [
-        "Denis Villeneuve"
+        "Phil Lord",
+        "Christopher Miller"
       ],
       "cast": [
-        "Timothée Chalamet",
-        "Rebecca Ferguson",
-        "Oscar Isaac",
-        "Jason Momoa",
-        "Stellan Skarsgård",
-        "Stephen McKinley Henderson",
-        "Josh Brolin",
-        "Javier Bardem"
+        "Ryan Gosling",
+        "Sandra Hüller",
+        "James Ortiz",
+        "Lionel Boyce",
+        "Milana Vayntrub",
+        "Ken Leung",
+        "Priya Kansara",
+        "Mia Soteriou"
       ],
       "rank": 8,
-      "id": "tt1160419",
-      "name": "Dune",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.786,
-      "year": 2021,
+      "id": "tt12042730",
+      "name": "Proyecto Salvación",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+      "rating": 8.617,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -327,33 +327,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
+      "description": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
       "genres": [
-        "Aventura",
-        "Fantasía"
+        "Comedia",
+        "Romance",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/unFarpNzmr8gKlvki8t7ELat2rs.png",
-      "runtime": "152 min",
+      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2XMBZCDjHRShdEhUC5btOJazCos.png",
+      "runtime": "135 min",
       "director": [
-        "Chris Columbus"
+        "Richard Curtis"
       ],
       "cast": [
-        "Daniel Radcliffe",
-        "Rupert Grint",
-        "Emma Watson",
-        "Richard Harris",
-        "Tom Felton",
+        "Hugh Grant",
         "Alan Rickman",
-        "Robbie Coltrane",
-        "Maggie Smith"
+        "Emma Thompson",
+        "Liam Neeson",
+        "Martine McCutcheon",
+        "Colin Firth",
+        "Bill Nighy",
+        "Laura Linney"
       ],
       "rank": 10,
-      "id": "tt0241527",
-      "name": "Harry Potter y la piedra filosofal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
-      "rating": 7.904,
-      "year": 2001,
+      "id": "tt0314331",
+      "name": "Love Actually",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+      "rating": 7.098,
+      "year": 2003,
       "days": null,
       "trend": {
         "dir": "same",
@@ -362,5 +363,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-26T21:38:27.818Z"
+  "rankingUpdatedAt": "2026-11-27T21:39:24.725Z"
 }

@@ -2,40 +2,8 @@
   "country": "united-states",
   "key": "hbo",
   "list": "series",
-  "date": "202611270009",
+  "date": "202611272348",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
-      "genres": [
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/t9gfV0eM9nWqJ4vMey4CSYFiqmZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
-      "director": [],
-      "cast": [
-        "Melanie Lynskey",
-        "Tawny Cypress",
-        "Sophie Nélisse",
-        "Jasmin Savoy Brown",
-        "Sophie Thatcher",
-        "Sammi Hanratty",
-        "Warren Kole",
-        "Christina Ricci"
-      ],
-      "rank": 1,
-      "id": "tt11041332",
-      "name": "Yellowjackets",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
-      "rating": 7.422,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "Las aventuras de seis jóvenes neoyorquinos unidos por una divertida amistad. Entre el amor, el trabajo y la familia, comparten sus alegrías y preocupaciones en el Central Perk, su café favorito.",
@@ -53,7 +21,7 @@
         "Matthew Perry",
         "David Schwimmer"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt0108778",
       "name": "Friends",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rkKCSlr8OH5tbKEdgwtzvEiemrl.jpg",
@@ -84,12 +52,39 @@
         "Blake Ritson",
         "Simon Jones"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt4406178",
       "name": "La edad dorada",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
       "rating": 7.7,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Nathan Fielder hace uso de su carrera en Económicas y su experiencia vital para ayudar a pequeños negocios a conseguir mayores beneficios. Pero, debido a sus métodos poco ortodoxos, los esfuerzos genuinos de Nathan por hacer buenas acciones llevan a gente corriente a vivir experiencias que van mucho más allá de lo que podían esperar.",
+      "genres": [
+        "Comedia",
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5ix5qtVlLR2O0sgAJp5urHLbGZe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7LZniI0722OKMZ7Fxov3S1XN0J3.png",
+      "director": [
+        "Nathan Fielder"
+      ],
+      "cast": [
+        "Nathan Fielder"
+      ],
+      "rank": 3,
+      "id": "tt2297757",
+      "name": "Nathan al rescate",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2q04umkN6EDQ9mXHaMSRXHQ4pcu.jpg",
+      "rating": 8.237,
+      "year": 2013,
       "days": null,
       "trend": {
         "dir": "same",
@@ -129,6 +124,31 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Nathan Fielder regresa a la televisión en una nueva serie que explora hasta dónde llegará un hombre para reducir las incertidumbres de la vida cotidiana. Con un equipo de construcción, una legión de actores y recursos aparentemente ilimitados, Fielder permite que la gente común se prepare para los momentos más importantes de la vida \"ensayándolos\" en simulaciones cuidadosamente diseñadas por él mismo. Cuando un solo paso en falso podría destrozar todo tu mundo, ¿por qué dejar la vida al azar?",
+      "genres": [
+        "Comedia",
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/z9AwN7KmtnbVOqxWSL5zyVHby14.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gk81m2K7oo7Owdc8upmYmT7rQCW.png",
+      "director": [],
+      "cast": [
+        "Nathan Fielder"
+      ],
+      "rank": 5,
+      "id": "tt10802170",
+      "name": "Los ensayos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/atOSF8y9MNn50gu3NYdTM8AumRJ.jpg",
+      "rating": 7.961,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "The Pitt ofrece una visión realista de los retos a los que se enfrenta el personal sanitario en los Estados Unidos de hoy, visto a través de la lente de los héroes de primera línea que trabajan en un hospital de la actualidad en Pittsburgh, Pensilvania.",
       "genres": [
         "Drama"
@@ -146,7 +166,7 @@
         "Gerran Howell",
         "Shabana Azeez"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt31938062",
       "name": "The Pitt",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
@@ -160,117 +180,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Nathan Fielder hace uso de su carrera en Económicas y su experiencia vital para ayudar a pequeños negocios a conseguir mayores beneficios. Pero, debido a sus métodos poco ortodoxos, los esfuerzos genuinos de Nathan por hacer buenas acciones llevan a gente corriente a vivir experiencias que van mucho más allá de lo que podían esperar.",
-      "genres": [
-        "Comedia",
-        "Documental"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5ix5qtVlLR2O0sgAJp5urHLbGZe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7LZniI0722OKMZ7Fxov3S1XN0J3.png",
-      "director": [
-        "Nathan Fielder"
-      ],
-      "cast": [
-        "Nathan Fielder"
-      ],
-      "rank": 6,
-      "id": "tt2297757",
-      "name": "Nathan al rescate",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2q04umkN6EDQ9mXHaMSRXHQ4pcu.jpg",
-      "rating": 8.237,
-      "year": 2013,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El presidente demócrata Josiah Bartlet lidera una de las naciones más poderosas del mundo con la devoción y la convicción de creer fervientemente en que lo que hace es lo mejor para su país. La serie se desarrolla, fundamentalmente, en los pasillos, despachos y salas de la Casa Blanca, mostrándonos los entresijos del febril trabajo que allí tiene lugar y los problemas diarios a los que se han de enfrentar. Es en esta atmósfera de conflicto donde el equipo de la Casa Blanca va a tener que esforzarse hasta límites insospechados para seguir defendiendo su credibilidad de cara a las reelecciones y a los Estados Unidos de amenazas externas.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/o6ixncGLOtRPz78vEIy9p1cOn9J.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/43zQoHS1Ku4qIonyIlglCXnFaGB.png",
-      "director": [],
-      "cast": [
-        "Martin Sheen",
-        "Allison Janney",
-        "John Spencer",
-        "Bradley Whitford",
-        "Joshua Malina",
-        "Alan Alda",
-        "Jimmy Smits",
-        "Kristin Chenoweth"
-      ],
-      "rank": 7,
-      "id": "tt0200276",
-      "name": "El ala oeste de la Casa Blanca",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/l9Nu2p9kg9xdEqxvrMpv483EFoH.jpg",
-      "rating": 8.265,
-      "year": 1999,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un grupo de profesores llenos de vocación, con una directora sorda, en su día a día mientras intentan apañárselas con el sistema de educación pública de Filadelfia. Pese a todos los obstáculos que se les ponen por delante, no tiran la toalla a la hora de intentar que sus alumnos logren el éxito en la vida. Aunque a estos increíbles esclavos del sistema público les paguen poco y algunas cosas les vengan grandes, adoran su trabajo, por mucho que la predisposición del distrito escolar por mejorar la educación de los niños brille por su ausencia.",
+      "description": "Schitt's Creek es una comedia creada por el actor y comico Eugene Levy (American Pie Doce fuera de casa) que sigue los avatares de los Rose Una familia de ricos que pierde todo su dinero después de que su gerente de negocios sea condenado por fraude y ellos despojados de sus posesiones para pagar las deudas Lo único que les ha dejado el gobierno es una localidad llamada Schitt's Creek que el padre de familia Johnny Rose compro como una broma para su hijo No les queda otra que alojarse alli para empezar de cero rodeados de lo que consideran gente maleducada grosera y analfabeta presionados por un alcalde de lo mas extravagante Mientras intentan adaptarse a un entorno hostil y desconocido pronto se dan cuenta de que los verdaderos bichos raros del pueblo podrían ser ellos.",
       "genres": [
         "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/72NiRKJ1Xz5awTdV9MgS1jifJLn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nbi2NBv6vFNrO0mHn9k9m7pbKkl.png",
+      "background": "https://image.tmdb.org/t/p/w1280/ftNmVV8LuNVmtB8mzoUTucozVKE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1VUHjXi1kaw58X2e53lWqSltjQ6.png",
       "director": [],
       "cast": [
-        "Quinta Brunson",
-        "Tyler James Williams",
-        "Sheryl Lee Ralph",
-        "Lisa Ann Walter",
-        "Chris Perfetti",
-        "Janelle James",
-        "William Stanford Davis"
+        "Eugene Levy",
+        "Catherine O'Hara",
+        "Dan Levy",
+        "Annie Murphy",
+        "Emily Hampshire",
+        "Chris Elliott",
+        "Jennifer Robertson",
+        "Noah Reid"
       ],
-      "rank": 8,
-      "id": "tt14218830",
-      "name": "Colegio Abbott",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Wzg87NuYttqYqZKLbQMtQXKy6o.jpg",
-      "rating": 7.5,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Ambientada 10 años después de que Dexter desapareciera en el ojo del huracán Laura, la serie lo encuentra viviendo con un nombre falso en la pequeña ciudad de Iron Lake, Nueva York. Dexter puede estar abrazando su nueva vida, pero a raíz de eventos inesperados en esta comunidad unida, su Oscuro Pasajero lo llama.",
-      "genres": [
-        "Drama",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/e6v08948EZVvLrx0sWpmglguY9e.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/87fOVPy2kS5XioWbcQd129q9UCC.png",
-      "director": [],
-      "cast": [
-        "Michael C. Hall",
-        "Jack Alcott",
-        "Julia Jones",
-        "Johnny Sequoyah",
-        "Alano Miller",
-        "Clancy Brown",
-        "Jennifer Carpenter"
-      ],
-      "rank": 9,
-      "id": "tt14164730",
-      "name": "Dexter: New Blood",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9EBKgrFIsCFSV1RZKWhYUdbtGiv.jpg",
-      "rating": 7.911,
-      "year": 2021,
+      "rank": 7,
+      "id": "tt3526078",
+      "name": "Schitt's Creek",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iRfSzrPS5VYWQv7KVSEg2BZZL6C.jpg",
+      "rating": 7.805,
+      "year": 2015,
       "days": null,
       "trend": {
         "dir": "same",
@@ -296,7 +228,7 @@
         "Rich Sommer",
         "Kiernan Shipka"
       ],
-      "rank": 10,
+      "rank": 8,
       "id": "tt0804503",
       "name": "Mad Men",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
@@ -307,8 +239,72 @@
         "dir": "same",
         "delta": null
       }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El presidente demócrata Josiah Bartlet lidera una de las naciones más poderosas del mundo con la devoción y la convicción de creer fervientemente en que lo que hace es lo mejor para su país. La serie se desarrolla, fundamentalmente, en los pasillos, despachos y salas de la Casa Blanca, mostrándonos los entresijos del febril trabajo que allí tiene lugar y los problemas diarios a los que se han de enfrentar. Es en esta atmósfera de conflicto donde el equipo de la Casa Blanca va a tener que esforzarse hasta límites insospechados para seguir defendiendo su credibilidad de cara a las reelecciones y a los Estados Unidos de amenazas externas.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/o6ixncGLOtRPz78vEIy9p1cOn9J.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/43zQoHS1Ku4qIonyIlglCXnFaGB.png",
+      "director": [],
+      "cast": [
+        "Martin Sheen",
+        "Allison Janney",
+        "John Spencer",
+        "Bradley Whitford",
+        "Joshua Malina",
+        "Alan Alda",
+        "Jimmy Smits",
+        "Kristin Chenoweth"
+      ],
+      "rank": 9,
+      "id": "tt0200276",
+      "name": "El ala oeste de la Casa Blanca",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/l9Nu2p9kg9xdEqxvrMpv483EFoH.jpg",
+      "rating": 8.265,
+      "year": 1999,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Nochebuena de 1976. Nieve, silencio y oscuridad. Tres jóvenes mueren bajo las ruedas de un autobús mientras regresan de la misa del gallo: una chica embarazada, su esposo y su hermano menor. Nadie vio nada. O nadie quiere hablar. En lugar de respuestas, se levanta un férreo muro de silencio en toda la comunidad. Aunque el caso es cerrado oficialmente como un trágico accidente, la madre de las víctimas y un joven policía, Henryk Maczek, se niegan a creer en la versión oficial. Él arriesga su carrera; ella, lo único que le queda en la vida. Cuanto más profundo excavan, más información impactante sale a la superficie. Y la verdad... podría resultar mucho peor que la mentira.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/eAEHeiCnGGDH6yuwXDziQuZcSw1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jqWj9tAv53BNZShXv8gGmpEJwWV.png",
+      "director": [],
+      "cast": [
+        "Tomasz Schuchardt",
+        "Adam Woronowicz",
+        "Justyna Wasilewska",
+        "Tomasz Włosok",
+        "Dariusz Chojnacki",
+        "Łukasz Simlat",
+        "Jędrzej Hycnar",
+        "Ewelina Starejki"
+      ],
+      "rank": 10,
+      "id": "tt38961437",
+      "name": "Noche de Paz",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x2a7JsINbxOLiPUGEjFjOFApt7l.jpg",
+      "rating": 7.9,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-26T21:38:27.818Z"
+  "rankingUpdatedAt": "2026-11-27T21:39:24.725Z"
 }
