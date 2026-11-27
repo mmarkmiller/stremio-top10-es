@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "hbo",
   "list": "series",
-  "date": "202611252351",
+  "date": "202611270009",
   "entries": [
     {
       "artworkVersion": 4,
@@ -28,8 +28,37 @@
       "id": "tt11041332",
       "name": "Yellowjackets",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
-      "rating": 7.425,
+      "rating": 7.422,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Las aventuras de seis jóvenes neoyorquinos unidos por una divertida amistad. Entre el amor, el trabajo y la familia, comparten sus alegrías y preocupaciones en el Central Perk, su café favorito.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yk1Xj2CdDYtRZfFIDWSvWIXU7WS.png",
+      "director": [],
+      "cast": [
+        "Jennifer Aniston",
+        "Courteney Cox",
+        "Lisa Kudrow",
+        "Matt LeBlanc",
+        "Matthew Perry",
+        "David Schwimmer"
+      ],
+      "rank": 2,
+      "id": "tt0108778",
+      "name": "Friends",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rkKCSlr8OH5tbKEdgwtzvEiemrl.jpg",
+      "rating": 8.403,
+      "year": 1994,
       "days": null,
       "trend": {
         "dir": "same",
@@ -55,7 +84,7 @@
         "Blake Ritson",
         "Simon Jones"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt4406178",
       "name": "La edad dorada",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
@@ -86,41 +115,12 @@
         "Archie Renaux",
         "Emma Laird"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt37972251",
       "name": "WAR",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/df111eu7t3yAcRZLi2LO2dm3dUI.jpg",
-      "rating": 7.25,
+      "rating": 7.3,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Las aventuras de seis jóvenes neoyorquinos unidos por una divertida amistad. Entre el amor, el trabajo y la familia, comparten sus alegrías y preocupaciones en el Central Perk, su café favorito.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yk1Xj2CdDYtRZfFIDWSvWIXU7WS.png",
-      "director": [],
-      "cast": [
-        "Jennifer Aniston",
-        "Courteney Cox",
-        "Lisa Kudrow",
-        "Matt LeBlanc",
-        "Matthew Perry",
-        "David Schwimmer"
-      ],
-      "rank": 4,
-      "id": "tt0108778",
-      "name": "Friends",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rkKCSlr8OH5tbKEdgwtzvEiemrl.jpg",
-      "rating": 8.405,
-      "year": 1994,
       "days": null,
       "trend": {
         "dir": "same",
@@ -140,17 +140,17 @@
         "Noah Wyle",
         "Patrick Ball",
         "Katherine LaNasa",
-        "Supriya Ganesh",
         "Fiona Dourif",
         "Taylor Dearden",
         "Isa Briones",
-        "Gerran Howell"
+        "Gerran Howell",
+        "Shabana Azeez"
       ],
       "rank": 5,
       "id": "tt31938062",
       "name": "The Pitt",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-      "rating": 8.7,
+      "rating": 8.726,
       "year": 2025,
       "days": null,
       "trend": {
@@ -160,28 +160,25 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un grupo de profesores llenos de vocación, con una directora sorda, en su día a día mientras intentan apañárselas con el sistema de educación pública de Filadelfia. Pese a todos los obstáculos que se les ponen por delante, no tiran la toalla a la hora de intentar que sus alumnos logren el éxito en la vida. Aunque a estos increíbles esclavos del sistema público les paguen poco y algunas cosas les vengan grandes, adoran su trabajo, por mucho que la predisposición del distrito escolar por mejorar la educación de los niños brille por su ausencia.",
+      "description": "Nathan Fielder hace uso de su carrera en Económicas y su experiencia vital para ayudar a pequeños negocios a conseguir mayores beneficios. Pero, debido a sus métodos poco ortodoxos, los esfuerzos genuinos de Nathan por hacer buenas acciones llevan a gente corriente a vivir experiencias que van mucho más allá de lo que podían esperar.",
       "genres": [
-        "Comedia"
+        "Comedia",
+        "Documental"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/72NiRKJ1Xz5awTdV9MgS1jifJLn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nbi2NBv6vFNrO0mHn9k9m7pbKkl.png",
-      "director": [],
+      "background": "https://image.tmdb.org/t/p/w1280/5ix5qtVlLR2O0sgAJp5urHLbGZe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7LZniI0722OKMZ7Fxov3S1XN0J3.png",
+      "director": [
+        "Nathan Fielder"
+      ],
       "cast": [
-        "Quinta Brunson",
-        "Tyler James Williams",
-        "Sheryl Lee Ralph",
-        "Lisa Ann Walter",
-        "Chris Perfetti",
-        "Janelle James",
-        "William Stanford Davis"
+        "Nathan Fielder"
       ],
       "rank": 6,
-      "id": "tt14218830",
-      "name": "Colegio Abbott",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Wzg87NuYttqYqZKLbQMtQXKy6o.jpg",
-      "rating": 7.5,
-      "year": 2021,
+      "id": "tt2297757",
+      "name": "Nathan al rescate",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2q04umkN6EDQ9mXHaMSRXHQ4pcu.jpg",
+      "rating": 8.237,
+      "year": 2013,
       "days": null,
       "trend": {
         "dir": "same",
@@ -211,7 +208,7 @@
       "id": "tt0200276",
       "name": "El ala oeste de la Casa Blanca",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/l9Nu2p9kg9xdEqxvrMpv483EFoH.jpg",
-      "rating": 8.3,
+      "rating": 8.265,
       "year": 1999,
       "days": null,
       "trend": {
@@ -221,25 +218,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Nathan Fielder hace uso de su carrera en Económicas y su experiencia vital para ayudar a pequeños negocios a conseguir mayores beneficios. Pero, debido a sus métodos poco ortodoxos, los esfuerzos genuinos de Nathan por hacer buenas acciones llevan a gente corriente a vivir experiencias que van mucho más allá de lo que podían esperar.",
+      "description": "Un grupo de profesores llenos de vocación, con una directora sorda, en su día a día mientras intentan apañárselas con el sistema de educación pública de Filadelfia. Pese a todos los obstáculos que se les ponen por delante, no tiran la toalla a la hora de intentar que sus alumnos logren el éxito en la vida. Aunque a estos increíbles esclavos del sistema público les paguen poco y algunas cosas les vengan grandes, adoran su trabajo, por mucho que la predisposición del distrito escolar por mejorar la educación de los niños brille por su ausencia.",
       "genres": [
-        "Comedia",
-        "Documental"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/5ix5qtVlLR2O0sgAJp5urHLbGZe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7LZniI0722OKMZ7Fxov3S1XN0J3.png",
-      "director": [
-        "Nathan Fielder"
-      ],
+      "background": "https://image.tmdb.org/t/p/w1280/72NiRKJ1Xz5awTdV9MgS1jifJLn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nbi2NBv6vFNrO0mHn9k9m7pbKkl.png",
+      "director": [],
       "cast": [
-        "Nathan Fielder"
+        "Quinta Brunson",
+        "Tyler James Williams",
+        "Sheryl Lee Ralph",
+        "Lisa Ann Walter",
+        "Chris Perfetti",
+        "Janelle James",
+        "William Stanford Davis"
       ],
       "rank": 8,
-      "id": "tt2297757",
-      "name": "Nathan al rescate",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2q04umkN6EDQ9mXHaMSRXHQ4pcu.jpg",
-      "rating": 8.2,
-      "year": 2013,
+      "id": "tt14218830",
+      "name": "Colegio Abbott",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Wzg87NuYttqYqZKLbQMtQXKy6o.jpg",
+      "rating": 7.5,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -248,19 +248,60 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Ambientada 10 años después de que Dexter desapareciera en el ojo del huracán Laura, la serie lo encuentra viviendo con un nombre falso en la pequeña ciudad de Iron Lake, Nueva York. Dexter puede estar abrazando su nueva vida, pero a raíz de eventos inesperados en esta comunidad unida, su Oscuro Pasajero lo llama.",
       "genres": [
-        "Reality"
+        "Drama",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/h6g4QtrLIh7EcPdFObAdvYIYL3C.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/s4pOOjT3qKqnygfQZ2HPwZ0kvFu.png",
+      "background": "https://image.tmdb.org/t/p/w1280/e6v08948EZVvLrx0sWpmglguY9e.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/87fOVPy2kS5XioWbcQd129q9UCC.png",
       "director": [],
-      "cast": [],
+      "cast": [
+        "Michael C. Hall",
+        "Jack Alcott",
+        "Julia Jones",
+        "Johnny Sequoyah",
+        "Alano Miller",
+        "Clancy Brown",
+        "Jennifer Carpenter"
+      ],
       "rank": 9,
-      "id": "tt45602692",
-      "name": "Secret Life of a Vegas Casino",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iv16FHCH9CdodgsRMeajUgXBeB8.jpg",
-      "rating": 8,
-      "year": 2026,
+      "id": "tt14164730",
+      "name": "Dexter: New Blood",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9EBKgrFIsCFSV1RZKWhYUdbtGiv.jpg",
+      "rating": 7.911,
+      "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El drama trata de una de las agencias de publicidad más prestigiosas de Nueva York a principios de los años sesenta, y se enfoca en el misterioso pero talentoso Donald Draper.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xK4mVHb3eI9fVdYogVEoVBaoIAv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yHQLEQ9LHqilyEK65yFIiWLiATp.png",
+      "director": [],
+      "cast": [
+        "Jon Hamm",
+        "Elisabeth Moss",
+        "Vincent Kartheiser",
+        "January Jones",
+        "Christina Hendricks",
+        "Aaron Staton",
+        "Rich Sommer",
+        "Kiernan Shipka"
+      ],
+      "rank": 10,
+      "id": "tt0804503",
+      "name": "Mad Men",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
+      "rating": 8.127,
+      "year": 2007,
       "days": null,
       "trend": {
         "dir": "same",
@@ -269,5 +310,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-25T21:38:53.62Z"
+  "rankingUpdatedAt": "2026-11-26T21:38:27.818Z"
 }

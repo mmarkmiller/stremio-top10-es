@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "hbo",
   "list": "series",
-  "date": "202611252351",
+  "date": "202611270009",
   "entries": [
     {
       "artworkVersion": 4,
@@ -35,28 +35,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?",
+      "description": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
       "genres": [
-        "Drama"
+        "Misterio",
+        "Drama",
+        "Sci-Fi & Fantasy"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/srKD87uP0PHHYngJAQQl47WP5HC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2TBuHaVDNk3NieIrBbeskgeUurx.png",
+      "background": "https://image.tmdb.org/t/p/w1280/q3UGWifvIpdey1T2efX4dSmbZpU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mvqhRHAzZKCVr24OIfK5LHJDSwU.png",
       "director": [],
       "cast": [
-        "Carrie Coon",
-        "Morgan Spector",
-        "Louisa Jacobson",
-        "Denée Benton",
-        "Taissa Farmiga",
-        "Harry Richardson",
-        "Blake Ritson",
-        "Simon Jones"
+        "Harold Perrineau",
+        "Catalina Sandino Moreno",
+        "Ricky He",
+        "David Alpay",
+        "Chloe Van Landschoot",
+        "Hannah Cheramy",
+        "Pegah Ghafoori",
+        "Simon Webster"
       ],
       "rank": 2,
-      "id": "tt4406178",
-      "name": "La edad dorada",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
-      "rating": 7.7,
+      "id": "tt9813792",
+      "name": "From",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
+      "rating": 8.489,
       "year": 2022,
       "days": null,
       "trend": {
@@ -88,7 +90,7 @@
       "id": "tt32327588",
       "name": "Furia",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bT5Spwgz1bb6Ux4RSAPnfPcfWsm.jpg",
-      "rating": 6.662,
+      "rating": 6.7,
       "year": 2025,
       "days": null,
       "trend": {
@@ -101,6 +103,7 @@
       "description": "Las hermanas Quinn, Samantha y Charlotte (Meghann Fahy y Rose Byrne), llevan veintiocho años intentando recomponer sus vidas que quedaron destrozadas tras una noche de violencia.",
       "genres": [
         "Drama",
+        "Crimen",
         "Misterio"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/nDU6mUk4wVU1EkDkDvcLvT2UWdy.jpg",
@@ -120,41 +123,8 @@
       "id": "tt31842126",
       "name": "The Good Daughter",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
-      "rating": 7.7,
+      "rating": 7.744,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
-      "genres": [
-        "Misterio",
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/q3UGWifvIpdey1T2efX4dSmbZpU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mvqhRHAzZKCVr24OIfK5LHJDSwU.png",
-      "director": [],
-      "cast": [
-        "Harold Perrineau",
-        "Catalina Sandino Moreno",
-        "Ricky He",
-        "David Alpay",
-        "Chloe Van Landschoot",
-        "Hannah Cheramy",
-        "Pegah Ghafoori",
-        "Simon Webster"
-      ],
-      "rank": 5,
-      "id": "tt9813792",
-      "name": "From",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "rating": 8.489,
-      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -178,11 +148,11 @@
         "Cameron Scoggins",
         "Devin Kessler"
       ],
-      "rank": 6,
+      "rank": 5,
       "id": "tt23148340",
       "name": "Crystal Lake",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3ENhExiD2fcjk5FX0AcAXcvLu9N.jpg",
-      "rating": 8.533,
+      "rating": 8.524,
       "year": 2026,
       "days": null,
       "trend": {
@@ -192,31 +162,26 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Basada en el libro 'Fuego y Sangre' de George R.R. Martin. La serie se centra en la casa Targaryen, trescientos años antes de los eventos vistos en 'Juego de Tronos'.",
+      "description": "Hay personas que parecen haber sido maldecidas con la ley de Murphy: si algo tiene la posibilidad de salir mal, saldrá mal. Larry David se considera una de ellas. El creador y productor de Seinfield, una de los programas más laureados de la historia de la televisión, se interpreta a sí mismo en esta rompedora serie donde, en un ambiguo punto entre la realidad y la ficción, seguimos su día a día que se desarrolla entre celebridades y gente de la calle que nunca sabemos si están o no interpretando un guión. Somos así testigos de su peculiar y ácida visión de todo lo que le rodea y de su don para convertir situaciones cotidianas como ir al cine o atender una llamada telefónica en verdaderos despropósitos.",
       "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama",
-        "Action & Adventure"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/etj8E2o0Bud0HkONVQPjyCkIvpv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rc7xLuJavZxGpkd5E38S1TRdEXM.png",
+      "background": "https://image.tmdb.org/t/p/w1280/u98PeujOJCXCowph9mxRzo9Nw1s.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/v3ck42PpUnOuT3fQIeaiz7tP0GX.png",
       "director": [],
       "cast": [
-        "Matt Smith",
-        "Emma D'Arcy",
-        "Olivia Cooke",
-        "James Norton",
-        "Steve Toussaint",
-        "Fabien Frankel",
-        "Matthew Needham",
-        "Sonoya Mizuno"
+        "Larry David",
+        "Jeff Garlin",
+        "Susie Essman",
+        "Cheryl Hines",
+        "JB Smoove"
       ],
-      "rank": 7,
-      "id": "tt11198330",
-      "name": "La casa del dragón",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8MaxftF69sEAAD5673vTjIl8yT3.jpg",
-      "rating": 8.374,
-      "year": 2022,
+      "rank": 6,
+      "id": "tt0264235",
+      "name": "Larry David",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pjRRB1NCFJzCb0euvpia4rKDov1.jpg",
+      "rating": 8.051,
+      "year": 2000,
       "days": null,
       "trend": {
         "dir": "same",
@@ -225,62 +190,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un vendedor ve cómo su mundo cambia por completo con la llegada de un misterioso y salvaje desconocido. Serie basada en la película del mismo título de los hermanos Coen, que sin embargo presenta personajes diferentes y se ambienta en 2006.",
+      "description": "La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?",
       "genres": [
-        "Crimen",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/4jrSbRpLqpvYJtLKncaxZVC47EW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gdFFKKCDfubJVbj88JnaCHRJDGZ.png",
+      "background": "https://image.tmdb.org/t/p/w1280/srKD87uP0PHHYngJAQQl47WP5HC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2TBuHaVDNk3NieIrBbeskgeUurx.png",
       "director": [],
       "cast": [
-        "Juno Temple",
-        "Jennifer Jason Leigh",
-        "David Rysdahl",
-        "Joe Keery",
-        "Lamorne Morris",
-        "Richa Shukla Moorjani",
-        "Sam Spruell",
-        "Sienna King"
+        "Carrie Coon",
+        "Morgan Spector",
+        "Louisa Jacobson",
+        "Denée Benton",
+        "Taissa Farmiga",
+        "Harry Richardson",
+        "Blake Ritson",
+        "Simon Jones"
       ],
-      "rank": 8,
-      "id": "tt2802850",
-      "name": "Fargo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
-      "rating": 8.29,
-      "year": 2014,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Miniserie de seis episodios que se basa en el libro SAS: Rogue Heroes de Ben Macintyre, que narra cómo se formó la unidad de las Fuerzas Especiales de Gran Bretaña en los días más oscuros de la Segunda Guerra Mundial.",
-      "genres": [
-        "Drama",
-        "War & Politics",
-        "Action & Adventure"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hGdTq9BX3DB2gwGGFMLTdipCBPk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wNvMzMaV93BesgM5ZZbLAPqbtbG.png",
-      "director": [],
-      "cast": [
-        "Jack O'Connell",
-        "Connor Swindells",
-        "Sofia Boutella",
-        "Corin Silva",
-        "Theo Barklem-Biggs",
-        "Jacob Ifan",
-        "Jacob McCarthy",
-        "Bobby Schofield"
-      ],
-      "rank": 9,
-      "id": "tt10405370",
-      "name": "Los hombres del SAS",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nlE5W6jDig2Axb31c7D2hf8gpEK.jpg",
-      "rating": 7.788,
+      "rank": 7,
+      "id": "tt4406178",
+      "name": "La edad dorada",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
+      "rating": 7.7,
       "year": 2022,
       "days": null,
       "trend": {
@@ -290,31 +221,83 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Narra la historia de la familia Lyon a lo largo de quince años clave de la sociedad británica, repletos de convulsos cambios políticos, económicos y tecnológicos.",
+      "description": "Nathan Fielder regresa a la televisión en una nueva serie que explora hasta dónde llegará un hombre para reducir las incertidumbres de la vida cotidiana. Con un equipo de construcción, una legión de actores y recursos aparentemente ilimitados, Fielder permite que la gente común se prepare para los momentos más importantes de la vida \"ensayándolos\" en simulaciones cuidadosamente diseñadas por él mismo. Cuando un solo paso en falso podría destrozar todo tu mundo, ¿por qué dejar la vida al azar?",
       "genres": [
-        "Drama",
-        "War & Politics",
-        "Sci-Fi & Fantasy"
+        "Comedia",
+        "Documental"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/95DOsfIpXweztOlzGBU1bnePCIS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gFb6hGajDj4Qv7GIiidRTxgIFIk.png",
+      "background": "https://image.tmdb.org/t/p/w1280/z9AwN7KmtnbVOqxWSL5zyVHby14.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gk81m2K7oo7Owdc8upmYmT7rQCW.png",
       "director": [],
       "cast": [
-        "Emma Thompson",
-        "Anne Reid",
-        "Rory Kinnear",
-        "Jessica Hynes",
-        "Russell Tovey",
-        "Ruth Madeley",
-        "T'Nia Miller",
-        "Lydia West"
+        "Nathan Fielder"
+      ],
+      "rank": 8,
+      "id": "tt10802170",
+      "name": "Los ensayos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/atOSF8y9MNn50gu3NYdTM8AumRJ.jpg",
+      "rating": 7.961,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tres personas de mediana edad se enredan en un triángulo amoroso que conduce a la muerte prematura de una de ellas.",
+      "genres": [
+        "Drama",
+        "Comedia",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8mO4cYZI1X8sanR4u6f07FiQ8dC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tjnwKNS1pq3LPRlQDAR9nicuHTk.png",
+      "director": [],
+      "cast": [
+        "David Harbour",
+        "Jason Bateman",
+        "Linda Cardellini",
+        "Richard Jenkins",
+        "Joy Sunday",
+        "Arlan Ruf"
+      ],
+      "rank": 9,
+      "id": "tt34385331",
+      "name": "DTF St. Louis",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg",
+      "rating": 7.019,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Georgie y Mandy crían a su joven familia en Texas mientras enfrentan los desafíos de la edad adulta, la crianza de su hija y el matrimonio.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yQDeAk4IHMB8ATwHHNDkdmfLL1A.png",
+      "director": [],
+      "cast": [
+        "Montana Jordan",
+        "Emily Osment",
+        "Rachel Bay Jones",
+        "Will Sasso",
+        "Dougie Baldwin",
+        "Jessie Prez"
       ],
       "rank": 10,
-      "id": "tt8694364",
-      "name": "Years and Years",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ofTCqVKLqyt1dPIs1ghnOkOQTxT.jpg",
-      "rating": 7.5,
-      "year": 2019,
+      "id": "tt31589662",
+      "name": "El primer matrimonio de Georgie y Mandy",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zsin2cqTLzXaiRtPaT3CSkCGXZy.jpg",
+      "rating": 7.983,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -323,5 +306,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-25T21:38:53.62Z"
+  "rankingUpdatedAt": "2026-11-26T21:38:27.818Z"
 }

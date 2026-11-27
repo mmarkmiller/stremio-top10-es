@@ -2,8 +2,43 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202611252351",
+  "date": "202611270009",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Tras el ataque a Pearl Harbor, cuatro estrellas del fútbol americano renuncian a la fama para alistarse en el cuerpo de Marines. Durante la preparación de la brutal invasión de Okinawa, juegan un mítico partido en el que participan algunos de los mejores jugadores de la historia. Un partido que, para muchos, será el último de sus vidas.",
+      "genres": [
+        "Bélica",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/k2djfMwL3LhpvZMfPN7IFX4DG5N.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6gArUyn7iSRJWGAmS3v3nhAC3BF.png",
+      "runtime": "128 min",
+      "director": [
+        "Peter Berg"
+      ],
+      "cast": [
+        "Nicholas Galitzine",
+        "Bill Skarsgård",
+        "Ray Nicholson",
+        "Tom Francis",
+        "Brent Comer",
+        "Dominic Bogart",
+        "Jack Ingram",
+        "Ella Newton"
+      ],
+      "rank": 1,
+      "id": "tt36413910",
+      "name": "Mosquito Bowl: Un partido en plena guerra",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
+      "rating": 7.407,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Año 1942. Dos checos saltan en paracaídas cerca de Praga con la orden de atentar contra el líder nazi Reinhard Heidrich, General de las SS y conocido como \"el carnicero de Praga\". Basada en la historia de la Operación Antropoide, la misión de la Segunda Guerra Mundial para asesinar a Heidrich, tercero en la línea de mando y artífice intelectual de la Solución Final.",
@@ -28,7 +63,7 @@
         "Alena Mihulová",
         "Marcin Dorociński"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt4190530",
       "name": "Operación Anthropoid",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fNcQlNouTdtDjXSbXt4QfTmmnsS.jpg",
@@ -63,12 +98,83 @@
         "Darin Toonder",
         "Anthony Pavone"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt37287335",
       "name": "Obsession",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg",
-      "rating": 8.157,
+      "rating": 8.158,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Basada en la historia real de Gilbert Galvan, un carismático y atrevido ladrón que fue conocido por sus más de 63 atracos a bancos y joyerías. Gilbert (Josh Duhamel), un expresidiario fugado de Estados Unidos bajo el alias Robert Whiteman, se enamora en Canadá de una mujer a la que no puede mantener, por lo que decide empezar a cometer a atracos. A medida que se vuelve adicto a la adrenalina, la peligrosidad de sus robos aumenta, especialmente cuando se alía con Tommy Key (Mel Gibson), un famoso gangster que le convencerá para cometer los mayores atracos de la historia. La creciente notoriedad de los robos llama la atención del Detective Syndes, lo que dará pie a un juego del gato y el ratón en el que intentarán burlarse entre sí en una vibrante persecución.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/af1tFYzzT2mHIy2l7nTIU8PWfak.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8mqxZ0u9roU9sMZJSNjP9SdK4Es.png",
+      "runtime": "126 min",
+      "director": [
+        "Allan Ungar"
+      ],
+      "cast": [
+        "Josh Duhamel",
+        "Elisha Cuthbert",
+        "Mel Gibson",
+        "Nestor Carbonell",
+        "Lorenzo Yearby",
+        "Swen Temmel",
+        "Keith Arthur Bolden",
+        "Dylan Flashner"
+      ],
+      "rank": 4,
+      "id": "tt9853500",
+      "name": "El atracador perfecto",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6ByGtLdfznHrs3DkZMYFZKrlmfv.jpg",
+      "rating": 6.319,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando un equipo de mercenarios irrumpe en Nochebuena dentro de un complejo familiar adinerado y toma como rehenes a todos los que están dentro, no estaban preparados para un defensor sorpresa: Santa Claus (David Harbour) está en el edificio y a punto de demostrar por qué este Santa Claus, no es ningún santo.",
+      "genres": [
+        "Acción",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sBOenwOZGRN5nZZGw4TxwtnfrEf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fuJyE2qVxL5ihvAt5WNH5FolGQm.png",
+      "runtime": "112 min",
+      "director": [
+        "Tommy Wirkola"
+      ],
+      "cast": [
+        "David Harbour",
+        "John Leguizamo",
+        "Beverly D'Angelo",
+        "Alex Hassell",
+        "Alexis Louder",
+        "Edi Patterson",
+        "Cam Gigandet",
+        "Leah Brady"
+      ],
+      "rank": 5,
+      "id": "tt12003946",
+      "name": "Noche de paz",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
+      "rating": 7.193,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -99,12 +205,47 @@
         "Kuranosuke Sasaki",
         "永谷咲笑"
       ],
-      "rank": 3,
+      "rank": 6,
       "id": "tt23289160",
       "name": "Godzilla Minus One",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
-      "rating": 7.631,
+      "rating": 7.632,
       "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kehvh3B2V1xJpFHoPAwr3wjbGNp.png",
+      "runtime": "109 min",
+      "director": [
+        "Elizabeth Allen Rosenbaum"
+      ],
+      "cast": [
+        "Leighton Meester",
+        "Jared Padalecki",
+        "Andie MacDowell",
+        "Noah LaLonde",
+        "Shaun Johnston",
+        "Toby Sandeman",
+        "Rachael Ancheril",
+        "Phil Brooks"
+      ],
+      "rank": 7,
+      "id": "tt6611324",
+      "name": "Guardaespaldas por navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/baYwDjfwRQud2Eibpay4XgvYSmv.jpg",
+      "rating": 6.809,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -134,11 +275,11 @@
         "Joseph Lopez",
         "Robina Beard"
       ],
-      "rank": 4,
+      "rank": 8,
       "id": "tt32393988",
       "name": "Insidious: Fuera del más allá",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uIMddTcnM9P6PrJiDjsXIeYp902.jpg",
-      "rating": 7.662,
+      "rating": 7.6,
       "year": 2026,
       "days": null,
       "trend": {
@@ -148,149 +289,36 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando un equipo de mercenarios irrumpe en Nochebuena dentro de un complejo familiar adinerado y toma como rehenes a todos los que están dentro, no estaban preparados para un defensor sorpresa: Santa Claus (David Harbour) está en el edificio y a punto de demostrar por qué este Santa Claus, no es ningún santo.",
+      "description": "En esta encantadora e inusual comedia de acción, la hermanastra «malvada» de Cenicienta roba la varita del Hada Madrina y destruye la historia que conoce todo el mundo.",
       "genres": [
-        "Acción",
+        "Animación",
+        "Familia",
         "Comedia",
+        "Aventura",
         "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/sBOenwOZGRN5nZZGw4TxwtnfrEf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fuJyE2qVxL5ihvAt5WNH5FolGQm.png",
-      "runtime": "112 min",
+      "background": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4qRfyGSCfPTHp9AC9ppcrfWNWdP.png",
+      "runtime": "107 min",
       "director": [
-        "Tommy Wirkola"
+        "Alyce Tzue",
+        "John Ripa"
       ],
       "cast": [
-        "David Harbour",
-        "John Leguizamo",
-        "Beverly D'Angelo",
-        "Alex Hassell",
-        "Alexis Louder",
-        "Edi Patterson",
-        "Cam Gigandet",
-        "Leah Brady"
-      ],
-      "rank": 5,
-      "id": "tt12003946",
-      "name": "Noche de paz",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
-      "rating": 7.2,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/d7iRfSCWnJZpB05wLEvedMMNDzA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xzYcD4sV9WSqK7qFJLDcnIABUPZ.png",
-      "runtime": "61 min",
-      "director": [
-        "Ryan Polito"
-      ],
-      "cast": [
-        "Nate Bargatze"
-      ],
-      "rank": 6,
-      "id": "tt50828463",
-      "name": "Nate Bargatze: Good for Nathan",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fho1KwBlnQZjnup5LYNLxEGkGpn.jpg",
-      "rating": null,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En este documental, Rob Lowe, una de las figuras más prominentes de Hollywood, reconstruye décadas de fama, obstáculos y nuevos comienzos.",
-      "genres": [
-        "Documental"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/2sT2NlSqz7J0vyyOYkuB2ejZpRT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/apwBZohKtcm8yrHVAdnZSBT40IG.png",
-      "runtime": "91 min",
-      "director": [
-        "Chris Smith"
-      ],
-      "cast": [
-        "Rob Lowe"
-      ],
-      "rank": 7,
-      "id": "tt47597255",
-      "name": "Rob Lowe: El marginado",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/y3XuUpU1MTuropNrTkg5CAbnkN7.jpg",
-      "rating": 6.8,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
-      "genres": [
-        "Romance",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kehvh3B2V1xJpFHoPAwr3wjbGNp.png",
-      "runtime": "109 min",
-      "director": [
-        "Elizabeth Allen Rosenbaum"
-      ],
-      "cast": [
-        "Leighton Meester",
-        "Jared Padalecki",
-        "Andie MacDowell",
-        "Walker Hayes",
-        "Noah LaLonde",
-        "Toby Sandeman",
-        "Phil Brooks",
-        "Ava Max"
-      ],
-      "rank": 8,
-      "id": "tt6611324",
-      "name": "Guardaespaldas por navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/baYwDjfwRQud2Eibpay4XgvYSmv.jpg",
-      "rating": 6.9,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Desde su ventanilla de autoservicio en una hamburguesería, una mujer contagió alegría durante décadas. En este documental, la comunidad despide con amor a este ícono.",
-      "genres": [
-        "Documental"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7zhe6tkQVV8npDIMBQGxD9v45uY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wiE90SAWpWC8TrxlzbPfGqnzGL3.png",
-      "runtime": "20 min",
-      "director": [
-        "Lauren DeFilippo",
-        "Sam Soko"
-      ],
-      "cast": [
-        "Sighle Williams"
+        "Ali Wong",
+        "Amanda Seyfried",
+        "Stephanie Hsu",
+        "Nikki Glaser",
+        "Daniel Radcliffe",
+        "Young Mazino",
+        "Peter Dinklage",
+        "Bette Midler"
       ],
       "rank": 9,
-      "id": "tt39646510",
-      "name": "Un último pedido",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eBahQpANw6ntVefRpP2NKOO1Kv4.jpg",
-      "rating": 7,
+      "id": "tt14413964",
+      "name": "Hermanastras",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
+      "rating": 7.102,
       "year": 2026,
       "days": null,
       "trend": {
@@ -326,7 +354,7 @@
       "id": "tt4062536",
       "name": "Green Room",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/srdbLfgqQeTsp0hFOqGzK2xqyCw.jpg",
-      "rating": 6.727,
+      "rating": 6.726,
       "year": 2016,
       "days": null,
       "trend": {
@@ -336,5 +364,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-25T21:38:53.62Z"
+  "rankingUpdatedAt": "2026-11-26T21:38:27.818Z"
 }

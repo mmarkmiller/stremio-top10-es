@@ -2,13 +2,14 @@
   "country": "spain",
   "key": "global",
   "list": "series",
-  "date": "202611252351",
+  "date": "202611270009",
   "entries": [
     {
       "artworkVersion": 4,
       "description": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
       "genres": [
-        "Sci-Fi & Fantasy"
+        "Sci-Fi & Fantasy",
+        "Drama"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/7UAUa3qQBtm7Z07d2BwiBPGBGbe.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hfkr3vG6vMVr95FZ3TgG6ClhAsm.png",
@@ -23,40 +24,8 @@
       "id": "tt18224594",
       "name": "Blade Runner 2099",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "rating": 4.118,
+      "rating": 5.3,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El poder está en juego cuando los Harrigan y los Stevenson, dos familias criminales londinenses en guerra, se enfrentan en una batalla de matar o morir que amenaza con derribar imperios y arruinar vidas. Atrapado en el fuego cruzado está Harry Da Souza, el astuto \"solucionador\" tan peligroso como atractivo, que sabe muy bien dónde están las lealtades cuando las fuerzas opuestas chocan. A medida que los reinos se enfrentan, se cruzarán las líneas, y la única gracia salvadora es una garantía de vida o muerte: la familia por encima de todo.",
-      "genres": [
-        "Crimen",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6tKY8AvGrO5zh2WdaQyQf610Cf8.png",
-      "director": [],
-      "cast": [
-        "Tom Hardy",
-        "Pierce Brosnan",
-        "Paddy Considine",
-        "Joanne Froggatt",
-        "Lara Pulver",
-        "Anson Boon",
-        "Mandeep Dhillon",
-        "Jasmine Jobson"
-      ],
-      "rank": 2,
-      "id": "tt31510819",
-      "name": "Tierra de mafiosos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xOBnonAeHiZuiTPOLBFMFSPI6jy.jpg",
-      "rating": 8.683,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -83,12 +52,71 @@
         "Tyroe Muhafidin",
         "Daniel Weyman"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt7631058",
       "name": "El Señor de los Anillos: Los Anillos de Poder",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-      "rating": 7.222,
+      "rating": 7.2,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El poder está en juego cuando los Harrigan y los Stevenson, dos familias criminales londinenses en guerra, se enfrentan en una batalla de matar o morir que amenaza con derribar imperios y arruinar vidas. Atrapado en el fuego cruzado está Harry Da Souza, el astuto \"solucionador\" tan peligroso como atractivo, que sabe muy bien dónde están las lealtades cuando las fuerzas opuestas chocan. A medida que los reinos se enfrentan, se cruzarán las líneas, y la única gracia salvadora es una garantía de vida o muerte: la familia por encima de todo.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6tKY8AvGrO5zh2WdaQyQf610Cf8.png",
+      "director": [],
+      "cast": [
+        "Tom Hardy",
+        "Pierce Brosnan",
+        "Paddy Considine",
+        "Joanne Froggatt",
+        "Lara Pulver",
+        "Anson Boon",
+        "Mandeep Dhillon",
+        "Jasmine Jobson"
+      ],
+      "rank": 3,
+      "id": "tt31510819",
+      "name": "Tierra de mafiosos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xOBnonAeHiZuiTPOLBFMFSPI6jy.jpg",
+      "rating": 8.687,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sara Santano es una inspectora de hacienda que ha dedicado toda su vida a la recaudación de impuestos. Después de más de treinta años entregados a la Agencia Tributaria, decide prejubilarse. Sin embargo, el último día recibe el encargo más importante de su carrera: demostrar que Celeste, la gran estrella musical latina, reside en España y tiene que pagar aquí sus impuestos. Para ello, Sara tendrá que aparcar su vida para recorrer la de Celeste y demostrar que pasó 184 días en el país.",
+      "genres": [
+        "Comedia",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xr4kXYVKrwUOnkJ6cKLCe5V3HSF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6Vk9j8THYmm8U0nLplloaO1852x.png",
+      "director": [],
+      "cast": [
+        "Carmen Machi",
+        "Antonio 'Morris' Durán",
+        "Lucas Velasco"
+      ],
+      "rank": 4,
+      "id": "tt31262522",
+      "name": "Celeste",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eUm3gfa2diSeYHLwthY2ujRdh66.jpg",
+      "rating": 7.743,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -115,11 +143,11 @@
         "Jackson Kelly",
         "Sofia Wylie"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-      "rating": 8.031,
+      "rating": 8.051,
       "year": 2026,
       "days": null,
       "trend": {
@@ -129,25 +157,25 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sara Santano es una inspectora de hacienda que ha dedicado toda su vida a la recaudación de impuestos. Después de más de treinta años entregados a la Agencia Tributaria, decide prejubilarse. Sin embargo, el último día recibe el encargo más importante de su carrera: demostrar que Celeste, la gran estrella musical latina, reside en España y tiene que pagar aquí sus impuestos. Para ello, Sara tendrá que aparcar su vida para recorrer la de Celeste y demostrar que pasó 184 días en el país.",
+      "description": "Babylon Berlín, una serie alemana de 16 capítulos ambientada en el Berlín de los años veinte, cuando la diversión parecía no tener fin en la gran ciudad y que tiene como protagonista a un joven detective de 29 años marcado por su experiencia en la Gran Guerra, puede escribir un nuevo y gran capitulo en la historia de las producciones para televisión que se han hecho hasta la fecha en Europa, por una razón existencial: la serie es terriblemente ambiciosa.",
       "genres": [
-        "Comedia",
+        "Drama",
+        "Crimen",
         "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xr4kXYVKrwUOnkJ6cKLCe5V3HSF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6Vk9j8THYmm8U0nLplloaO1852x.png",
+      "background": "https://image.tmdb.org/t/p/w1280/7hezSIqkDjhP7MNGFN9vRkyWgO9.jpg",
       "director": [],
       "cast": [
-        "Carmen Machi",
-        "Antonio 'Morris' Durán",
-        "Lucas Velasco"
+        "Volker Bruch",
+        "Liv Lisa Fries",
+        "Ulrich Noethen"
       ],
-      "rank": 5,
-      "id": "tt31262522",
-      "name": "Celeste",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eUm3gfa2diSeYHLwthY2ujRdh66.jpg",
-      "rating": 7.743,
-      "year": 2024,
+      "rank": 6,
+      "id": "tt4378376",
+      "name": "Babylon Berlin",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hr18RHPMQSA0zbCzAZN2asIOqy5.jpg",
+      "rating": 7.8,
+      "year": 2017,
       "days": null,
       "trend": {
         "dir": "same",
@@ -175,98 +203,11 @@
         "Poorna Jagannathan",
         "Landon Valentin"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt26598805",
       "name": "Nocturno",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
-      "rating": 7.701,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Gènesi narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
-      "director": [],
-      "cast": [
-        "Ivan Massagué",
-        "Mónica López",
-        "Miquel Fernández",
-        "Carlos Cuevas",
-        "Joana Vilapuig"
-      ],
-      "rank": 7,
-      "id": "tt38483587",
-      "name": "Génesis",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg",
-      "rating": 8.3,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Esta ficción en clave de humor afronta las aventuras y conflictos cotidianos de los vecinos de un edificio de nueva construcción en las periferias de una gran ciudad. Mirador de Montepinar es un inmueble que consta de un total de diez viviendas y de cuatro locales. Sus residentes y empleados conforman un singular y heterogéneo grupo.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6hGjXUpDLAtkMYrqL3Ai1pZmj1c.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jCZfk4d0eYcQV4Yn53gM9tr1e7m.png",
-      "director": [],
-      "cast": [
-        "María Adánez",
-        "Carlos Areces",
-        "Ana Arias",
-        "Pablo Chiapella",
-        "Mamen García",
-        "Félix Gómez",
-        "Macarena Gómez",
-        "Nacho Guerreros"
-      ],
-      "rank": 8,
-      "id": "tt0922037",
-      "name": "La que se avecina",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jTIK9JdLffUbRirQ6O29J4aAdOI.jpg",
-      "rating": 8.1,
-      "year": 2007,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Emma Cruz, una abogada tenaz, se hace cargo de un caso sin resolver sobre la desaparición de dos niñas en su ciudad natal hace veinte años. Atormentada por la trágica muerte de su hermana cuando eran niñas —de la que se culpa a sí misma—, se obsesiona con resolver el caso como una forma de superar su trauma. Pero los responsables de la desaparición de las niñas no se detendrán ante nada para mantener el pasado enterrado y evitar que la verdad salga a la luz.",
-      "genres": [
-        "Misterio",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/j1eW6rSf2rpa9FqU6sg3YuUuoqE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ewzO1LD45KJM6nkPUM28YOlLeuL.png",
-      "director": [],
-      "cast": [
-        "Susana Abaitua",
-        "Jorge Bosch",
-        "Jon Olivares",
-        "Ane Gabarain",
-        "Eva Llorach"
-      ],
-      "rank": 9,
-      "id": "tt40225961",
-      "name": "Infamia",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngq8DgkTahjjMM4UGbfmPIopjUX.jpg",
-      "rating": 7.818,
+      "rating": 7.639,
       "year": 2026,
       "days": null,
       "trend": {
@@ -294,11 +235,71 @@
         "Orla Brady",
         "Henry Lewis"
       ],
-      "rank": 10,
+      "rank": 8,
       "id": "tt23112594",
       "name": "VisionQuest",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
-      "rating": 8.223,
+      "rating": 8.2,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Gènesi narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
+      "director": [],
+      "cast": [
+        "Ivan Massagué",
+        "Mónica López",
+        "Miquel Fernández",
+        "Carlos Cuevas",
+        "Joana Vilapuig"
+      ],
+      "rank": 9,
+      "id": "tt38483587",
+      "name": "Génesis",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg",
+      "rating": 8,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En el tranquilo pueblo de Pazos, Aniceto y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo, lo que le lleva al hospital a luchar por su vida. Elías, un sargento de la Guardia Civil, está convencido de que Aniceto es el autor del crimen.",
+      "genres": [
+        "Crimen",
+        "Misterio",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/93KTDcYWWcDmzayWig9qPKq5J9z.png",
+      "director": [],
+      "cast": [
+        "Tristán Ulloa",
+        "Carlos Blanco",
+        "Fer Fraga",
+        "Miguel Borines",
+        "Marta Nieto",
+        "Verónica Sánchez",
+        "Fernando Guillén Cuervo",
+        "Nacho Fresneda"
+      ],
+      "rank": 10,
+      "id": "tt38707741",
+      "name": "El crimen de Pazos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
+      "rating": 6.5,
       "year": 2026,
       "days": null,
       "trend": {
@@ -308,5 +309,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-25T21:38:53.62Z"
+  "rankingUpdatedAt": "2026-11-26T21:38:27.818Z"
 }
