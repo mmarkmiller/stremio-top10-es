@@ -2,37 +2,8 @@
   "country": "united-states",
   "key": "hbo",
   "list": "series",
-  "date": "202611272348",
+  "date": "202611282217",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "Las aventuras de seis jóvenes neoyorquinos unidos por una divertida amistad. Entre el amor, el trabajo y la familia, comparten sus alegrías y preocupaciones en el Central Perk, su café favorito.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yk1Xj2CdDYtRZfFIDWSvWIXU7WS.png",
-      "director": [],
-      "cast": [
-        "Jennifer Aniston",
-        "Courteney Cox",
-        "Lisa Kudrow",
-        "Matt LeBlanc",
-        "Matthew Perry",
-        "David Schwimmer"
-      ],
-      "rank": 1,
-      "id": "tt0108778",
-      "name": "Friends",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rkKCSlr8OH5tbKEdgwtzvEiemrl.jpg",
-      "rating": 8.403,
-      "year": 1994,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?",
@@ -52,12 +23,41 @@
         "Blake Ritson",
         "Simon Jones"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt4406178",
       "name": "La edad dorada",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
-      "rating": 7.7,
+      "rating": 7.686,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Las aventuras de seis jóvenes neoyorquinos unidos por una divertida amistad. Entre el amor, el trabajo y la familia, comparten sus alegrías y preocupaciones en el Central Perk, su café favorito.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yk1Xj2CdDYtRZfFIDWSvWIXU7WS.png",
+      "director": [],
+      "cast": [
+        "Jennifer Aniston",
+        "Courteney Cox",
+        "Lisa Kudrow",
+        "Matt LeBlanc",
+        "Matthew Perry",
+        "David Schwimmer"
+      ],
+      "rank": 2,
+      "id": "tt0108778",
+      "name": "Friends",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rkKCSlr8OH5tbKEdgwtzvEiemrl.jpg",
+      "rating": 8.4,
+      "year": 1994,
       "days": null,
       "trend": {
         "dir": "same",
@@ -93,6 +93,39 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Nochebuena de 1976. Nieve, silencio y oscuridad. Tres jóvenes mueren bajo las ruedas de un autobús mientras regresan de la misa del gallo: una chica embarazada, su esposo y su hermano menor. Nadie vio nada. O nadie quiere hablar. En lugar de respuestas, se levanta un férreo muro de silencio en toda la comunidad. Aunque el caso es cerrado oficialmente como un trágico accidente, la madre de las víctimas y un joven policía, Henryk Maczek, se niegan a creer en la versión oficial. Él arriesga su carrera; ella, lo único que le queda en la vida. Cuanto más profundo excavan, más información impactante sale a la superficie. Y la verdad... podría resultar mucho peor que la mentira.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/eAEHeiCnGGDH6yuwXDziQuZcSw1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jqWj9tAv53BNZShXv8gGmpEJwWV.png",
+      "director": [],
+      "cast": [
+        "Tomasz Schuchardt",
+        "Adam Woronowicz",
+        "Justyna Wasilewska",
+        "Tomasz Włosok",
+        "Dariusz Chojnacki",
+        "Łukasz Simlat",
+        "Jędrzej Hycnar",
+        "Ewelina Starejki"
+      ],
+      "rank": 4,
+      "id": "tt38961437",
+      "name": "Noche de Paz",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x2a7JsINbxOLiPUGEjFjOFApt7l.jpg",
+      "rating": 7.9,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Una serie antológica ambientada en el elitista mundo de la abogacía londinense que sigue a dos bufetes rivales, Cathcarts y Taylor & Byrne, mientras se enfrentan en una batalla legal diferente que acapara titulares cada temporada.",
       "genres": [
         "Drama"
@@ -110,37 +143,12 @@
         "Archie Renaux",
         "Emma Laird"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt37972251",
       "name": "WAR",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/df111eu7t3yAcRZLi2LO2dm3dUI.jpg",
       "rating": 7.3,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Nathan Fielder regresa a la televisión en una nueva serie que explora hasta dónde llegará un hombre para reducir las incertidumbres de la vida cotidiana. Con un equipo de construcción, una legión de actores y recursos aparentemente ilimitados, Fielder permite que la gente común se prepare para los momentos más importantes de la vida \"ensayándolos\" en simulaciones cuidadosamente diseñadas por él mismo. Cuando un solo paso en falso podría destrozar todo tu mundo, ¿por qué dejar la vida al azar?",
-      "genres": [
-        "Comedia",
-        "Documental"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/z9AwN7KmtnbVOqxWSL5zyVHby14.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gk81m2K7oo7Owdc8upmYmT7rQCW.png",
-      "director": [],
-      "cast": [
-        "Nathan Fielder"
-      ],
-      "rank": 5,
-      "id": "tt10802170",
-      "name": "Los ensayos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/atOSF8y9MNn50gu3NYdTM8AumRJ.jpg",
-      "rating": 7.961,
-      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -170,7 +178,7 @@
       "id": "tt31938062",
       "name": "The Pitt",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-      "rating": 8.726,
+      "rating": 8.718,
       "year": 2025,
       "days": null,
       "trend": {
@@ -180,29 +188,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Schitt's Creek es una comedia creada por el actor y comico Eugene Levy (American Pie Doce fuera de casa) que sigue los avatares de los Rose Una familia de ricos que pierde todo su dinero después de que su gerente de negocios sea condenado por fraude y ellos despojados de sus posesiones para pagar las deudas Lo único que les ha dejado el gobierno es una localidad llamada Schitt's Creek que el padre de familia Johnny Rose compro como una broma para su hijo No les queda otra que alojarse alli para empezar de cero rodeados de lo que consideran gente maleducada grosera y analfabeta presionados por un alcalde de lo mas extravagante Mientras intentan adaptarse a un entorno hostil y desconocido pronto se dan cuenta de que los verdaderos bichos raros del pueblo podrían ser ellos.",
+      "description": "Un grupo de profesores llenos de vocación, con una directora sorda, en su día a día mientras intentan apañárselas con el sistema de educación pública de Filadelfia. Pese a todos los obstáculos que se les ponen por delante, no tiran la toalla a la hora de intentar que sus alumnos logren el éxito en la vida. Aunque a estos increíbles esclavos del sistema público les paguen poco y algunas cosas les vengan grandes, adoran su trabajo, por mucho que la predisposición del distrito escolar por mejorar la educación de los niños brille por su ausencia.",
       "genres": [
         "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ftNmVV8LuNVmtB8mzoUTucozVKE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1VUHjXi1kaw58X2e53lWqSltjQ6.png",
+      "background": "https://image.tmdb.org/t/p/w1280/72NiRKJ1Xz5awTdV9MgS1jifJLn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nbi2NBv6vFNrO0mHn9k9m7pbKkl.png",
       "director": [],
       "cast": [
-        "Eugene Levy",
-        "Catherine O'Hara",
-        "Dan Levy",
-        "Annie Murphy",
-        "Emily Hampshire",
-        "Chris Elliott",
-        "Jennifer Robertson",
-        "Noah Reid"
+        "Quinta Brunson",
+        "Tyler James Williams",
+        "Sheryl Lee Ralph",
+        "Lisa Ann Walter",
+        "Chris Perfetti",
+        "Janelle James",
+        "William Stanford Davis"
       ],
       "rank": 7,
-      "id": "tt3526078",
-      "name": "Schitt's Creek",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iRfSzrPS5VYWQv7KVSEg2BZZL6C.jpg",
-      "rating": 7.805,
-      "year": 2015,
+      "id": "tt14218830",
+      "name": "Colegio Abbott",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Wzg87NuYttqYqZKLbQMtQXKy6o.jpg",
+      "rating": 7.526,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -263,7 +270,7 @@
       "id": "tt0200276",
       "name": "El ala oeste de la Casa Blanca",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/l9Nu2p9kg9xdEqxvrMpv483EFoH.jpg",
-      "rating": 8.265,
+      "rating": 8.256,
       "year": 1999,
       "days": null,
       "trend": {
@@ -273,31 +280,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Nochebuena de 1976. Nieve, silencio y oscuridad. Tres jóvenes mueren bajo las ruedas de un autobús mientras regresan de la misa del gallo: una chica embarazada, su esposo y su hermano menor. Nadie vio nada. O nadie quiere hablar. En lugar de respuestas, se levanta un férreo muro de silencio en toda la comunidad. Aunque el caso es cerrado oficialmente como un trágico accidente, la madre de las víctimas y un joven policía, Henryk Maczek, se niegan a creer en la versión oficial. Él arriesga su carrera; ella, lo único que le queda en la vida. Cuanto más profundo excavan, más información impactante sale a la superficie. Y la verdad... podría resultar mucho peor que la mentira.",
+      "description": "Schitt's Creek es una comedia creada por el actor y comico Eugene Levy (American Pie Doce fuera de casa) que sigue los avatares de los Rose Una familia de ricos que pierde todo su dinero después de que su gerente de negocios sea condenado por fraude y ellos despojados de sus posesiones para pagar las deudas Lo único que les ha dejado el gobierno es una localidad llamada Schitt's Creek que el padre de familia Johnny Rose compro como una broma para su hijo No les queda otra que alojarse alli para empezar de cero rodeados de lo que consideran gente maleducada grosera y analfabeta presionados por un alcalde de lo mas extravagante Mientras intentan adaptarse a un entorno hostil y desconocido pronto se dan cuenta de que los verdaderos bichos raros del pueblo podrían ser ellos.",
       "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/eAEHeiCnGGDH6yuwXDziQuZcSw1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jqWj9tAv53BNZShXv8gGmpEJwWV.png",
+      "background": "https://image.tmdb.org/t/p/w1280/ftNmVV8LuNVmtB8mzoUTucozVKE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1VUHjXi1kaw58X2e53lWqSltjQ6.png",
       "director": [],
       "cast": [
-        "Tomasz Schuchardt",
-        "Adam Woronowicz",
-        "Justyna Wasilewska",
-        "Tomasz Włosok",
-        "Dariusz Chojnacki",
-        "Łukasz Simlat",
-        "Jędrzej Hycnar",
-        "Ewelina Starejki"
+        "Eugene Levy",
+        "Catherine O'Hara",
+        "Dan Levy",
+        "Annie Murphy",
+        "Emily Hampshire",
+        "Chris Elliott",
+        "Jennifer Robertson",
+        "Noah Reid"
       ],
       "rank": 10,
-      "id": "tt38961437",
-      "name": "Noche de Paz",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x2a7JsINbxOLiPUGEjFjOFApt7l.jpg",
-      "rating": 7.9,
-      "year": 2026,
+      "id": "tt3526078",
+      "name": "Schitt's Creek",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iRfSzrPS5VYWQv7KVSEg2BZZL6C.jpg",
+      "rating": 7.805,
+      "year": 2015,
       "days": null,
       "trend": {
         "dir": "same",
@@ -306,5 +311,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-27T21:39:24.725Z"
+  "rankingUpdatedAt": "2026-11-28T17:38:43.357Z"
 }

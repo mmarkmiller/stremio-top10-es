@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "series",
-  "date": "202611272348",
+  "date": "202611282217",
   "entries": [
     {
       "artworkVersion": 4,
@@ -28,7 +28,7 @@
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-      "rating": 8.051,
+      "rating": 8,
       "year": 2026,
       "days": null,
       "trend": {
@@ -59,7 +59,7 @@
       "id": "tt43613803",
       "name": "Fool Night",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
-      "rating": 8.7,
+      "rating": 8.833,
       "year": 2026,
       "days": null,
       "trend": {
@@ -91,35 +91,8 @@
       "id": "tt31038430",
       "name": "Las esposas cazadoras",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
-      "rating": 6.966,
+      "rating": 6.9,
       "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Gènesi narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
-      "director": [],
-      "cast": [
-        "Ivan Massagué",
-        "Mónica López",
-        "Miquel Fernández",
-        "Carlos Cuevas",
-        "Joana Vilapuig"
-      ],
-      "rank": 4,
-      "id": "tt38483587",
-      "name": "Génesis",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg",
-      "rating": 8,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -135,7 +108,6 @@
         "Misterio"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/aY7zv2pfk9H0QxaaL3PBjvalbKQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o01qTKBWHyYmXDaszRoDoKyA4Is.png",
       "director": [],
       "cast": [
         "Omar Sy",
@@ -146,11 +118,11 @@
         "Théo Christine",
         "Laïka Blanc-Francard"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt2531336",
       "name": "Lupin",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg",
-      "rating": 7.681,
+      "rating": 7.7,
       "year": 2021,
       "days": null,
       "trend": {
@@ -177,12 +149,39 @@
         "Andrew Buchan",
         "Ella Lily Hyland"
       ],
-      "rank": 6,
+      "rank": 5,
       "id": "tt27995113",
       "name": "Palomas negras",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
-      "rating": 7.059,
+      "rating": 7.061,
       "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Gènesi narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
+      "director": [],
+      "cast": [
+        "Ivan Massagué",
+        "Mónica López",
+        "Miquel Fernández",
+        "Carlos Cuevas",
+        "Joana Vilapuig"
+      ],
+      "rank": 6,
+      "id": "tt38483587",
+      "name": "Génesis",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg",
+      "rating": 8,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -213,7 +212,7 @@
       "id": "tt12324366",
       "name": "Percy Jackson y los dioses del Olimpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-      "rating": 7.273,
+      "rating": 7.3,
       "year": 2023,
       "days": null,
       "trend": {
@@ -246,7 +245,7 @@
       "id": "tt38707741",
       "name": "El crimen de Pazos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
-      "rating": 6.5,
+      "rating": 6.31,
       "year": 2026,
       "days": null,
       "trend": {
@@ -256,27 +255,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Las aventuras de seis jóvenes neoyorquinos unidos por una divertida amistad. Entre el amor, el trabajo y la familia, comparten sus alegrías y preocupaciones en el Central Perk, su café favorito.",
+      "description": "Cuando Eddie hereda la finca de su aristocrática familia, descubre que alberga una enorme plantación de marihuana... y que sus propietarios no piensan marcharse.",
       "genres": [
-        "Comedia"
+        "Comedia",
+        "Drama",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yk1Xj2CdDYtRZfFIDWSvWIXU7WS.png",
+      "background": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4wqf7y9Q6Qfia3wJh83kEt0JRb0.png",
       "director": [],
       "cast": [
-        "Jennifer Aniston",
-        "Courteney Cox",
-        "Lisa Kudrow",
-        "Matt LeBlanc",
-        "Matthew Perry",
-        "David Schwimmer"
+        "Theo James",
+        "Kaya Scodelario",
+        "Daniel Ings",
+        "Joely Richardson",
+        "Vinnie Jones",
+        "Giancarlo Esposito",
+        "Benedetta Porcaroli"
       ],
       "rank": 9,
-      "id": "tt0108778",
-      "name": "Friends",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rkKCSlr8OH5tbKEdgwtzvEiemrl.jpg",
-      "rating": 8.403,
-      "year": 1994,
+      "id": "tt13210838",
+      "name": "The Gentlemen: La serie",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ia3jqovfKDRlIwbXjiWY6mKUA18.jpg",
+      "rating": 7.886,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -285,30 +287,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En plena crisis internacional, una diplomática estadounidense tiene dos desafíos: su puesto de embajadora en el Reino Unido y su tenso matrimonio con un célebre político.",
+      "description": "Samantha y Jay se olvidan de la precaución cuando convierten su finca recién heredada en un alojamiento y desayuno. Llámalo planes extraviados. El lugar no solo se está desmoronando, sino que también está habitado por espíritus de residentes anteriores, a quienes solo Samantha puede ver y escuchar.",
       "genres": [
-        "Drama",
-        "War & Politics"
+        "Comedia",
+        "Sci-Fi & Fantasy"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/v6f9FUDDQfGIv8MLRQwlL0zvRjI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bvJcrMb0zzpMEhq1X1agVg5l7zX.png",
+      "background": "https://image.tmdb.org/t/p/w1280/eUnYLiU9Nzy1116hiBRFvoy0ATf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9FpgF3S5QrbQWMGMHQZAVPVUC2I.png",
       "director": [],
       "cast": [
-        "Keri Russell",
-        "Rufus Sewell",
-        "Ali Ahn",
-        "Rory Kinnear",
-        "Ato Essandoh",
-        "Bradley Whitford",
-        "Allison Janney",
-        "Nana Mensah"
+        "Rose McIver",
+        "Utkarsh Ambudkar",
+        "Brandon Scott Jones",
+        "Danielle Pinnock",
+        "Richie Moriarty",
+        "Asher Grodman",
+        "Rebecca Wisocky",
+        "Sheila Carrasco"
       ],
       "rank": 10,
-      "id": "tt17491088",
-      "name": "La diplomática",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1jEUtX0NQyZjZUt575061fKIaXm.jpg",
-      "rating": 7.649,
-      "year": 2023,
+      "id": "tt11379026",
+      "name": "Fantasmas (US)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kFiJUxYDuFzvnVoWuTcapGgSJ0y.jpg",
+      "rating": 8.125,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -317,5 +319,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-27T21:39:24.725Z"
+  "rankingUpdatedAt": "2026-11-28T17:38:43.357Z"
 }

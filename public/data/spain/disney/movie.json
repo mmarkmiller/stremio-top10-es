@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "disney",
   "list": "movie",
-  "date": "202611272348",
+  "date": "202611282217",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,45 +31,8 @@
       "id": "tt0212338",
       "name": "Los padres de ella",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bRMTF8DS5UlWTQk7eEHR3W44Ga1.jpg",
-      "rating": 6.7,
+      "rating": 6.701,
       "year": 2000,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
-      "genres": [
-        "Aventura",
-        "Ciencia ficción",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pfhSNFSTFZyTgl52npRg4eszH5U.png",
-      "runtime": "181 min",
-      "director": [
-        "Anthony Russo",
-        "Joe Russo"
-      ],
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Mark Ruffalo",
-        "Chris Hemsworth",
-        "Scarlett Johansson",
-        "Jeremy Renner",
-        "Josh Brolin",
-        "Don Cheadle"
-      ],
-      "rank": 2,
-      "id": "tt4154796",
-      "name": "Vengadores: Endgame",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
-      "rating": 8.247,
-      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -99,11 +62,11 @@
         "Angela Goethals",
         "Devin Ratray"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.5,
+      "rating": 7.474,
       "year": 1990,
       "days": null,
       "trend": {
@@ -113,34 +76,53 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando Jack Skellington, el Señor de Halloween, descubre la Navidad, se queda fascinado y decide mejorarla. Sin embargo, su visión de la festividad es totalmente contraria al espíritu navideño. Sus planes incluyen el secuestro de Santa Claus y la introducción de cambios bastante macabros. Sólo su novia Sally es consciente del error que está cometiendo.",
+      "description": "Después de los devastadores acontecimientos de Avengers: Infinity War, el universo ha quedado sumido en el caos tras las acciones de Thanos. Con la mitad de toda la vida desaparecida y la esperanza al borde de extinguirse, los Vengadores restantes deberán unirse una vez más junto a sus aliados para emprender una misión decisiva. Su objetivo: revertir las consecuencias del chasquido de Thanos y restaurar el equilibrio del universo, sin importar el sacrificio que ello implique.",
+      "genres": [],
+      "background": "https://image.tmdb.org/t/p/w1280/rap3wZflS0jpl8WpbQSYyTxPPXB.jpg",
+      "director": [],
+      "cast": [],
+      "rank": 3,
+      "id": "tmdb:1851733",
+      "name": "Vengadores Endgame Encore",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/r9bUkmUxtm87cYp1DFUAVwLTQxn.jpg",
+      "rating": 7,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
       "genres": [
-        "Fantasía",
-        "Animación",
-        "Familia"
+        "Familia",
+        "Comedia",
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xWT5F1DNxciNLEMXRl49iq8zvN7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3wkTp790LofLcOfHBzjFxscsy50.png",
-      "runtime": "75 min",
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/87Gk6cCexvE0VVRF25ppQ2STubX.png",
+      "runtime": "105 min",
       "director": [
-        "Henry Selick"
+        "Ron Howard"
       ],
       "cast": [
-        "Danny Elfman",
-        "Chris Sarandon",
-        "Catherine O'Hara",
-        "William Hickey",
-        "Glenn Shadix",
-        "Paul Reubens",
-        "Ken Page",
-        "Edward Ivory"
+        "Jim Carrey",
+        "Taylor Momsen",
+        "Jeffrey Tambor",
+        "Christine Baranski",
+        "Bill Irwin",
+        "Molly Shannon",
+        "Clint Howard",
+        "Josh Ryan Evans"
       ],
       "rank": 4,
-      "id": "tt0107688",
-      "name": "Pesadilla antes de Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pqFPpQ77VZ0moRgRRsxx7p39CS3.jpg",
-      "rating": 7.86,
-      "year": 1993,
+      "id": "tt0170016",
+      "name": "El Grinch",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
+      "rating": 6.782,
+      "year": 2000,
       "days": null,
       "trend": {
         "dir": "same",
@@ -176,7 +158,7 @@
       "id": "tt29355505",
       "name": "Toy Story 5",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-      "rating": 8.234,
+      "rating": 8.2,
       "year": 2026,
       "days": null,
       "trend": {
@@ -186,136 +168,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
+      "description": "Evelyn y Lee Abbott son una pareja con tres hijos que vive en una granja aislada de toda civilización al norte de Nueva York. Esta familia ha sobrevivido durante meses en un mundo invadido y amenazado por mortales criaturas extraterrestres que se guían por el sonido para cazar. En este contexto en el que una palabra puede significar la muerte, la familia Abbott vive silenciosamente, andan descalzos y se comunican por medio del lenguaje de señas.",
       "genres": [
-        "Familia",
-        "Comedia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/87Gk6cCexvE0VVRF25ppQ2STubX.png",
-      "runtime": "105 min",
-      "director": [
-        "Ron Howard"
-      ],
-      "cast": [
-        "Jim Carrey",
-        "Taylor Momsen",
-        "Jeffrey Tambor",
-        "Christine Baranski",
-        "Bill Irwin",
-        "Molly Shannon",
-        "Clint Howard",
-        "Josh Ryan Evans"
-      ],
-      "rank": 6,
-      "id": "tt0170016",
-      "name": "El Grinch",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
-      "rating": 6.782,
-      "year": 2000,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "James Cameron y Simcha Jacobovici van a la aventura de encontrar la ciudad perdida de Atlantis utilizando al filósofo griego Platón como un mapa del tesoro virtual.",
-      "genres": [
-        "Documental",
-        "Aventura",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yxv2rcOOQozB4LlfbL0AKsY8xzk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3xEMx9LAYcbcLOyCT9m0VX7ilRP.png",
-      "runtime": "93 min",
-      "director": [
-        "Simcha Jacobovici"
-      ],
-      "cast": [
-        "James Cameron",
-        "Simcha Jacobovici",
-        "Charles Pellegrino"
-      ],
-      "rank": 7,
-      "id": "tt6467274",
-      "name": "El Resurgir de la Atlántida",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uheYyCgkmLpgbfqwlmlaqF4GcZh.jpg",
-      "rating": 6.4,
-      "year": 2017,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El Imperio ha caído y los señores de la guerra imperiales siguen dispersos por toda la galaxia. Mientras la incipiente Nueva República trabaja para proteger todo por lo que luchó la Rebelión, ha reclutado la ayuda del legendario cazarrecompensas mandaloriano Din Djarin y su joven aprendiz Grogu.",
-      "genres": [
-        "Acción",
-        "Aventura",
+        "Terror",
+        "Drama",
         "Ciencia ficción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/6zg7A9ICOthNR2TSXlT51KvXrsA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kGa2EEs8oKQtNACtQsD273ZmP35.png",
-      "runtime": "132 min",
+      "background": "https://image.tmdb.org/t/p/w1280/roYyPiQDQKmIKUEhO912693tSja.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1gHb79kZi2HMJqDAte0CN5GFOGP.png",
+      "runtime": "91 min",
       "director": [
-        "Jon Favreau"
+        "John Krasinski"
       ],
       "cast": [
-        "Pedro Pascal",
-        "Jeremy Allen White",
-        "Sigourney Weaver",
-        "Brendan Wayne",
-        "Lateef Crowder",
-        "Steve Blum",
-        "Jonny Coyne",
-        "Matthew Willig"
+        "Emily Blunt",
+        "John Krasinski",
+        "Millicent Simmonds",
+        "Noah Jupe",
+        "Cade Woodward",
+        "Leon Russom",
+        "Rhoda Pell"
       ],
-      "rank": 8,
-      "id": "tt30825738",
-      "name": "The Mandalorian and Grogu",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sWitU9IjgFwf6y1OrI0zUaL3GNa.jpg",
-      "rating": 7.439,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Dos buenos amigos homosexuales hacen un viaje a Pines, una aldea en Fire Island de Nueva York, que es un punto de acceso para la cultura queer. En el transcurso de sus vacaciones, conocen y festejan con un grupo ecléctico de amigos.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4uwOKYaySkczmZ5C4EO50Ay3IoT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ckcVXMkVx9aalLmrOeVXDRL30zS.png",
-      "runtime": "105 min",
-      "director": [
-        "Andrew Ahn"
-      ],
-      "cast": [
-        "Joel Kim Booster",
-        "Bowen Yang",
-        "Margaret Cho",
-        "Conrad Ricamora",
-        "James Scully",
-        "Matt Rogers",
-        "Tómas Matos",
-        "Torian Miller"
-      ],
-      "rank": 9,
-      "id": "tt15218000",
-      "name": "Fire Island",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/11KDB6Cmke4g2O4WCVJc0x3wchS.jpg",
-      "rating": 6.885,
-      "year": 2022,
+      "rank": 6,
+      "id": "tt6644200",
+      "name": "Un lugar tranquilo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5pairI20KJs1SEa4Z8yAsPR779m.jpg",
+      "rating": 7.393,
+      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -345,12 +224,116 @@
         "Spencer Pickren",
         "Bradley Pickren"
       ],
-      "rank": 10,
+      "rank": 7,
       "id": "tt0290002",
       "name": "Los padres de él",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4tOfHZPfRtQnmmOxSmnTCTzTZIW.jpg",
-      "rating": 6.3,
+      "rating": 6.252,
       "year": 2004,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Dos buenos amigos homosexuales hacen un viaje a Pines, una aldea en Fire Island de Nueva York, que es un punto de acceso para la cultura queer. En el transcurso de sus vacaciones, conocen y festejan con un grupo ecléctico de amigos.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4uwOKYaySkczmZ5C4EO50Ay3IoT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ckcVXMkVx9aalLmrOeVXDRL30zS.png",
+      "runtime": "105 min",
+      "director": [
+        "Andrew Ahn"
+      ],
+      "cast": [
+        "Joel Kim Booster",
+        "Bowen Yang",
+        "Margaret Cho",
+        "Conrad Ricamora",
+        "James Scully",
+        "Matt Rogers",
+        "Tómas Matos",
+        "Torian Miller"
+      ],
+      "rank": 8,
+      "id": "tt15218000",
+      "name": "Fire Island",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/11KDB6Cmke4g2O4WCVJc0x3wchS.jpg",
+      "rating": 6.879,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En un elitista y estricto colegio privado de Nueva Inglaterra, un grupo de alumnos descubrirá la poesía, el significado de \"Carpe Diem\" -aprovechar el momento- y la importancia de perseguir los sueños, gracias a un excéntrico profesor que despierta sus mentes por medio de métodos poco convencionales.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/hpzQHv8cA7j2Dn2CphOFYmllXzj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/al96VcDWlXXHh0zohGpIhxRRLsN.png",
+      "runtime": "128 min",
+      "director": [
+        "Peter Weir"
+      ],
+      "cast": [
+        "Robin Williams",
+        "Robert Sean Leonard",
+        "Ethan Hawke",
+        "Josh Charles",
+        "Gale Hansen",
+        "Dylan Kussman",
+        "Allelon Ruggiero",
+        "James Waterston"
+      ],
+      "rank": 9,
+      "id": "tt0097165",
+      "name": "El club de los poetas muertos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vsLcmuk8KBN73spAIEwm1nLNSjc.jpg",
+      "rating": 8.293,
+      "year": 1989,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Mildred Hayes, una mujer de 50 años cuya hija adolescente ha sido violada y asesinada, decide iniciar por su cuenta una guerra contra la policía de su pueblo, Ebbing, al considerar que no hacen lo suficiente para resolver el caso y que se haga justicia. Su primer paso será contratar unas vallas publicitarias denunciando la situación y señalando al jefe de policía, William Willoughby, como responsable principal de la pasividad policial.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/huz4SOpcd2XjJiLVX6xmQZYiiDA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xb3n3zvORlCdndljQpt1uEsmyRY.png",
+      "runtime": "115 min",
+      "director": [
+        "Martin McDonagh"
+      ],
+      "cast": [
+        "Frances McDormand",
+        "Woody Harrelson",
+        "Sam Rockwell",
+        "Abbie Cornish",
+        "Lucas Hedges",
+        "Željko Ivanek",
+        "Caleb Landry Jones",
+        "Clarke Peters"
+      ],
+      "rank": 10,
+      "id": "tt5027774",
+      "name": "Tres anuncios en las afueras",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5VtVgiwgQ2DOIS1EtIPpvXLOOmG.jpg",
+      "rating": 8.048,
+      "year": 2017,
       "days": null,
       "trend": {
         "dir": "same",
@@ -359,5 +342,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-27T21:39:24.725Z"
+  "rankingUpdatedAt": "2026-11-28T17:38:43.357Z"
 }

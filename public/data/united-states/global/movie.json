@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "global",
   "list": "movie",
-  "date": "202611272348",
+  "date": "202611282217",
   "entries": [
     {
       "artworkVersion": 4,
@@ -30,80 +30,8 @@
       "id": "tt0093748",
       "name": "Mejor solo que mal acompañado",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Gpwo0Jqjvl5PIbvcEjRsmabBoX.jpg",
-      "rating": 7.252,
+      "rating": 7.256,
       "year": 1987,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Pavo, arándanos, pastel de calabaza... y la pandilla Peanuts para compartirlos. ¡Este va a ser el mejor Día de Acción de Gracias de todos los tiempos! La diversión comienza cuando Peppermint Patty se invita a sí misma y a sus amigos a la casa de Charlie Brown para una GRAN fiesta de pavo. ¡Caramba! Todo lo que nuestro héroe puede cocinar es cereal frío y tal vez tostadas. ¿Charlie Brown está condenado? No cuando Linus, Snoopy y Woodstock colaboran para salvar el Día (de Acción de Gracias). Con tan buenos amigos, Charlie Brown, y todos nosotros, tenemos muchas razones para estar agradecidos.",
-      "genres": [
-        "Animación",
-        "Comedia",
-        "Familia",
-        "Película de TV"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xCTW6uzOWasbTivZIeQc2AsEIWr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/i1ibVD1WdMNcut7l1gsa6GF7fyv.png",
-      "runtime": "25 min",
-      "director": [
-        "Bill Melendez",
-        "Phil Roman"
-      ],
-      "cast": [
-        "Todd Barbee",
-        "Robin Kohn",
-        "Stephen Shea",
-        "Hilary Momberger-Powers",
-        "Christopher DeFaria",
-        "Jimmy Ahrens",
-        "Bill Melendez",
-        "Robin Reed"
-      ],
-      "rank": 2,
-      "id": "tt0068359",
-      "name": "Es Acción de Gracias, Charlie Brown",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xmtGJz3uMqYmA6pEpZgDWMzbX2E.jpg",
-      "rating": 7.279,
-      "year": 1973,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8TNf3mbv4Wv9t6KMkxLUkCrB6SJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nDjb1KSm6bHjH1Cnuv9fkXfSTVc.png",
-      "runtime": "97 min",
-      "director": [
-        "Jeremiah S. Chechik"
-      ],
-      "cast": [
-        "Chevy Chase",
-        "Beverly D'Angelo",
-        "Juliette Lewis",
-        "Johnny Galecki",
-        "John Randolph",
-        "Diane Ladd",
-        "E.G. Marshall",
-        "Doris Roberts"
-      ],
-      "rank": 3,
-      "id": "tt0097958",
-      "name": "¡Socorro! Ya es Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-      "rating": 7.225,
-      "year": 1989,
       "days": null,
       "trend": {
         "dir": "same",
@@ -134,12 +62,49 @@
         "Daniel Tay",
         "Faizon Love"
       ],
-      "rank": 4,
+      "rank": 2,
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-      "rating": 6.7,
+      "rating": 6.675,
       "year": 2003,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Lo que en el pasado fueron los Estados Unidos, ahora es una nación llamada Panem; un imponente Capitolio ejerce un control riguroso sobre los 12 distritos que lo rodean y que están aislados entre sí. Cada distrito se ve obligado a enviar anualmente un chico y una chica entre los doce y los dieciocho años para que participen en los Hunger Games, unos juegos que son transmitidos en directo por la televisión. Se trata de una lucha a muerte, en la que sólo puede haber un superviviente. Katniss Everdeen, una joven de dieciséis años, decide sustituir a su hermana en los juegos; pero para ella, que ya ha visto la muerte de cerca, la lucha por la supervivencia es su segunda naturaleza.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Acción",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/yVBQ65YBYZ9UhzJ4NGdRgeXtyTL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hOSbWGqCYDzmNA9yfvupFtgRJ6E.png",
+      "runtime": "142 min",
+      "director": [
+        "Gary Ross"
+      ],
+      "cast": [
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Woody Harrelson",
+        "Elizabeth Banks",
+        "Liam Hemsworth",
+        "Lenny Kravitz",
+        "Stanley Tucci",
+        "Donald Sutherland"
+      ],
+      "rank": 3,
+      "id": "tt1392170",
+      "name": "Los Juegos del Hambre",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nmwpp0ykPbddqGW8WmOdBEYFImC.jpg",
+      "rating": 7.2,
+      "year": 2012,
       "days": null,
       "trend": {
         "dir": "same",
@@ -170,11 +135,11 @@
         "Hudson Meek",
         "Anne Gee Byrd"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-      "rating": 6.993,
+      "rating": 6.98,
       "year": 2026,
       "days": null,
       "trend": {
@@ -184,35 +149,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Lo que en el pasado fueron los Estados Unidos, ahora es una nación llamada Panem; un imponente Capitolio ejerce un control riguroso sobre los 12 distritos que lo rodean y que están aislados entre sí. Cada distrito se ve obligado a enviar anualmente un chico y una chica entre los doce y los dieciocho años para que participen en los Hunger Games, unos juegos que son transmitidos en directo por la televisión. Se trata de una lucha a muerte, en la que sólo puede haber un superviviente. Katniss Everdeen, una joven de dieciséis años, decide sustituir a su hermana en los juegos; pero para ella, que ya ha visto la muerte de cerca, la lucha por la supervivencia es su segunda naturaleza.",
+      "description": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
       "genres": [
-        "Ciencia ficción",
-        "Aventura",
-        "Acción",
-        "Suspense"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/yVBQ65YBYZ9UhzJ4NGdRgeXtyTL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hOSbWGqCYDzmNA9yfvupFtgRJ6E.png",
-      "runtime": "142 min",
+      "background": "https://image.tmdb.org/t/p/w1280/8TNf3mbv4Wv9t6KMkxLUkCrB6SJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nDjb1KSm6bHjH1Cnuv9fkXfSTVc.png",
+      "runtime": "97 min",
       "director": [
-        "Gary Ross"
+        "Jeremiah S. Chechik"
       ],
       "cast": [
-        "Jennifer Lawrence",
-        "Josh Hutcherson",
-        "Woody Harrelson",
-        "Elizabeth Banks",
-        "Lenny Kravitz",
-        "Stanley Tucci",
-        "Donald Sutherland",
-        "Wes Bentley"
+        "Chevy Chase",
+        "Beverly D'Angelo",
+        "Juliette Lewis",
+        "Johnny Galecki",
+        "John Randolph",
+        "Diane Ladd",
+        "E.G. Marshall",
+        "Doris Roberts"
       ],
-      "rank": 6,
-      "id": "tt1392170",
-      "name": "Los Juegos del Hambre",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nmwpp0ykPbddqGW8WmOdBEYFImC.jpg",
+      "rank": 5,
+      "id": "tt0097958",
+      "name": "¡Socorro! Ya es Navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
       "rating": 7.2,
-      "year": 2012,
+      "year": 1989,
       "days": null,
       "trend": {
         "dir": "same",
@@ -221,33 +183,68 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras un Black Friday en el que se producen disturbios que acaban en tragedia, un misterioso asesino inspirado en la festividad de Acción de Gracias aterroriza Plymouth, en Massachusetts – lugar de origen de la tristemente célebre festividad. Versión en largometraje del celebrado falso tráiler de Eli Roth para «Grindhouse».",
+      "description": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
       "genres": [
-        "Terror",
-        "Misterio"
+        "Acción",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/igwshQHV36aBkPyWp7En5P4Kn2V.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oH8Txh5WMTsuWJxJKNEiCQXxbSa.png",
-      "runtime": "107 min",
+      "background": "https://image.tmdb.org/t/p/w1280/uvYnQE4I40J5vtj2acWYWSlv672.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pSgertcFBwVeF9ihdfhdbHueekz.png",
+      "runtime": "110 min",
       "director": [
-        "Eli Roth"
+        "Tommy Wirkola"
       ],
       "cast": [
-        "Patrick Dempsey",
-        "Nell Verlaque",
-        "Addison Rae",
-        "Milo Manheim",
-        "Jalen Thomas Brooks",
-        "Tomaso Sanelli",
-        "Jenna Warren",
-        "Gabriel Davenport"
+        "David Harbour",
+        "Kristen Bell",
+        "Daniela Melchior",
+        "Jared Harris",
+        "Joe Pantoliano",
+        "Maxwell Jacob Friedman",
+        "Andrew Bachelor",
+        "Maggie Robertson"
+      ],
+      "rank": 6,
+      "id": "tt32432428",
+      "name": "Noche de paz 2",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+      "rating": 5.8,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras el ataque a Pearl Harbor, cuatro estrellas del fútbol americano se alistan en el cuerpo de Marines y descubren la importancia de la camaradería y el coste de la guerra.",
+      "genres": [
+        "Bélica",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cYwuaMhvBbmroWsNnMNXolXoPfL.png",
+      "runtime": "129 min",
+      "director": [
+        "Peter Berg"
+      ],
+      "cast": [
+        "Nicholas Galitzine",
+        "Bill Skarsgård",
+        "Ray Nicholson",
+        "Tom Francis",
+        "Brent Comer",
+        "Jack Ingram",
+        "Ella Newton",
+        "Peter Berg"
       ],
       "rank": 7,
-      "id": "tt1448754",
-      "name": "Black Friday",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aUBw4YOmew5lwsAqbOJ9CG7tmDN.jpg",
-      "rating": 6.459,
-      "year": 2023,
+      "id": "tt36413910",
+      "name": "Mosquito Bowl: Un partido en plena guerra",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
+      "rating": 7.464,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -281,43 +278,8 @@
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.5,
+      "rating": 7.474,
       "year": 1990,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras el ataque a Pearl Harbor, cuatro estrellas del fútbol americano renuncian a la fama para alistarse en el cuerpo de Marines. Durante la preparación de la brutal invasión de Okinawa, juegan un mítico partido en el que participan algunos de los mejores jugadores de la historia. Un partido que, para muchos, será el último de sus vidas.",
-      "genres": [
-        "Bélica",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/k2djfMwL3LhpvZMfPN7IFX4DG5N.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6gArUyn7iSRJWGAmS3v3nhAC3BF.png",
-      "runtime": "128 min",
-      "director": [
-        "Peter Berg"
-      ],
-      "cast": [
-        "Nicholas Galitzine",
-        "Bill Skarsgård",
-        "Ray Nicholson",
-        "Tom Francis",
-        "Brent Comer",
-        "Dominic Bogart",
-        "Jack Ingram",
-        "Ella Newton"
-      ],
-      "rank": 9,
-      "id": "tt36413910",
-      "name": "Mosquito Bowl: Un partido en plena guerra",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
-      "rating": 7.407,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -348,12 +310,48 @@
         "Priya Kansara",
         "Mia Soteriou"
       ],
-      "rank": 10,
+      "rank": 9,
       "id": "tt12042730",
       "name": "Proyecto Salvación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.617,
+      "rating": 8.616,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8GnWDLn2AhnmkQ7hlQ9NJUYobSS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1oxJNGQCEA1vw0nO0xWsqFU56nn.png",
+      "runtime": "157 min",
+      "director": [
+        "Francis Lawrence"
+      ],
+      "cast": [
+        "Tom Blyth",
+        "Rachel Zegler",
+        "Peter Dinklage",
+        "Jason Schwartzman",
+        "Hunter Schafer",
+        "Josh Rivera",
+        "Viola Davis",
+        "Fionnula Flanagan"
+      ],
+      "rank": 10,
+      "id": "tt10545296",
+      "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
+      "rating": 6.9,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -362,5 +360,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-27T21:39:24.725Z"
+  "rankingUpdatedAt": "2026-11-28T17:38:43.357Z"
 }

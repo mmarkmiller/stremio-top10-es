@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "prime",
   "list": "movie",
-  "date": "202611272348",
+  "date": "202611282217",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,7 @@
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-      "rating": 6.7,
+      "rating": 6.675,
       "year": 2003,
       "days": null,
       "trend": {
@@ -68,79 +68,8 @@
       "id": "tt12042730",
       "name": "Proyecto Salvación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.617,
+      "rating": 8.616,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Documental sobre el mundo del rock rodado en 1976 en el que Scorsese filma los conciertos de despedida de \"The Band\", por los que pasaron Bob Dylan, Van Morrison, Neil Young, Joni Mitchell, Neil Diamond, Eric Clapton y otras míticas figuras del rock de las últimas décadas.",
-      "genres": [
-        "Documental",
-        "Música"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/noOz8qEQKBJZ7aEk7VboOUsJyR2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/z0mhltWcY0kIpdRTPpdpTfD9Ks.png",
-      "runtime": "117 min",
-      "director": [
-        "Martin Scorsese"
-      ],
-      "cast": [
-        "Robbie Robertson",
-        "Rick Danko",
-        "Levon Helm",
-        "Richard Manuel",
-        "Garth Hudson",
-        "Eric Clapton",
-        "Neil Diamond",
-        "Bob Dylan"
-      ],
-      "rank": 3,
-      "id": "tt0077838",
-      "name": "El último vals",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2K7CFH0AIHnGrA4yQjPCoIB5CmQ.jpg",
-      "rating": 7.694,
-      "year": 1978,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Rebecca, una chica de campo, ha pasado la mayor parte de su vida en una granja en Dakota del Sur, y cuando se va a la universidad en Los Ángeles, se siente inmediatamente fuera de lugar en el intimidante entorno urbano. Se hace amiga de Crawl, un astuto fiestero, quien convence a Rebecca de quedarse en la ciudad. Cuando llegan las vacaciones de Acción de Gracias, Rebecca, que ya no es una inocente campesina, invita a Crawl a volver a Dakota del Sur, donde finge ser su prometido.",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pV1Kdxjk05NfTUtfXB3ZZyD95s0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xKnarvkE0Tk2iVAEUrPg42lUc8v.png",
-      "runtime": "95 min",
-      "director": [
-        "Steve Rash"
-      ],
-      "cast": [
-        "Pauly Shore",
-        "Carla Gugino",
-        "Lane Smith",
-        "Tiffani Thiessen",
-        "Cindy Pickett",
-        "Mason Adams",
-        "Patrick Renna",
-        "Dennis Burkley"
-      ],
-      "rank": 4,
-      "id": "tt0108186",
-      "name": "¡Menudo yerno!",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gSHbvmGLFuqMYkjPTaWei0qNy9g.jpg",
-      "rating": 6.008,
-      "year": 1993,
       "days": null,
       "trend": {
         "dir": "same",
@@ -170,12 +99,46 @@
         "De'voreaux White",
         "William Atherton"
       ],
-      "rank": 5,
+      "rank": 3,
       "id": "tt0095016",
       "name": "Jungla de cristal",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-      "rating": 7.817,
+      "rating": 7.8,
       "year": 1988,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Rocky Balboa es un desconocido boxeador a quien se le ofrece la posibilidad de pelear por el título mundial de los pesos pesados. Con mucha fuerza de voluntad, Rocky se preparará concienzudamente para este combate, y también para los cambios que producirá en su vida.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wC36tEU7AqP5llAvjXkZhZ248tX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4ZMlbEpP1gY7QkW5UdeoVwk814x.png",
+      "runtime": "119 min",
+      "director": [
+        "John G. Avildsen"
+      ],
+      "cast": [
+        "Sylvester Stallone",
+        "Talia Shire",
+        "Burt Young",
+        "Carl Weathers",
+        "Burgess Meredith",
+        "Thayer David",
+        "Joe Spinell",
+        "Jimmy Gambina"
+      ],
+      "rank": 4,
+      "id": "tt0075148",
+      "name": "Rocky",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yyoGappf3WxXRrHz23yNbH2MffI.jpg",
+      "rating": 7.804,
+      "year": 1976,
       "days": null,
       "trend": {
         "dir": "same",
@@ -206,11 +169,11 @@
         "Julia Butters",
         "Austin Butler"
       ],
-      "rank": 6,
+      "rank": 5,
       "id": "tt7131622",
       "name": "Érase una vez en… Hollywood",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
-      "rating": 7.416,
+      "rating": 7.417,
       "year": 2019,
       "days": null,
       "trend": {
@@ -220,32 +183,66 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Rocky Balboa es un desconocido boxeador a quien se le ofrece la posibilidad de pelear por el título mundial de los pesos pesados. Con mucha fuerza de voluntad, Rocky se preparará concienzudamente para este combate, y también para los cambios que producirá en su vida.",
+      "description": "Han pasado 30 años desde los acontecimientos ocurridos en Blade Runner (1982). El oficial K, un blade runner caza-replicantes del Departamento de Policía de Los Ángeles, descubre un secreto que ha estado enterrado durante mucho tiempo y que tiene el potencial de llevar a la sociedad al caos. Su investigación le conducirá a la búsqueda del legendario Rick Deckard, un antiguo blade runner en paradero desconocido, que lleva desaparecido 30 años.",
       "genres": [
+        "Ciencia ficción",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/wC36tEU7AqP5llAvjXkZhZ248tX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4ZMlbEpP1gY7QkW5UdeoVwk814x.png",
-      "runtime": "119 min",
+      "background": "https://image.tmdb.org/t/p/w1280/mVr0UiqyltcfqxbAUcLl9zWL8ah.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ojKJKVgQ1S4ycPILfTLN5S79Fc1.png",
+      "runtime": "164 min",
       "director": [
-        "John G. Avildsen"
+        "Denis Villeneuve"
       ],
       "cast": [
-        "Sylvester Stallone",
-        "Talia Shire",
-        "Burt Young",
-        "Carl Weathers",
-        "Burgess Meredith",
-        "Thayer David",
-        "Joe Spinell",
-        "Jimmy Gambina"
+        "Ryan Gosling",
+        "Harrison Ford",
+        "Ana de Armas",
+        "Dave Bautista",
+        "Robin Wright",
+        "Sylvia Hoeks",
+        "Mackenzie Davis",
+        "Jared Leto"
+      ],
+      "rank": 6,
+      "id": "tt1856101",
+      "name": "Blade Runner 2049",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg",
+      "rating": 7.615,
+      "year": 2017,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pxUKcVqingenVyNcHu0XwxnmYYF.jpg",
+      "runtime": "106 min",
+      "director": [
+        "Jaron Lockridge"
+      ],
+      "cast": [
+        "Ketrick \"Jazz\" Copeland",
+        "Shi Smith",
+        "Jeremy Shaw",
+        "Jalen Moffitt",
+        "Timberly Hope",
+        "Jeff Haltom",
+        "Tymika Chambliss",
+        "Steve Haltom"
       ],
       "rank": 7,
-      "id": "tt0075148",
-      "name": "Rocky",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pPUCBcsRyuMSoYLm1lUdpMEOknS.jpg",
-      "rating": 7.803,
-      "year": 1976,
+      "id": "tt27553457",
+      "name": "Betray",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ujzvLe6qDo5byYotIGLhJhrS05O.jpg",
+      "rating": 4.8,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -254,34 +251,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Narra la increíble trayectoria de John Madden junto a su mejor amigo y figura verdaderamente singular, Al Davis: desde su colaboración con los Raiders —con quienes ganaron un Super Bowl— hasta convertirse en la voz más reconocible del fútbol americano y crear la serie de videojuegos Madden NFL, conocida a nivel mundial.",
+      "description": "Dos ángeles caídos, condenados a un exilio perpetuo en Wisconsin, han encontrado la manera de regresar al paraíso, aunque ello suponga la destrucción del universo. Bethany, una trabajadora de una clínica abortista con una seria crisis de fe, será la encargada de impedírselo.",
       "genres": [
-        "Drama",
-        "Historia",
-        "Comedia"
+        "Fantasía",
+        "Comedia",
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jNbyhCjMpaTuofzIGiUvsjJs2eI.png",
-      "runtime": "112 min",
+      "background": "https://image.tmdb.org/t/p/w1280/wXzdoMyLYvz7AoXPGx5STZ1XZDd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/Xrvo9eOf7pbVpgvAxHZFycIrqH.png",
+      "runtime": "130 min",
       "director": [
-        "David O. Russell"
+        "Kevin Smith"
       ],
       "cast": [
-        "Nicolas Cage",
-        "Christian Bale",
-        "Kathryn Hahn",
-        "Sienna Miller",
-        "John Mulaney",
-        "Snoop Dogg",
-        "Shane Gillis",
-        "Marshawn Lynch"
+        "Ben Affleck",
+        "Matt Damon",
+        "Linda Fiorentino",
+        "Salma Hayek Pinault",
+        "Jason Lee",
+        "Jason Mewes",
+        "Alan Rickman",
+        "Chris Rock"
       ],
       "rank": 8,
-      "id": "tt24818230",
-      "name": "Madden",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
-      "rating": 6.5,
-      "year": 2026,
+      "id": "tt0120655",
+      "name": "Dogma",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lwmlpqGlgz51gAwBlbbSH5cPeA.jpg",
+      "rating": 6.945,
+      "year": 1999,
       "days": null,
       "trend": {
         "dir": "same",
@@ -290,69 +287,69 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Bekir está en una misión encubierta, y en su ruta de escape se cruza con una joven pianista, Sebahat. Este es el inicio de los sucesos que unirán sus destinos. Sebahat, años después, invita a sus cuatro vecinas a cenar. Ahí, las invitadas comienzan a escuchar la épica historia de amor de Sebahat, y el doloroso pasado de ella y Bekir resurge. Una relación amorosa que desafía al destino.",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xRglX7wrtaMAZTloKx41oxjtJwo.png",
-      "runtime": "122 min",
-      "director": [
-        "Özcan Deniz"
-      ],
-      "cast": [
-        "Öykü Karayel",
-        "Özcan Deniz",
-        "Nejat İşler",
-        "Helin Kandemir",
-        "Gonca Vuslateri",
-        "Tilbe Saran",
-        "Özgür Emre Yıldırım",
-        "Ceyda Düvenci"
-      ],
-      "rank": 9,
-      "id": "tt50016818",
-      "name": "La última cena",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gEnlXUpFG2dK8Roakyxcy69yphw.jpg",
-      "rating": 7.5,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Durante un desfile navideño organizado por las grandes almacenes Macy de Nueva York, el hombre que encarna a Santa Claus ha de ser sustituido porque se encuentra indispuesto. Un anciano llamado Kris Kringle es contratado para el trabajo, pero todo se complica cuando asegura que es el auténtico Santa Claus.",
+      "description": "Bob y Phil son dos tipos que acaban de volver de la Segunda Guerra Mundial. Consumados cantantes y bailarines, deciden ganarse la vida haciendo números musicales. Así conocen a una pareja de hermanas dedicadas a lo mismo. Siguiéndolas, van a parar a Vermont, a un hotel que tiene graves problemas financieros. El administrador del hotel resulta ser el antiguo jefe de los muchachos en el ejército y sus líos económicos son urgentes. Tanto como para que Bob y Phil decidan ayudarlo como mejor saben.",
       "genres": [
         "Comedia",
-        "Drama",
-        "Familia"
+        "Música",
+        "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xGoSJGwTK9KfVwN04F5021cPgXg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oNDI9uy7pn3raPqldPWvGu9D4FX.png",
-      "runtime": "96 min",
+      "background": "https://image.tmdb.org/t/p/w1280/ppDnBvf0f7vCZHRLtDjazpYHdTF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6QkXzdRqZhFUIGWUo7sa0shjKyQ.png",
+      "runtime": "120 min",
       "director": [
-        "George Seaton"
+        "Michael Curtiz"
       ],
       "cast": [
-        "Maureen O'Hara",
-        "John Payne",
-        "Edmund Gwenn",
-        "Gene Lockhart",
-        "Natalie Wood",
-        "Porter Hall",
-        "William Frawley",
-        "Jerome Cowan"
+        "Bing Crosby",
+        "Danny Kaye",
+        "Rosemary Clooney",
+        "Vera-Ellen",
+        "Dean Jagger",
+        "Mary Wickes",
+        "John Brascia",
+        "Anne Whitfield"
+      ],
+      "rank": 9,
+      "id": "tt0047673",
+      "name": "Navidades blancas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3RzpPE6lhiyEF0HdEkx1QOjGWOA.jpg",
+      "rating": 7.166,
+      "year": 1954,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Documental sobre el mundo del rock rodado en 1976 en el que Scorsese filma los conciertos de despedida de \"The Band\", por los que pasaron Bob Dylan, Van Morrison, Neil Young, Joni Mitchell, Neil Diamond, Eric Clapton y otras míticas figuras del rock de las últimas décadas.",
+      "genres": [
+        "Documental",
+        "Música"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/noOz8qEQKBJZ7aEk7VboOUsJyR2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/z0mhltWcY0kIpdRTPpdpTfD9Ks.png",
+      "runtime": "117 min",
+      "director": [
+        "Martin Scorsese"
+      ],
+      "cast": [
+        "Robbie Robertson",
+        "Rick Danko",
+        "Levon Helm",
+        "Richard Manuel",
+        "Garth Hudson",
+        "Eric Clapton",
+        "Neil Diamond",
+        "Bob Dylan"
       ],
       "rank": 10,
-      "id": "tt0039628",
-      "name": "De ilusión también se vive",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kV6xtZpp69JKy5RvFKEX0uGbP3B.jpg",
-      "rating": 7.371,
-      "year": 1947,
+      "id": "tt0077838",
+      "name": "El último vals",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2K7CFH0AIHnGrA4yQjPCoIB5CmQ.jpg",
+      "rating": 7.7,
+      "year": 1978,
       "days": null,
       "trend": {
         "dir": "same",
@@ -361,5 +358,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-27T21:39:24.725Z"
+  "rankingUpdatedAt": "2026-11-28T17:38:43.357Z"
 }
