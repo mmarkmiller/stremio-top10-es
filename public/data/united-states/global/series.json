@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "global",
   "list": "series",
-  "date": "202611282217",
+  "date": "202611292220",
   "entries": [
     {
       "artworkVersion": 4,
@@ -12,7 +12,7 @@
         "Drama"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hfkr3vG6vMVr95FZ3TgG6ClhAsm.png",
+      "logo": "https://image.tmdb.org/t/p/w500/xrnSOdILRxW10kORaO0ynlEV4mm.png",
       "director": [],
       "cast": [
         "Michelle Yeoh",
@@ -24,7 +24,35 @@
       "id": "tt18224594",
       "name": "Blade Runner 2099",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "rating": 5.655,
+      "rating": 5.8,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sigue la historia de cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo con el potencial de reescribir la historia, se ven envueltas en una peligrosa conspiración internacional.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zmdjHizKMrmOJXPnsRaCEWgbpZi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/voT8stLPjCtJxZzytBlhcNezE5J.png",
+      "director": [],
+      "cast": [
+        "Amy Poehler",
+        "Geraldine Viswanathan",
+        "Antonia Thomas",
+        "Fina Strazza",
+        "Hugh Laurie"
+      ],
+      "rank": 2,
+      "id": "tt36843594",
+      "name": "DIG",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
+      "rating": 5.9,
       "year": 2026,
       "days": null,
       "trend": {
@@ -53,11 +81,11 @@
         "Pegah Ghafoori",
         "Simon Webster"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt9813792",
       "name": "From",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "rating": 8.489,
+      "rating": 8.488,
       "year": 2022,
       "days": null,
       "trend": {
@@ -67,26 +95,25 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sigue la historia de cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo con el potencial de reescribir la historia, se ven envueltas en una peligrosa conspiración internacional.",
+      "description": "Estudio crítico de la historia del cine basado en el libro homónimo. Comparada a las \"Histoire(s) du Cinema\" de Jean Luc Godard, Cousins aborda visualmente la historia del cine desde su creación hasta nuestros días a través de 15 episodios y cientos de fragmentos cinematográficos desde la creación del cine hasta el último \"blockbuster\" norteamericano. En ellos encontramos decenas de entrevistas con los principales maestros de nuestro tiempo. Un documental producido por Film 4 para Gran Bretaña. Ha sido emitido con éxito en Reino Unido a través de Channel 4, y fue estrenado íntegro en el Festival de Toronto, además de haber sido proyectado en el MoMA de Nueva York.",
       "genres": [
-        "Comedia"
+        "Documental"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/zmdjHizKMrmOJXPnsRaCEWgbpZi.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/voT8stLPjCtJxZzytBlhcNezE5J.png",
-      "director": [],
+      "background": "https://image.tmdb.org/t/p/w1280/5ZV8kYvo5LfFmTtNGI3wJ2W6lGC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/u8avJh5ruTRzkYTDgrcajVbVoFh.png",
+      "director": [
+        "Mark Cousins"
+      ],
       "cast": [
-        "Amy Poehler",
-        "Geraldine Viswanathan",
-        "Antonia Thomas",
-        "Fina Strazza",
-        "Hugh Laurie"
+        "Mark Cousins",
+        "Mario Cordova"
       ],
-      "rank": 3,
-      "id": "tt36843594",
-      "name": "DIG",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
-      "rating": 5.9,
-      "year": 2026,
+      "rank": 4,
+      "id": "tt2044056",
+      "name": "La historia del cine: una odisea",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aRwDa2xEgbFVH3KGWT5tj07icV5.jpg",
+      "rating": 7.7,
+      "year": 2011,
       "days": null,
       "trend": {
         "dir": "same",
@@ -113,39 +140,12 @@
         "Alex Fitzalan",
         "Jaime Ray Newman"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt31038430",
       "name": "Las esposas cazadoras",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
       "rating": 6.9,
       "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Estudio crítico de la historia del cine basado en el libro homónimo. Comparada a las \"Histoire(s) du Cinema\" de Jean Luc Godard, Cousins aborda visualmente la historia del cine desde su creación hasta nuestros días a través de 15 episodios y cientos de fragmentos cinematográficos desde la creación del cine hasta el último \"blockbuster\" norteamericano. En ellos encontramos decenas de entrevistas con los principales maestros de nuestro tiempo. Un documental producido por Film 4 para Gran Bretaña. Ha sido emitido con éxito en Reino Unido a través de Channel 4, y fue estrenado íntegro en el Festival de Toronto, además de haber sido proyectado en el MoMA de Nueva York.",
-      "genres": [
-        "Documental"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5ZV8kYvo5LfFmTtNGI3wJ2W6lGC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/u8avJh5ruTRzkYTDgrcajVbVoFh.png",
-      "director": [
-        "Mark Cousins"
-      ],
-      "cast": [
-        "Mark Cousins",
-        "Mario Cordova"
-      ],
-      "rank": 5,
-      "id": "tt2044056",
-      "name": "La historia del cine: una odisea",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aRwDa2xEgbFVH3KGWT5tj07icV5.jpg",
-      "rating": 7.7,
-      "year": 2011,
       "days": null,
       "trend": {
         "dir": "same",
@@ -176,7 +176,7 @@
       "id": "tt11041332",
       "name": "Yellowjackets",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
-      "rating": 7.4,
+      "rating": 7.424,
       "year": 2021,
       "days": null,
       "trend": {
@@ -208,7 +208,7 @@
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-      "rating": 8,
+      "rating": 8.003,
       "year": 2026,
       "days": null,
       "trend": {
@@ -283,30 +283,23 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+      "description": "Un librero en Tulsa (Arizona) se convierte en periodista de investigación para destapar la corrupción local. Cuando sus pesquisas dan con conexiones siniestras, tendrá que proteger tanto a su familia como a la verdad.",
       "genres": [
+        "Comedia",
         "Crimen",
-        "Drama",
-        "Misterio"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/jgfmzwfmMh4DTqITVSdtxBKfFE5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/t6XuW8n3wM8coN5QLvIbLx1Ayl7.png",
+      "background": "https://image.tmdb.org/t/p/w1280/TMfV5xdAEZhzGN9MYXYomuhePz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sonyBptmsZNhHnCXPJZCZBHo85S.png",
       "director": [],
       "cast": [
-        "Michael C. Hall",
-        "Uma Thurman",
-        "Jack Alcott",
-        "Dan Stevens",
-        "Bokeem Woodbine",
-        "Ntare Guma Mbaho Mwine",
-        "Kadia Saraf",
-        "Dominic Fumusa"
+        "Ethan Hawke"
       ],
       "rank": 10,
-      "id": "tt33043892",
-      "name": "Dexter: Resurrección",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lZyvtYfG6RMJm3B6sjfJvcTVtFw.jpg",
-      "rating": 8.5,
+      "id": "tt31289994",
+      "name": "Verdades ocultas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jgfHT7oLJtBDlRABiTTEp2AEret.jpg",
+      "rating": 7,
       "year": 2025,
       "days": null,
       "trend": {
@@ -316,5 +309,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-28T17:38:43.357Z"
+  "rankingUpdatedAt": "2026-11-29T17:39:38.675Z"
 }

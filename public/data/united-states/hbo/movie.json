@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "hbo",
   "list": "movie",
-  "date": "202611282217",
+  "date": "202611292220",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,7 @@
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-      "rating": 6.675,
+      "rating": 6.674,
       "year": 2003,
       "days": null,
       "trend": {
@@ -68,7 +68,7 @@
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-      "rating": 6.98,
+      "rating": 6.974,
       "year": 2026,
       "days": null,
       "trend": {
@@ -102,7 +102,7 @@
       "id": "tt0097958",
       "name": "¡Socorro! Ya es Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-      "rating": 7.2,
+      "rating": 7.225,
       "year": 1989,
       "days": null,
       "trend": {
@@ -136,7 +136,7 @@
       "id": "tt14173636",
       "name": "La invitación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/21JnfyCARiRkms9AZHtTXiZKbIj.jpg",
-      "rating": 7.2,
+      "rating": 7.19,
       "year": 2026,
       "days": null,
       "trend": {
@@ -171,43 +171,7 @@
       "id": "tt33095251",
       "name": "Tony",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
-      "rating": 7.298,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una extraña puerta aparece en el sótano de una tienda de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para intentar rescatarlo.",
-      "genres": [
-        "Terror",
-        "Misterio",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/dqmMWNWfLnExDRpMtIMqI97GQFR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dIXAzWjRJC01j8yp3iRbcJYv8xE.png",
-      "runtime": "111 min",
-      "director": [
-        "Kane Parsons"
-      ],
-      "cast": [
-        "Chiwetel Ejiofor",
-        "Renate Reinsve",
-        "Finn Bennett",
-        "Lukita Maxwell",
-        "Mark Duplass",
-        "Avan Jogia",
-        "Robert Bobroczkyi",
-        "Ember Ambrose"
-      ],
-      "rank": 6,
-      "id": "tt26657236",
-      "name": "Backrooms",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
-      "rating": 6.978,
+      "rating": 7.3,
       "year": 2026,
       "days": null,
       "trend": {
@@ -238,7 +202,7 @@
         "Josh Brolin",
         "Javier Bardem"
       ],
-      "rank": 7,
+      "rank": 6,
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
@@ -252,33 +216,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Polly, Tim, y sus tres hijos son una familia moderna que se ve obligada a mudarse a la remota campiña inglesa. Poco después de su llegada, los niños descubren un árbol mágico y a sus extraordinarios y excéntricos habitantes.",
+      "description": "Una extraña puerta aparece en el sótano de una tienda de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para intentar rescatarlo.",
       "genres": [
-        "Aventura",
-        "Familia",
-        "Fantasía"
+        "Terror",
+        "Misterio",
+        "Ciencia ficción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/3o7t1gF0wbXAtELCkIcYyPXoIxA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ccIA3q1dA3iw9YGfGFY9d3IKg88.png",
-      "runtime": "110 min",
+      "background": "https://image.tmdb.org/t/p/w1280/dqmMWNWfLnExDRpMtIMqI97GQFR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dIXAzWjRJC01j8yp3iRbcJYv8xE.png",
+      "runtime": "111 min",
       "director": [
-        "Ben Gregor"
+        "Kane Parsons"
       ],
       "cast": [
-        "Billie Gadsdon",
-        "Nicola Coughlan",
-        "Delilah Bennett-Cardy",
-        "Phoenix Laroche",
-        "Nonso Anozie",
-        "Andrew Garfield",
-        "Rebecca Ferguson",
-        "Claire Foy"
+        "Chiwetel Ejiofor",
+        "Renate Reinsve",
+        "Finn Bennett",
+        "Lukita Maxwell",
+        "Mark Duplass",
+        "Avan Jogia",
+        "Robert Bobroczkyi",
+        "Ember Ambrose"
       ],
-      "rank": 8,
-      "id": "tt7734244",
-      "name": "El árbol muy muy lejano",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fpW5GntifGxAG7Js99Wdhq9K0s5.jpg",
-      "rating": 6.9,
+      "rank": 7,
+      "id": "tt26657236",
+      "name": "Backrooms",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
+      "rating": 6.978,
       "year": 2026,
       "days": null,
       "trend": {
@@ -309,11 +273,11 @@
         "Blythe Danner",
         "Jessica Alba"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt0970866",
       "name": "Ahora los padres son ellos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/c2dwe7H0jrDKEAxNxZONp8E3ITm.jpg",
-      "rating": 5.7,
+      "rating": 5.662,
       "year": 2010,
       "days": null,
       "trend": {
@@ -323,34 +287,71 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Rand es un viajante que un día regala a su hijo Billy una tierna y extraña criatura, un mogwai. El inocente regalo, sin embargo, será el origen de toda una ola de gamberradas y fechorías en un pequeño pueblo de Estados Unidos. Todo empieza cuando son infringidas, una tras otra, las tres reglas básicas que deben seguirse para cuidar a un mogwai: no darle de comer después de medianoche, no mojarlo y evitar que le dé la luz del Sol.",
+      "description": "Dos chicas jóvenes se presentan sin previo aviso en la casa de un hombre casado, dispuestas a seducirle y complicar su vida perfecta. Remake de \"Death Game (Las sádicas), dirigida por Peter S. Traynor en 1977.",
       "genres": [
-        "Fantasía",
         "Terror",
-        "Comedia"
+        "Suspense",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fbFJ5SVajGly1kCLdSjOUCM1wAA.png",
-      "runtime": "106 min",
+      "background": "https://image.tmdb.org/t/p/w1280/nJkp7hYKScmvQuqfptIIclFxZ94.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7oGxTgHz6xYXNmCUwX9wfGLmK2b.png",
+      "runtime": "99 min",
       "director": [
-        "Joe Dante"
+        "Eli Roth"
       ],
       "cast": [
-        "Zach Galligan",
-        "Phoebe Cates",
-        "Hoyt Axton",
-        "Frances Lee McCain",
-        "Corey Feldman",
-        "Keye Luke",
-        "John Louie",
-        "Dick Miller"
+        "Keanu Reeves",
+        "Lorenza Izzo",
+        "Ana de Armas",
+        "Aaron Burns",
+        "Colleen Camp",
+        "Ignacia Allamand",
+        "Antonio Quercia",
+        "Dan Baily"
+      ],
+      "rank": 9,
+      "id": "tt3605418",
+      "name": "Toc, toc",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hRDVNV7einjCZHGQJ3j6Mqcjdaa.jpg",
+      "rating": 5.386,
+      "year": 2015,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
+      "genres": [
+        "Aventura",
+        "Animación",
+        "Familia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vQuIi5iOCN3V6yg7nbP5HUiVnpK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vElEYlOkh84RVLh1ak73IURAb2J.png",
+      "runtime": "100 min",
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "cast": [
+        "Tom Hanks",
+        "Leslie Zemeckis",
+        "Eddie Deezen",
+        "Nona Gaye",
+        "Peter Scolari",
+        "Michael Jeter",
+        "Josh Hutcherson",
+        "Daryl Sabara"
       ],
       "rank": 10,
-      "id": "tt0087363",
-      "name": "Gremlins",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/73Lf0JYHyWyZQGu04wvzzM3hh0l.jpg",
-      "rating": 7.147,
-      "year": 1984,
+      "id": "tt0338348",
+      "name": "Polar Express",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+      "rating": 6.726,
+      "year": 2004,
       "days": null,
       "trend": {
         "dir": "same",
@@ -359,5 +360,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-28T17:38:43.357Z"
+  "rankingUpdatedAt": "2026-11-29T17:39:38.675Z"
 }

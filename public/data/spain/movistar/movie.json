@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "movistar",
   "list": "movie",
-  "date": "202611282217",
+  "date": "202611292220",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,8 +32,43 @@
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.9,
+      "rating": 6.944,
       "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La historia real de John Davidson. Diagnosticado con Tourette a los 15 años, señalado como loco por sus compañeros, luchó con una condición que pocos habían presenciado. Ya adulto, hizo campaña en favor del síndrome de Tourette .",
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fe6kkxaxn0mCU2gl1vfU44IYWsy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/94OyBY2Ldowi8BYjk9jrM3PM7xI.png",
+      "runtime": "120 min",
+      "director": [
+        "Kirk Jones"
+      ],
+      "cast": [
+        "Robert Aramayo",
+        "Maxine Peake",
+        "Peter Mullan",
+        "Shirley Henderson",
+        "Scott Ellis Watson",
+        "David Carlyle",
+        "Francesco Piacentini-Smith",
+        "Somerled Campbell"
+      ],
+      "rank": 2,
+      "id": "tt31514146",
+      "name": "Incontrolable (I Swear)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zKv4nZRFg84yuBtnaY8MdNf67Zr.jpg",
+      "rating": 8.283,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -64,7 +99,7 @@
         "Ellen Greene",
         "Frank Senger"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt0110413",
       "name": "El profesional (Léon)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9Ztxqq9mAeGiXDkyqXJPaACUcbd.jpg",
@@ -100,47 +135,12 @@
         "Brion James",
         "Tommy Lister Jr."
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt0119116",
       "name": "El quinto elemento",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wnps5IL8YpeJpZvciDRXt7yZF8a.jpg",
       "rating": 7.596,
       "year": 1997,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La historia real de John Davidson. Diagnosticado con Tourette a los 15 años, señalado como loco por sus compañeros, luchó con una condición que pocos habían presenciado. Ya adulto, hizo campaña en favor del síndrome de Tourette .",
-      "genres": [
-        "Drama",
-        "Historia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fe6kkxaxn0mCU2gl1vfU44IYWsy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/94OyBY2Ldowi8BYjk9jrM3PM7xI.png",
-      "runtime": "120 min",
-      "director": [
-        "Kirk Jones"
-      ],
-      "cast": [
-        "Robert Aramayo",
-        "Maxine Peake",
-        "Peter Mullan",
-        "Shirley Henderson",
-        "Scott Ellis Watson",
-        "David Carlyle",
-        "Francesco Piacentini-Smith",
-        "Somerled Campbell"
-      ],
-      "rank": 4,
-      "id": "tt31514146",
-      "name": "Incontrolable (I Swear)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zKv4nZRFg84yuBtnaY8MdNf67Zr.jpg",
-      "rating": 8.284,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -175,8 +175,114 @@
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.098,
+      "rating": 7.099,
       "year": 2003,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Anora, una joven prostituta de Brooklyn, tiene la oportunidad de vivir una historia de Cenicienta cuando conoce e impulsivamente se casa con el hijo de un oligarca. Cuando la noticia llega a Rusia, su cuento de hadas se ve amenazado, ya que los padres parten hacia Nueva York para intentar conseguir la anulación del matrimonio.",
+      "genres": [
+        "Drama",
+        "Comedia",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4YN6AfYIKyfZ1aB0cYEWROv76nU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dYVsBFfGLSCAZ9HqwOfkpgWUwTw.png",
+      "runtime": "139 min",
+      "director": [
+        "Sean Baker"
+      ],
+      "cast": [
+        "Mikey Madison",
+        "Марк Эйдельштейн",
+        "Юра Борисов",
+        "Կարեն Կարագուլյան",
+        "Վաչե Թովմասյան",
+        "Luna Sofía Miranda",
+        "Lindsey Normington",
+        "Дарья Екамасова"
+      ],
+      "rank": 6,
+      "id": "tt28607951",
+      "name": "Anora",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/n5wEFSLkm2fCtN0FVAuphrCAjf8.jpg",
+      "rating": 7.075,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Evelyn, una mujer madura que vive frustrada por su gordura y por la incomprensión de su marido, conoce en un asilo a Ninny, una anciana que le va contando poco a poco una dramática historia ocurrida en su pueblo, en Alabama. La trama gira en torno a la gran amistad entre dos mujeres y al misterioso asesinato del marido de una de ellas.",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/hgbRDIwSiQ7reWwzFtWFy0v02xo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jCHQ1Q8qwvW7vmQs9yvP9urxKy.png",
+      "runtime": "130 min",
+      "director": [
+        "Jon Avnet"
+      ],
+      "cast": [
+        "Kathy Bates",
+        "Jessica Tandy",
+        "Mary-Louise Parker",
+        "Mary Stuart Masterson",
+        "Cicely Tyson",
+        "Stan Shaw",
+        "Chris O'Donnell",
+        "Gailard Sartain"
+      ],
+      "rank": 7,
+      "id": "tt0101921",
+      "name": "Tomates verdes fritos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVWUSjYmmg4PQudX6NGPj0gbnV5.jpg",
+      "rating": 7.654,
+      "year": 1991,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un escritor especializado en historias de terror decide viajar a una posada de Irlanda con la intención de esparcir en la zona las cenizas de sus difuntos padres. Lo que no sabe es que la posada es un lugar maldito habitado por una bruja. O eso cuentan los lugareños que viven cerca del lugar...",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/arNKUmatyuAjDsO8y3BNfu7jJZc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kJ6elBOcy6eX7ixeMJncyZr2zlZ.png",
+      "runtime": "108 min",
+      "director": [
+        "Damian McCarthy"
+      ],
+      "cast": [
+        "Adam Scott",
+        "Peter Coonan",
+        "David Wilmot",
+        "Florence Ordesh",
+        "Michael Patric",
+        "Will O'Connell",
+        "Brendan Conroy",
+        "Ezra Carlisle"
+      ],
+      "rank": 8,
+      "id": "tt35672862",
+      "name": "Hokum",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hzOJEzqrOtwXbPw1U5nZMvTaljQ.jpg",
+      "rating": 6.8,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -207,11 +313,11 @@
         "Faith Delaney",
         "Tabitha Smyth"
       ],
-      "rank": 6,
+      "rank": 9,
       "id": "tt32273171",
       "name": "La muerte de Robin Hood",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/13MmRwmG5NmaMfU8qNrtgGXisiD.jpg",
-      "rating": 6.675,
+      "rating": 6.67,
       "year": 2026,
       "days": null,
       "trend": {
@@ -221,139 +327,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un hombre planea fingir su muerte y culpar al amante de su esposa por dinero del seguro. Ella trama matarlo de verdad y quedarse todo, iniciando un juego mortal.",
-      "genres": [
-        "Suspense",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/lBWfbmUj9Jw0EM1OYtDXr0B5FPW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8UgR1FD7IrRIswAgp4JGm7XW3ih.png",
-      "runtime": "96 min",
-      "director": [
-        "Martin Campbell"
-      ],
-      "cast": [
-        "Samuel L. Jackson",
-        "Eva Green",
-        "María Pedraza",
-        "Eoin Macken",
-        "Jason Fernández",
-        "Paulo Rivera",
-        "Nicole Ansari-Cox",
-        "Lee Boardman"
-      ],
-      "rank": 7,
-      "id": "tt36948232",
-      "name": "Juego de traiciones",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9YY7T2b6anGNVhmmoeqwbzbgpmE.jpg",
-      "rating": 5.725,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La cosa nunca acaba de funcionar cuando Anna y Magnus, recién separados, se reúnen con sus tres hijos en la aldea rural donde viven con la madre. Asistimos al paso de las cuatro estaciones en esa relación que se desintegra, escenas de un (ex)matrimonio que se afanan en capturar momentos cotidianos, como si de esa forma quedaran a salvo del olvido en un hipotético álbum familiar.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7xWTnediis2NYgZTq7ZndvI9JgW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rFaY7IfbdtskQlubY27KCrG2paI.png",
-      "runtime": "109 min",
-      "director": [
-        "Hlynur Pálmason"
-      ],
-      "cast": [
-        "Saga Garðarsdóttir",
-        "Sverrir Gudnason",
-        "Ída Mekkín Hlynsdóttir",
-        "Þorgils Hlynsson",
-        "Grímur Hlynsson",
-        "Ingvar E. Sigurðsson",
-        "Anders Mossling",
-        "Katla M. Þorgeirsdóttir"
-      ],
-      "rank": 8,
-      "id": "tt33381401",
-      "name": "El amor que permanece",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oopxuxdHrjHJ0hQ3kzOXwnt4psh.jpg",
-      "rating": 6.4,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El profesor Se-jeong es arrojado a una pesadilla cuando un  virus en rápida mutación se libera durante una conferencia de  biotecnología, lo que lleva a las autoridades a sellar las  instalaciones. Atrapado dentro sin escapatoria, Se-jeong, junto a un  pequeño grupo de supervivientes, debe luchar por mantenerse con vida  mientras los infectados sufren transformaciones horribles.",
-      "genres": [
-        "Terror",
-        "Acción",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hpBGCnzOvdtQoMyE48gvwp2y5yx.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/d0cAVcNi369hXwwl8PKRN3QY9nY.png",
-      "runtime": "123 min",
-      "director": [
-        "Yeon Sang-ho"
-      ],
-      "cast": [
-        "전지현",
-        "구교환",
-        "지창욱",
-        "김신록",
-        "신현빈",
-        "고수",
-        "이중옥",
-        "김종태"
-      ],
-      "rank": 9,
-      "id": "tt34385135",
-      "name": "Zona cero",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xGgRmpAVe1jmkZp5Z3SS4cKeMvp.jpg",
-      "rating": 8.167,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un capo de la droga con un marcado estilo británico intenta vender su imperio a una dinastía de multimillonarios procedentes de Oklahoma.",
+      "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
       "genres": [
         "Comedia",
-        "Crimen"
+        "Drama",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Qfawg9WT3cSbBXQgDRuWbYS9lj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/x7bVL113mPO6RI0oiMsPVrW6Jdc.png",
-      "runtime": "110 min",
+      "background": "https://image.tmdb.org/t/p/w1280/yB2hTgz9CTVYjlMWPSl3LPx5nWj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iGI91eIha7BV5qeHI3hIqY2bcIh.png",
+      "runtime": "162 min",
       "director": [
-        "Guy Ritchie"
+        "Quentin Tarantino"
       ],
       "cast": [
-        "Matthew McConaughey",
-        "Charlie Hunnam",
-        "Michelle Dockery",
-        "Jeremy Strong",
-        "Lyne Renee",
-        "Colin Farrell",
-        "Henry Golding",
-        "Tom Wu"
+        "Leonardo DiCaprio",
+        "Brad Pitt",
+        "Margot Robbie",
+        "Emile Hirsch",
+        "Margaret Qualley",
+        "Timothy Olyphant",
+        "Julia Butters",
+        "Austin Butler"
       ],
       "rank": 10,
-      "id": "tt8367814",
-      "name": "The Gentlemen: Los señores de la mafia",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nC27YUVYDF2J1GEB9IIqmh3jIvc.jpg",
-      "rating": 7.66,
-      "year": 2020,
+      "id": "tt7131622",
+      "name": "Érase una vez en… Hollywood",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
+      "rating": 7.417,
+      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -362,5 +363,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-28T17:38:43.357Z"
+  "rankingUpdatedAt": "2026-11-29T17:39:38.675Z"
 }

@@ -2,8 +2,25 @@
   "country": "spain",
   "key": "global",
   "list": "series",
-  "date": "202611282217",
+  "date": "202611292220",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "genres": [],
+      "director": [],
+      "cast": [],
+      "rank": 1,
+      "id": "tmdb:214179",
+      "name": "U.S. Navy SEALs",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2gFudkKXifsJr65gL46MZ5M6rML.jpg",
+      "rating": null,
+      "year": 1996,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
@@ -12,7 +29,7 @@
         "Drama"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hfkr3vG6vMVr95FZ3TgG6ClhAsm.png",
+      "logo": "https://image.tmdb.org/t/p/w500/xrnSOdILRxW10kORaO0ynlEV4mm.png",
       "director": [],
       "cast": [
         "Michelle Yeoh",
@@ -20,11 +37,11 @@
         "Dimitri Abold",
         "Lewis Gribben"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt18224594",
       "name": "Blade Runner 2099",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "rating": 5.655,
+      "rating": 5.8,
       "year": 2026,
       "days": null,
       "trend": {
@@ -52,11 +69,11 @@
         "Mandeep Dhillon",
         "Jasmine Jobson"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt31510819",
       "name": "Tierra de mafiosos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xOBnonAeHiZuiTPOLBFMFSPI6jy.jpg",
-      "rating": 8.692,
+      "rating": 8.684,
       "year": 2025,
       "days": null,
       "trend": {
@@ -84,7 +101,7 @@
         "Tyroe Muhafidin",
         "Daniel Weyman"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt7631058",
       "name": "El Señor de los Anillos: Los Anillos de Poder",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
@@ -111,7 +128,7 @@
         "Antonio 'Morris' Durán",
         "Lucas Velasco"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt31262522",
       "name": "Celeste",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eUm3gfa2diSeYHLwthY2ujRdh66.jpg",
@@ -143,11 +160,11 @@
         "Jackson Kelly",
         "Sofia Wylie"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-      "rating": 8,
+      "rating": 8.003,
       "year": 2026,
       "days": null,
       "trend": {
@@ -157,26 +174,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Emma Cruz, una abogada tenaz, se hace cargo de un caso sin resolver sobre la desaparición de dos niñas en su ciudad natal hace veinte años. Atormentada por la trágica muerte de su hermana cuando eran niñas —de la que se culpa a sí misma—, se obsesiona con resolver el caso como una forma de superar su trauma. Pero los responsables de la desaparición de las niñas no se detendrán ante nada para mantener el pasado enterrado y evitar que la verdad salga a la luz.",
+      "description": "En un futuro sin sol donde los humanos se convierten en plantas para crear oxígeno, un joven desesperado inicia la transformación... y destapa una conspiración muy arraigada.",
       "genres": [
-        "Misterio",
-        "Drama"
+        "Animación",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/j1eW6rSf2rpa9FqU6sg3YuUuoqE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ewzO1LD45KJM6nkPUM28YOlLeuL.png",
+      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
       "director": [],
       "cast": [
-        "Susana Abaitua",
-        "Jorge Bosch",
-        "Jon Olivares",
-        "Ane Gabarain",
-        "Eva Llorach"
+        "Koki Uchiyama",
+        "Minako Kotobuki",
+        "Junya Enoki",
+        "Aya Endo",
+        "Kiyomitsu Mizuuchi"
       ],
-      "rank": 6,
-      "id": "tt40225961",
-      "name": "Infamia",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngq8DgkTahjjMM4UGbfmPIopjUX.jpg",
-      "rating": 7.833,
+      "rank": 7,
+      "id": "tt43613803",
+      "name": "Fool Night",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
+      "rating": 8.7,
       "year": 2026,
       "days": null,
       "trend": {
@@ -205,7 +224,7 @@
         "Poorna Jagannathan",
         "Landon Valentin"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt26598805",
       "name": "Nocturno",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
@@ -219,28 +238,26 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En un futuro sin sol donde los humanos se convierten en plantas para crear oxígeno, un joven desesperado inicia la transformación... y destapa una conspiración muy arraigada.",
+      "description": "Emma Cruz, una abogada tenaz, se hace cargo de un caso sin resolver sobre la desaparición de dos niñas en su ciudad natal hace veinte años. Atormentada por la trágica muerte de su hermana cuando eran niñas —de la que se culpa a sí misma—, se obsesiona con resolver el caso como una forma de superar su trauma. Pero los responsables de la desaparición de las niñas no se detendrán ante nada para mantener el pasado enterrado y evitar que la verdad salga a la luz.",
       "genres": [
-        "Animación",
-        "Drama",
-        "Sci-Fi & Fantasy",
-        "Misterio"
+        "Misterio",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
+      "background": "https://image.tmdb.org/t/p/w1280/j1eW6rSf2rpa9FqU6sg3YuUuoqE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ewzO1LD45KJM6nkPUM28YOlLeuL.png",
       "director": [],
       "cast": [
-        "Koki Uchiyama",
-        "Minako Kotobuki",
-        "Junya Enoki",
-        "Aya Endo",
-        "Kiyomitsu Mizuuchi"
+        "Susana Abaitua",
+        "Jorge Bosch",
+        "Jon Olivares",
+        "Ane Gabarain",
+        "Eva Llorach"
       ],
-      "rank": 8,
-      "id": "tt43613803",
-      "name": "Fool Night",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7kHLQwQZKbQOZJGx1mIDYIKeBYv.jpg",
-      "rating": 8.833,
+      "rank": 9,
+      "id": "tt40225961",
+      "name": "Infamia",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngq8DgkTahjjMM4UGbfmPIopjUX.jpg",
+      "rating": 8,
       "year": 2026,
       "days": null,
       "trend": {
@@ -268,7 +285,7 @@
         "Alex Fitzalan",
         "Jaime Ray Newman"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt31038430",
       "name": "Las esposas cazadoras",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
@@ -279,35 +296,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Babylon Berlín, una serie alemana de 16 capítulos ambientada en el Berlín de los años veinte, cuando la diversión parecía no tener fin en la gran ciudad y que tiene como protagonista a un joven detective de 29 años marcado por su experiencia en la Gran Guerra, puede escribir un nuevo y gran capitulo en la historia de las producciones para televisión que se han hecho hasta la fecha en Europa, por una razón existencial: la serie es terriblemente ambiciosa.",
-      "genres": [
-        "Drama",
-        "Crimen",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7hezSIqkDjhP7MNGFN9vRkyWgO9.jpg",
-      "director": [],
-      "cast": [
-        "Volker Bruch",
-        "Liv Lisa Fries",
-        "Ulrich Noethen"
-      ],
-      "rank": 10,
-      "id": "tt4378376",
-      "name": "Babylon Berlin",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hr18RHPMQSA0zbCzAZN2asIOqy5.jpg",
-      "rating": 7.8,
-      "year": 2017,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-28T17:38:43.357Z"
+  "rankingUpdatedAt": "2026-11-29T17:39:38.675Z"
 }
