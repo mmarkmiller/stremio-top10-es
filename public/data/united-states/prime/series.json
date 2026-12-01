@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "prime",
   "list": "series",
-  "date": "202611292220",
+  "date": "202612010616",
   "entries": [
     {
       "artworkVersion": 4,
@@ -24,7 +24,7 @@
       "id": "tt18224594",
       "name": "Blade Runner 2099",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "rating": 5.8,
+      "rating": 6.134,
       "year": 2026,
       "days": null,
       "trend": {
@@ -83,8 +83,34 @@
       "id": "tt7631058",
       "name": "El Señor de los Anillos: Los Anillos de Poder",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-      "rating": 7.224,
+      "rating": 7.225,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un prisionero consumido por la culpa, un oficial con una elección imposible. ¿Qué se necesita para sobrevivir? Una tensa historia de castigo y principios, protagonizada por Sean Bean y Stephen Graham.",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/gJahHqSvFrBjjt3AX6oOL2B0yMP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aPvHXWCD04AHAxG0H7H1gkh5Ynz.png",
+      "director": [],
+      "cast": [
+        "David Tennant",
+        "Siobhan Finneran"
+      ],
+      "rank": 4,
+      "id": "tt13138834",
+      "name": "Condena",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ugqOtb5u2K6mKMPr1MpIi6PUd5Z.jpg",
+      "rating": 7.6,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -109,75 +135,12 @@
         "Merle Dandridge",
         "Karen Bryson"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt6151526",
       "name": "Legítima defensa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
-      "rating": 7.8,
+      "rating": 7.791,
       "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras la repentina y prematura muerte de su padre, Carrie se ve arrojada al despiadado ecosistema del instituto público. Tiene que enfrentarse a un escándalo de ciberacoso que sacude a toda la comunidad, la presión continua, la crueldad de la era de las redes sociales y el despertar de unos misteriosos poderes telequinéticos que la acompañan en su adolescencia.",
-      "genres": [
-        "Misterio",
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zfgGWolG1xWy7VBEUKylRAIhlXY.png",
-      "director": [],
-      "cast": [
-        "Summer H. Howell",
-        "Samantha Sloyan",
-        "Siena Agudong",
-        "Alison Thornton",
-        "Joel Oulette",
-        "Josie Totah",
-        "Arthur Conti",
-        "Thalia Dudek"
-      ],
-      "rank": 6,
-      "id": "tt11540908",
-      "name": "Carrie",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
-      "rating": 8.216,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando el exagente de la Policía Militar Jack Reacher es detenido por un asesinato que no ha cometido, se ve envuelto en una mortífera conspiración llena de policías corruptos, empresarios dudosos y políticos intrigantes. Armado solo con su ingenio, debe averiguar qué pasa en Margrave, Georgia. La primera temporada de Reacher se basa en Zona peligrosa, el superventas internacional de Lee Child.",
-      "genres": [
-        "Action & Adventure",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wrhLyiY7ksW0fQCqNpa52qiOAH8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2YkCVT6opPxKh2ogEqxVrCiFgsr.png",
-      "director": [],
-      "cast": [
-        "Alan Ritchson",
-        "Agnez Mo",
-        "Sydelle Noel",
-        "Anggun",
-        "Christopher Rodriguez Marquette",
-        "Kevin Corrigan"
-      ],
-      "rank": 7,
-      "id": "tt9288030",
-      "name": "Reacher",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6iuVqg86hJPwTWAO1TDWKLxjgn4.jpg",
-      "rating": 8.125,
-      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -198,7 +161,7 @@
       "cast": [
         "Elizabeth Tabish"
       ],
-      "rank": 8,
+      "rank": 6,
       "id": "tt5622316",
       "name": "The Chosen (Los elegidos)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
@@ -244,26 +207,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando eran niños, Sam y Dean Winchester, perdieron a su madre debido a una misteriosa y demoníaca fuerza supernatural. Posteriormente, su padre los crió para que fueran soldados. Él les enseño sobre el mal que vive en los rincones obscuros y en las carreteras secundarias de América... y también les enseñó como matarlo. Ahora los hermanos Winchester recorren el país en su Chevy Impala del '67, luchando contra todo tipo de amenaza sobrenatural que encuentran en el camino.",
+      "description": "Tras la repentina y prematura muerte de su padre, Carrie se ve arrojada al despiadado ecosistema del instituto público. Tiene que enfrentarse a un escándalo de ciberacoso que sacude a toda la comunidad, la presión continua, la crueldad de la era de las redes sociales y el despertar de unos misteriosos poderes telequinéticos que la acompañan en su adolescencia.",
       "genres": [
-        "Drama",
         "Misterio",
+        "Drama",
         "Sci-Fi & Fantasy"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/nVRyd8hlg0ZLxBn9RaI7mUMQLnz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kEeNBZVxU9rzStDr3WesCKDrzAr.png",
+      "background": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zfgGWolG1xWy7VBEUKylRAIhlXY.png",
       "director": [],
       "cast": [
-        "Jared Padalecki",
-        "Jensen Ackles",
-        "Misha Collins"
+        "Summer H. Howell",
+        "Samantha Sloyan",
+        "Siena Agudong",
+        "Alison Thornton",
+        "Joel Oulette",
+        "Josie Totah",
+        "Arthur Conti",
+        "Thalia Dudek"
       ],
       "rank": 10,
-      "id": "tt0460681",
-      "name": "Supernatural",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/a1pVeSMcb0KKvBjwuuLbd5fKZvC.jpg",
-      "rating": 8.3,
-      "year": 2005,
+      "id": "tt11540908",
+      "name": "Carrie",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
+      "rating": 8.215,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -272,5 +240,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-29T17:39:38.675Z"
+  "rankingUpdatedAt": "2026-12-01T01:38:37.331Z"
 }

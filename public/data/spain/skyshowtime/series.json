@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "skyshowtime",
   "list": "series",
-  "date": "202611292220",
+  "date": "202612010616",
   "entries": [
     {
       "artworkVersion": 4,
@@ -28,7 +28,7 @@
       "id": "tt31510819",
       "name": "Tierra de mafiosos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xOBnonAeHiZuiTPOLBFMFSPI6jy.jpg",
-      "rating": 8.684,
+      "rating": 8.7,
       "year": 2025,
       "days": null,
       "trend": {
@@ -61,8 +61,35 @@
       "id": "tt33043892",
       "name": "Dexter: Resurrección",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "rating": 8.532,
+      "rating": 8.535,
       "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sigue a un misterioso anarquista que recluta a un joven programador de computadoras (Malek) que sufre de un trastorno antisocial y se conecta a la gente pirateándolos.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4n0TZfTUSUELqRrOA8sZKWs9bWU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/e1Bo4txLWyOb44tcL0yVeLs50cv.png",
+      "director": [],
+      "cast": [
+        "Rami Malek",
+        "Christian Slater",
+        "Carly Chaikin"
+      ],
+      "rank": 3,
+      "id": "tt4158110",
+      "name": "Mr. Robot",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
+      "rating": 8.264,
+      "year": 2015,
       "days": null,
       "trend": {
         "dir": "same",
@@ -90,12 +117,67 @@
         "McKenna Quigley Harrington",
         "Frank Grillo"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt16358384",
       "name": "Tulsa King",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
       "rating": 8.324,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Ambientada en una pequeña ciudad de Michigan donde la única industria que queda son las cárceles federales, estatales y privadas, la historia sigue a la familia McClusky, los intermediarios del poder entre la policía, los delincuentes, los presos, los guardias de prisiones y los políticos, en una ciudad completamente dependiente de las prisiones.  y los prisioneros que contienen.",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/39bifj2FNytJ2m1cqOBcWMTKgmV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/c1pK0uSOO4VMISsLd0kWXIQVA5f.png",
+      "director": [],
+      "cast": [
+        "Jeremy Renner",
+        "Hugh Dillon",
+        "Tobi Bamtefa",
+        "Taylor Handley",
+        "Necar Zadegan",
+        "Derek Webster",
+        "Laura Benanti",
+        "Lennie James"
+      ],
+      "rank": 5,
+      "id": "tt11712058",
+      "name": "Mayor of Kingstown",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6rWIip9MZELAA0SKii5WqsBDCYW.jpg",
+      "rating": 7.946,
+      "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una pareja sueca vende su exitoso negocio por una cifra récord para empezar una vida de lujo en Mallorca junto a sus hijos. Listos para vivir en unas vacaciones eternas, sus vidas dan un giro inesperado durante la fiesta del 50 cumpleaños de él, que lleva a su hermano y su esposa a mudarse a la soleada isla, donde se desata el caos.",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tqk45yG9Dhi60lX7tFLAKQyWm5b.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eLQ9yynNcTeOgWROYgrGLkZiZXc.png",
+      "director": [],
+      "cast": [],
+      "rank": 6,
+      "id": "tt36220283",
+      "name": "Where the Sun Always Shines",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jMB3BNFwH0yUaSobM3nRUTYoGG6.jpg",
+      "rating": 6.7,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -123,7 +205,7 @@
         "Mo Brings Plenty",
         "Gil Birmingham"
       ],
-      "rank": 4,
+      "rank": 7,
       "id": "tt36849871",
       "name": "Marshals: Una historia de Yellowstone",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eYY0w7tyAQrwoAT6fpw8gIxeWhv.jpg",
@@ -137,62 +219,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El Chacal (Eddie Redmayne), un escurridizo y solitario asesino sin rival, se gana la vida trabajando para el mejor postor. Sin embargo, tras su último asesinato, su camino se cruza con el de una tenaz agente de inteligencia británica (Lashana Lynch), que empieza a seguirle la pista en una emocionante persecución a través de Europa, dejando un rastro de destrucción a su paso.",
+      "description": "John Dutton es el propietario del rancho más grande de Estados Unidos. Él y sus hijos entablarán una lucha sin cuartel contra una reserva india y contra el Gobierno federal de Estados Unidos que intenta expandir el parque nacional contiguo a la propiedad de los Dutton.",
       "genres": [
-        "Drama",
-        "Action & Adventure",
-        "Misterio"
+        "Western",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/v0z2jRhWWSiPmUEs0dfg7P04m6T.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6CawcOLPAlBXcWRYA3RkNdpGhYy.png",
+      "background": "https://image.tmdb.org/t/p/w1280/ynSOcgDLZfdLCZfRSYZGiTgYJVo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2u5Brr9g3YhUQp9X3pvzv927H33.png",
       "director": [],
       "cast": [
-        "Eddie Redmayne",
-        "Lashana Lynch",
-        "Eleanor Matsuura",
-        "Chukwudi Iwuji",
-        "Úrsula Corberó",
-        "Adoney Díaz Barajas",
-        "Rajko Radovic"
+        "Luke Grimes",
+        "Kelly Reilly",
+        "Wes Bentley",
+        "Cole Hauser",
+        "Kelsey Asbille",
+        "Brecken Merrill",
+        "Ryan Bingham",
+        "Finn Little"
       ],
-      "rank": 5,
-      "id": "tt24053860",
-      "name": "Chacal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/69LMkzR76BHqjQ43LW0KJo1g8RB.jpg",
-      "rating": 8.235,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cruz Manuelos, una joven infante de marina ruda pero apasionada, es reclutada para unirse al Equipo Lioness Engagement de la CIA para ayudar a acabar con una organización terrorista desde adentro. Joe, el jefe de estación del programa Lioness, tiene la tarea de capacitar, administrar y liderar a sus agentes encubiertos.",
-      "genres": [
-        "Drama",
-        "War & Politics"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sa9vB0xb3OMU6iSMkig8RBbdESq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xCXmYvX8UwggLh0h3I1A1fbHBxI.png",
-      "director": [],
-      "cast": [
-        "Zoe Saldaña",
-        "Laysla De Oliveira",
-        "Dave Annable",
-        "Jill Wagner",
-        "LaMonica Garrett",
-        "James Jordan",
-        "Génesis Rodríguez",
-        "Michael Kelly"
-      ],
-      "rank": 6,
-      "id": "tt13111078",
-      "name": "Operaciones Especiales: Lioness",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d0r0rxI9UjMVvD5Krc5oET2O0gU.jpg",
-      "rating": 8.268,
-      "year": 2023,
+      "rank": 8,
+      "id": "tt4236770",
+      "name": "Yellowstone",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
+      "rating": 8.284,
+      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -220,11 +270,11 @@
         "Desmond Harrington",
         "C.S. Lee"
       ],
-      "rank": 7,
+      "rank": 9,
       "id": "tt0773262",
       "name": "Dexter",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
-      "rating": 8.243,
+      "rating": 8.244,
       "year": 2006,
       "days": null,
       "trend": {
@@ -247,7 +297,7 @@
         "Nathan Fielder",
         "Benny Safdie"
       ],
-      "rank": 8,
+      "rank": 10,
       "id": "tt13623608",
       "name": "La maldición",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k2qJPaGFdyFXEEJpwG5HrmeNpjv.jpg",
@@ -258,65 +308,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El excéntrico agente del FBI Dale Cooper llega a Twin Peaks, una pequeña población montañosa, para investigar el brutal asesinato de la joven y bella Laura Palmer, la chica más popular del instituto de la localidad. Con la ayuda del sheriff del pueblo, el amable Harry S. Truman, el agente Cooper comienza a interrogar a los habitantes del pueblo y va descubriendo poco a poco que muchos de ellos esconden oscuros y misteriosos secretos.",
-      "genres": [
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jdl9v9qnozlMAux1CRn0qAewlCM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7FIVhfOPEjgb4Wver9Cfy9ETMTM.png",
-      "director": [],
-      "cast": [
-        "Kyle MacLachlan"
-      ],
-      "rank": 9,
-      "id": "tt0098936",
-      "name": "Twin Peaks",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
-      "rating": 8.334,
-      "year": 1990,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "John Dutton es el propietario del rancho más grande de Estados Unidos. Él y sus hijos entablarán una lucha sin cuartel contra una reserva india y contra el Gobierno federal de Estados Unidos que intenta expandir el parque nacional contiguo a la propiedad de los Dutton.",
-      "genres": [
-        "Western",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ynSOcgDLZfdLCZfRSYZGiTgYJVo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2u5Brr9g3YhUQp9X3pvzv927H33.png",
-      "director": [],
-      "cast": [
-        "Luke Grimes",
-        "Kelly Reilly",
-        "Wes Bentley",
-        "Cole Hauser",
-        "Kelsey Asbille",
-        "Brecken Merrill",
-        "Ryan Bingham",
-        "Finn Little"
-      ],
-      "rank": 10,
-      "id": "tt4236770",
-      "name": "Yellowstone",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
-      "rating": 8.284,
-      "year": 2018,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-29T17:39:38.675Z"
+  "rankingUpdatedAt": "2026-12-01T01:38:37.331Z"
 }

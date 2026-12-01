@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "disney",
   "list": "movie",
-  "date": "202611292220",
+  "date": "202612010616",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,7 +31,7 @@
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.474,
+      "rating": 7.473,
       "year": 1990,
       "days": null,
       "trend": {
@@ -45,11 +45,11 @@
       "genres": [
         "Romance",
         "Comedia",
-        "Familia",
         "Película de TV"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/vp62d2pIFGMZ8NUXFD6meufC3pU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kjNG0aV172bapbIF5mIJnlaLYkn.png",
+      "runtime": "85 min",
       "director": [
         "Ryan Landels"
       ],
@@ -67,8 +67,82 @@
       "id": "tt39126701",
       "name": "Holiday Ever After: Un deseo de Navidad en Disney",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1Fgnu9qD4sshTWdow5TCxLpU0oh.jpg",
-      "rating": 6.8,
+      "rating": 7.5,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Austria, 1938. Maria es una alegre novicia que abandona la abadía de Salzburgo para convertirse en la institutriz de los siete hijos de un militar retirado, el capitán Von Trapp, viudo desde hace poco tiempo. La casa de los Von Trapp funciona como un cuartel, pero Maria consigue devolver la alegría a los niños y ganarse su respeto y cariño.",
+      "genres": [
+        "Drama",
+        "Familia",
+        "Música",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/m5n1nguLC3pTJLPKhN5Ek0aNT6E.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tmBP9Z6XwWApOpFCKYH47cotqde.png",
+      "runtime": "174 min",
+      "director": [
+        "Robert Wise"
+      ],
+      "cast": [
+        "Julie Andrews",
+        "Christopher Plummer",
+        "Eleanor Parker",
+        "Charmian Carr",
+        "Nicholas Hammond",
+        "Heather Menzies",
+        "Angela Cartwright",
+        "Debbie Turner"
+      ],
+      "rank": 3,
+      "id": "tt0059742",
+      "name": "Sonrisas y lágrimas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3mYxH1mwSmNoyZF4xvDvcEpH18F.jpg",
+      "rating": 7.729,
+      "year": 1965,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Scott Calvin es el padre divorciado de Charlie. La relación entre ellos se ha vuelto insoportable, pero en Nochebuena Santa Claus muere al caer del techo de su casa. Con la ayuda de Charlie, Scott será capaz de reemplazarle temporalmente.",
+      "genres": [
+        "Fantasía",
+        "Drama",
+        "Comedia",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rcQZmnhcb6P4mkgJAHnCYp3c1gp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/32bN5Gjac28xiAfF6FOZ12d1esu.png",
+      "runtime": "97 min",
+      "director": [
+        "John Pasquin"
+      ],
+      "cast": [
+        "Tim Allen",
+        "Judge Reinhold",
+        "Wendy Crewson",
+        "Eric Lloyd",
+        "David Krumholtz",
+        "Larry Brandenburg",
+        "Mary Gross",
+        "Paige Tamada"
+      ],
+      "rank": 4,
+      "id": "tt0111070",
+      "name": "¡Vaya Santa Claus!",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MeuzcdtXtZtrggxq53ew5p1Ekb.jpg",
+      "rating": 6.538,
+      "year": 1994,
       "days": null,
       "trend": {
         "dir": "same",
@@ -101,7 +175,7 @@
         "Don Austen",
         "Jessica Fox"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt0104940",
       "name": "Los Teleñecos en Cuento de Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uhkXuYx2V8epfkoS9CzoPsFNAH.jpg",
@@ -137,11 +211,11 @@
         "William Frawley",
         "Jerome Cowan"
       ],
-      "rank": 4,
+      "rank": 6,
       "id": "tt0039628",
       "name": "De ilusión también se vive",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kV6xtZpp69JKy5RvFKEX0uGbP3B.jpg",
-      "rating": 7.371,
+      "rating": 7.372,
       "year": 1947,
       "days": null,
       "trend": {
@@ -151,35 +225,70 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Scott Calvin es el padre divorciado de Charlie. La relación entre ellos se ha vuelto insoportable, pero en Nochebuena Santa Claus muere al caer del techo de su casa. Con la ayuda de Charlie, Scott será capaz de reemplazarle temporalmente.",
+      "description": "Howard Langston es un atareado hombre de negocios que llega tarde a la clase de karate de su hijo Jamie. Para que le perdone le promete que le regalará lo que le pida por navidad: Jamie le pide un muñeco Turboman. El problema es que el juguete es el más popular y está agotado en todas las jugueterías. Con sólo unas pocas horas para Navidad, Howie inicia una cómica odisea por toda la ciudad a la caza y captura del preciado objeto.",
       "genres": [
-        "Fantasía",
-        "Drama",
-        "Comedia",
-        "Familia"
+        "Familia",
+        "Aventura",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rcQZmnhcb6P4mkgJAHnCYp3c1gp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/32bN5Gjac28xiAfF6FOZ12d1esu.png",
-      "runtime": "97 min",
+      "background": "https://image.tmdb.org/t/p/w1280/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/amy7uA0VHDbEBjOVenycepqEvW0.png",
+      "runtime": "89 min",
       "director": [
-        "John Pasquin"
+        "Brian Levant"
       ],
       "cast": [
-        "Tim Allen",
-        "Judge Reinhold",
-        "Wendy Crewson",
-        "Eric Lloyd",
-        "David Krumholtz",
-        "Larry Brandenburg",
-        "Mary Gross",
-        "Paige Tamada"
+        "Arnold Schwarzenegger",
+        "Sinbad",
+        "Phil Hartman",
+        "Jake Lloyd",
+        "Rita Wilson",
+        "Robert Conrad",
+        "Martin Mull",
+        "Jim Belushi"
       ],
-      "rank": 5,
-      "id": "tt0111070",
-      "name": "¡Vaya Santa Claus!",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MeuzcdtXtZtrggxq53ew5p1Ekb.jpg",
-      "rating": 6.539,
-      "year": 1994,
+      "rank": 7,
+      "id": "tt0116705",
+      "name": "Un padre en apuros",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg",
+      "rating": 6.083,
+      "year": 1996,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+      "genres": [
+        "Comedia",
+        "Familia",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/iTNS4nPPPnqGRdbnbSpnJLjg3pT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ohoC5TdWmkUedRGElebBpYUiuyI.png",
+      "runtime": "120 min",
+      "director": [
+        "Chris Columbus"
+      ],
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern",
+        "Catherine O'Hara",
+        "John Heard",
+        "Brenda Fricker",
+        "Tim Curry",
+        "Devin Ratray"
+      ],
+      "rank": 8,
+      "id": "tt0104431",
+      "name": "Solo en casa 2: Perdido en Nueva York",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
+      "rating": 6.802,
+      "year": 1992,
       "days": null,
       "trend": {
         "dir": "same",
@@ -211,157 +320,12 @@
         "Shelby Rabara",
         "Mykal-Michelle Harris"
       ],
-      "rank": 6,
+      "rank": 9,
       "id": "tt29355505",
       "name": "Toy Story 5",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-      "rating": 8.234,
+      "rating": 8.233,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
-      "genres": [
-        "Comedia",
-        "Familia",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/iTNS4nPPPnqGRdbnbSpnJLjg3pT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ohoC5TdWmkUedRGElebBpYUiuyI.png",
-      "runtime": "120 min",
-      "director": [
-        "Chris Columbus"
-      ],
-      "cast": [
-        "Macaulay Culkin",
-        "Joe Pesci",
-        "Daniel Stern",
-        "Catherine O'Hara",
-        "John Heard",
-        "Brenda Fricker",
-        "Tim Curry",
-        "Devin Ratray"
-      ],
-      "rank": 7,
-      "id": "tt0104431",
-      "name": "Solo en casa 2: Perdido en Nueva York",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
-      "rating": 6.801,
-      "year": 1992,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Howard Langston es un atareado hombre de negocios que llega tarde a la clase de karate de su hijo Jamie. Para que le perdone le promete que le regalará lo que le pida por navidad: Jamie le pide un muñeco Turboman. El problema es que el juguete es el más popular y está agotado en todas las jugueterías. Con sólo unas pocas horas para Navidad, Howie inicia una cómica odisea por toda la ciudad a la caza y captura del preciado objeto.",
-      "genres": [
-        "Familia",
-        "Aventura",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/amy7uA0VHDbEBjOVenycepqEvW0.png",
-      "runtime": "89 min",
-      "director": [
-        "Brian Levant"
-      ],
-      "cast": [
-        "Arnold Schwarzenegger",
-        "Sinbad",
-        "Phil Hartman",
-        "Jake Lloyd",
-        "Rita Wilson",
-        "Robert Conrad",
-        "Martin Mull",
-        "Jim Belushi"
-      ],
-      "rank": 8,
-      "id": "tt0116705",
-      "name": "Un padre en apuros",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg",
-      "rating": 6.083,
-      "year": 1996,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El Imperio ha caído y los señores de la guerra imperiales siguen dispersos por toda la galaxia. Mientras la incipiente Nueva República trabaja para proteger todo por lo que luchó la Rebelión, ha reclutado la ayuda del legendario cazarrecompensas mandaloriano Din Djarin y su joven aprendiz Grogu.",
-      "genres": [
-        "Acción",
-        "Aventura",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6zg7A9ICOthNR2TSXlT51KvXrsA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kGa2EEs8oKQtNACtQsD273ZmP35.png",
-      "runtime": "132 min",
-      "director": [
-        "Jon Favreau"
-      ],
-      "cast": [
-        "Pedro Pascal",
-        "Jeremy Allen White",
-        "Sigourney Weaver",
-        "Brendan Wayne",
-        "Lateef Crowder",
-        "Steve Blum",
-        "Jonny Coyne",
-        "Matthew Willig"
-      ],
-      "rank": 9,
-      "id": "tt30825738",
-      "name": "The Mandalorian and Grogu",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sWitU9IjgFwf6y1OrI0zUaL3GNa.jpg",
-      "rating": 7.438,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Después de buscar fortuna durante cinco años, Westley retorna a su tierra para casarse con su amada, la bella Buttercup, a la que había jurado amor eterno. Sin embargo, para recuperarla habrá de enfrentarse a Vizzini y sus esbirros. Una vez derrotados éstos, tendrá que superar el peor de los obstáculos: el príncipe Humperdinck pretende desposar a la desdichada Buttercup, pese a que ella no lo ama, ya que sigue enamorada de Westley.",
-      "genres": [
-        "Fantasía",
-        "Comedia",
-        "Romance",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/aQ2ZbNqIaecoQsryNe33UmDtms.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qXFpMxTlPJ7kztOPCAAiPOSjL1V.png",
-      "runtime": "98 min",
-      "director": [
-        "Rob Reiner"
-      ],
-      "cast": [
-        "Cary Elwes",
-        "Robin Wright",
-        "Mandy Patinkin",
-        "Chris Sarandon",
-        "Christopher Guest",
-        "Wallace Shawn",
-        "André Roussimoff",
-        "Fred Savage"
-      ],
-      "rank": 10,
-      "id": "tt0093779",
-      "name": "La princesa prometida",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nHDpaLB6gMKyD8hMtSthtV7yPt9.jpg",
-      "rating": 7.714,
-      "year": 1987,
       "days": null,
       "trend": {
         "dir": "same",
@@ -370,5 +334,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-29T17:39:38.675Z"
+  "rankingUpdatedAt": "2026-12-01T01:38:37.331Z"
 }

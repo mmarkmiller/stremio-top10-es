@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "movistar",
   "list": "movie",
-  "date": "202611292220",
+  "date": "202612010616",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,7 @@
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.944,
+      "rating": 6.943,
       "year": 2023,
       "days": null,
       "trend": {
@@ -67,7 +67,7 @@
       "id": "tt31514146",
       "name": "Incontrolable (I Swear)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zKv4nZRFg84yuBtnaY8MdNf67Zr.jpg",
-      "rating": 8.283,
+      "rating": 8.286,
       "year": 2025,
       "days": null,
       "trend": {
@@ -113,6 +113,41 @@
     },
     {
       "artworkVersion": 4,
+      "description": "La vida transcurre plácidamente en una megalópolis del siglo XXIII. Sus habitantes dedican la mayor parte del tiempo a gozar de los placeres de la vida y frecuentan tiendas en las que pueden cambiar de personalidad y de aspecto físico, gracias a la cirugía plástica instantánea. Sin embargo, al cumplir los 30 años, deben morir. Logan, un policía encargado de cazar a los que huyen de la muerte, decide también rebelarse y huir hacia el desierto que rodea la ciudad.",
+      "genres": [
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/gbzXZGmsFSTplV9W6p2ihBMI24r.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ynVYN5KTrxPl2mmgbVUqIZ73NzK.png",
+      "runtime": "120 min",
+      "director": [
+        "Michael Anderson"
+      ],
+      "cast": [
+        "Michael York",
+        "Richard Jordan",
+        "Jenny Agutter",
+        "Roscoe Lee Browne",
+        "Farrah Fawcett",
+        "Michael Anderson Jr.",
+        "Peter Ustinov",
+        "Randolph Roberts"
+      ],
+      "rank": 5,
+      "id": "tt0074812",
+      "name": "La fuga de Logan",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6kXmb4vy6kTY7VFpHS4IpgIDLd.jpg",
+      "rating": 6.625,
+      "year": 1976,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Cada 5.000 años se abre una puerta entre las dimensiones. En una dimensión existe el Universo y la vida. En la otra dimensión existe un elemento que no está hecho ni de tierra, ni de fuego, ni de aire, ni de agua, sino que es una anti-energía, la anti-vida: es el quinto elemento.",
       "genres": [
         "Ciencia ficción",
@@ -135,7 +170,7 @@
         "Brion James",
         "Tommy Lister Jr."
       ],
-      "rank": 4,
+      "rank": 6,
       "id": "tt0119116",
       "name": "El quinto elemento",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wnps5IL8YpeJpZvciDRXt7yZF8a.jpg",
@@ -149,105 +184,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
+      "description": "Alvin Straight (Richard Farnsworth) es un achacoso anciano que vive en Iowa con una hija discapacitada (Sissy Spacek). Además de sufrir un enfisema y pérdida de visión, tiene graves problemas de cadera que casi le impiden permanecer de pie. Cuando recibe la noticia de que su hermano Lyle (Stanton), con el que está enemistado desde hace diez años, ha sufrido un infarto, a pesar de su precario estado de salud, decide ir a verlo a Wisconsin. Para ello tendrá que recorrer unos 500 kilometros, y lo hace en el único medio de transporte del que dispone: una máquina cortacésped.",
       "genres": [
-        "Comedia",
-        "Romance",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2XMBZCDjHRShdEhUC5btOJazCos.png",
-      "runtime": "135 min",
+      "background": "https://image.tmdb.org/t/p/w1280/1S81PpyGwS8eVx4W75uSKzMw4B0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wPzqmX5ZvozCGTJONA7BjPELlqw.png",
+      "runtime": "111 min",
       "director": [
-        "Richard Curtis"
+        "David Lynch"
       ],
       "cast": [
-        "Hugh Grant",
-        "Alan Rickman",
-        "Emma Thompson",
-        "Liam Neeson",
-        "Martine McCutcheon",
-        "Colin Firth",
-        "Bill Nighy",
-        "Laura Linney"
-      ],
-      "rank": 5,
-      "id": "tt0314331",
-      "name": "Love Actually",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.099,
-      "year": 2003,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Anora, una joven prostituta de Brooklyn, tiene la oportunidad de vivir una historia de Cenicienta cuando conoce e impulsivamente se casa con el hijo de un oligarca. Cuando la noticia llega a Rusia, su cuento de hadas se ve amenazado, ya que los padres parten hacia Nueva York para intentar conseguir la anulación del matrimonio.",
-      "genres": [
-        "Drama",
-        "Comedia",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4YN6AfYIKyfZ1aB0cYEWROv76nU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dYVsBFfGLSCAZ9HqwOfkpgWUwTw.png",
-      "runtime": "139 min",
-      "director": [
-        "Sean Baker"
-      ],
-      "cast": [
-        "Mikey Madison",
-        "Марк Эйдельштейн",
-        "Юра Борисов",
-        "Կարեն Կարագուլյան",
-        "Վաչե Թովմասյան",
-        "Luna Sofía Miranda",
-        "Lindsey Normington",
-        "Дарья Екамасова"
-      ],
-      "rank": 6,
-      "id": "tt28607951",
-      "name": "Anora",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/n5wEFSLkm2fCtN0FVAuphrCAjf8.jpg",
-      "rating": 7.075,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Evelyn, una mujer madura que vive frustrada por su gordura y por la incomprensión de su marido, conoce en un asilo a Ninny, una anciana que le va contando poco a poco una dramática historia ocurrida en su pueblo, en Alabama. La trama gira en torno a la gran amistad entre dos mujeres y al misterioso asesinato del marido de una de ellas.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hgbRDIwSiQ7reWwzFtWFy0v02xo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jCHQ1Q8qwvW7vmQs9yvP9urxKy.png",
-      "runtime": "130 min",
-      "director": [
-        "Jon Avnet"
-      ],
-      "cast": [
-        "Kathy Bates",
-        "Jessica Tandy",
-        "Mary-Louise Parker",
-        "Mary Stuart Masterson",
-        "Cicely Tyson",
-        "Stan Shaw",
-        "Chris O'Donnell",
-        "Gailard Sartain"
+        "Richard Farnsworth",
+        "Sissy Spacek",
+        "Jane Galloway Heitz",
+        "Joseph A. Carpenter",
+        "Donald Wiegert",
+        "Tracey Maloney",
+        "Dan Flannery",
+        "Jennifer Edwards"
       ],
       "rank": 7,
-      "id": "tt0101921",
-      "name": "Tomates verdes fritos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVWUSjYmmg4PQudX6NGPj0gbnV5.jpg",
-      "rating": 7.654,
-      "year": 1991,
+      "id": "tt0166896",
+      "name": "Una historia verdadera",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qakfW6Mt0iJ4HziS5OOuLTfOihJ.jpg",
+      "rating": 7.741,
+      "year": 1999,
       "days": null,
       "trend": {
         "dir": "same",
@@ -256,69 +218,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un escritor especializado en historias de terror decide viajar a una posada de Irlanda con la intención de esparcir en la zona las cenizas de sus difuntos padres. Lo que no sabe es que la posada es un lugar maldito habitado por una bruja. O eso cuentan los lugareños que viven cerca del lugar...",
+      "description": "Jeanne y Simon Marwan son dos mellizos cuya madre, que lleva mucho tiempo sin hablar, está a punto de morir. Pero, antes del fatal desenlace, les da dos cartas que deben ser entregadas a un padre al que creían muerto y a un hermano cuya existencia desconocían. Ambos emprenderán un viaje al Líbano para localizarlos y encontrar respuestas a su existencia. Basada en una obra de teatro de Wajdi Mouawad.",
       "genres": [
-        "Terror",
-        "Suspense"
+        "Drama",
+        "Bélica",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/arNKUmatyuAjDsO8y3BNfu7jJZc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kJ6elBOcy6eX7ixeMJncyZr2zlZ.png",
-      "runtime": "108 min",
+      "background": "https://image.tmdb.org/t/p/w1280/f3ATwil5vmUeTsogBaMEKbBYBth.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hZNpAbwQE1HayPhYenDw69yMa8g.png",
+      "runtime": "131 min",
       "director": [
-        "Damian McCarthy"
+        "Denis Villeneuve"
       ],
       "cast": [
-        "Adam Scott",
-        "Peter Coonan",
-        "David Wilmot",
-        "Florence Ordesh",
-        "Michael Patric",
-        "Will O'Connell",
-        "Brendan Conroy",
-        "Ezra Carlisle"
+        "Lubna Azabal",
+        "Mélissa Désormeaux-Poulin",
+        "Maxim Gaudette",
+        "Rémy Girard",
+        "Allen Altman",
+        "Abdelghafour Elaaziz",
+        "Dominique Briand",
+        "Frédéric Paquet"
       ],
       "rank": 8,
-      "id": "tt35672862",
-      "name": "Hokum",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hzOJEzqrOtwXbPw1U5nZMvTaljQ.jpg",
-      "rating": 6.8,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Robin Hood intenta lidiar con sus demonios tras una larga vida de crímenes y asesinatos. Cuando en una sangrienta batalla resulta herido de gravedad, es enviado a un misterioso castillo para que curen sus heridas. Allí conocerá a una mujer que le ofrecerá una última oportunidad de redención.",
-      "genres": [
-        "Aventura",
-        "Drama",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pwTMQFylIJ2pFJV0yJpcAoihcNI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1Pr3QdRyUJGiHOZ5pEByAiXLGSo.png",
-      "runtime": "123 min",
-      "director": [
-        "Michael Sarnoski"
-      ],
-      "cast": [
-        "Hugh Jackman",
-        "Jodie Comer",
-        "Bill Skarsgård",
-        "Murray Bartlett",
-        "Noah Jupe",
-        "Jade Croot",
-        "Faith Delaney",
-        "Tabitha Smyth"
-      ],
-      "rank": 9,
-      "id": "tt32273171",
-      "name": "La muerte de Robin Hood",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/13MmRwmG5NmaMfU8qNrtgGXisiD.jpg",
-      "rating": 6.67,
-      "year": 2026,
+      "id": "tt1255953",
+      "name": "Incendios",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rA40sUH6bHD5pAJ1jOcJFZPhlOe.jpg",
+      "rating": 8.108,
+      "year": 2010,
       "days": null,
       "trend": {
         "dir": "same",
@@ -349,7 +276,7 @@
         "Julia Butters",
         "Austin Butler"
       ],
-      "rank": 10,
+      "rank": 9,
       "id": "tt7131622",
       "name": "Érase una vez en… Hollywood",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
@@ -360,8 +287,44 @@
         "dir": "same",
         "delta": null
       }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Salamanca, España, 1936. En los primeros días de la rebelión militar que causó el estallido de la guerra civil española (1936-39), el escritor Miguel de Unamuno apoya el levantamiento con la esperanza de que termine el caos político imperante. Pero cuando el enfrentamiento se vuelve sangriento, Unamuno comienza a cuestionar su posición inicial.",
+      "genres": [
+        "Drama",
+        "Historia",
+        "Bélica"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tsihdadFxcOiI2NdTxmMmwnfrG3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1IRhPq7cZ0ZGDJdYRqalhBQIuDF.png",
+      "runtime": "108 min",
+      "director": [
+        "Alejandro Amenábar"
+      ],
+      "cast": [
+        "Karra Elejalde",
+        "Eduard Fernández",
+        "Santi Prego",
+        "Nathalie Poza",
+        "Luis Bermejo",
+        "Tito Valverde",
+        "Patricia López Arnaiz",
+        "Inma Cuevas"
+      ],
+      "rank": 10,
+      "id": "tt7818580",
+      "name": "Mientras dure la guerra",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/AojRnYAdJEScffAOlFpOHs5iy0i.jpg",
+      "rating": 7.053,
+      "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-29T17:39:38.675Z"
+  "rankingUpdatedAt": "2026-12-01T01:38:37.331Z"
 }

@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "prime",
   "list": "movie",
-  "date": "202611292220",
+  "date": "202612010616",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,44 +32,8 @@
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.944,
+      "rating": 6.943,
       "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Katniss Everdeen se encuentra en el Distrito 13 después de destrozar los Juegos para siempre. Bajo el liderazgo de la comandante Coin y el consejo de sus amigos más leales, Katniss extiende sus alas mientras lucha por salvar a Peeta Mellark y a una nación alentada por su valentía...",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rYsdoUqkltpKZQWwCWXf55csXvL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mQEeg4ExFeg5SQYn8OjFDkgc4Pa.png",
-      "runtime": "123 min",
-      "director": [
-        "Francis Lawrence"
-      ],
-      "cast": [
-        "Jennifer Lawrence",
-        "Josh Hutcherson",
-        "Liam Hemsworth",
-        "Woody Harrelson",
-        "Elizabeth Banks",
-        "Julianne Moore",
-        "Philip Seymour Hoffman",
-        "Jeffrey Wright"
-      ],
-      "rank": 2,
-      "id": "tt1951265",
-      "name": "Los Juegos del Hambre: Sinsajo - Parte 1",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wfLsciidZamFPeOb4FD8ywk1Q9c.jpg",
-      "rating": 6.816,
-      "year": 2014,
       "days": null,
       "trend": {
         "dir": "same",
@@ -100,12 +64,153 @@
         "Lenny Kravitz",
         "Philip Seymour Hoffman"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt1951264",
       "name": "Los Juegos del Hambre: En llamas",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
       "rating": 7.427,
       "year": 2013,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La increíble historia real de Chris Lemons (Finn Cole), un buzo profesional que, tras un extraño accidente, queda atrapado en el fondo del Mar del Norte. Con tan solo 10 minutos de oxígeno de emergencia y a más de media hora de cualquier esperanza de rescate, esta es la lucha imposible de un hombre por sobrevivir a 90 metros de profundidad. Mientras tanto, en la superficie, sus compañeros Duncan (Woody Harrelson) y Dave (Simu Liu) lucharán contra una feroz tormenta y harán todo lo posible por rescatarlo con vida.",
+      "genres": [
+        "Suspense",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/eAlnmJt8Pd8vB1BJGbIeuO4wkfS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dVQ1UbPQhRdoPBbpVypXKatGlc2.png",
+      "runtime": "93 min",
+      "director": [
+        "Alex Parkinson"
+      ],
+      "cast": [
+        "Woody Harrelson",
+        "Simu Liu",
+        "Finn Cole",
+        "Cliff Curtis",
+        "Mark Bonnar",
+        "MyAnna Buring",
+        "Josef Altin",
+        "Bobby Rainsbury"
+      ],
+      "rank": 3,
+      "id": "tt14403504",
+      "name": "Sin oxígeno",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bgcf7lci3pwWSMgHNBlqDDQbyJJ.jpg",
+      "rating": 6.845,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Katniss Everdeen se encuentra en el Distrito 13 después de destrozar los Juegos para siempre. Bajo el liderazgo de la comandante Coin y el consejo de sus amigos más leales, Katniss extiende sus alas mientras lucha por salvar a Peeta Mellark y a una nación alentada por su valentía...",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rYsdoUqkltpKZQWwCWXf55csXvL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mQEeg4ExFeg5SQYn8OjFDkgc4Pa.png",
+      "runtime": "123 min",
+      "director": [
+        "Francis Lawrence"
+      ],
+      "cast": [
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Liam Hemsworth",
+        "Woody Harrelson",
+        "Elizabeth Banks",
+        "Julianne Moore",
+        "Philip Seymour Hoffman",
+        "Jeffrey Wright"
+      ],
+      "rank": 4,
+      "id": "tt1951265",
+      "name": "Los Juegos del Hambre: Sinsajo - Parte 1",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wfLsciidZamFPeOb4FD8ywk1Q9c.jpg",
+      "rating": 6.816,
+      "year": 2014,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Bekir está en una misión encubierta, y en su ruta de escape se cruza con una joven pianista, Sebahat. Este es el inicio de los sucesos que unirán sus destinos. Sebahat, años después, invita a sus cuatro vecinas a cenar. Ahí, las invitadas comienzan a escuchar la épica historia de amor de Sebahat, y el doloroso pasado de ella y Bekir resurge. Una relación amorosa que desafía al destino.",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xRglX7wrtaMAZTloKx41oxjtJwo.png",
+      "runtime": "122 min",
+      "director": [
+        "Özcan Deniz"
+      ],
+      "cast": [
+        "Öykü Karayel",
+        "Özcan Deniz",
+        "Nejat İşler",
+        "Helin Kandemir",
+        "Gonca Vuslateri",
+        "Tilbe Saran",
+        "Özgür Emre Yıldırım",
+        "Ceyda Düvenci"
+      ],
+      "rank": 5,
+      "id": "tt50016818",
+      "name": "La última cena",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gEnlXUpFG2dK8Roakyxcy69yphw.jpg",
+      "rating": 8,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una pareja de jubilados de edad avanzada se une a parejas jóvenes para planear un atrevido robo a un banco, mientras trata de burlar a un detective decidido a detenerlos.",
+      "genres": [
+        "Comedia",
+        "Acción",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nqYTmfzyOSDVihUDnW0skBIFytp.jpg",
+      "runtime": "93 min",
+      "director": [
+        "Cláudio Torres"
+      ],
+      "cast": [
+        "Fernanda Montenegro",
+        "Ary Fontoura",
+        "Bruna Marquezine",
+        "Vladimir Brichta",
+        "Lázaro Ramos",
+        "Reginaldo Faria",
+        "Vera Fischer",
+        "Teca Pereira"
+      ],
+      "rank": 6,
+      "id": "tt34382332",
+      "name": "Los Viejos Bandidos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bFb1f8u4SUsL4OLqPp9h7vawVUI.jpg",
+      "rating": 6.9,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -135,12 +240,47 @@
         "Tan France",
         "P.J. Byrne"
       ],
-      "rank": 4,
+      "rank": 7,
       "id": "tt39316936",
       "name": "Bronca Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ftCr0HXk945B19kJw3fO2L9n8yI.jpg",
-      "rating": 6.1,
+      "rating": 6.272,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un grupo de amigos de la universidad comienzan a morir de maneras relacionadas con su fortuna después de que les lean los horóscopos.",
+      "genres": [
+        "Terror"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oavbmL3iddJUmC8nQjL6bLHwAP4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/a40yOa7bjKMX9Ybu9G9EWh8hPVu.png",
+      "runtime": "92 min",
+      "director": [
+        "Spenser Cohen",
+        "Anna Halberg"
+      ],
+      "cast": [
+        "Harriet Slater",
+        "Wolfgang Novogratz",
+        "Adain Bradley",
+        "Avantika",
+        "Jacob Batalon",
+        "Humberly González",
+        "Larsen Thompson",
+        "Olwen Fouéré"
+      ],
+      "rank": 8,
+      "id": "tt14088510",
+      "name": "Tarot",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/cRNMX3xXDjAxxcdrPqxsbSa9im9.jpg",
+      "rating": 6.326,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -171,190 +311,12 @@
         "Priya Kansara",
         "Mia Soteriou"
       ],
-      "rank": 5,
+      "rank": 9,
       "id": "tt12042730",
       "name": "Proyecto Salvación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.616,
+      "rating": 8.614,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La última entrega de 'Los Juegos del Hambre' nos muestra a una nación en guerra, en la que Katniss se enfrenta con uñas y dientes al presidente Snow. Con la ayuda de algunos amigos, entre ellos Gale, Finnick y Peeta, arriesgará la vida para salir del Distrito 13 y eliminar al presidente Snow.",
-      "genres": [
-        "Acción",
-        "Aventura",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9zWWAL8LciOBXvAArLn9mtGvRzQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vxhnQ8AisOER6bUTa4Qb3qDDXiW.png",
-      "runtime": "137 min",
-      "director": [
-        "Francis Lawrence"
-      ],
-      "cast": [
-        "Jennifer Lawrence",
-        "Josh Hutcherson",
-        "Woody Harrelson",
-        "Elizabeth Banks",
-        "Liam Hemsworth",
-        "Julianne Moore",
-        "Philip Seymour Hoffman",
-        "Jeffrey Wright"
-      ],
-      "rank": 6,
-      "id": "tt1951266",
-      "name": "Los Juegos del Hambre: Sinsajo - Parte 2",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3qQPBc7JVGXJGo0Av5jrqndcdTm.jpg",
-      "rating": 6.9,
-      "year": 2015,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La increíble historia real de Chris Lemons (Finn Cole), un buzo profesional que, tras un extraño accidente, queda atrapado en el fondo del Mar del Norte. Con tan solo 10 minutos de oxígeno de emergencia y a más de media hora de cualquier esperanza de rescate, esta es la lucha imposible de un hombre por sobrevivir a 90 metros de profundidad. Mientras tanto, en la superficie, sus compañeros Duncan (Woody Harrelson) y Dave (Simu Liu) lucharán contra una feroz tormenta y harán todo lo posible por rescatarlo con vida.",
-      "genres": [
-        "Suspense",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eAlnmJt8Pd8vB1BJGbIeuO4wkfS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dVQ1UbPQhRdoPBbpVypXKatGlc2.png",
-      "runtime": "93 min",
-      "director": [
-        "Alex Parkinson"
-      ],
-      "cast": [
-        "Woody Harrelson",
-        "Simu Liu",
-        "Finn Cole",
-        "Cliff Curtis",
-        "Mark Bonnar",
-        "MyAnna Buring",
-        "Josef Altin",
-        "Bobby Rainsbury"
-      ],
-      "rank": 7,
-      "id": "tt14403504",
-      "name": "Sin oxígeno",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bgcf7lci3pwWSMgHNBlqDDQbyJJ.jpg",
-      "rating": 6.845,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
-      "genres": [
-        "Comedia",
-        "Romance",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2XMBZCDjHRShdEhUC5btOJazCos.png",
-      "runtime": "135 min",
-      "director": [
-        "Richard Curtis"
-      ],
-      "cast": [
-        "Hugh Grant",
-        "Alan Rickman",
-        "Emma Thompson",
-        "Liam Neeson",
-        "Martine McCutcheon",
-        "Colin Firth",
-        "Bill Nighy",
-        "Laura Linney"
-      ],
-      "rank": 8,
-      "id": "tt0314331",
-      "name": "Love Actually",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.099,
-      "year": 2003,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La historia real de Jeffrey Manchester (Tatum), un criminal que asaltó más de 60 McDonald's entrando por un agujero que hacía en el techo en medio de la noche. Tras ser arrestado, escapó de prisión y vivió escondido en una tienda de Toys R Us durante aproximadamente seis meses.",
-      "genres": [
-        "Crimen",
-        "Comedia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/E7hhuSZ1U5xymN2Olg2EOr4N4P.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5eGctSGF6iBtkl2G5TOGZmDcPwv.png",
-      "runtime": "126 min",
-      "director": [
-        "Derek Cianfrance"
-      ],
-      "cast": [
-        "Channing Tatum",
-        "Kirsten Dunst",
-        "Ben Mendelsohn",
-        "Peter Dinklage",
-        "LaKeith Stanfield",
-        "Juno Temple",
-        "Melonie Díaz",
-        "Uzo Aduba"
-      ],
-      "rank": 9,
-      "id": "tt4627382",
-      "name": "Roofman: Un ladrón en el tejado",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/KPBBH2PeWmaY8FBaEzezwgOnxZ.jpg",
-      "rating": 7.038,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
-      "runtime": "155 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Rebecca Ferguson",
-        "Oscar Isaac",
-        "Jason Momoa",
-        "Stellan Skarsgård",
-        "Stephen McKinley Henderson",
-        "Josh Brolin",
-        "Javier Bardem"
-      ],
-      "rank": 10,
-      "id": "tt1160419",
-      "name": "Dune",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.786,
-      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -363,5 +325,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-29T17:39:38.675Z"
+  "rankingUpdatedAt": "2026-12-01T01:38:37.331Z"
 }

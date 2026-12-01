@@ -2,43 +2,8 @@
   "country": "spain",
   "key": "disney",
   "list": "movie",
-  "date": "202611292220",
+  "date": "202612010616",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "Greg Focker es un enfermero algo patoso que, tras anunciar su compromiso con novia Pam, tiene que pasar unos días con los padres de ella, para conocerles. Su encuentro inicial no será muy afortunado, en especial por las suspicacias que Greg levanta en el estricto padre de la novia, un padre protector exagente de la CIA al que es muy difícil impresionar. Desde el principio, Jim rechaza por completo a Greg, pero a medida que lo conoce mejor, su rechazo se convierte en absoluto desprecio, y se encarga de convertirse en la peor pesadilla de este hombre que, a pesar de amar a su novia y querer dar una buena primera impresión, cada vez se hunde más en el lodo de su propia ineptitud, y deberá luchar mucho para poder cambiar la pésima opinión que tienen de él los parientes de su novia.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/s1fDAwf6a3TxewcKJgj16pcegzZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4tSUZixFsm89z5IIXcptOxBzBUX.png",
-      "runtime": "107 min",
-      "director": [
-        "Jay Roach"
-      ],
-      "cast": [
-        "Ben Stiller",
-        "Robert De Niro",
-        "Teri Polo",
-        "Blythe Danner",
-        "Jon Abrahams",
-        "Nicole DeHuff",
-        "Owen Wilson",
-        "James Rebhorn"
-      ],
-      "rank": 1,
-      "id": "tt0212338",
-      "name": "Los padres de ella",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bRMTF8DS5UlWTQk7eEHR3W44Ga1.jpg",
-      "rating": 6.701,
-      "year": 2000,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
@@ -62,12 +27,83 @@
         "Angela Goethals",
         "Devin Ratray"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.474,
+      "rating": 7.473,
       "year": 1990,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras una desastrosa cita a ciegas, Lindsey y Philip se reencuentran en Walt Disney World Resort, donde un deseo navideño los hace pasar del \"jamás\" al \"para siempre\".",
+      "genres": [
+        "Romance",
+        "Comedia",
+        "Película de TV"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kjNG0aV172bapbIF5mIJnlaLYkn.png",
+      "runtime": "85 min",
+      "director": [
+        "Ryan Landels"
+      ],
+      "cast": [
+        "Lacey Chabert",
+        "Travis Van Winkle",
+        "Christy Carlson Romano",
+        "Richard Kind",
+        "Bryce Durfee",
+        "Taegen Burns",
+        "Asher Alexander",
+        "Patrick Renna"
+      ],
+      "rank": 2,
+      "id": "tt39126701",
+      "name": "Holiday Ever After: Un deseo de Navidad en Disney",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1Fgnu9qD4sshTWdow5TCxLpU0oh.jpg",
+      "rating": 7.5,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Greg Focker es un enfermero algo patoso que, tras anunciar su compromiso con novia Pam, tiene que pasar unos días con los padres de ella, para conocerles. Su encuentro inicial no será muy afortunado, en especial por las suspicacias que Greg levanta en el estricto padre de la novia, un padre protector exagente de la CIA al que es muy difícil impresionar. Desde el principio, Jim rechaza por completo a Greg, pero a medida que lo conoce mejor, su rechazo se convierte en absoluto desprecio, y se encarga de convertirse en la peor pesadilla de este hombre que, a pesar de amar a su novia y querer dar una buena primera impresión, cada vez se hunde más en el lodo de su propia ineptitud, y deberá luchar mucho para poder cambiar la pésima opinión que tienen de él los parientes de su novia.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/s1fDAwf6a3TxewcKJgj16pcegzZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4tSUZixFsm89z5IIXcptOxBzBUX.png",
+      "runtime": "107 min",
+      "director": [
+        "Jay Roach"
+      ],
+      "cast": [
+        "Ben Stiller",
+        "Robert De Niro",
+        "Teri Polo",
+        "Blythe Danner",
+        "Jon Abrahams",
+        "Nicole DeHuff",
+        "Owen Wilson",
+        "James Rebhorn"
+      ],
+      "rank": 3,
+      "id": "tt0212338",
+      "name": "Los padres de ella",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bRMTF8DS5UlWTQk7eEHR3W44Ga1.jpg",
+      "rating": 6.701,
+      "year": 2000,
       "days": null,
       "trend": {
         "dir": "same",
@@ -99,7 +135,7 @@
         "Josh Brolin",
         "Don Cheadle"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt4154796",
       "name": "Vengadores: Endgame",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
@@ -113,73 +149,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
+      "description": "Una inexperta maestra es contratada como profesora de un grupo de chicos difíciles, cada uno de los cuales es un problema social en sí mismo. Pero aunque la tarea es difícil y la rigidez de la dirección del centro no ayuda, la voluntariosa maestra intentará que los chicos lleguen a graduarse.",
       "genres": [
-        "Animación",
-        "Familia",
-        "Comedia",
-        "Aventura"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/coyHrYHD2xHhDoYD6o4uwoJ2o7b.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dpQ5yGNLRjEPh0mpX5iEYjqGEIJ.png",
-      "runtime": "102 min",
+      "background": "https://image.tmdb.org/t/p/w1280/pgiXboN8iPUHwZwGQ9rH5kX081C.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rj5qQBseQ3ms5t0imLVJdQOuqOa.png",
+      "runtime": "99 min",
       "director": [
-        "Andrew Stanton"
+        "John N. Smith"
       ],
       "cast": [
-        "Joan Cusack",
-        "Tom Hanks",
-        "Tim Allen",
-        "Conan O'Brien",
-        "Scarlett Spears",
-        "Greta Lee",
-        "Shelby Rabara",
-        "Mykal-Michelle Harris"
-      ],
-      "rank": 4,
-      "id": "tt29355505",
-      "name": "Toy Story 5",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-      "rating": 8.234,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
-      "genres": [
-        "Animación",
-        "Comedia",
-        "Familia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zRDkmww7Bu11wiz2g86RxSreiY4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yPFFbBtCI8iR39qRFBbka9SZARN.png",
-      "runtime": "85 min",
-      "director": [
-        "Yarrow Cheney",
-        "Scott Mosier"
-      ],
-      "cast": [
-        "Benedict Cumberbatch",
-        "Rashida Jones",
-        "Kenan Thompson",
-        "Cameron Seely",
-        "Angela Lansbury",
-        "Pharrell Williams",
-        "Ramone Hamilton",
-        "Sam Lavagnino"
+        "Michelle Pfeiffer",
+        "George Dzundza",
+        "Courtney B. Vance",
+        "Robin Bartlett",
+        "Beatrice Winde",
+        "John Neville",
+        "Lorraine Toussaint",
+        "Renoly Santiago"
       ],
       "rank": 5,
-      "id": "tt2709692",
-      "name": "El Grinch",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
-      "rating": 6.866,
-      "year": 2018,
+      "id": "tt0112792",
+      "name": "Mentes peligrosas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zaX7L7h77gQw9T6CajsxD9jB9S6.jpg",
+      "rating": 7.014,
+      "year": 1995,
       "days": null,
       "trend": {
         "dir": "same",
@@ -188,34 +183,35 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras una desastrosa cita a ciegas, Lindsey y Philip se reencuentran en Walt Disney World Resort, donde un deseo navideño los hace pasar del \"jamás\" al \"para siempre\".",
+      "description": "Thomas abre los ojos y se da cuenta que está en un ascensor. Lo extraño es que no recuerda nada, ni dónde está, ni quién es. Lo único que aún permanece intacto en su memoria es su nombre, y ya es mucho. Antes de que le dé tiempo a cuestionarse algo sobre sí mismo las puertas se abrirán y aparecerá ante él un extraño mundo. Todo lo que ve son chicos de su edad que tienen su mismo estado de amnesia. Una aventura fantástica que pronto destapará la dura realidad bajo ese velo de incertidumbre: todos ellos están atrapados en un laberinto. Si quieren tener alguna posibilidad de salir de allí y recuperar su antigua vida y aquello que no son capaces de recordar deberán unir fuerzas para escapar. Un mundo post-apocalíptico que les acorralará e irá un paso por delante será el desafío que tengan que pasar estos jóvenes por la libertad.",
       "genres": [
-        "Romance",
-        "Comedia",
-        "Familia",
-        "Película de TV"
+        "Acción",
+        "Misterio",
+        "Ciencia ficción",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/vp62d2pIFGMZ8NUXFD6meufC3pU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kjNG0aV172bapbIF5mIJnlaLYkn.png",
+      "background": "https://image.tmdb.org/t/p/w1280/50HEMQCJ8rZkXn5ZFVei1wZ0Pqx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gCl51ndlCdLQc2w6sShpUCS6ZW8.png",
+      "runtime": "113 min",
       "director": [
-        "Ryan Landels"
+        "Wes Ball"
       ],
       "cast": [
-        "Lacey Chabert",
-        "Travis Van Winkle",
-        "Christy Carlson Romano",
-        "Richard Kind",
-        "Bryce Durfee",
-        "Taegen Burns",
-        "Asher Alexander",
-        "Patrick Renna"
+        "Dylan O'Brien",
+        "Kaya Scodelario",
+        "Thomas Brodie-Sangster",
+        "Ki Hong Lee",
+        "Will Poulter",
+        "Aml Ameen",
+        "Patricia Clarkson",
+        "Blake Cooper"
       ],
       "rank": 6,
-      "id": "tt39126701",
-      "name": "Holiday Ever After: Un deseo de Navidad en Disney",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1Fgnu9qD4sshTWdow5TCxLpU0oh.jpg",
-      "rating": 6.8,
-      "year": 2026,
+      "id": "tt1790864",
+      "name": "El corredor del laberinto",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/egKi4jZKKVZzR8NaaNjEwMpEgHs.jpg",
+      "rating": 7.187,
+      "year": 2014,
       "days": null,
       "trend": {
         "dir": "same",
@@ -224,33 +220,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuatro años después de que el enfermero Greg (alias Gaylord) Focker, durante un fin de semana en casa de sus suegros, se las ingeniara para perder el equipaje, provocar un incendio y pintar a un gato, por fin, ha conseguido ganarse la confianza de su suegro y todo son planes de boda. Sólo queda un pequeño escollo que superar: los futuros consuegros deben pasar un fin de semana juntos para conocerse mejor y, sobre todo, para que Jack, el padre de la novia, pueda estudiar a los padres de Greg. Todo parece ir viento en popa hasta que Jack descubre que los padres de Greg (abogado y médico respectivamente) son demasiado liberales: él cuida de la casa y ella es una terapeuta sexual de la tercera edad.",
+      "description": "Después de que un accidente de avión deje varados en una isla remota a una competente empleada y a su insoportable jefe, ella deberá utilizar sus habilidades de supervivencia para mantenerlos a ambos con vida, a pesar de su difícil relación.",
       "genres": [
-        "Comedia",
-        "Romance"
+        "Terror",
+        "Suspense",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/porZOny3iVvs5LK0osW1b52wWik.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hBTKnwNiCPHXeoVQUHYoE5jwIOQ.png",
-      "runtime": "115 min",
+      "background": "https://image.tmdb.org/t/p/w1280/bpp58yHuQmpt6xwggI63mVRw7po.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/of43tnJAFPfAoWUqvbqKHDCJCwT.png",
+      "runtime": "113 min",
       "director": [
-        "Jay Roach"
+        "Sam Raimi"
       ],
       "cast": [
-        "Ben Stiller",
-        "Robert De Niro",
-        "Dustin Hoffman",
-        "Teri Polo",
-        "Barbra Streisand",
-        "Blythe Danner",
-        "Spencer Pickren",
-        "Bradley Pickren"
+        "Rachel McAdams",
+        "Dylan O'Brien",
+        "Edyll Ismail",
+        "Xavier Samuel",
+        "Dennis Haysbert",
+        "Chris Pang",
+        "ธเนศ วรากุลนุเคราะห์",
+        "Emma Raimi"
       ],
       "rank": 7,
-      "id": "tt0290002",
-      "name": "Los padres de él",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4tOfHZPfRtQnmmOxSmnTCTzTZIW.jpg",
-      "rating": 6.253,
-      "year": 2004,
+      "id": "tt8036976",
+      "name": "SEND HELP (Enviad ayuda)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qXZZtyzuTX3KMfSLssCR6J0mODd.jpg",
+      "rating": 6.985,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -294,33 +291,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+      "description": "El Sr. Gustave H., un legendario conserje de un famoso hotel europeo de entreguerras, entabla amistad con Zero Moustafa, un joven empleado al que convierte en su protegido. La historia trata sobre el robo y la recuperación de una pintura renacentista de valor incalculable y sobre la batalla que enfrenta a los miembros de una familia por una inmensa fortuna. Como telón de fondo, los levantamientos que transformaron Europa durante la primera mitad del siglo XX.",
       "genres": [
-        "Acción",
-        "Suspense"
+        "Comedia",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
-      "runtime": "131 min",
+      "background": "https://image.tmdb.org/t/p/w1280/9udCLTxTFl28RxnK8Q05E154ZGa.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hG8PaN0YDbEsIgtBCn35F2UcnLv.png",
+      "runtime": "100 min",
       "director": [
-        "John McTiernan"
+        "Wes Anderson"
       ],
       "cast": [
-        "Bruce Willis",
-        "Alan Rickman",
-        "Александр Годунов",
-        "Bonnie Bedelia",
-        "Reginald VelJohnson",
-        "Paul Gleason",
-        "De'voreaux White",
-        "William Atherton"
+        "Ralph Fiennes",
+        "F. Murray Abraham",
+        "Tony Revolori",
+        "Adrien Brody",
+        "Willem Dafoe",
+        "Mathieu Amalric",
+        "Jeff Goldblum",
+        "Harvey Keitel"
       ],
       "rank": 9,
-      "id": "tt0095016",
-      "name": "Jungla de cristal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-      "rating": 7.818,
-      "year": 1988,
+      "id": "tt2278388",
+      "name": "El gran hotel Budapest",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1wk0vpNCX5T40KsGQKjfoDAhmJw.jpg",
+      "rating": 8.026,
+      "year": 2014,
       "days": null,
       "trend": {
         "dir": "same",
@@ -329,33 +326,35 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Mildred Hayes, una mujer de 50 años cuya hija adolescente ha sido violada y asesinada, decide iniciar por su cuenta una guerra contra la policía de su pueblo, Ebbing, al considerar que no hacen lo suficiente para resolver el caso y que se haga justicia. Su primer paso será contratar unas vallas publicitarias denunciando la situación y señalando al jefe de policía, William Willoughby, como responsable principal de la pasividad policial.",
+      "description": "Remake de \"La vida secreta de Walter Mitty\", película estrenada en 1947 y que fue dirigida por Norman Z. McLeod. La historia se basaba en un relato de James Thurber que giraba en torno al tímido empleado de una editorial que consigue evadirse de su gris existencia imaginando que es el héroe de grandes aventuras; un día, su sueño se hace realidad cuando conoce a una misteriosa mujer que le implica en una peligrosa misión.",
       "genres": [
-        "Crimen",
-        "Drama"
+        "Aventura",
+        "Comedia",
+        "Drama",
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/huz4SOpcd2XjJiLVX6xmQZYiiDA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xb3n3zvORlCdndljQpt1uEsmyRY.png",
-      "runtime": "115 min",
+      "background": "https://image.tmdb.org/t/p/w1280/pzMrxeP9XkKOtQVUBPTq5yk4ck5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iBvmyOYch3qFY27KSETOYbpLqYZ.png",
+      "runtime": "114 min",
       "director": [
-        "Martin McDonagh"
+        "Ben Stiller"
       ],
       "cast": [
-        "Frances McDormand",
-        "Woody Harrelson",
-        "Sam Rockwell",
-        "Abbie Cornish",
-        "Lucas Hedges",
-        "Željko Ivanek",
-        "Caleb Landry Jones",
-        "Clarke Peters"
+        "Ben Stiller",
+        "Kristen Wiig",
+        "Sean Penn",
+        "Shirley MacLaine",
+        "Adam Scott",
+        "Kathryn Hahn",
+        "Patton Oswalt",
+        "Adrian Martinez"
       ],
       "rank": 10,
-      "id": "tt5027774",
-      "name": "Tres anuncios en las afueras",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5VtVgiwgQ2DOIS1EtIPpvXLOOmG.jpg",
-      "rating": 8.049,
-      "year": 2017,
+      "id": "tt0359950",
+      "name": "La vida secreta de Walter Mitty",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9eE50Pvy1RZXZwR7DN9AK9DiF5Q.jpg",
+      "rating": 7.236,
+      "year": 2013,
       "days": null,
       "trend": {
         "dir": "same",
@@ -364,5 +363,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-11-29T17:39:38.675Z"
+  "rankingUpdatedAt": "2026-12-01T01:38:37.331Z"
 }
