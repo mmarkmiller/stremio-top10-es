@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "global",
   "list": "series",
-  "date": "202612010616",
+  "date": "202612021321",
   "entries": [
     {
       "artworkVersion": 4,
@@ -45,7 +45,7 @@
       "id": "tt31510819",
       "name": "Tierra de mafiosos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xOBnonAeHiZuiTPOLBFMFSPI6jy.jpg",
-      "rating": 8.7,
+      "rating": 8.677,
       "year": 2025,
       "days": null,
       "trend": {
@@ -73,7 +73,7 @@
       "id": "tt18224594",
       "name": "Blade Runner 2099",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "rating": 6.134,
+      "rating": 6.194,
       "year": 2026,
       "days": null,
       "trend": {
@@ -137,7 +137,7 @@
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-      "rating": 8,
+      "rating": 8.075,
       "year": 2026,
       "days": null,
       "trend": {
@@ -147,24 +147,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sara Santano es una inspectora de hacienda que ha dedicado toda su vida a la recaudación de impuestos. Después de más de treinta años entregados a la Agencia Tributaria, decide prejubilarse. Sin embargo, el último día recibe el encargo más importante de su carrera: demostrar que Celeste, la gran estrella musical latina, reside en España y tiene que pagar aquí sus impuestos. Para ello, Sara tendrá que aparcar su vida para recorrer la de Celeste y demostrar que pasó 184 días en el país.",
+      "description": "Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?",
       "genres": [
         "Comedia",
-        "Misterio"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xr4kXYVKrwUOnkJ6cKLCe5V3HSF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6Vk9j8THYmm8U0nLplloaO1852x.png",
+      "background": "https://image.tmdb.org/t/p/w1280/rT4wofiMisPvUq411oKw0PUp0iN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vss1gwHi0HuBHuA0yPyjqtFvSZy.png",
       "director": [],
       "cast": [
-        "Carmen Machi",
-        "Antonio 'Morris' Durán",
-        "Lucas Velasco"
+        "Ella Purnell",
+        "Jon Pointing",
+        "Calam Lynch",
+        "Jeremy Swift",
+        "Leah Harvey",
+        "Tamsin Greig",
+        "Rish Shah",
+        "Taj Atwal"
       ],
       "rank": 6,
-      "id": "tt31262522",
-      "name": "Celeste",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eUm3gfa2diSeYHLwthY2ujRdh66.jpg",
-      "rating": 7.667,
+      "id": "tt11218290",
+      "name": "Sweetpea",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
+      "rating": 7.5,
       "year": 2024,
       "days": null,
       "trend": {
@@ -195,8 +200,64 @@
       "id": "tt0922037",
       "name": "La que se avecina",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jTIK9JdLffUbRirQ6O29J4aAdOI.jpg",
-      "rating": 8.1,
+      "rating": 8.087,
       "year": 2007,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Emma Cruz, una abogada tenaz, se hace cargo de un caso sin resolver sobre la desaparición de dos niñas en su ciudad natal hace veinte años. Atormentada por la trágica muerte de su hermana cuando eran niñas —de la que se culpa a sí misma—, se obsesiona con resolver el caso como una forma de superar su trauma. Pero los responsables de la desaparición de las niñas no se detendrán ante nada para mantener el pasado enterrado y evitar que la verdad salga a la luz.",
+      "genres": [
+        "Misterio",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/j1eW6rSf2rpa9FqU6sg3YuUuoqE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ewzO1LD45KJM6nkPUM28YOlLeuL.png",
+      "director": [],
+      "cast": [
+        "Susana Abaitua",
+        "Jorge Bosch",
+        "Jon Olivares",
+        "Ane Gabarain",
+        "Eva Llorach"
+      ],
+      "rank": 8,
+      "id": "tt40225961",
+      "name": "Infamia",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngq8DgkTahjjMM4UGbfmPIopjUX.jpg",
+      "rating": 8,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sara Santano es una inspectora de hacienda que ha dedicado toda su vida a la recaudación de impuestos. Después de más de treinta años entregados a la Agencia Tributaria, decide prejubilarse. Sin embargo, el último día recibe el encargo más importante de su carrera: demostrar que Celeste, la gran estrella musical latina, reside en España y tiene que pagar aquí sus impuestos. Para ello, Sara tendrá que aparcar su vida para recorrer la de Celeste y demostrar que pasó 184 días en el país.",
+      "genres": [
+        "Comedia",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xr4kXYVKrwUOnkJ6cKLCe5V3HSF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6Vk9j8THYmm8U0nLplloaO1852x.png",
+      "director": [],
+      "cast": [
+        "Carmen Machi",
+        "Antonio 'Morris' Durán",
+        "Lucas Velasco"
+      ],
+      "rank": 9,
+      "id": "tt31262522",
+      "name": "Celeste",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eUm3gfa2diSeYHLwthY2ujRdh66.jpg",
+      "rating": 7.667,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -224,71 +285,11 @@
         "Poorna Jagannathan",
         "Landon Valentin"
       ],
-      "rank": 8,
+      "rank": 10,
       "id": "tt26598805",
       "name": "Nocturno",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
-      "rating": 7.644,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/srKD87uP0PHHYngJAQQl47WP5HC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2TBuHaVDNk3NieIrBbeskgeUurx.png",
-      "director": [],
-      "cast": [
-        "Carrie Coon",
-        "Morgan Spector",
-        "Louisa Jacobson",
-        "Denée Benton",
-        "Taissa Farmiga",
-        "Harry Richardson",
-        "Blake Ritson",
-        "Simon Jones"
-      ],
-      "rank": 9,
-      "id": "tt4406178",
-      "name": "La edad dorada",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
-      "rating": 7.706,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Emma Cruz, una abogada tenaz, se hace cargo de un caso sin resolver sobre la desaparición de dos niñas en su ciudad natal hace veinte años. Atormentada por la trágica muerte de su hermana cuando eran niñas —de la que se culpa a sí misma—, se obsesiona con resolver el caso como una forma de superar su trauma. Pero los responsables de la desaparición de las niñas no se detendrán ante nada para mantener el pasado enterrado y evitar que la verdad salga a la luz.",
-      "genres": [
-        "Misterio",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/j1eW6rSf2rpa9FqU6sg3YuUuoqE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ewzO1LD45KJM6nkPUM28YOlLeuL.png",
-      "director": [],
-      "cast": [
-        "Susana Abaitua",
-        "Jorge Bosch",
-        "Jon Olivares",
-        "Ane Gabarain",
-        "Eva Llorach"
-      ],
-      "rank": 10,
-      "id": "tt40225961",
-      "name": "Infamia",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngq8DgkTahjjMM4UGbfmPIopjUX.jpg",
-      "rating": 8,
+      "rating": 7.651,
       "year": 2026,
       "days": null,
       "trend": {
@@ -298,5 +299,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-01T01:38:37.331Z"
+  "rankingUpdatedAt": "2026-12-02T09:39:13.562Z"
 }

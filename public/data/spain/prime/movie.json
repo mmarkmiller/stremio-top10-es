@@ -2,8 +2,38 @@
   "country": "spain",
   "key": "prime",
   "list": "movie",
-  "date": "202612010616",
+  "date": "202612021321",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Andrew Wyke es un prestigioso escritor de novelas de intriga. Además, su pasión por los juegos de ingenio y las adivinanzas lo ha llevado a convertir su gran mansión en una especie de museo, donde se exponen los juguetes y mecanismos más extravagantes. Una tarde, invita a su casa a Milo Tindle, amante de su mujer y propietario de una cadena de salones de belleza, para proponerle un ingenioso plan del que ambos podrían salir beneficiados.",
+      "genres": [
+        "Suspense",
+        "Misterio",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vIXHzbF0YF7iJUqBmFZPBL8fzM5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/57gJZSKc7qtV1378DDDP87TKEjz.png",
+      "runtime": "138 min",
+      "director": [
+        "Joseph L. Mankiewicz"
+      ],
+      "cast": [
+        "Laurence Olivier",
+        "Michael Caine"
+      ],
+      "rank": 1,
+      "id": "tt0069281",
+      "name": "La huella",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vGZrvkCm0FSKvjuPnu1svE3pNls.jpg",
+      "rating": 7.668,
+      "year": 1972,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
@@ -28,12 +58,46 @@
         "Viola Davis",
         "Fionnula Flanagan"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.943,
+      "rating": 6.942,
       "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Thriller sobre un asesino a sueldo cuya esposa ha desaparecido. Cuando es contratado por una organización internacional para llevar a cabo un golpe, sospecha que están relacionados con su desaparición.",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/2CHrDVwWPxPX3TyR1bzfAHLUCcd.jpg",
+      "runtime": "92 min",
+      "director": [
+        "Stuart Cooper"
+      ],
+      "cast": [
+        "Donald Sutherland",
+        "Francine Racette",
+        "David Hemmings",
+        "John Hurt",
+        "David Warner",
+        "Peter Bowles",
+        "Virginia McKenna",
+        "Christopher Plummer"
+      ],
+      "rank": 3,
+      "id": "tt0075944",
+      "name": "La desaparición",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/z1WrZu8hukcXYM36OKwgcz3Kq8P.jpg",
+      "rating": 5.6,
+      "year": 1977,
       "days": null,
       "trend": {
         "dir": "same",
@@ -64,47 +128,12 @@
         "Lenny Kravitz",
         "Philip Seymour Hoffman"
       ],
-      "rank": 2,
+      "rank": 4,
       "id": "tt1951264",
       "name": "Los Juegos del Hambre: En llamas",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oxnKI1qiHz7xC0mNthC7dSqTcot.jpg",
-      "rating": 7.427,
+      "rating": 7.428,
       "year": 2013,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La increíble historia real de Chris Lemons (Finn Cole), un buzo profesional que, tras un extraño accidente, queda atrapado en el fondo del Mar del Norte. Con tan solo 10 minutos de oxígeno de emergencia y a más de media hora de cualquier esperanza de rescate, esta es la lucha imposible de un hombre por sobrevivir a 90 metros de profundidad. Mientras tanto, en la superficie, sus compañeros Duncan (Woody Harrelson) y Dave (Simu Liu) lucharán contra una feroz tormenta y harán todo lo posible por rescatarlo con vida.",
-      "genres": [
-        "Suspense",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eAlnmJt8Pd8vB1BJGbIeuO4wkfS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dVQ1UbPQhRdoPBbpVypXKatGlc2.png",
-      "runtime": "93 min",
-      "director": [
-        "Alex Parkinson"
-      ],
-      "cast": [
-        "Woody Harrelson",
-        "Simu Liu",
-        "Finn Cole",
-        "Cliff Curtis",
-        "Mark Bonnar",
-        "MyAnna Buring",
-        "Josef Altin",
-        "Bobby Rainsbury"
-      ],
-      "rank": 3,
-      "id": "tt14403504",
-      "name": "Sin oxígeno",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bgcf7lci3pwWSMgHNBlqDDQbyJJ.jpg",
-      "rating": 6.845,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -135,7 +164,7 @@
         "Philip Seymour Hoffman",
         "Jeffrey Wright"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt1951265",
       "name": "Los Juegos del Hambre: Sinsajo - Parte 1",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wfLsciidZamFPeOb4FD8ywk1Q9c.jpg",
@@ -149,68 +178,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Bekir está en una misión encubierta, y en su ruta de escape se cruza con una joven pianista, Sebahat. Este es el inicio de los sucesos que unirán sus destinos. Sebahat, años después, invita a sus cuatro vecinas a cenar. Ahí, las invitadas comienzan a escuchar la épica historia de amor de Sebahat, y el doloroso pasado de ella y Bekir resurge. Una relación amorosa que desafía al destino.",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/u3riq0UYL2aowB6u1xScMfDUFmr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xRglX7wrtaMAZTloKx41oxjtJwo.png",
-      "runtime": "122 min",
-      "director": [
-        "Özcan Deniz"
-      ],
-      "cast": [
-        "Öykü Karayel",
-        "Özcan Deniz",
-        "Nejat İşler",
-        "Helin Kandemir",
-        "Gonca Vuslateri",
-        "Tilbe Saran",
-        "Özgür Emre Yıldırım",
-        "Ceyda Düvenci"
-      ],
-      "rank": 5,
-      "id": "tt50016818",
-      "name": "La última cena",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gEnlXUpFG2dK8Roakyxcy69yphw.jpg",
-      "rating": 8,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una pareja de jubilados de edad avanzada se une a parejas jóvenes para planear un atrevido robo a un banco, mientras trata de burlar a un detective decidido a detenerlos.",
+      "description": "La hija mayor de una pareja de artistas, Hannah, es una esposa devota, madre cariñosa y actriz de éxito. Defensora leal de sus dos hermanas, Lee y Holly, es también la columna vertebral de una familia que parece casi tan resentida de su estabilidad como depende de ella. Pero cuando la rivalidad fraternal sabotea silenciosamente el mundo perfecto de Hannah, finalmente se da cuenta de que está tan perdida como todos los demás, y para ser capaz de encontrarse tendrá que elegir entre la independencia y... la familia sin la cual no puede vivir.",
       "genres": [
         "Comedia",
-        "Acción",
-        "Crimen"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/nqYTmfzyOSDVihUDnW0skBIFytp.jpg",
-      "runtime": "93 min",
+      "background": "https://image.tmdb.org/t/p/w1280/rvXqwZZNMqHjhjd98ObjSvhiNFs.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5E09gRAwwOjWxTHyXz80yPOKWoQ.png",
+      "runtime": "102 min",
       "director": [
-        "Cláudio Torres"
+        "Woody Allen"
       ],
       "cast": [
-        "Fernanda Montenegro",
-        "Ary Fontoura",
-        "Bruna Marquezine",
-        "Vladimir Brichta",
-        "Lázaro Ramos",
-        "Reginaldo Faria",
-        "Vera Fischer",
-        "Teca Pereira"
+        "Mia Farrow",
+        "Barbara Hershey",
+        "Dianne Wiest",
+        "Woody Allen",
+        "Michael Caine",
+        "Lloyd Nolan",
+        "Maureen O'Sullivan",
+        "Carrie Fisher"
       ],
       "rank": 6,
-      "id": "tt34382332",
-      "name": "Los Viejos Bandidos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bFb1f8u4SUsL4OLqPp9h7vawVUI.jpg",
-      "rating": 6.9,
-      "year": 2026,
+      "id": "tt0091167",
+      "name": "Hannah y sus hermanas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zU7aEciHJrZuuH1QKOifXYbRYqM.jpg",
+      "rating": 7.455,
+      "year": 1986,
       "days": null,
       "trend": {
         "dir": "same",
@@ -219,104 +213,139 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Dos editores rivales, Ryan Michell y Hannah Hendricks, se quedan tirados por una nevada navideña y se ven obligados a alquilar un coche para viajar a Nueva York, donde podrán salvar su carrera. Conforme se acumulan los percances en carretera y los desvíos hacia pueblecitos, el espíritu navideño consigue que su gran rivalidad se convierta en algo inesperado.",
-      "genres": [
-        "Romance",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zXUYAIEO90v1GLvIa7PMaevRxNp.png",
-      "runtime": "110 min",
-      "director": [
-        "Carlson Young"
-      ],
-      "cast": [
-        "Christopher Briney",
-        "Michelle Randolph",
-        "Lukas Gage",
-        "Julia Fox",
-        "Paris Hilton",
-        "Zarna Garg",
-        "Tan France",
-        "P.J. Byrne"
-      ],
-      "rank": 7,
-      "id": "tt39316936",
-      "name": "Bronca Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ftCr0HXk945B19kJw3fO2L9n8yI.jpg",
-      "rating": 6.272,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un grupo de amigos de la universidad comienzan a morir de maneras relacionadas con su fortuna después de que les lean los horóscopos.",
-      "genres": [
-        "Terror"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oavbmL3iddJUmC8nQjL6bLHwAP4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/a40yOa7bjKMX9Ybu9G9EWh8hPVu.png",
-      "runtime": "92 min",
-      "director": [
-        "Spenser Cohen",
-        "Anna Halberg"
-      ],
-      "cast": [
-        "Harriet Slater",
-        "Wolfgang Novogratz",
-        "Adain Bradley",
-        "Avantika",
-        "Jacob Batalon",
-        "Humberly González",
-        "Larsen Thompson",
-        "Olwen Fouéré"
-      ],
-      "rank": 8,
-      "id": "tt14088510",
-      "name": "Tarot",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/cRNMX3xXDjAxxcdrPqxsbSa9im9.jpg",
-      "rating": 6.326,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
+      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
       "genres": [
         "Ciencia ficción",
         "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
-      "runtime": "156 min",
+      "background": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
+      "runtime": "155 min",
       "director": [
-        "Phil Lord",
-        "Christopher Miller"
+        "Denis Villeneuve"
       ],
       "cast": [
-        "Ryan Gosling",
-        "Sandra Hüller",
-        "James Ortiz",
-        "Lionel Boyce",
-        "Milana Vayntrub",
-        "Ken Leung",
-        "Priya Kansara",
-        "Mia Soteriou"
+        "Timothée Chalamet",
+        "Rebecca Ferguson",
+        "Oscar Isaac",
+        "Jason Momoa",
+        "Stellan Skarsgård",
+        "Stephen McKinley Henderson",
+        "Josh Brolin",
+        "Javier Bardem"
+      ],
+      "rank": 7,
+      "id": "tt1160419",
+      "name": "Dune",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+      "rating": 7.787,
+      "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando su marido desaparece durante una misión secreta, la bióloga Lena se une a una expedición a una misteriosa región acordonada por el gobierno de Estados Unidos. El grupo, compuesto por varias mujeres científicas, investiga la Zona X, un intrigante lugar controlado por una poderosa fuerza alienígena del planeta Tierra. La Zona X es un lugar al que han ido otras expediciones, pero del que ninguna ha vuelto.",
+      "genres": [
+        "Ciencia ficción",
+        "Terror"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5zfVNTrkhMu673zma6qhFzG01ig.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ckBAAMJtxULfBDEFPfqr4JF0669.png",
+      "runtime": "115 min",
+      "director": [
+        "Alex Garland"
+      ],
+      "cast": [
+        "Natalie Portman",
+        "Jennifer Jason Leigh",
+        "Gina Rodriguez",
+        "Tessa Thompson",
+        "Tuva Novotny",
+        "Oscar Isaac",
+        "Benedict Wong",
+        "Sonoya Mizuno"
+      ],
+      "rank": 8,
+      "id": "tt2798920",
+      "name": "Aniquilación",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9kJH2MZ5vaOjuHVvUcnwpa3qCuS.jpg",
+      "rating": 6.454,
+      "year": 2018,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La última entrega de 'Los Juegos del Hambre' nos muestra a una nación en guerra, en la que Katniss se enfrenta con uñas y dientes al presidente Snow. Con la ayuda de algunos amigos, entre ellos Gale, Finnick y Peeta, arriesgará la vida para salir del Distrito 13 y eliminar al presidente Snow.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9zWWAL8LciOBXvAArLn9mtGvRzQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vxhnQ8AisOER6bUTa4Qb3qDDXiW.png",
+      "runtime": "137 min",
+      "director": [
+        "Francis Lawrence"
+      ],
+      "cast": [
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Woody Harrelson",
+        "Elizabeth Banks",
+        "Liam Hemsworth",
+        "Julianne Moore",
+        "Philip Seymour Hoffman",
+        "Jeffrey Wright"
       ],
       "rank": 9,
-      "id": "tt12042730",
-      "name": "Proyecto Salvación",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.614,
-      "year": 2026,
+      "id": "tt1951266",
+      "name": "Los Juegos del Hambre: Sinsajo - Parte 2",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3qQPBc7JVGXJGo0Av5jrqndcdTm.jpg",
+      "rating": 6.901,
+      "year": 2015,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando Josh, el hijo de Ellen y Paul, presenta a su nueva novia en la fiesta de su vigesimoquinto aniversario, nadie sospecha que es el principio del fin para esta familia feliz. La nueva novia es Liz, una antigua alumna de Ellen que dejó la universidad unos años antes, después de que Ellen la confrontara en clase por su ideología radical.",
+      "genres": [
+        "Suspense",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mNUciC3vHhoskveYsO3hiFypqMz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jrnN8s7xDifBFAGM1vPtBlCOuoP.png",
+      "runtime": "112 min",
+      "director": [
+        "Jan Komasa"
+      ],
+      "cast": [
+        "Diane Lane",
+        "Kyle Chandler",
+        "Phoebe Dynevor",
+        "Dylan O'Brien",
+        "Zoey Deutch",
+        "Mckenna Grace",
+        "Madeline Brewer",
+        "Daryl McCormack"
+      ],
+      "rank": 10,
+      "id": "tt12583926",
+      "name": "Aniversario",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sSdpXGBNt3mQzjZZVK6eV5NcPdc.jpg",
+      "rating": 6.9,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -325,5 +354,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-01T01:38:37.331Z"
+  "rankingUpdatedAt": "2026-12-02T09:39:13.562Z"
 }

@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "netflix",
   "list": "series",
-  "date": "202612010616",
+  "date": "202612021321",
   "entries": [
     {
       "artworkVersion": 4,
@@ -39,38 +39,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
-      "genres": [
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/t9gfV0eM9nWqJ4vMey4CSYFiqmZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
-      "director": [],
-      "cast": [
-        "Melanie Lynskey",
-        "Tawny Cypress",
-        "Sophie Nélisse",
-        "Jasmin Savoy Brown",
-        "Sophie Thatcher",
-        "Sammi Hanratty",
-        "Warren Kole",
-        "Christina Ricci"
-      ],
-      "rank": 2,
-      "id": "tt11041332",
-      "name": "Yellowjackets",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
-      "rating": 7.424,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Sophie O'Neil se traslada al profundo este de Texas y sucumbe a los encantos de Margo, una socialité de la zona. Su vida pronto se ve consumida por la obsesión, la seducción y el asesinato",
       "genres": [
         "Drama",
@@ -82,18 +50,18 @@
       "cast": [
         "Brittany Snow",
         "Malin Akerman",
-        "Dermot Mulroney",
         "Jaime Ray Newman",
-        "George Ferrier",
         "Evan Jonigkeit",
-        "Alex Fitzalan",
-        "Jaime Ray Newman"
+        "George Ferrier",
+        "Karen Rodriguez",
+        "Hunter Emery",
+        "Dermot Mulroney"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt31038430",
       "name": "Las esposas cazadoras",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
-      "rating": 6.938,
+      "rating": 7,
       "year": 2025,
       "days": null,
       "trend": {
@@ -121,12 +89,44 @@
         "Nnamdi Asomugha",
         "Louisa Krause"
       ],
-      "rank": 4,
+      "rank": 3,
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-      "rating": 8,
+      "rating": 8.075,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/t9gfV0eM9nWqJ4vMey4CSYFiqmZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
+      "director": [],
+      "cast": [
+        "Melanie Lynskey",
+        "Tawny Cypress",
+        "Sophie Nélisse",
+        "Jasmin Savoy Brown",
+        "Sophie Thatcher",
+        "Sammi Hanratty",
+        "Warren Kole",
+        "Christina Ricci"
+      ],
+      "rank": 4,
+      "id": "tt11041332",
+      "name": "Yellowjackets",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+      "rating": 7.427,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -166,6 +166,38 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Jóvenes, idealistas y, de repente, multimillonarios. Intentaron hacer el bien, pero sacaron lo peor el uno del otro. Una historia de amor tóxico inspirada en un fraude real.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7BCVDv3HYjI4BLI3yNv2sPHONUy.png",
+      "director": [],
+      "cast": [
+        "Julia Garner",
+        "Anthony Boyle",
+        "Alex Lawther",
+        "Karan Soni",
+        "Madison Hu",
+        "Eugene Young",
+        "Naomi Okada",
+        "Matt Rife"
+      ],
+      "rank": 6,
+      "id": "tt36786185",
+      "name": "Los altruistas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iRFLTlydFocAEWN2yIoBWGTXyFe.jpg",
+      "rating": 6.643,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "En plena crisis internacional, una diplomática estadounidense tiene dos desafíos: su puesto de embajadora en el Reino Unido y su tenso matrimonio con un célebre político.",
       "genres": [
         "Drama",
@@ -184,11 +216,11 @@
         "Allison Janney",
         "Nana Mensah"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt17491088",
       "name": "La diplomática",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1jEUtX0NQyZjZUt575061fKIaXm.jpg",
-      "rating": 7.65,
+      "rating": 7.651,
       "year": 2023,
       "days": null,
       "trend": {
@@ -216,7 +248,7 @@
         "Tamara Smart",
         "Levi Chrisopulos"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt12324366",
       "name": "Percy Jackson y los dioses del Olimpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
@@ -230,52 +262,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "A comienzos del siglo XX, una mujer de espíritu independiente separa a dos hermanos y desencadena una historia que marcará a dos generaciones.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kJgMYKXKreT6Lg0yWMhT7PfMqXA.png",
-      "director": [],
-      "cast": [
-        "Florence Pugh",
-        "Christopher Abbott",
-        "Mike Faist"
-      ],
-      "rank": 8,
-      "id": "tt21097264",
-      "name": "Al este del Edén",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pPVwSNnIHiSmNzGUHMPGLRqMxW0.jpg",
-      "rating": 7.79,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una agnóstica podcastera sobre sexo y un rabino recién separado se enamoran, pero ¿sobrevivirá su relación a unas vidas tan radicalmente opuestas y a sus entrometidas familias?",
+      "description": "Un cirujano exitoso deja Boston para ejercer en el pueblo de su niñez. Su excelencia médica contrasta con su mala actitud mientras afronta fobias y problemas de relación.",
       "genres": [
         "Comedia",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xG5TbIDNjM6GKOcK7kFARNnf8KX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9zJieuSr4YS4K6toGmbHyBEeknO.png",
+      "background": "https://image.tmdb.org/t/p/w1280/fRi1Qf51rtFzrYM3gvl9ihGjT5Q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eZCBWuvGRxBkq06gafLUJVGB63.png",
       "director": [],
       "cast": [
-        "Kristen Bell",
-        "Adam Brody",
-        "Justine Lupe",
-        "Timothy Simons"
+        "Josh Charles",
+        "Abigail Spencer",
+        "Josh Segarra",
+        "Cree",
+        "Annie Potts",
+        "Stephen Spinella",
+        "Jason Veasey",
+        "Eliza Coupe"
       ],
       "rank": 9,
-      "id": "tt26933824",
-      "name": "Nadie quiere esto",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kiMhxXmkmqtpeY9jB8il3KajrDu.jpg",
-      "rating": 7.263,
-      "year": 2024,
+      "id": "tt36885662",
+      "name": "Best Medicine",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gRf2g2iR8j2uMlClrNTaiHbrZ6c.jpg",
+      "rating": 7.214,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -284,30 +294,26 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Jóvenes, idealistas y, de repente, multimillonarios. Intentaron hacer el bien, pero sacaron lo peor el uno del otro. Una historia de amor tóxico inspirada en un fraude real.",
+      "description": "Esta comedia de una sola cámara sigue a un grupo de trabajadores locales de Control de Animales cuyas vidas se complican por el hecho de que los animales son simples, pero los humanos no lo son.",
       "genres": [
-        "Crimen",
-        "Drama"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7BCVDv3HYjI4BLI3yNv2sPHONUy.png",
+      "background": "https://image.tmdb.org/t/p/w1280/zI289OXhJuhyKY8cqvOVzV7lVkA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uGO1xGZNiNhBWMAIAwMAcijg3zJ.png",
       "director": [],
       "cast": [
-        "Julia Garner",
-        "Anthony Boyle",
-        "Alex Lawther",
-        "Karan Soni",
-        "Madison Hu",
-        "Eugene Young",
-        "Naomi Okada",
-        "Matt Rife"
+        "Joel McHale",
+        "Vella Lovell",
+        "Michael Rowland",
+        "Ravi Patel",
+        "Grace Palmer"
       ],
       "rank": 10,
-      "id": "tt36786185",
-      "name": "Los altruistas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iRFLTlydFocAEWN2yIoBWGTXyFe.jpg",
-      "rating": 6.643,
-      "year": 2026,
+      "id": "tt21376524",
+      "name": "Animal Control",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/h2dXm0CXMkycA9LrZbXMUD8SuTL.jpg",
+      "rating": 6.3,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -316,5 +322,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-01T01:38:37.331Z"
+  "rankingUpdatedAt": "2026-12-02T09:39:13.562Z"
 }
