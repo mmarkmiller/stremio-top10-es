@@ -2,8 +2,44 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202612021321",
+  "date": "202612031737",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
+      "genres": [
+        "Drama",
+        "Bélica"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3NLWrdKSkRY9CGkBqQi30txAAPN.png",
+      "runtime": "159 min",
+      "director": [
+        "Javier Ambrossi",
+        "Javier Calvo"
+      ],
+      "cast": [
+        "Guitarricadelafuente",
+        "Miguel Bernardeau",
+        "Carlos González",
+        "Milo Quifes",
+        "Lola Dueñas",
+        "Penélope Cruz",
+        "Glenn Close",
+        "Julio Torres"
+      ],
+      "rank": 1,
+      "id": "tt35511966",
+      "name": "La bola negra",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "rating": 7.9,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Cuando un equipo de mercenarios irrumpe en Nochebuena dentro de un complejo familiar adinerado y toma como rehenes a todos los que están dentro, no estaban preparados para un defensor sorpresa: Santa Claus (David Harbour) está en el edificio y a punto de demostrar por qué este Santa Claus, no es ningún santo.",
@@ -27,11 +63,11 @@
         "Cam Gigandet",
         "Leah Brady"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt12003946",
       "name": "Noche de paz",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
-      "rating": 7.2,
+      "rating": 7.187,
       "year": 2022,
       "days": null,
       "trend": {
@@ -41,68 +77,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Quedan 72 horas para el Día D y todo está listo salvo un elemento clave: el tiempo. El capitán James Stagg, jefe del servicio meteorológico británico, recibe el encargo de elaborar el pronóstico más trascendental de la historia. Unas condiciones climáticas adversas podrían arruinar la mayor invasión marítima de la historia, mientras que cualquier retraso podría suponer que los servicios de inteligencia alemanes descubran sus intenciones. El general Dwight D. Eisenhower deberá tomar la decisión que determine el destino de la Segunda Guerra Mundial.",
+      "description": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
       "genres": [
-        "Suspense",
-        "Historia",
-        "Bélica"
+        "Romance",
+        "Comedia",
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/A28r04yW2BQgEniLt5inopfryWE.png",
-      "runtime": "101 min",
+      "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5namLPPLrPvjggnUdbP444kd2XT.png",
+      "runtime": "107 min",
       "director": [
-        "Anthony Maras"
+        "Tiffany Paulsen"
       ],
       "cast": [
-        "Andrew Scott",
-        "Brendan Fraser",
-        "Kerry Condon",
-        "Chris Messina",
-        "Damian Lewis",
-        "Tamsin Topolski",
-        "Jojo Macari",
-        "Con O'Neill"
-      ],
-      "rank": 2,
-      "id": "tt32547691",
-      "name": "Tiempo de victoria",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/byKFPj2xvKkqMKQ4i0Ayq6N7Z9E.jpg",
-      "rating": 7.659,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras el ataque a Pearl Harbor, cuatro estrellas del fútbol americano se alistan en el cuerpo de Marines y descubren la importancia de la camaradería y el coste de la guerra.",
-      "genres": [
-        "Bélica",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cYwuaMhvBbmroWsNnMNXolXoPfL.png",
-      "runtime": "129 min",
-      "director": [
-        "Peter Berg"
-      ],
-      "cast": [
-        "Nicholas Galitzine",
-        "Bill Skarsgård",
-        "Ray Nicholson",
-        "Tom Francis",
-        "Brent Comer",
-        "Jack Ingram",
-        "Ella Newton",
-        "Peter Berg"
+        "Maddie Ziegler",
+        "Graham Phillips",
+        "Rob Lowe",
+        "Elias Kacavas",
+        "Patton Oswalt",
+        "Jackie Sandler",
+        "Gil Bellows",
+        "Andrea Anders"
       ],
       "rank": 3,
-      "id": "tt36413910",
-      "name": "Mosquito Bowl: Un partido en plena guerra",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "rating": 7.48,
+      "id": "tt34691287",
+      "name": "Atrapada en las vacaciones",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/snenScnyZmElBoco92lOuITgl2I.jpg",
+      "rating": 7.5,
       "year": 2026,
       "days": null,
       "trend": {
@@ -147,34 +148,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Robert Angier es un ilusionista respetado que se obsesiona con uno de los trucos de su rival Alfred Borden. Para conseguir el truco hará todo lo posible, sin saber hasta qué punto cambiará su vida...",
+      "description": "Tras el ataque a Pearl Harbor, cuatro estrellas del fútbol americano se alistan en el cuerpo de Marines y descubren la importancia de la camaradería y el coste de la guerra.",
       "genres": [
-        "Drama",
-        "Misterio",
-        "Ciencia ficción"
+        "Bélica",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/yCnJT53HMXAK87xzPAdjdYhZ3JE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/l8dyRmmIzS4rZi9rxIZxahWa0cy.png",
-      "runtime": "130 min",
+      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cYwuaMhvBbmroWsNnMNXolXoPfL.png",
+      "runtime": "129 min",
       "director": [
-        "Christopher Nolan"
+        "Peter Berg"
       ],
       "cast": [
-        "Hugh Jackman",
-        "Christian Bale",
-        "Michael Caine",
-        "Piper Perabo",
-        "Rebecca Hall",
-        "Scarlett Johansson",
-        "Samantha Mahurin",
-        "David Bowie"
+        "Nicholas Galitzine",
+        "Bill Skarsgård",
+        "Ray Nicholson",
+        "Tom Francis",
+        "Brent Comer",
+        "Jack Ingram",
+        "Ella Newton",
+        "Peter Berg"
       ],
       "rank": 5,
-      "id": "tt0482571",
-      "name": "El truco final (El prestigio)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lIl2CrnWohGrZSO9eyKRptxZ7Hs.jpg",
-      "rating": 8.213,
-      "year": 2006,
+      "id": "tt36413910",
+      "name": "Mosquito Bowl: Un partido en plena guerra",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "rating": 7.491,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -207,40 +207,8 @@
       "id": "tt37803364",
       "name": "Un amor posible",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
-      "rating": 7.211,
+      "rating": 7.159,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando deciden emprender un viaje a lo desconocido, una familia de Bigfoot descubrirá un mundo en constante cambio que amenaza su paz, pero también su anonimato",
-      "genres": [
-        "Fantasía",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/i6amEleDSjbNOaoygstktCUPXij.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ccY2UmSJcraycJbu08LxUxisL6i.png",
-      "runtime": "88 min",
-      "director": [
-        "David Zellner",
-        "Nathan Zellner"
-      ],
-      "cast": [
-        "Riley Keough",
-        "Jesse Eisenberg",
-        "Nathan Zellner",
-        "Christophe Zajac-Denek"
-      ],
-      "rank": 7,
-      "id": "tt30180830",
-      "name": "Sasquatch Sunset",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9zdqkbwVGrUl0biGCqCOgvbgaM5.jpg",
-      "rating": 5.621,
-      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -269,11 +237,47 @@
         "Vanessa Bayer",
         "Chris Bauer"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt37675037",
       "name": "Maddie's Secret",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vADal7sH7E9xFr4w2k4V3EPSzF6.jpg",
       "rating": 5.071,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Quedan 72 horas para el Día D y todo está listo salvo un elemento clave: el tiempo. El capitán James Stagg, jefe del servicio meteorológico británico, recibe el encargo de elaborar el pronóstico más trascendental de la historia. Unas condiciones climáticas adversas podrían arruinar la mayor invasión marítima de la historia, mientras que cualquier retraso podría suponer que los servicios de inteligencia alemanes descubran sus intenciones. El general Dwight D. Eisenhower deberá tomar la decisión que determine el destino de la Segunda Guerra Mundial.",
+      "genres": [
+        "Suspense",
+        "Historia",
+        "Bélica"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/A28r04yW2BQgEniLt5inopfryWE.png",
+      "runtime": "101 min",
+      "director": [
+        "Anthony Maras"
+      ],
+      "cast": [
+        "Andrew Scott",
+        "Brendan Fraser",
+        "Kerry Condon",
+        "Chris Messina",
+        "Damian Lewis",
+        "Tamsin Topolski",
+        "Jojo Macari",
+        "Con O'Neill"
+      ],
+      "rank": 8,
+      "id": "tt32547691",
+      "name": "Tiempo de victoria",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/byKFPj2xvKkqMKQ4i0Ayq6N7Z9E.jpg",
+      "rating": 7.652,
       "year": 2026,
       "days": null,
       "trend": {
@@ -309,7 +313,7 @@
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.099,
+      "rating": 7.098,
       "year": 2003,
       "days": null,
       "trend": {
@@ -319,34 +323,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Año 1942. Dos checos saltan en paracaídas cerca de Praga con la orden de atentar contra el líder nazi Reinhard Heidrich, General de las SS y conocido como \"el carnicero de Praga\". Basada en la historia de la Operación Antropoide, la misión de la Segunda Guerra Mundial para asesinar a Heidrich, tercero en la línea de mando y artífice intelectual de la Solución Final.",
+      "description": "Robert Angier es un ilusionista respetado que se obsesiona con uno de los trucos de su rival Alfred Borden. Para conseguir el truco hará todo lo posible, sin saber hasta qué punto cambiará su vida...",
       "genres": [
-        "Historia",
-        "Suspense",
-        "Bélica"
+        "Drama",
+        "Misterio",
+        "Ciencia ficción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/lTjRJ18JzsSfpwIdhCjv5BAMs03.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/g4G9EM2lTf12qO3XoLA0P57HhWP.png",
-      "runtime": "120 min",
+      "background": "https://image.tmdb.org/t/p/w1280/yCnJT53HMXAK87xzPAdjdYhZ3JE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/l8dyRmmIzS4rZi9rxIZxahWa0cy.png",
+      "runtime": "130 min",
       "director": [
-        "Sean Ellis"
+        "Christopher Nolan"
       ],
       "cast": [
-        "Jamie Dornan",
-        "Cillian Murphy",
-        "Charlotte Le Bon",
-        "Anna Geislerová",
-        "Harry Lloyd",
-        "Toby Jones",
-        "Alena Mihulová",
-        "Marcin Dorociński"
+        "Hugh Jackman",
+        "Christian Bale",
+        "Michael Caine",
+        "Piper Perabo",
+        "Rebecca Hall",
+        "Scarlett Johansson",
+        "Samantha Mahurin",
+        "David Bowie"
       ],
       "rank": 10,
-      "id": "tt4190530",
-      "name": "Operación Anthropoid",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fNcQlNouTdtDjXSbXt4QfTmmnsS.jpg",
-      "rating": 7.127,
-      "year": 2016,
+      "id": "tt0482571",
+      "name": "El truco final (El prestigio)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lIl2CrnWohGrZSO9eyKRptxZ7Hs.jpg",
+      "rating": 8.213,
+      "year": 2006,
       "days": null,
       "trend": {
         "dir": "same",
@@ -355,5 +359,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-02T09:39:13.562Z"
+  "rankingUpdatedAt": "2026-12-03T13:38:50.258Z"
 }

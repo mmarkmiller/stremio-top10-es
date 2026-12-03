@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "hbo",
   "list": "movie",
-  "date": "202612021321",
+  "date": "202612031737",
   "entries": [
     {
       "artworkVersion": 4,
@@ -30,43 +30,7 @@
       "id": "tt14173636",
       "name": "La invitación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/21JnfyCARiRkms9AZHtTXiZKbIj.jpg",
-      "rating": 7.181,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
-      "genres": [
-        "Ciencia ficción",
-        "Misterio",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/b9q9VmbXDvJmTziRqkwdEmFdwhr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3v2tqcDJmJRYrsMYJ1dregKCpdo.png",
-      "runtime": "100 min",
-      "director": [
-        "David Robert Mitchell"
-      ],
-      "cast": [
-        "Anne Hathaway",
-        "Ewan McGregor",
-        "Maisy Stella",
-        "Christian Convery",
-        "Jordan Alexa Davis",
-        "P.J. Byrne",
-        "Hudson Meek",
-        "Anne Gee Byrd"
-      ],
-      "rank": 2,
-      "id": "tt27165187",
-      "name": "El final de Oak Street",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-      "rating": 6.972,
+      "rating": 7.2,
       "year": 2026,
       "days": null,
       "trend": {
@@ -98,11 +62,11 @@
         "Daniel Tay",
         "Faizon Love"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-      "rating": 6.674,
+      "rating": 6.7,
       "year": 2003,
       "days": null,
       "trend": {
@@ -112,34 +76,69 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando el objetivo de un asesino en serie es la ganadora del concurso de Miss Estados Unidos, el FBI decide enviar una agente infiltrada a participar en el concurso. La mejor candidata que encuentran para la misión es Gracie Hart, una agente de modales un tanto hoscos y poco femeninos. Aparece como Miss New Jersey, y, ante su total falta de glamur, los organizadores deciden buscarle un representante que le enseñe todos los trucos del mundo de la pasarela.",
+      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
       "genres": [
-        "Comedia",
-        "Crimen",
-        "Acción"
+        "Ciencia ficción",
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/tBOLfpP25TgqnWvhvsWocEXOoYS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tDrLIy5CmNzq4dJnHjLBLOpKZ2M.png",
-      "runtime": "110 min",
+      "background": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
+      "runtime": "155 min",
       "director": [
-        "Donald Petrie"
+        "Denis Villeneuve"
       ],
       "cast": [
-        "Sandra Bullock",
-        "Michael Caine",
-        "Benjamin Bratt",
-        "Candice Bergen",
-        "William Shatner",
-        "Ernie Hudson",
-        "John DiResta",
-        "Heather Burns"
+        "Timothée Chalamet",
+        "Rebecca Ferguson",
+        "Oscar Isaac",
+        "Jason Momoa",
+        "Stellan Skarsgård",
+        "Stephen McKinley Henderson",
+        "Josh Brolin",
+        "Javier Bardem"
+      ],
+      "rank": 3,
+      "id": "tt1160419",
+      "name": "Dune",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+      "rating": 7.787,
+      "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
+      "genres": [
+        "Ciencia ficción",
+        "Misterio",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/b9q9VmbXDvJmTziRqkwdEmFdwhr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3v2tqcDJmJRYrsMYJ1dregKCpdo.png",
+      "runtime": "100 min",
+      "director": [
+        "David Robert Mitchell"
+      ],
+      "cast": [
+        "Anne Hathaway",
+        "Ewan McGregor",
+        "Maisy Stella",
+        "Christian Convery",
+        "Jordan Alexa Davis",
+        "P.J. Byrne",
+        "Hudson Meek",
+        "Anne Gee Byrd"
       ],
       "rank": 4,
-      "id": "tt0212346",
-      "name": "Miss Agente Especial",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xQ7HpXuBo6Wp7FndrzFu9vGI1Rn.jpg",
-      "rating": 6.53,
-      "year": 2000,
+      "id": "tt27165187",
+      "name": "El final de Oak Street",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
+      "rating": 6.968,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -182,6 +181,29 @@
     },
     {
       "artworkVersion": 4,
+      "genres": [
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wfegr3ygaiVoajN6oazXVxpuj4F.jpg",
+      "runtime": "94 min",
+      "director": [
+        "Sharon Liese"
+      ],
+      "cast": [],
+      "rank": 6,
+      "id": "tt39132432",
+      "name": "Silenciados: Prensa bajo Ataque",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/urer0sUAMuerqJ5j8TxZPCyKCOW.jpg",
+      "rating": null,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Biopic del célebre chef Anthony Bourdain durante un verano en sus primeros años en la cocina mucho antes de la fama.",
       "genres": [
         "Drama",
@@ -203,83 +225,12 @@
         "Michael Jibrin",
         "Rich Sommer"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt33095251",
       "name": "Tony",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
-      "rating": 7.243,
+      "rating": 7.229,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
-      "runtime": "155 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Rebecca Ferguson",
-        "Oscar Isaac",
-        "Jason Momoa",
-        "Stellan Skarsgård",
-        "Stephen McKinley Henderson",
-        "Josh Brolin",
-        "Javier Bardem"
-      ],
-      "rank": 7,
-      "id": "tt1160419",
-      "name": "Dune",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.787,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
-      "genres": [
-        "Drama",
-        "Suspense",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qGqq5zwljVKv8KIWpAwCZh5h52H.png",
-      "runtime": "153 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Hugh Jackman",
-        "Jake Gyllenhaal",
-        "Viola Davis",
-        "Maria Bello",
-        "Terrence Howard",
-        "Melissa Leo",
-        "Paul Dano",
-        "Dylan Minnette"
-      ],
-      "rank": 8,
-      "id": "tt1392214",
-      "name": "Prisioneros",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i6CcmOvJxBFH3mfhCHa3Njtelix.jpg",
-      "rating": 8.1,
-      "year": 2013,
       "days": null,
       "trend": {
         "dir": "same",
@@ -310,7 +261,7 @@
         "Robert Bobroczkyi",
         "Ember Ambrose"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt26657236",
       "name": "Backrooms",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
@@ -344,12 +295,48 @@
         "Joe Spinell",
         "Jimmy Gambina"
       ],
-      "rank": 10,
+      "rank": 9,
       "id": "tt0075148",
       "name": "Rocky",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yyoGappf3WxXRrHz23yNbH2MffI.jpg",
-      "rating": 7.805,
+      "rating": 7.806,
       "year": 1976,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando el objetivo de un asesino en serie es la ganadora del concurso de Miss Estados Unidos, el FBI decide enviar una agente infiltrada a participar en el concurso. La mejor candidata que encuentran para la misión es Gracie Hart, una agente de modales un tanto hoscos y poco femeninos. Aparece como Miss New Jersey, y, ante su total falta de glamur, los organizadores deciden buscarle un representante que le enseñe todos los trucos del mundo de la pasarela.",
+      "genres": [
+        "Comedia",
+        "Crimen",
+        "Acción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tBOLfpP25TgqnWvhvsWocEXOoYS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tDrLIy5CmNzq4dJnHjLBLOpKZ2M.png",
+      "runtime": "110 min",
+      "director": [
+        "Donald Petrie"
+      ],
+      "cast": [
+        "Sandra Bullock",
+        "Michael Caine",
+        "Benjamin Bratt",
+        "Candice Bergen",
+        "William Shatner",
+        "Ernie Hudson",
+        "John DiResta",
+        "Heather Burns"
+      ],
+      "rank": 10,
+      "id": "tt0212346",
+      "name": "Miss Agente Especial",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xQ7HpXuBo6Wp7FndrzFu9vGI1Rn.jpg",
+      "rating": 6.5,
+      "year": 2000,
       "days": null,
       "trend": {
         "dir": "same",
@@ -358,5 +345,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-02T09:39:13.562Z"
+  "rankingUpdatedAt": "2026-12-03T13:38:50.258Z"
 }

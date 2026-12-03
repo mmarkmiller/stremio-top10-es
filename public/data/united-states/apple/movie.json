@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "apple",
   "list": "movie",
-  "date": "202612021321",
+  "date": "202612031737",
   "entries": [
     {
       "artworkVersion": 4,
@@ -30,8 +30,45 @@
       "id": "tt32213169",
       "name": "El camino del pequeño guerrero",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
-      "rating": 8,
+      "rating": 7.992,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Charlie Brown está deprimido porque piensa que la navidad carece de sentido, ve a Lucy y Snoopy obsesionados con regalos y decoraciones, Schroeder obsesionado con la obra de navidad, y todos los demás concentrados en las tarjetas y cartas a santa, todo esto lo hace cuestionarse el verdadero significado de la navidad. Charlie se disgusta por ver como la festividad se ha convertido en un comercialismo total. Cuando los chicos se comprometen a dar a Charlie la tarea de seleccionar un árbol de navidad para la obra, el escoge uno feo y solitario, pero Linus con un conmovedor discurso logra hacer que todos comprendan el verdadero significado de la navidad.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Comedia",
+        "Película de TV"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ucWnzjWWWd6CmRal8J3tWz6m1A7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qbyZ28xkHBltJns8pJ6Yd70EatL.png",
+      "runtime": "25 min",
+      "director": [
+        "Bill Melendez"
+      ],
+      "cast": [
+        "Peter Robbins",
+        "Christopher Shea",
+        "Tracy Stratford",
+        "Cathy Steinberg",
+        "Chris Doran",
+        "Sally Dryer",
+        "Ann Altieri",
+        "Geoffrey Ornstein"
+      ],
+      "rank": 2,
+      "id": "tt0059026",
+      "name": "La Navidad de Charlie Brown",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MIBIU9T12Gwc9mfo71tlvB5V7w.jpg",
+      "rating": 7.7,
+      "year": 1965,
       "days": null,
       "trend": {
         "dir": "same",
@@ -61,46 +98,12 @@
         "Fabiana Udenio",
         "Mindy Sterling"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt0118655",
       "name": "Austin Powers. Misterioso agente internacional",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6vUjqYh8hDh7pVIcdQySw3SN3SH.jpg",
       "rating": 6.611,
       "year": 1997,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El teniente Daniel Kaffee es un joven y prometedor abogado de la Marina que tiene una excelente reputación. Sus superiores le confían la defensa de dos marines acusados de asesinato. A primera vista, el caso no parece complicado. Pero cuando tenga que vérselas con el Coronel Nathan R. Jessup, comandante en jefe de la base de Guantánamo, saldrán a la luz nuevas pistas que harán que el caso adquiera dimensiones insospechadas.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/H40nWdJngUc6gtytMAbElm9HOu.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/imKjIkNeCNGRgeS5Z0tZ3ORMtsE.png",
-      "runtime": "138 min",
-      "director": [
-        "Rob Reiner"
-      ],
-      "cast": [
-        "Tom Cruise",
-        "Jack Nicholson",
-        "Demi Moore",
-        "Kevin Bacon",
-        "Kevin Pollak",
-        "James Marshall",
-        "J.T. Walsh",
-        "Kiefer Sutherland"
-      ],
-      "rank": 4,
-      "id": "tt0104257",
-      "name": "Algunos hombres buenos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fPDeGYYHN3Un7xK3qrpXMSOp1t8.jpg",
-      "rating": 7.566,
-      "year": 1992,
       "days": null,
       "trend": {
         "dir": "same",
@@ -145,32 +148,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "La película consta de nueve tramas paralelas que tienen lugar en el Valle de San Fernando, en Los Angeles: un niño prodigio, el presentador de un concurso de televisión, un ex-niño prodigio, un moribundo, su hijo perdido, la mujer y el enfermero del moribundo. Son historias aparentemente independientes, pero que guardan entre sí una extraña relación. Magnolia es el retrato de la vida americana visto a través de una serie de viñetas cómicas y conmovedoras.",
+      "description": "Un genio cazatesoros reúne a un equipo para una misión que cambiará vidas. Pero para esquivar y superar los obstáculos que se encontrará, necesitará a alguien más listo que él: su distanciada hermana.",
       "genres": [
-        "Drama"
+        "Aventura",
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/4qpYhfkhWR1lFFtxjmmG9SrPDUs.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qIOG8kOOqjWlCV5tPRTepDek5DJ.png",
-      "runtime": "188 min",
+      "background": "https://image.tmdb.org/t/p/w1280/arGs8D4RfUfsk7vMiMjDi6Mtabv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tJcovMwiUWaKIW4XuWsLFgxQ7vU.png",
+      "runtime": "126 min",
       "director": [
-        "Paul Thomas Anderson"
+        "Guy Ritchie"
       ],
       "cast": [
-        "Tom Cruise",
-        "Philip Baker Hall",
-        "Philip Seymour Hoffman",
-        "Julianne Moore",
-        "William H. Macy",
-        "John C. Reilly",
-        "Melora Walters",
-        "Jeremy Blackman"
+        "John Krasinski",
+        "Natalie Portman",
+        "Eiza González",
+        "Domhnall Gleeson",
+        "Arian Moayed",
+        "Laz Alonso",
+        "Carmen Ejogo",
+        "Stanley Tucci"
       ],
       "rank": 6,
-      "id": "tt0175880",
-      "name": "Magnolia",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wzy5ssxNL5OlPjITaY1OeOeeFyR.jpg",
-      "rating": 7.721,
-      "year": 1999,
+      "id": "tt27075958",
+      "name": "La fuente de la eterna juventud",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9bhDUyOCrcwPLKbPyHM4uKOa65T.jpg",
+      "rating": 6.222,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -179,35 +183,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Charlie Brown está deprimido porque piensa que la navidad carece de sentido, ve a Lucy y Snoopy obsesionados con regalos y decoraciones, Schroeder obsesionado con la obra de navidad, y todos los demás concentrados en las tarjetas y cartas a santa, todo esto lo hace cuestionarse el verdadero significado de la navidad. Charlie se disgusta por ver como la festividad se ha convertido en un comercialismo total. Cuando los chicos se comprometen a dar a Charlie la tarea de seleccionar un árbol de navidad para la obra, el escoge uno feo y solitario, pero Linus con un conmovedor discurso logra hacer que todos comprendan el verdadero significado de la navidad.",
+      "description": "El teniente Daniel Kaffee es un joven y prometedor abogado de la Marina que tiene una excelente reputación. Sus superiores le confían la defensa de dos marines acusados de asesinato. A primera vista, el caso no parece complicado. Pero cuando tenga que vérselas con el Coronel Nathan R. Jessup, comandante en jefe de la base de Guantánamo, saldrán a la luz nuevas pistas que harán que el caso adquiera dimensiones insospechadas.",
       "genres": [
-        "Animación",
-        "Familia",
-        "Comedia",
-        "Película de TV"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ucWnzjWWWd6CmRal8J3tWz6m1A7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qbyZ28xkHBltJns8pJ6Yd70EatL.png",
-      "runtime": "25 min",
+      "background": "https://image.tmdb.org/t/p/w1280/H40nWdJngUc6gtytMAbElm9HOu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/imKjIkNeCNGRgeS5Z0tZ3ORMtsE.png",
+      "runtime": "138 min",
       "director": [
-        "Bill Melendez"
+        "Rob Reiner"
       ],
       "cast": [
-        "Peter Robbins",
-        "Christopher Shea",
-        "Tracy Stratford",
-        "Cathy Steinberg",
-        "Chris Doran",
-        "Sally Dryer",
-        "Ann Altieri",
-        "Geoffrey Ornstein"
+        "Tom Cruise",
+        "Jack Nicholson",
+        "Demi Moore",
+        "Kevin Bacon",
+        "Kevin Pollak",
+        "James Marshall",
+        "J.T. Walsh",
+        "Kiefer Sutherland"
       ],
       "rank": 7,
-      "id": "tt0059026",
-      "name": "La Navidad de Charlie Brown",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MIBIU9T12Gwc9mfo71tlvB5V7w.jpg",
-      "rating": 7.7,
-      "year": 1965,
+      "id": "tt0104257",
+      "name": "Algunos hombres buenos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fPDeGYYHN3Un7xK3qrpXMSOp1t8.jpg",
+      "rating": 7.566,
+      "year": 1992,
       "days": null,
       "trend": {
         "dir": "same",
@@ -252,34 +253,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Verano de 1954. Los agentes judiciales Teddy Daniels y Chuck Aule son destinados a una remota isla del puerto de Boston para investigar la desaparición de una peligrosa asesina recluida en el hospital psiquiátrico Ashecliffe, un centro penitenciario para criminales perturbados dirigido por el siniestro doctor John Cawley. Pronto descubrirán que el centro guarda muchos secretos, y que la isla esconde algo más peligroso que los pacientes.",
+      "description": "La película consta de nueve tramas paralelas que tienen lugar en el Valle de San Fernando, en Los Angeles: un niño prodigio, el presentador de un concurso de televisión, un ex-niño prodigio, un moribundo, su hijo perdido, la mujer y el enfermero del moribundo. Son historias aparentemente independientes, pero que guardan entre sí una extraña relación. Magnolia es el retrato de la vida americana visto a través de una serie de viñetas cómicas y conmovedoras.",
       "genres": [
-        "Drama",
-        "Suspense",
-        "Misterio"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/8xt8AMb1OKC63AdhNSaYBWxB4Iq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hRtb8ju7S4xNP3s6RtDqyR1wn8j.png",
-      "runtime": "138 min",
+      "background": "https://image.tmdb.org/t/p/w1280/4qpYhfkhWR1lFFtxjmmG9SrPDUs.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qIOG8kOOqjWlCV5tPRTepDek5DJ.png",
+      "runtime": "188 min",
       "director": [
-        "Martin Scorsese"
+        "Paul Thomas Anderson"
       ],
       "cast": [
-        "Leonardo DiCaprio",
-        "Mark Ruffalo",
-        "Ben Kingsley",
-        "Max von Sydow",
-        "Michelle Williams",
-        "Emily Mortimer",
-        "Patricia Clarkson",
-        "Jackie Earle Haley"
+        "Tom Cruise",
+        "Philip Baker Hall",
+        "Philip Seymour Hoffman",
+        "Julianne Moore",
+        "William H. Macy",
+        "John C. Reilly",
+        "Melora Walters",
+        "Jeremy Blackman"
       ],
       "rank": 9,
-      "id": "tt1130884",
-      "name": "Shutter Island",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/56utveUWJwmG12YU7c2zKw6pbRZ.jpg",
-      "rating": 8.2,
-      "year": 2010,
+      "id": "tt0175880",
+      "name": "Magnolia",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wzy5ssxNL5OlPjITaY1OeOeeFyR.jpg",
+      "rating": 7.7,
+      "year": 1999,
       "days": null,
       "trend": {
         "dir": "same",
@@ -288,33 +287,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Adaptación de la novela homónima de F. Scott Fitzgerald. En la alta sociedad norteamericana, llama la atención la presencia de Gatsby, un hombre misterioso e inmensamente rico, al que todos consideran un advenedizo, lo que no impide que acudan a sus fastuosas fiestas. Gatsby vive obsesionado con la idea de recuperar al amor de su juventud.",
+      "description": "Judy Heumann, luchadora, desafiante y harta de que la traten como a una carga, convierte su indignación en una revolución. En 1977, junto con más de 100 manifestantes por los derechos de las personas con discapacidad, manda un mensaje muy firme: El sistema está dañado, no nosotros.",
       "genres": [
         "Drama",
-        "Romance"
+        "Historia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/eek05yJ9QPET6rEgQ6nZR9JZhCX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w0XWGLJxam3XAeHuPSvk8Eq0EZm.png",
-      "runtime": "143 min",
+      "background": "https://image.tmdb.org/t/p/w1280/1KBVvL6MEAiWXpMv9YkczEgTXIP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1IIQcADzsnKBEBGecnyAnQBU4Pf.png",
+      "runtime": "127 min",
       "director": [
-        "Baz Luhrmann"
+        "Sian Heder"
       ],
       "cast": [
-        "Leonardo DiCaprio",
-        "Tobey Maguire",
-        "Carey Mulligan",
-        "Joel Edgerton",
-        "Elizabeth Debicki",
-        "Isla Fisher",
-        "Jason Clarke",
-        "Amitabh Bachchan"
+        "Ruth Madeley",
+        "Mark Ruffalo",
+        "Dylan O'Brien",
+        "Madeline Delp",
+        "Roberta Colindrez",
+        "Jon Beavers",
+        "Antwan Tolliver",
+        "Ray Fisher"
       ],
       "rank": 10,
-      "id": "tt1343092",
-      "name": "El gran Gatsby",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/j4lLlVyOLzNVlLcBz6UGsAvSG2V.jpg",
-      "rating": 7.344,
-      "year": 2013,
+      "id": "tt15095848",
+      "name": "Siendo Heumann",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2NcNYzSD436UlV7Ar8D2Fr5790.jpg",
+      "rating": 6.802,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -323,5 +322,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-02T09:39:13.562Z"
+  "rankingUpdatedAt": "2026-12-03T13:38:50.258Z"
 }

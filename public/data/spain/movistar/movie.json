@@ -2,38 +2,8 @@
   "country": "spain",
   "key": "movistar",
   "list": "movie",
-  "date": "202612021321",
+  "date": "202612031737",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "Andrew Wyke es un prestigioso escritor de novelas de intriga. Además, su pasión por los juegos de ingenio y las adivinanzas lo ha llevado a convertir su gran mansión en una especie de museo, donde se exponen los juguetes y mecanismos más extravagantes. Una tarde, invita a su casa a Milo Tindle, amante de su mujer y propietario de una cadena de salones de belleza, para proponerle un ingenioso plan del que ambos podrían salir beneficiados.",
-      "genres": [
-        "Suspense",
-        "Misterio",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vIXHzbF0YF7iJUqBmFZPBL8fzM5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/57gJZSKc7qtV1378DDDP87TKEjz.png",
-      "runtime": "138 min",
-      "director": [
-        "Joseph L. Mankiewicz"
-      ],
-      "cast": [
-        "Laurence Olivier",
-        "Michael Caine"
-      ],
-      "rank": 1,
-      "id": "tt0069281",
-      "name": "La huella",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vGZrvkCm0FSKvjuPnu1svE3pNls.jpg",
-      "rating": 7.668,
-      "year": 1972,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "Danny Dravot y Peachy Carnehan son dos aventureros que viajan a la India en 1880 y sobreviven gracias al contrabando de armas y otras mercancías. Un día deciden hacer fortuna en el legendario reino de Kafiristán. Después de un durísimo viaje a través del Himalaya, alcanzan su meta justo a tiempo para hacer uso de su experiencia en el combate y salvar a un pueblo de sus asaltantes. Está inspirada en un relato de Kipling.",
@@ -57,11 +27,11 @@
         "Karroom Ben Bouih",
         "Mohammad Shamsi"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt0073341",
       "name": "El hombre que pudo reinar",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aBXbJrFhhfyhdVIQbDkd8mTirvT.jpg",
-      "rating": 7.472,
+      "rating": 7.5,
       "year": 1975,
       "days": null,
       "trend": {
@@ -93,11 +63,11 @@
         "Viola Davis",
         "Fionnula Flanagan"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.942,
+      "rating": 6.943,
       "year": 2023,
       "days": null,
       "trend": {
@@ -107,34 +77,63 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
+      "description": "Andrew Wyke es un prestigioso escritor de novelas de intriga. Además, su pasión por los juegos de ingenio y las adivinanzas lo ha llevado a convertir su gran mansión en una especie de museo, donde se exponen los juguetes y mecanismos más extravagantes. Una tarde, invita a su casa a Milo Tindle, amante de su mujer y propietario de una cadena de salones de belleza, para proponerle un ingenioso plan del que ambos podrían salir beneficiados.",
       "genres": [
-        "Comedia",
-        "Drama",
-        "Suspense"
+        "Suspense",
+        "Misterio",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/yB2hTgz9CTVYjlMWPSl3LPx5nWj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iGI91eIha7BV5qeHI3hIqY2bcIh.png",
-      "runtime": "162 min",
+      "background": "https://image.tmdb.org/t/p/w1280/vIXHzbF0YF7iJUqBmFZPBL8fzM5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/57gJZSKc7qtV1378DDDP87TKEjz.png",
+      "runtime": "138 min",
       "director": [
-        "Quentin Tarantino"
+        "Joseph L. Mankiewicz"
       ],
       "cast": [
-        "Leonardo DiCaprio",
-        "Brad Pitt",
-        "Margot Robbie",
-        "Emile Hirsch",
-        "Margaret Qualley",
-        "Timothy Olyphant",
-        "Julia Butters",
-        "Austin Butler"
+        "Laurence Olivier",
+        "Michael Caine"
+      ],
+      "rank": 3,
+      "id": "tt0069281",
+      "name": "La huella",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vGZrvkCm0FSKvjuPnu1svE3pNls.jpg",
+      "rating": 7.667,
+      "year": 1972,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando a Jack Carter le comunican la muerte de su hermano, se niega a aceptar la versión de la policía y decide investigar por su cuenta y vengar la muerte de su hermano.",
+      "genres": [
+        "Crimen",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/irBqi30Y3F5oWc6hJFrWFKpNHof.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/k0QPYxwr2Kz4WJEvQ4q4EHCCzNO.png",
+      "runtime": "112 min",
+      "director": [
+        "Mike Hodges"
+      ],
+      "cast": [
+        "Michael Caine",
+        "Ian Hendry",
+        "Britt Ekland",
+        "John Osborne",
+        "Tony Beckley",
+        "George Sewell",
+        "Geraldine Moffat",
+        "Rosemarie Dunham"
       ],
       "rank": 4,
-      "id": "tt7131622",
-      "name": "Érase una vez en… Hollywood",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
-      "rating": 7.416,
-      "year": 2019,
+      "id": "tt0067128",
+      "name": "Asesino implacable",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d41oM8IPJjakqEmqcG3pXAQ11Hy.jpg",
+      "rating": 7,
+      "year": 1971,
       "days": null,
       "trend": {
         "dir": "same",
@@ -178,33 +177,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando a Jack Carter le comunican la muerte de su hermano, se niega a aceptar la versión de la policía y decide investigar por su cuenta y vengar la muerte de su hermano.",
+      "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
       "genres": [
-        "Crimen",
+        "Comedia",
+        "Drama",
         "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/irBqi30Y3F5oWc6hJFrWFKpNHof.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/k0QPYxwr2Kz4WJEvQ4q4EHCCzNO.png",
-      "runtime": "112 min",
+      "background": "https://image.tmdb.org/t/p/w1280/yB2hTgz9CTVYjlMWPSl3LPx5nWj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iGI91eIha7BV5qeHI3hIqY2bcIh.png",
+      "runtime": "162 min",
       "director": [
-        "Mike Hodges"
+        "Quentin Tarantino"
       ],
       "cast": [
-        "Michael Caine",
-        "Ian Hendry",
-        "Britt Ekland",
-        "John Osborne",
-        "Tony Beckley",
-        "George Sewell",
-        "Geraldine Moffat",
-        "Rosemarie Dunham"
+        "Leonardo DiCaprio",
+        "Brad Pitt",
+        "Margot Robbie",
+        "Emile Hirsch",
+        "Margaret Qualley",
+        "Timothy Olyphant",
+        "Julia Butters",
+        "Austin Butler"
       ],
       "rank": 6,
-      "id": "tt0067128",
-      "name": "Asesino implacable",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d41oM8IPJjakqEmqcG3pXAQ11Hy.jpg",
-      "rating": 7,
-      "year": 1971,
+      "id": "tt7131622",
+      "name": "Érase una vez en… Hollywood",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
+      "rating": 7.416,
+      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -213,34 +213,65 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Fred Ballinger (Michael Caine), un gran director de orquesta, pasa unas vacaciones en un hotel de los Alpes con su hija Lena y su amigo Mick, un director de cine al que le cuesta acabar su última película. Fred hace tiempo que ha renunciado a su carrera musical, pero hay alguien que quiere que vuelva a trabajar; desde Londres llega un emisario de la reina Isabel, que debe convencerlo para dirigir un concierto en el Palacio de Buckingham, con motivo del cumpleaños del príncipe Felipe.",
+      "description": "Alex es una joven de 20 años que mantiene a toda su familia gracias al tráfico ilegal de armas. En su vida el riesgo de morir o matar está siempre. Forma parte de un grupo en el que es la única chica. Está secretamente enamorada de Javi, pero él la ignora. El conflicto entre su necesidad de amor y una vida basada en la violencia la colocan ante un difícil dilema: seguir con la misma vida o dejar el barrio para siempre.",
       "genres": [
-        "Comedia",
-        "Drama",
-        "Romance"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/7a8pKHtcHrd2NhknRW8IavSNpRz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uwpKCk4lMNrX0oTat05cCeIuh9B.png",
-      "runtime": "118 min",
+      "background": "https://image.tmdb.org/t/p/w1280/8pMdILqQmzz1ciL9WoVdUGUOCX2.jpg",
+      "runtime": "88 min",
       "director": [
-        "Paolo Sorrentino"
+        "Daniel Calparsoro"
       ],
       "cast": [
-        "Michael Caine",
-        "Harvey Keitel",
-        "Rachel Weisz",
-        "Paul Dano",
-        "Jane Fonda",
-        "Mark Kozelek",
-        "Robert Seethaler",
-        "Alex Macqueen"
+        "Najwa Nimri",
+        "Roberto Chalu",
+        "Alfredo Villa",
+        "Ion Gabella",
+        "Karra Elejalde",
+        "Kandido Uranga",
+        "Saturnino García",
+        "Carla Calparsoro"
       ],
       "rank": 7,
-      "id": "tt3312830",
-      "name": "La juventud",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1oqjVdneZ49UxOor03a1wlKax8.jpg",
-      "rating": 6.92,
-      "year": 2015,
+      "id": "tt0111058",
+      "name": "Salto al vacío",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rqvNBQCTebeG9q6pXCKWKeGfjz5.jpg",
+      "rating": 6.7,
+      "year": 1995,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Al amanecer, Finn, de dieciséis años, y su hermano menor, Charlie, huyen de casa para evitar que sus padres, en plena ruptura, los separen. Su destino es la casa de su abuelo, con quien no tienen relación, en la salvaje costa oeste de Irlanda, el último lugar donde Finn recuerda que toda la familia era feliz, antes de que comenzaran las peleas. En su viaje de 500 millas por tierra y mar, los chicos deberán sobrevivir gracias a su ingenio, su encanto y la amabilidad de desconocidos, especialmente de Kait, una música callejera de espíritu libre que huye de sus propios problemas. Pero lo que comienza como una aventura desenfrenada, da un giro conmovedor y vital, cuando la familia se ve obligada a reunirse de repente y sale a la luz el misterio que hay detrás de la ruptura.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/smTYZM6iSRwB9BJXFkOTQ0rG1VM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/98X919jpgU7qdFEXtR3tCdyCNIH.png",
+      "runtime": "102 min",
+      "director": [
+        "Morgan Matthews"
+      ],
+      "cast": [
+        "Bill Nighy",
+        "Roman Griffin Davis",
+        "Dexter Sol Ansell",
+        "Clare Dunne",
+        "Michael Socha",
+        "Maisie Williams",
+        "Eoin Duffy",
+        "Deirdre Monaghan"
+      ],
+      "rank": 8,
+      "id": "tt31216533",
+      "name": "A 500 millas de casa",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5egZ3EouM3LPECQ91h6Q62riQle.jpg",
+      "rating": 6.981,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -270,7 +301,7 @@
         "Francesco Piacentini-Smith",
         "Somerled Campbell"
       ],
-      "rank": 8,
+      "rank": 9,
       "id": "tt31514146",
       "name": "Incontrolable (I Swear)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zKv4nZRFg84yuBtnaY8MdNf67Zr.jpg",
@@ -284,71 +315,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "España, 15 de abril de 1939. Concluida la Guerra Civil, y con intención de celebrar su victoria, el general Franco asiste con sus generales a una cena en el hotel Palace.",
+      "description": "Stan es un corrupto agente de la DEA cuya codicia le lleva a cometer asesinatos en las calles de Nueva York. El mortal juego del gato y el ratón empieza cuando se cruza en su camino un solitario hombre, llamado León. León es asesino a sueldo, un personaje indestructible e indocumentado, que sólo bebe leche y se ocupa de sus plantas. En medio se encuentra una huerfanita de 12 años, que no puede olvidar al hombre que asesinó a su familia.",
       "genres": [
-        "Comedia",
-        "Historia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bhGsvonAXMNbVIQ7CAA9YTrVQzz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ocoAkqnvcdNUMpjovmXFhV8cGQa.png",
-      "runtime": "106 min",
-      "director": [
-        "Manuel Gómez Pereira"
-      ],
-      "cast": [
-        "Mario Casas",
-        "Alberto San Juan",
-        "Asier Etxeandia",
-        "Nora Hernández",
-        "Óscar Lasarte",
-        "Martín Páez",
-        "Elvira Mínguez",
-        "Carlos Serrano"
-      ],
-      "rank": 9,
-      "id": "tt35657504",
-      "name": "La cena",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8Ct1yY0ClGwgQpnsipRcaFC27xF.jpg",
-      "rating": 6.9,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Versión del film homónimo de Mankiewicz (1958), basada en una novela de Graham Greene. En 1952, Vietnam se levanta contra Francia para conseguir la independencia. En este escenario, un veterano periodista inglés (Michael Caine), un joven americano (Brendan Fraser) y una bella mujer vietnamita forman un exótico triángulo amoroso.",
-      "genres": [
-        "Romance",
-        "Suspense",
+        "Crimen",
         "Drama",
-        "Bélica"
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/fay6quwuE1sqGJ7R9I2PH5SNmTn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wVkOITZ4IPsUDXP6o7l0ULmiBfe.png",
-      "runtime": "101 min",
+      "background": "https://image.tmdb.org/t/p/w1280/jRJrQ72VLyEnVsvwfep8Xjlvu8c.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qqDin4W2ghhwLA1od1BcN46ZLMa.png",
+      "runtime": "110 min",
       "director": [
-        "Phillip Noyce"
+        "Luc Besson"
       ],
       "cast": [
-        "Michael Caine",
-        "Brendan Fraser",
-        "Đỗ Thị Hải Yến",
-        "Tzi Ma",
-        "Rade Šerbedžija",
-        "Robert Stanton",
-        "Holmes Osborne",
-        "Ngo Quang Hai"
+        "Jean Reno",
+        "Natalie Portman",
+        "Gary Oldman",
+        "Danny Aiello",
+        "Peter Appel",
+        "Michael Badalucco",
+        "Ellen Greene",
+        "Frank Senger"
       ],
       "rank": 10,
-      "id": "tt0258068",
-      "name": "El americano impasible",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pWgnNQzWzEk9AyUwZf6Y8GQNaVB.jpg",
-      "rating": 6.5,
-      "year": 2002,
+      "id": "tt0110413",
+      "name": "El profesional (Léon)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9Ztxqq9mAeGiXDkyqXJPaACUcbd.jpg",
+      "rating": 8.288,
+      "year": 1994,
       "days": null,
       "trend": {
         "dir": "same",
@@ -357,5 +351,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-02T09:39:13.562Z"
+  "rankingUpdatedAt": "2026-12-03T13:38:50.258Z"
 }
