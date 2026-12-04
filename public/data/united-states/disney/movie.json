@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "disney",
   "list": "movie",
-  "date": "202612031737",
+  "date": "202612042251",
   "entries": [
     {
       "artworkVersion": 4,
@@ -34,7 +34,7 @@
       "id": "tt0104940",
       "name": "Los Teleñecos en Cuento de Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uhkXuYx2V8epfkoS9CzoPsFNAH.jpg",
-      "rating": 7.5,
+      "rating": 7.462,
       "year": 1992,
       "days": null,
       "trend": {
@@ -69,7 +69,7 @@
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.474,
+      "rating": 7.476,
       "year": 1990,
       "days": null,
       "trend": {
@@ -142,7 +142,7 @@
       "id": "tt0111070",
       "name": "¡Vaya Santa Claus!",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MeuzcdtXtZtrggxq53ew5p1Ekb.jpg",
-      "rating": 6.539,
+      "rating": 6.541,
       "year": 1994,
       "days": null,
       "trend": {
@@ -215,7 +215,80 @@
       "id": "tt29355505",
       "name": "Toy Story 5",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-      "rating": 8.228,
+      "rating": 8.227,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+      "genres": [
+        "Comedia",
+        "Familia",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/iTNS4nPPPnqGRdbnbSpnJLjg3pT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ohoC5TdWmkUedRGElebBpYUiuyI.png",
+      "runtime": "120 min",
+      "director": [
+        "Chris Columbus"
+      ],
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern",
+        "Catherine O'Hara",
+        "John Heard",
+        "Brenda Fricker",
+        "Tim Curry",
+        "Devin Ratray"
+      ],
+      "rank": 7,
+      "id": "tt0104431",
+      "name": "Solo en casa 2: Perdido en Nueva York",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
+      "rating": 6.802,
+      "year": 1992,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Con el estrés de las navidades a la vuelta de la esquina, la familia Heffley —para desgracia de Greg— toma una decisión a última hora: escaparse a una isla, a un resort todo incluido, para pegarse unas merecidas vacaciones y relajarse. Conforme les van ocurriendo una serie de divertidas peripecias, los Heffley descubren que el paraíso no es tan bonito como lo pintan. ¿Podrán salvar el viaje o su escapada a la isla acabará en desastre?",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/a6GXQweJu25ivnacyQFMP7pWMwH.png",
+      "runtime": "73 min",
+      "director": [
+        "Matt Danner",
+        "Gino Nichele"
+      ],
+      "cast": [
+        "Jacob Isaac Peterson",
+        "Chris Diamantopoulos",
+        "Erica Cerra",
+        "Hunter Dillon",
+        "Gracen Newton",
+        "Jude Zarzaur",
+        "Fred Armisen",
+        "Beau Bridges"
+      ],
+      "rank": 8,
+      "id": "tt48503221",
+      "name": "El Diario De Greg en Navidad: Volando voy",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ax8BahPf1pPq8NfAqFz6sYnAcsb.jpg",
+      "rating": 4,
       "year": 2026,
       "days": null,
       "trend": {
@@ -247,11 +320,11 @@
         "Jonny Coyne",
         "Matthew Willig"
       ],
-      "rank": 7,
+      "rank": 9,
       "id": "tt30825738",
       "name": "The Mandalorian and Grogu",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sWitU9IjgFwf6y1OrI0zUaL3GNa.jpg",
-      "rating": 7.428,
+      "rating": 7.427,
       "year": 2026,
       "days": null,
       "trend": {
@@ -283,85 +356,12 @@
         "Ken Page",
         "Edward Ivory"
       ],
-      "rank": 8,
+      "rank": 10,
       "id": "tt0107688",
       "name": "Pesadilla antes de Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pqFPpQ77VZ0moRgRRsxx7p39CS3.jpg",
-      "rating": 7.9,
+      "rating": 7.86,
       "year": 1993,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
-      "genres": [
-        "Aventura",
-        "Ciencia ficción",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pfhSNFSTFZyTgl52npRg4eszH5U.png",
-      "runtime": "181 min",
-      "director": [
-        "Anthony Russo",
-        "Joe Russo"
-      ],
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Mark Ruffalo",
-        "Chris Hemsworth",
-        "Scarlett Johansson",
-        "Jeremy Renner",
-        "Josh Brolin",
-        "Don Cheadle"
-      ],
-      "rank": 9,
-      "id": "tt4154796",
-      "name": "Vengadores: Endgame",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
-      "rating": 8.247,
-      "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
-      "genres": [
-        "Comedia",
-        "Familia",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/iTNS4nPPPnqGRdbnbSpnJLjg3pT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ohoC5TdWmkUedRGElebBpYUiuyI.png",
-      "runtime": "120 min",
-      "director": [
-        "Chris Columbus"
-      ],
-      "cast": [
-        "Macaulay Culkin",
-        "Joe Pesci",
-        "Daniel Stern",
-        "Catherine O'Hara",
-        "John Heard",
-        "Brenda Fricker",
-        "Tim Curry",
-        "Devin Ratray"
-      ],
-      "rank": 10,
-      "id": "tt0104431",
-      "name": "Solo en casa 2: Perdido en Nueva York",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
-      "rating": 6.802,
-      "year": 1992,
       "days": null,
       "trend": {
         "dir": "same",
@@ -370,5 +370,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-03T13:38:50.258Z"
+  "rankingUpdatedAt": "2026-12-04T21:40:49.817Z"
 }

@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202612031737",
+  "date": "202612042251",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,7 @@
       "id": "tt35511966",
       "name": "La bola negra",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/t1azKLExwUxKj6v6m2L535evuRa.jpg",
-      "rating": 7.9,
+      "rating": 7.8,
       "year": 2026,
       "days": null,
       "trend": {
@@ -67,8 +67,77 @@
       "id": "tt12003946",
       "name": "Noche de paz",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
-      "rating": 7.187,
+      "rating": 7.188,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
+      "runtime": "109 min",
+      "director": [
+        "Curry Barker"
+      ],
+      "cast": [
+        "Michael Johnston",
+        "Inde Navarrette",
+        "Cooper Tomlinson",
+        "Megan Lawless",
+        "Andy Richter",
+        "Haley Fitzgerald",
+        "Darin Toonder",
+        "Anthony Pavone"
+      ],
+      "rank": 3,
+      "id": "tt37287335",
+      "name": "Obsession",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg",
+      "rating": 8.153,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un trabajador despedido y su esposa se cruzan con una documentalista y su pareja, y se enfrentan a sus deseos ocultos.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kPbyLj2OyjojqvR1jfK1VvXzabg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pnhZXqn9ZCB1J89pPqZBpeQVIa6.png",
+      "runtime": "165 min",
+      "director": [
+        "Lee Chang-dong"
+      ],
+      "cast": [
+        "전도연",
+        "설경구",
+        "조인성",
+        "Cho Yeo-jeong",
+        "조유리",
+        "최민",
+        "정섶",
+        "강창권"
+      ],
+      "rank": 4,
+      "id": "tt37803364",
+      "name": "Un amor posible",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
+      "rating": 7.174,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -99,46 +168,11 @@
         "Gil Bellows",
         "Andrea Anders"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt34691287",
       "name": "Atrapada en las vacaciones",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/snenScnyZmElBoco92lOuITgl2I.jpg",
-      "rating": 7.5,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
-      "genres": [
-        "Terror",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
-      "runtime": "109 min",
-      "director": [
-        "Curry Barker"
-      ],
-      "cast": [
-        "Michael Johnston",
-        "Inde Navarrette",
-        "Cooper Tomlinson",
-        "Megan Lawless",
-        "Andy Richter",
-        "Haley Fitzgerald",
-        "Darin Toonder",
-        "Anthony Pavone"
-      ],
-      "rank": 4,
-      "id": "tt37287335",
-      "name": "Obsession",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg",
-      "rating": 8.155,
+      "rating": 7.2,
       "year": 2026,
       "days": null,
       "trend": {
@@ -169,79 +203,11 @@
         "Ella Newton",
         "Peter Berg"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt36413910",
       "name": "Mosquito Bowl: Un partido en plena guerra",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "rating": 7.491,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un trabajador despedido y su esposa se cruzan con una documentalista y su pareja, y se enfrentan a sus deseos ocultos.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kPbyLj2OyjojqvR1jfK1VvXzabg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pnhZXqn9ZCB1J89pPqZBpeQVIa6.png",
-      "runtime": "165 min",
-      "director": [
-        "Lee Chang-dong"
-      ],
-      "cast": [
-        "전도연",
-        "설경구",
-        "조인성",
-        "Cho Yeo-jeong",
-        "조유리",
-        "최민",
-        "정섶",
-        "강창권"
-      ],
-      "rank": 6,
-      "id": "tt37803364",
-      "name": "Un amor posible",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
-      "rating": 7.159,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/39RIvioR4KJWMnzjjZGUWOoQxzv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5gAkimGDnvnBnFrqCZQt2Zdtd6y.png",
-      "runtime": "100 min",
-      "director": [
-        "John Early"
-      ],
-      "cast": [
-        "John Early",
-        "Kate Berlant",
-        "Eric Rahill",
-        "Kristen Johnston",
-        "Claudia O'Doherty",
-        "Conner O'Malley",
-        "Vanessa Bayer",
-        "Chris Bauer"
-      ],
-      "rank": 7,
-      "id": "tt37675037",
-      "name": "Maddie's Secret",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vADal7sH7E9xFr4w2k4V3EPSzF6.jpg",
-      "rating": 5.071,
+      "rating": 7.494,
       "year": 2026,
       "days": null,
       "trend": {
@@ -273,11 +239,11 @@
         "Jojo Macari",
         "Con O'Neill"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt32547691",
       "name": "Tiempo de victoria",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/byKFPj2xvKkqMKQ4i0Ayq6N7Z9E.jpg",
-      "rating": 7.652,
+      "rating": 7.7,
       "year": 2026,
       "days": null,
       "trend": {
@@ -309,7 +275,7 @@
         "Bill Nighy",
         "Laura Linney"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
@@ -323,34 +289,70 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Robert Angier es un ilusionista respetado que se obsesiona con uno de los trucos de su rival Alfred Borden. Para conseguir el truco hará todo lo posible, sin saber hasta qué punto cambiará su vida...",
+      "description": "Un policía condecorado estaba decidido a renunciar, pero el resurgimiento de un viejo caso de asesinato en serie lo lleva a cambiar de opinión y a formar un equipo muy peculiar.",
       "genres": [
-        "Drama",
-        "Misterio",
-        "Ciencia ficción"
+        "Comedia",
+        "Romance",
+        "Crimen",
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/yCnJT53HMXAK87xzPAdjdYhZ3JE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/l8dyRmmIzS4rZi9rxIZxahWa0cy.png",
-      "runtime": "130 min",
+      "background": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1163bJ32ptjPVyZo7hgnvAQQhBP.png",
+      "runtime": "149 min",
       "director": [
-        "Christopher Nolan"
+        "Jithu Madhavan"
       ],
       "cast": [
-        "Hugh Jackman",
-        "Christian Bale",
-        "Michael Caine",
-        "Piper Perabo",
-        "Rebecca Hall",
-        "Scarlett Johansson",
-        "Samantha Mahurin",
-        "David Bowie"
+        "Suriya",
+        "Nazriya Nazim",
+        "Naslen",
+        "Anandaraj",
+        "Suresh Mathiyalagan",
+        "Lal",
+        "Raj Priyan",
+        "Thilagavathi"
+      ],
+      "rank": 9,
+      "id": "tt38192494",
+      "name": "La escena del crimen",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/f7FFHDlftxO59zoCYA5sVVc2wvK.jpg",
+      "rating": 8.1,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Pami, una extrabajadora sexual, ha conseguido llevar una vida tranquila junto a su hija, pero su violento ex vuelve y amenaza con destrozar lo que tanto luchó por proteger.",
+      "genres": [
+        "Suspense",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qTskWAqAMN1FkCR6up7oYIP6rf7.png",
+      "runtime": "129 min",
+      "director": [
+        "Ravi L. Bharwani"
+      ],
+      "cast": [
+        "Sha Ine Febriyanti",
+        "Abimana Aryasatya",
+        "Shenina Cinnamon",
+        "Ruth Marini",
+        "Aufa Assegaf",
+        "Alyssa Abidin",
+        "Agnes Naomi",
+        "Nelly Sukma"
       ],
       "rank": 10,
-      "id": "tt0482571",
-      "name": "El truco final (El prestigio)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lIl2CrnWohGrZSO9eyKRptxZ7Hs.jpg",
-      "rating": 8.213,
-      "year": 2006,
+      "id": "tt39370903",
+      "name": "Secretos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4q7iYt7RkGFv8DtEsTV05sHAxYn.jpg",
+      "rating": 6.7,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -359,5 +361,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-03T13:38:50.258Z"
+  "rankingUpdatedAt": "2026-12-04T21:40:49.817Z"
 }

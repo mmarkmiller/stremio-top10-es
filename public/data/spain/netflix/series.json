@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "series",
-  "date": "202612031737",
+  "date": "202612042251",
   "entries": [
     {
       "artworkVersion": 4,
@@ -25,7 +25,38 @@
       "id": "tt37433759",
       "name": "Trinity",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "rating": 5.672,
+      "rating": 5.859,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4HTcKNDdXUhZHlwquvSZAFxbGgG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fLcCPFS4CjCDRLmT8MjOMeCMVLm.png",
+      "director": [],
+      "cast": [
+        "Emma Corrin",
+        "Jack Lowden",
+        "Rufus Sewell",
+        "Olivia Colman",
+        "Freya Mavor",
+        "Daryl McCormack",
+        "Louis Partridge",
+        "Rhea Norwood"
+      ],
+      "rank": 2,
+      "id": "tt36475261",
+      "name": "Orgullo y Prejuicio",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
+      "rating": 5.3,
       "year": 2026,
       "days": null,
       "trend": {
@@ -53,11 +84,71 @@
         "Nnamdi Asomugha",
         "Louisa Krause"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-      "rating": 8,
+      "rating": 8.077,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras el secuestro en 1982 de la matriarca de un poderoso imperio hotelero neerlandés, su familia hará lo imposible para conseguir su rescate",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6k5dug3eriqHf1kgJeLHXrfBROc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3kkjD0F5E9etkH3JufiQEF4xgGx.png",
+      "director": [],
+      "cast": [
+        "Lies Visschedijk",
+        "Frank Lammers",
+        "Gijs Blom",
+        "Victor Löw",
+        "Ronald Kalter",
+        "Mo Braun",
+        "Walt Klink",
+        "Richelle Plantinga"
+      ],
+      "rank": 4,
+      "id": "tt38681811",
+      "name": "El secuestro de Toos van der Valk",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wVMnb4zWFeLGUJF7y6SqNbXSgV6.jpg",
+      "rating": 7.7,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
+      "director": [],
+      "cast": [
+        "Ivan Massagué",
+        "Mónica López",
+        "Miquel Fernández",
+        "Carlos Cuevas",
+        "Joana Vilapuig"
+      ],
+      "rank": 5,
+      "id": "tt38483587",
+      "name": "Génesis",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
+      "rating": 6.571,
       "year": 2026,
       "days": null,
       "trend": {
@@ -84,7 +175,7 @@
         "Théo Christine",
         "Laïka Blanc-Francard"
       ],
-      "rank": 3,
+      "rank": 6,
       "id": "tt2531336",
       "name": "Lupin",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg",
@@ -115,45 +206,12 @@
         "Andrew Buchan",
         "Ella Lily Hyland"
       ],
-      "rank": 4,
+      "rank": 7,
       "id": "tt27995113",
       "name": "Palomas negras",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
-      "rating": 7.066,
+      "rating": 7.064,
       "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En el tranquilo pueblo de Pazos, Aniceto y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo, lo que le lleva al hospital a luchar por su vida. Elías, un sargento de la Guardia Civil, está convencido de que Aniceto es el autor del crimen.",
-      "genres": [
-        "Crimen",
-        "Misterio",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/93KTDcYWWcDmzayWig9qPKq5J9z.png",
-      "director": [],
-      "cast": [
-        "Tristán Ulloa",
-        "Carlos Blanco",
-        "Fer Fraga",
-        "Miguel Borines",
-        "Marta Nieto",
-        "Verónica Sánchez",
-        "Fernando Guillén Cuervo",
-        "Nacho Fresneda"
-      ],
-      "rank": 5,
-      "id": "tt38707741",
-      "name": "El crimen de Pazos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
-      "rating": 6.188,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -180,7 +238,7 @@
         "Tamara Smart",
         "Levi Chrisopulos"
       ],
-      "rank": 6,
+      "rank": 8,
       "id": "tt12324366",
       "name": "Percy Jackson y los dioses del Olimpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
@@ -194,49 +252,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
+      "description": "Samantha y Jay se olvidan de la precaución cuando convierten su finca recién heredada en un alojamiento y desayuno. Llámalo planes extraviados. El lugar no solo se está desmoronando, sino que también está habitado por espíritus de residentes anteriores, a quienes solo Samantha puede ver y escuchar.",
       "genres": [
-        "Drama"
+        "Comedia",
+        "Sci-Fi & Fantasy"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
+      "background": "https://image.tmdb.org/t/p/w1280/eUnYLiU9Nzy1116hiBRFvoy0ATf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9FpgF3S5QrbQWMGMHQZAVPVUC2I.png",
       "director": [],
       "cast": [
-        "Ivan Massagué",
-        "Mónica López",
-        "Miquel Fernández",
-        "Carlos Cuevas",
-        "Joana Vilapuig"
+        "Rose McIver",
+        "Utkarsh Ambudkar",
+        "Brandon Scott Jones",
+        "Danielle Pinnock",
+        "Richie Moriarty",
+        "Asher Grodman",
+        "Rebecca Wisocky",
+        "Sheila Carrasco"
       ],
-      "rank": 7,
-      "id": "tt38483587",
-      "name": "Génesis",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
-      "rating": 6.7,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "genres": [
-        "Documental",
-        "War & Politics"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eVRhqeZmZwcauTfCKjjISp2ziKw.jpg",
-      "director": [],
-      "cast": [
-        "Josh Brolin"
-      ],
-      "rank": 8,
-      "id": "tt50986405",
-      "name": "La II Guerra Mundial Tras las líneas enemigas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-      "rating": 6.6,
-      "year": 2026,
+      "rank": 9,
+      "id": "tt11379026",
+      "name": "Fantasmas (US)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kFiJUxYDuFzvnVoWuTcapGgSJ0y.jpg",
+      "rating": 8.123,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -263,43 +302,12 @@
         "Giancarlo Esposito",
         "Benedetta Porcaroli"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt13210838",
       "name": "The Gentlemen: La serie",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ia3jqovfKDRlIwbXjiWY6mKUA18.jpg",
-      "rating": 7.9,
+      "rating": 7.889,
       "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En un futuro sin sol donde los humanos se convierten en plantas para crear oxígeno, un joven desesperado inicia la transformación... y destapa una conspiración muy arraigada.",
-      "genres": [
-        "Animación",
-        "Drama",
-        "Sci-Fi & Fantasy",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
-      "director": [],
-      "cast": [
-        "Koki Uchiyama",
-        "Minako Kotobuki",
-        "Junya Enoki",
-        "Aya Endo",
-        "Kiyomitsu Mizuuchi"
-      ],
-      "rank": 10,
-      "id": "tt43613803",
-      "name": "Fool Night",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-      "rating": 8.78,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -308,5 +316,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-03T13:38:50.258Z"
+  "rankingUpdatedAt": "2026-12-04T21:40:49.817Z"
 }
