@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "global",
   "list": "movie",
-  "date": "202612042251",
+  "date": "202612052231",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,41 @@
       "id": "tt21285562",
       "name": "La constelación del perro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
-      "rating": 7.164,
+      "rating": 7.166,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pXtbTukWUFdkQmYydHihDceDFcU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fhi5Qtgnuw8Y5F6AbROyJCDZ735.png",
+      "runtime": "136 min",
+      "director": [
+        "Rodrigo Sorogoyen"
+      ],
+      "cast": [
+        "Javier Bardem",
+        "Victoria Luengo",
+        "Melina Matthews",
+        "Malena Villa",
+        "Mourad Ouani",
+        "Pepa Gracia",
+        "Raúl Prieto",
+        "Pablo Gómez-Pando"
+      ],
+      "rank": 2,
+      "id": "tt33451014",
+      "name": "El ser querido",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
+      "rating": 7.019,
       "year": 2026,
       "days": null,
       "trend": {
@@ -65,12 +99,154 @@
         "Stanley Tucci",
         "Donald Sutherland"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt1392170",
       "name": "Los Juegos del Hambre",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nmwpp0ykPbddqGW8WmOdBEYFImC.jpg",
-      "rating": 7.228,
+      "rating": 7.2,
       "year": 2012,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
+      "runtime": "156 min",
+      "director": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Sandra Hüller",
+        "James Ortiz",
+        "Lionel Boyce",
+        "Milana Vayntrub",
+        "Ken Leung",
+        "Priya Kansara",
+        "Mia Soteriou"
+      ],
+      "rank": 4,
+      "id": "tt12042730",
+      "name": "Proyecto Salvación",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+      "rating": 8.61,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
+      "runtime": "155 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Rebecca Ferguson",
+        "Oscar Isaac",
+        "Jason Momoa",
+        "Stellan Skarsgård",
+        "Stephen McKinley Henderson",
+        "Josh Brolin",
+        "Javier Bardem"
+      ],
+      "rank": 5,
+      "id": "tt1160419",
+      "name": "Dune",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+      "rating": 7.788,
+      "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6uLhSLXzB1ooJ3522ydrBZ2Hh0W.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5yS4TWGKVXOcpzaq55eQKDwmiVX.png",
+      "runtime": "102 min",
+      "director": [
+        "Chris Columbus"
+      ],
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern",
+        "John Heard",
+        "Roberts Blossom",
+        "Catherine O'Hara",
+        "Angela Goethals",
+        "Devin Ratray"
+      ],
+      "rank": 6,
+      "id": "tt0099785",
+      "name": "Solo en casa",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
+      "rating": 7.5,
+      "year": 1990,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8GnWDLn2AhnmkQ7hlQ9NJUYobSS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1oxJNGQCEA1vw0nO0xWsqFU56nn.png",
+      "runtime": "157 min",
+      "director": [
+        "Francis Lawrence"
+      ],
+      "cast": [
+        "Tom Blyth",
+        "Rachel Zegler",
+        "Peter Dinklage",
+        "Jason Schwartzman",
+        "Hunter Schafer",
+        "Josh Rivera",
+        "Viola Davis",
+        "Fionnula Flanagan"
+      ],
+      "rank": 7,
+      "id": "tt10545296",
+      "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
+      "rating": 6.944,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -102,144 +278,12 @@
         "Berkeley James",
         "Jesmille Darbouze"
       ],
-      "rank": 3,
+      "rank": 8,
       "id": "tt16995302",
       "name": "En busca del saco mágico",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
-      "rating": 6.165,
+      "rating": 6.226,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La intensa relación entre la cantante de pop Mary y Sam, una antigua amiga suya, diseñadora de moda, que se vuelven a reunir tras la necesidad de la primera de un vestido para su nueva gira de conciertos.",
-      "genres": [
-        "Música",
-        "Suspense",
-        "Drama",
-        "Terror"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pRrH098VPYiUtDwKOm2mVXVQZdf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8MHiD5Yig3Atm5SkbOcHF0azTSo.png",
-      "runtime": "112 min",
-      "director": [
-        "David Lowery"
-      ],
-      "cast": [
-        "Anne Hathaway",
-        "Michaela Coel",
-        "Hunter Schafer",
-        "FKA twigs",
-        "Sian Clifford",
-        "Kaia Gerber",
-        "Alba Baptista",
-        "Atheena Frizzell"
-      ],
-      "rank": 4,
-      "id": "tt27200708",
-      "name": "Mother Mary",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d4CWItPJIjdnnRsao1DPBO3u5AD.jpg",
-      "rating": 5.721,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8GnWDLn2AhnmkQ7hlQ9NJUYobSS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1oxJNGQCEA1vw0nO0xWsqFU56nn.png",
-      "runtime": "157 min",
-      "director": [
-        "Francis Lawrence"
-      ],
-      "cast": [
-        "Tom Blyth",
-        "Rachel Zegler",
-        "Peter Dinklage",
-        "Jason Schwartzman",
-        "Hunter Schafer",
-        "Josh Rivera",
-        "Viola Davis",
-        "Fionnula Flanagan"
-      ],
-      "rank": 5,
-      "id": "tt10545296",
-      "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.943,
-      "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
-      "runtime": "155 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Rebecca Ferguson",
-        "Oscar Isaac",
-        "Jason Momoa",
-        "Stellan Skarsgård",
-        "Stephen McKinley Henderson",
-        "Josh Brolin",
-        "Javier Bardem"
-      ],
-      "rank": 6,
-      "id": "tt1160419",
-      "name": "Dune",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.787,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "genres": [
-        "Documental"
-      ],
-      "runtime": "85 min",
-      "director": [
-        "Robert Darwell"
-      ],
-      "cast": [
-        "Dick Van Dyke"
-      ],
-      "rank": 7,
-      "id": "tt18225078",
-      "name": "The 90s Club",
-      "tmdbPosterUrl": null,
-      "rating": 10,
-      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -270,7 +314,7 @@
         "Hudson Meek",
         "Anne Gee Byrd"
       ],
-      "rank": 8,
+      "rank": 9,
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
@@ -284,68 +328,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Danny Dravot y Peachy Carnehan son dos aventureros que viajan a la India en 1880 y sobreviven gracias al contrabando de armas y otras mercancías. Un día deciden hacer fortuna en el legendario reino de Kafiristán. Después de un durísimo viaje a través del Himalaya, alcanzan su meta justo a tiempo para hacer uso de su experiencia en el combate y salvar a un pueblo de sus asaltantes. Está inspirada en un relato de Kipling.",
-      "genres": [
-        "Aventura",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1Jgefbg5cKfCrppNbP0nPJm2TdR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1bDRLEvsrbA7d6Eycm4y1d9vPyD.png",
-      "runtime": "129 min",
-      "director": [
-        "John Huston"
-      ],
-      "cast": [
-        "Sean Connery",
-        "Michael Caine",
-        "Christopher Plummer",
-        "Saeed Jaffrey",
-        "Doghmi Larbi",
-        "Jack May",
-        "Karroom Ben Bouih",
-        "Mohammad Shamsi"
-      ],
-      "rank": 9,
-      "id": "tt0073341",
-      "name": "El hombre que pudo reinar",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aBXbJrFhhfyhdVIQbDkd8mTirvT.jpg",
-      "rating": 7.5,
-      "year": 1975,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Gabriel (Keanu Reeves), un ángel bienintencionado, pero bastante inepto, baja a la Tierra con el propósito de ayudar a Arj (Aziz Ansari), un organizador de conciertos en apuros y Jeff (Seth Rogen), un rico inversor de capital riesgo. Aunque las intenciones del angelical Gabriel son buenas, las consecuencias de sus actos no serán las esperadas…",
+      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
       "genres": [
         "Comedia",
-        "Fantasía"
+        "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/q2V1q2Xxwqg3uXQKufpdCtrnAdn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/16miOxNQgjB3n57V2xGmWp1UhV2.png",
-      "runtime": "98 min",
+      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
+      "runtime": "135 min",
       "director": [
-        "Aziz Ansari"
+        "Nancy Meyers"
       ],
       "cast": [
-        "Aziz Ansari",
-        "Keanu Reeves",
-        "Seth Rogen",
-        "Keke Palmer",
-        "Sandra Oh",
-        "Sherry Cola",
-        "Stephen McKinley Henderson",
-        "Blanca Araceli"
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Jude Law",
+        "Jack Black",
+        "Eli Wallach",
+        "Edward Burns",
+        "Rufus Sewell",
+        "Miffy Englefield"
       ],
       "rank": 10,
-      "id": "tt27543578",
-      "name": "Movida Celestial",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vyjBh97MjA1yXekC4hHHLczTw6V.jpg",
-      "rating": 6.854,
-      "year": 2025,
+      "id": "tt0457939",
+      "name": "The Holiday (Vacaciones)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+      "rating": 7.099,
+      "year": 2006,
       "days": null,
       "trend": {
         "dir": "same",
@@ -354,5 +363,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-04T21:40:49.817Z"
+  "rankingUpdatedAt": "2026-12-05T21:39:18.281Z"
 }

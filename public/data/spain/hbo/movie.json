@@ -2,45 +2,8 @@
   "country": "spain",
   "key": "hbo",
   "list": "movie",
-  "date": "202612042251",
+  "date": "202612052231",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "La intensa relación entre la cantante de pop Mary y Sam, una antigua amiga suya, diseñadora de moda, que se vuelven a reunir tras la necesidad de la primera de un vestido para su nueva gira de conciertos.",
-      "genres": [
-        "Música",
-        "Suspense",
-        "Drama",
-        "Terror"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pRrH098VPYiUtDwKOm2mVXVQZdf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8MHiD5Yig3Atm5SkbOcHF0azTSo.png",
-      "runtime": "112 min",
-      "director": [
-        "David Lowery"
-      ],
-      "cast": [
-        "Anne Hathaway",
-        "Michaela Coel",
-        "Hunter Schafer",
-        "FKA twigs",
-        "Sian Clifford",
-        "Kaia Gerber",
-        "Alba Baptista",
-        "Atheena Frizzell"
-      ],
-      "rank": 1,
-      "id": "tt27200708",
-      "name": "Mother Mary",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d4CWItPJIjdnnRsao1DPBO3u5AD.jpg",
-      "rating": 5.721,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
@@ -64,11 +27,11 @@
         "Josh Brolin",
         "Javier Bardem"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.787,
+      "rating": 7.788,
       "year": 2021,
       "days": null,
       "trend": {
@@ -100,12 +63,85 @@
         "Hudson Meek",
         "Anne Gee Byrd"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
       "rating": 6.964,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La intensa relación entre la cantante de pop Mary y Sam, una antigua amiga suya, diseñadora de moda, que se vuelven a reunir tras la necesidad de la primera de un vestido para su nueva gira de conciertos.",
+      "genres": [
+        "Música",
+        "Suspense",
+        "Drama",
+        "Terror"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pRrH098VPYiUtDwKOm2mVXVQZdf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8MHiD5Yig3Atm5SkbOcHF0azTSo.png",
+      "runtime": "112 min",
+      "director": [
+        "David Lowery"
+      ],
+      "cast": [
+        "Anne Hathaway",
+        "Michaela Coel",
+        "Hunter Schafer",
+        "FKA twigs",
+        "Sian Clifford",
+        "Kaia Gerber",
+        "Alba Baptista",
+        "Atheena Frizzell"
+      ],
+      "rank": 3,
+      "id": "tt27200708",
+      "name": "Mother Mary",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d4CWItPJIjdnnRsao1DPBO3u5AD.jpg",
+      "rating": 5.713,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "\"Divergente\" es la historia de una sociedad que se divide en cinco categorías: Verdad, Abnegación, Osadía, Cordialidad y Erudición. Todos los miembros de esta sociedad tienen que elegir a una edad temprana, los dieciséis años, a qué bando creen pertenecer, atendiendo a sus virtudes personales más destacadas. En este dilema se encuentra la protagonista, Beatrice, que sorprende a todos sus allegados y amigos con la decisión que toma. Beatrice, que pasa a llamarse más tarde Tris, tiene que buscar su lugar adecuado, pero ella no es como el resto. Guarda un secreto que podría ser definitivo para mantener el orden social descrito y también para salvar su propia vida.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ipikQozG6cAtLqhaFqRneA0LI4o.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/x5ugXdxdYxC559jk18wuz72fHWB.png",
+      "runtime": "139 min",
+      "director": [
+        "Neil Burger"
+      ],
+      "cast": [
+        "Shailene Woodley",
+        "Theo James",
+        "Ashley Judd",
+        "Jai Courtney",
+        "Ray Stevenson",
+        "Zoë Kravitz",
+        "Miles Teller",
+        "Tony Goldwyn"
+      ],
+      "rank": 4,
+      "id": "tt1840309",
+      "name": "Divergente",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngZAyR0qlTjcQ2IxONBQ3krxNDm.jpg",
+      "rating": 6.895,
+      "year": 2014,
       "days": null,
       "trend": {
         "dir": "same",
@@ -135,47 +171,12 @@
         "Florence Pugh",
         "Dave Bautista"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
       "rating": 8.144,
       "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Stevie, un chico de 13 años que vive en el Los Ángeles de los años 90, pasa el verano lidiando con los problemas de su vida doméstica y divirtiéndose con su nuevo grupo de amigos, que ha conocido en una tienda de skate.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/BOeORWljjIPGuCwUgLls24ctF3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fv9iAQWY0kAZrYTXwyPRUXTPWAU.png",
-      "runtime": "84 min",
-      "director": [
-        "Jonah Hill"
-      ],
-      "cast": [
-        "Sunny Suljic",
-        "Katherine Waterston",
-        "Lucas Hedges",
-        "Na-kel Smith",
-        "Olan Prenatt",
-        "Gio Galicia",
-        "Ryder McLaughlin",
-        "Alexa Demie"
-      ],
-      "rank": 5,
-      "id": "tt5613484",
-      "name": "En los 90",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fzbNK9ZCv82hdHJIHcZmgP9sKYN.jpg",
-      "rating": 7.46,
-      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -210,7 +211,7 @@
       "id": "tt33071426",
       "name": "El drama",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zgfBYGYCNcOZ51JDbr6tm45H8y0.jpg",
-      "rating": 6.9,
+      "rating": 6.913,
       "year": 2026,
       "days": null,
       "trend": {
@@ -255,42 +256,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "\"Divergente\" es la historia de una sociedad que se divide en cinco categorías: Verdad, Abnegación, Osadía, Cordialidad y Erudición. Todos los miembros de esta sociedad tienen que elegir a una edad temprana, los dieciséis años, a qué bando creen pertenecer, atendiendo a sus virtudes personales más destacadas. En este dilema se encuentra la protagonista, Beatrice, que sorprende a todos sus allegados y amigos con la decisión que toma. Beatrice, que pasa a llamarse más tarde Tris, tiene que buscar su lugar adecuado, pero ella no es como el resto. Guarda un secreto que podría ser definitivo para mantener el orden social descrito y también para salvar su propia vida.",
-      "genres": [
-        "Acción",
-        "Aventura",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ipikQozG6cAtLqhaFqRneA0LI4o.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/x5ugXdxdYxC559jk18wuz72fHWB.png",
-      "runtime": "139 min",
-      "director": [
-        "Neil Burger"
-      ],
-      "cast": [
-        "Shailene Woodley",
-        "Theo James",
-        "Ashley Judd",
-        "Jai Courtney",
-        "Ray Stevenson",
-        "Zoë Kravitz",
-        "Miles Teller",
-        "Tony Goldwyn"
-      ],
-      "rank": 8,
-      "id": "tt1840309",
-      "name": "Divergente",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngZAyR0qlTjcQ2IxONBQ3krxNDm.jpg",
-      "rating": 6.895,
-      "year": 2014,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Las meticulosas habilidades de un talentoso afinador de pianos le llevan a descubrir una inesperada aptitud para abrir cajas fuertes, lo que pone su vida patas arriba.",
       "genres": [
         "Crimen",
@@ -313,11 +278,11 @@
         "Nissan Sakira",
         "Alisen Richmond-Peck"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt33296751",
       "name": "Un talento único",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9cKbuFsddhNR6C8ZshNWqqVj3di.jpg",
-      "rating": 7.5,
+      "rating": 7.533,
       "year": 2026,
       "days": null,
       "trend": {
@@ -349,12 +314,48 @@
         "Robert Bobroczkyi",
         "Ember Ambrose"
       ],
-      "rank": 10,
+      "rank": 9,
       "id": "tt26657236",
       "name": "Backrooms",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
-      "rating": 6.978,
+      "rating": 6.979,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Acción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ua5EHfleb44L5hfHPs2BPqRAove.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n8cEyo80daKMgkz89vfYo9PCJcs.png",
+      "runtime": "179 min",
+      "director": [
+        "Peter Jackson"
+      ],
+      "cast": [
+        "Elijah Wood",
+        "Ian McKellen",
+        "Viggo Mortensen",
+        "Sean Astin",
+        "Ian Holm",
+        "Liv Tyler",
+        "Christopher Lee",
+        "Sean Bean"
+      ],
+      "rank": 10,
+      "id": "tt0120737",
+      "name": "El señor de los anillos: La comunidad del anillo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
+      "rating": 8.453,
+      "year": 2001,
       "days": null,
       "trend": {
         "dir": "same",
@@ -363,5 +364,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-04T21:40:49.817Z"
+  "rankingUpdatedAt": "2026-12-05T17:40:14.214Z"
 }

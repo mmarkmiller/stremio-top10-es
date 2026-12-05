@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "hbo",
   "list": "series",
-  "date": "202612042251",
+  "date": "202612052231",
   "entries": [
     {
       "artworkVersion": 4,
@@ -26,7 +26,7 @@
       "id": "tt14218830",
       "name": "Colegio Abbott",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Wzg87NuYttqYqZKLbQMtQXKy6o.jpg",
-      "rating": 7.5,
+      "rating": 7.524,
       "year": 2021,
       "days": null,
       "trend": {
@@ -57,7 +57,7 @@
       "id": "tt4406178",
       "name": "La edad dorada",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
-      "rating": 7.7,
+      "rating": 7.728,
       "year": 2022,
       "days": null,
       "trend": {
@@ -95,35 +95,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sigue a policías novatos que trabajan en Belfast, una ciudad en la que ser policía de primera línea conlleva presiones y peligros únicos.",
-      "genres": [
-        "Crimen",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zIMWblj36xRkLHjAwFjZt1crdGZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9NwYkjUJQ5cHJY7pDY7NJIbG7Ks.png",
-      "director": [],
-      "cast": [
-        "Sian Brooke",
-        "Katherine Devlin",
-        "Nathan Braniff",
-        "Martin McCann",
-        "Andi Osho"
-      ],
-      "rank": 4,
-      "id": "tt14466018",
-      "name": "Blue Lights",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/e0dGmNA9Wory3p526RX6oTpMVbF.jpg",
-      "rating": 7.6,
-      "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Nochebuena de 1976. Nieve, silencio y oscuridad. Tres jóvenes mueren bajo las ruedas de un autobús mientras regresan de la misa del gallo: una chica embarazada, su esposo y su hermano menor. Nadie vio nada. O nadie quiere hablar. En lugar de respuestas, se levanta un férreo muro de silencio en toda la comunidad. Aunque el caso es cerrado oficialmente como un trágico accidente, la madre de las víctimas y un joven policía, Henryk Maczek, se niegan a creer en la versión oficial. Él arriesga su carrera; ella, lo único que le queda en la vida. Cuanto más profundo excavan, más información impactante sale a la superficie. Y la verdad... podría resultar mucho peor que la mentira.",
       "genres": [
         "Crimen",
@@ -143,7 +114,7 @@
         "Jędrzej Hycnar",
         "Ewelina Starejki"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt38961437",
       "name": "Noche de Paz",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x2a7JsINbxOLiPUGEjFjOFApt7l.jpg",
@@ -157,29 +128,139 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El drama trata de una de las agencias de publicidad más prestigiosas de Nueva York a principios de los años sesenta, y se enfoca en el misterioso pero talentoso Donald Draper.",
+      "description": "Una serie antológica ambientada en el elitista mundo de la abogacía londinense que sigue a dos bufetes rivales, Cathcarts y Taylor & Byrne, mientras se enfrentan en una batalla legal diferente que acapara titulares cada temporada.",
       "genres": [
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xK4mVHb3eI9fVdYogVEoVBaoIAv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yHQLEQ9LHqilyEK65yFIiWLiATp.png",
+      "background": "https://image.tmdb.org/t/p/w1280/muPKymUvvBqjLCyGSacxKgjrhxN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w80ohpg5izwi0wCBW6060CH7zwP.png",
       "director": [],
       "cast": [
-        "Jon Hamm",
-        "Elisabeth Moss",
-        "Vincent Kartheiser",
-        "January Jones",
-        "Christina Hendricks",
-        "Aaron Staton",
-        "Rich Sommer",
-        "Kiernan Shipka"
+        "Dominic West",
+        "Sienna Miller",
+        "Phoebe Fox",
+        "James McArdle",
+        "Nina Sosanya",
+        "Pip Torrens",
+        "Archie Renaux",
+        "Emma Laird"
+      ],
+      "rank": 5,
+      "id": "tt37972251",
+      "name": "WAR",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/df111eu7t3yAcRZLi2LO2dm3dUI.jpg",
+      "rating": 7.3,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Esta serie de comedia nocturna destaca las historias más impactantes del Estado del Sol, recreadas por algunos de los favoritos de Hollywood.",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3Ui3QrLlXpOzNFJUe51XYp7OmSZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6mddSQ09Intb2KXv9JXiejmD5tN.png",
+      "director": [],
+      "cast": [
+        "Stephen Root"
       ],
       "rank": 6,
-      "id": "tt0804503",
-      "name": "Mad Men",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
-      "rating": 8.1,
-      "year": 2007,
+      "id": "tt33745056",
+      "name": "Así es Florida, tío",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9iqnF9VuG9FNDJPpQ9Mfo9a7gr0.jpg",
+      "rating": 5.5,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Georgie y Mandy crían a su joven familia en Texas mientras enfrentan los desafíos de la edad adulta, la crianza de su hija y el matrimonio.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yQDeAk4IHMB8ATwHHNDkdmfLL1A.png",
+      "director": [],
+      "cast": [
+        "Montana Jordan",
+        "Emily Osment",
+        "Rachel Bay Jones",
+        "Will Sasso",
+        "Dougie Baldwin",
+        "Jessie Prez"
+      ],
+      "rank": 7,
+      "id": "tt31589662",
+      "name": "El primer matrimonio de Georgie y Mandy",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zsin2cqTLzXaiRtPaT3CSkCGXZy.jpg",
+      "rating": 8,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cormoran Strike es un veterano de guerra que se convierte en detective privado y trabaja en una pequeña oficina en la calle Denmark de Londres, a pesar de tener heridas psicológicas y físicas. La experiencia de Cormoran como investigador de la Sección de Investigación Especial es importante en la resolución de los casos que han eludido a la policía por algún tiempo. Contará con la ayuda de su asistente de confianza Robin Ellacott.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fWhFqdQ4dTrz0pZRRx7hbYFyj1y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
+      "director": [],
+      "cast": [
+        "Tom Burke",
+        "Holliday Grainger"
+      ],
+      "rank": 8,
+      "id": "tt4276618",
+      "name": "Cormoran Strike (C.B. Strike)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg",
+      "rating": 7.2,
+      "year": 2017,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sigue a policías novatos que trabajan en Belfast, una ciudad en la que ser policía de primera línea conlleva presiones y peligros únicos.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zIMWblj36xRkLHjAwFjZt1crdGZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9NwYkjUJQ5cHJY7pDY7NJIbG7Ks.png",
+      "director": [],
+      "cast": [
+        "Sian Brooke",
+        "Katherine Devlin",
+        "Nathan Braniff",
+        "Martin McCann",
+        "Andi Osho"
+      ],
+      "rank": 9,
+      "id": "tt14466018",
+      "name": "Blue Lights",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/e0dGmNA9Wory3p526RX6oTpMVbF.jpg",
+      "rating": 7.6,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -201,7 +282,7 @@
       "cast": [
         "Nathan Fielder"
       ],
-      "rank": 7,
+      "rank": 10,
       "id": "tt2297757",
       "name": "Nathan al rescate",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2q04umkN6EDQ9mXHaMSRXHQ4pcu.jpg",
@@ -212,96 +293,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "The Pitt ofrece una visión realista de los retos a los que se enfrenta el personal sanitario en los Estados Unidos de hoy, visto a través de la lente de los héroes de primera línea que trabajan en un hospital de la actualidad en Pittsburgh, Pensilvania.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/z3BkMbCy5ajZPMyKEUwsPHuz2cV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7EXiNIRwXWcan3PynZM1vd2ZyrU.png",
-      "director": [],
-      "cast": [
-        "Noah Wyle",
-        "Patrick Ball",
-        "Katherine LaNasa",
-        "Fiona Dourif",
-        "Taylor Dearden",
-        "Isa Briones",
-        "Gerran Howell",
-        "Shabana Azeez"
-      ],
-      "rank": 8,
-      "id": "tt31938062",
-      "name": "The Pitt",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-      "rating": 8.716,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Los supervivientes de una devastadora pandemia tratan de reconstruir sus vidas tras haber perdido todo lo que tenían.",
-      "genres": [
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wJLDeUl7QT6Gs3YnIGQQ5K380r3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wS0xiX0835hiPY5JzDkJPIQkpM1.png",
-      "director": [],
-      "cast": [
-        "Mackenzie Davis",
-        "Himesh Patel",
-        "Matilda Lawler",
-        "David Wilmot",
-        "Nabhaan Rizwan",
-        "Daniel Zovatto",
-        "Philippine Velge",
-        "Lori Petty"
-      ],
-      "rank": 9,
-      "id": "tt10574236",
-      "name": "Estación Once",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/552rtld6iGDbYQtqZG9mLKNY1Az.jpg",
-      "rating": 7,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Nathan Fielder regresa a la televisión en una nueva serie que explora hasta dónde llegará un hombre para reducir las incertidumbres de la vida cotidiana. Con un equipo de construcción, una legión de actores y recursos aparentemente ilimitados, Fielder permite que la gente común se prepare para los momentos más importantes de la vida \"ensayándolos\" en simulaciones cuidadosamente diseñadas por él mismo. Cuando un solo paso en falso podría destrozar todo tu mundo, ¿por qué dejar la vida al azar?",
-      "genres": [
-        "Comedia",
-        "Documental"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/z9AwN7KmtnbVOqxWSL5zyVHby14.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gk81m2K7oo7Owdc8upmYmT7rQCW.png",
-      "director": [],
-      "cast": [
-        "Nathan Fielder"
-      ],
-      "rank": 10,
-      "id": "tt10802170",
-      "name": "Los ensayos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/atOSF8y9MNn50gu3NYdTM8AumRJ.jpg",
-      "rating": 8,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-04T21:40:49.817Z"
+  "rankingUpdatedAt": "2026-12-05T17:40:14.214Z"
 }

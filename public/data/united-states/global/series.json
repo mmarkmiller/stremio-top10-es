@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "global",
   "list": "series",
-  "date": "202612042251",
+  "date": "202612052231",
   "entries": [
     {
       "artworkVersion": 4,
@@ -11,7 +11,7 @@
         "Drama"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/4HTcKNDdXUhZHlwquvSZAFxbGgG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fLcCPFS4CjCDRLmT8MjOMeCMVLm.png",
+      "logo": "https://image.tmdb.org/t/p/w500/dM6yg0hDcbnfFIMea4OBQI7ZC2p.png",
       "director": [],
       "cast": [
         "Emma Corrin",
@@ -25,9 +25,9 @@
       ],
       "rank": 1,
       "id": "tt36475261",
-      "name": "Orgullo y Prejuicio",
+      "name": "Orgullo y prejuicio",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-      "rating": 5.3,
+      "rating": 5.844,
       "year": 2026,
       "days": null,
       "trend": {
@@ -49,13 +49,14 @@
         "Michelle Yeoh",
         "Hunter Schafer",
         "Dimitri Abold",
-        "Lewis Gribben"
+        "Lewis Gribben",
+        "Shara Kim"
       ],
       "rank": 2,
       "id": "tt18224594",
       "name": "Blade Runner 2099",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "rating": 6.2,
+      "rating": 6.194,
       "year": 2026,
       "days": null,
       "trend": {
@@ -88,39 +89,8 @@
       "id": "tt9813792",
       "name": "From",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "rating": 8.488,
+      "rating": 8.486,
       "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
-      "genres": [
-        "Comedia",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eCNkqS4OWVKmPTjFmL2CWYhlVOL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nd6BeRt0NdldOcU0siqLth2It3e.png",
-      "director": [],
-      "cast": [
-        "Vince Vaughn",
-        "Natalie Martinez",
-        "John Ortiz",
-        "Charlotte Lawrence",
-        "John Malkovich",
-        "Yvonne Strahovski",
-        "Zavior Phillips"
-      ],
-      "rank": 4,
-      "id": "tt15203646",
-      "name": "Mono malo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
-      "rating": 7.2,
-      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -142,7 +112,7 @@
         "Mark Cousins",
         "Mario Cordova"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt2044056",
       "name": "La historia del cine: una odisea",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aRwDa2xEgbFVH3KGWT5tj07icV5.jpg",
@@ -175,11 +145,71 @@
         "Poorna Jagannathan",
         "Landon Valentin"
       ],
-      "rank": 6,
+      "rank": 5,
       "id": "tt26598805",
       "name": "Nocturno",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
       "rating": 7.6,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Lucy se despierta todas las noches con visiones aterradoras exactamente a las 3:33 am: la hora del diablo. Cuando el nombre de Lucy se relaciona inexplicablemente con una serie de brutales asesinatos en el área, las respuestas que la han eludido todos estos años finalmente se enfocarán.",
+      "genres": [
+        "Misterio",
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/31XWoLd3AHW6MLy9i2DSbFZOPuH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6lpHkRGwOjCSyK3P7RvT1djtOhI.png",
+      "director": [],
+      "cast": [
+        "Jessica Raine",
+        "Peter Capaldi",
+        "Nikesh Patel",
+        "Phil Dunster",
+        "Benjamin Chivers",
+        "Talia Walker Bassols",
+        "Rhiannon Harper-Rafferty"
+      ],
+      "rank": 6,
+      "id": "tt14379784",
+      "name": "La hora del diablo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dlpWn4myksmqq5wolzHmdlKgUjI.jpg",
+      "rating": 7.234,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sigue la historia de cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo con el potencial de reescribir la historia, se ven envueltas en una peligrosa conspiración internacional.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zmdjHizKMrmOJXPnsRaCEWgbpZi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/voT8stLPjCtJxZzytBlhcNezE5J.png",
+      "director": [],
+      "cast": [
+        "Amy Poehler",
+        "Geraldine Viswanathan",
+        "Antonia Thomas",
+        "Fina Strazza",
+        "Hugh Laurie"
+      ],
+      "rank": 7,
+      "id": "tt36843594",
+      "name": "DIG",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
+      "rating": 5.979,
       "year": 2026,
       "days": null,
       "trend": {
@@ -204,11 +234,11 @@
         "J. D. Pardo",
         "Marcia Gay Harden"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt37433759",
       "name": "Trinity",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "rating": 5.859,
+      "rating": 5.76,
       "year": 2026,
       "days": null,
       "trend": {
@@ -218,58 +248,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sigue la historia de cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo con el potencial de reescribir la historia, se ven envueltas en una peligrosa conspiración internacional.",
+      "description": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
       "genres": [
-        "Comedia"
+        "Comedia",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/zmdjHizKMrmOJXPnsRaCEWgbpZi.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/voT8stLPjCtJxZzytBlhcNezE5J.png",
+      "background": "https://image.tmdb.org/t/p/w1280/eCNkqS4OWVKmPTjFmL2CWYhlVOL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nd6BeRt0NdldOcU0siqLth2It3e.png",
       "director": [],
       "cast": [
-        "Amy Poehler",
-        "Geraldine Viswanathan",
-        "Antonia Thomas",
-        "Fina Strazza",
-        "Hugh Laurie"
-      ],
-      "rank": 8,
-      "id": "tt36843594",
-      "name": "DIG",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
-      "rating": 5.896,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
-      "genres": [
-        "Misterio",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nkiJKwDncYGcR5sfTKAmWXz2mGo.png",
-      "director": [],
-      "cast": [
-        "Kristina Bogic",
-        "Geena Meszaros",
-        "Sara Boustany",
-        "Jackson Kelly",
-        "Sofia Wylie",
-        "Shirley Chen",
-        "Nnamdi Asomugha",
-        "Louisa Krause"
+        "Vince Vaughn",
+        "Natalie Martinez",
+        "John Ortiz",
+        "Charlotte Lawrence",
+        "John Malkovich",
+        "Yvonne Strahovski",
+        "Zavior Phillips"
       ],
       "rank": 9,
-      "id": "tt8014982",
-      "name": "El cuerpo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-      "rating": 8.077,
-      "year": 2026,
+      "id": "tt15203646",
+      "name": "Mono malo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
+      "rating": 7.2,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -297,7 +298,7 @@
       "id": "tt33270224",
       "name": "Cupertino",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/70AhJpOqU2oKyQF2paJA764CSje.jpg",
-      "rating": 5.8,
+      "rating": 5.905,
       "year": 2026,
       "days": null,
       "trend": {
@@ -307,5 +308,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-04T21:40:49.817Z"
+  "rankingUpdatedAt": "2026-12-05T17:40:14.214Z"
 }

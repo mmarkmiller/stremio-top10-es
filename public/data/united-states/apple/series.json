@@ -2,39 +2,8 @@
   "country": "united-states",
   "key": "apple",
   "list": "series",
-  "date": "202612042251",
+  "date": "202612052231",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
-      "genres": [
-        "Comedia",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eCNkqS4OWVKmPTjFmL2CWYhlVOL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nd6BeRt0NdldOcU0siqLth2It3e.png",
-      "director": [],
-      "cast": [
-        "Vince Vaughn",
-        "Natalie Martinez",
-        "John Ortiz",
-        "Charlotte Lawrence",
-        "John Malkovich",
-        "Yvonne Strahovski",
-        "Zavior Phillips"
-      ],
-      "rank": 1,
-      "id": "tt15203646",
-      "name": "Mono malo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
-      "rating": 7.2,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
@@ -56,12 +25,43 @@
         "Poorna Jagannathan",
         "Landon Valentin"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt26598805",
       "name": "Nocturno",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
       "rating": 7.6,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/eCNkqS4OWVKmPTjFmL2CWYhlVOL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nd6BeRt0NdldOcU0siqLth2It3e.png",
+      "director": [],
+      "cast": [
+        "Vince Vaughn",
+        "Natalie Martinez",
+        "John Ortiz",
+        "Charlotte Lawrence",
+        "John Malkovich",
+        "Yvonne Strahovski",
+        "Zavior Phillips"
+      ],
+      "rank": 2,
+      "id": "tt15203646",
+      "name": "Mono malo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
+      "rating": 7.2,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -103,36 +103,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oQdXUfGQPL0iobmtD4hUMvTQXEL.png",
-      "director": [],
-      "cast": [
-        "Owen Wilson",
-        "Peter Dager",
-        "Lilli Kay",
-        "Mariana Treviño",
-        "Timothy Olyphant",
-        "Marc Maron"
-      ],
-      "rank": 4,
-      "id": "tt31710249",
-      "name": "Sticks: Cracks del golf",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
-      "rating": 7.4,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Drama de espías con tintes de comedia negra centrado en las andanzas de un incompetente equipo de agentes del MI5 y en su jefe, el irreverente Jackson Lamb, a medida que desmontan los artificios del espionaje para defender Inglaterra de las fuerzas del mal.",
       "genres": [
         "Crimen",
@@ -151,12 +121,42 @@
         "Christopher Chung",
         "Aimee-Ffion Edwards"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt5875444",
       "name": "Slow Horses",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3YwDLuIScomV0ea3RNL6kHpbi7Y.jpg",
-      "rating": 8.09,
+      "rating": 8.093,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oQdXUfGQPL0iobmtD4hUMvTQXEL.png",
+      "director": [],
+      "cast": [
+        "Owen Wilson",
+        "Peter Dager",
+        "Lilli Kay",
+        "Mariana Treviño",
+        "Timothy Olyphant",
+        "Marc Maron"
+      ],
+      "rank": 5,
+      "id": "tt31710249",
+      "name": "Sticks: Cracks del golf",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
+      "rating": 7.4,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -186,7 +186,7 @@
       "id": "tt33332385",
       "name": "La maldición de Widow's Bay",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/n019if9Ob29NLATYFLFSQNNWKJg.jpg",
-      "rating": 8.011,
+      "rating": 8.009,
       "year": 2026,
       "days": null,
       "trend": {
@@ -283,7 +283,7 @@
       "id": "tt38504111",
       "name": "Pequeños profetas",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qvX8vqc2NjxM3T5utEzezRVehlU.jpg",
-      "rating": 7.934,
+      "rating": 7.9,
       "year": 2026,
       "days": null,
       "trend": {
@@ -293,29 +293,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Jason Dessen acaba en una versión alternativa de su vida. Para volver con su auténtica familia, se embarca en un tortuoso viaje para salvarla del enemigo más aterrador: él mismo.",
+      "description": "Jimmy trata de asimilar la muerte de su esposa mientras ejerce de padre, amigo y terapeuta. Decide cambiar su forma de ser con la gente y volverse una persona completamente honesta, sin ningún tipo de filtro. ¿Conseguirá que las cosas mejoren o desatará el caos?",
       "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama"
+        "Drama",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/wFEAy4xRes1eeclsu7Z73Vzz7ET.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tYkFTAdNsGrilIcgJmFMxT70h83.png",
+      "background": "https://image.tmdb.org/t/p/w1280/8lWcmMKvIbilcIMaTNTk5nEcYYS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bxcE5bPOibbuG8kTtLaSBQEGUuT.png",
       "director": [],
       "cast": [
-        "Joel Edgerton",
-        "Jennifer Connelly",
-        "Alice Braga",
-        "Jimmi Simpson",
-        "Dayo Okeniyi",
-        "Oakes Fegley",
-        "Amanda Brugel"
+        "Jason Segel",
+        "Harrison Ford",
+        "Jessica Williams",
+        "Luke Tennie",
+        "Michael Urie",
+        "Lukita Maxwell",
+        "Christa Miller",
+        "Ted McGinley"
       ],
       "rank": 10,
-      "id": "tt19231492",
-      "name": "Materia oscura",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2JWIUUGf8AfEYNtCjxwMS79JUqw.jpg",
-      "rating": 7.8,
-      "year": 2024,
+      "id": "tt15677150",
+      "name": "Terapia sin filtro",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1paLVdoniAR45emRMlOTGnZG0F7.jpg",
+      "rating": 7.825,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -324,5 +325,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-04T21:40:49.817Z"
+  "rankingUpdatedAt": "2026-12-05T17:40:14.214Z"
 }

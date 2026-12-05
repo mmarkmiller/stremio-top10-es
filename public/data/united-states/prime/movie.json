@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "prime",
   "list": "movie",
-  "date": "202612042251",
+  "date": "202612052231",
   "entries": [
     {
       "artworkVersion": 4,
@@ -33,43 +33,7 @@
       "id": "tt16995302",
       "name": "En busca del saco mágico",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
-      "rating": 6.165,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
-      "runtime": "156 min",
-      "director": [
-        "Phil Lord",
-        "Christopher Miller"
-      ],
-      "cast": [
-        "Ryan Gosling",
-        "Sandra Hüller",
-        "James Ortiz",
-        "Lionel Boyce",
-        "Milana Vayntrub",
-        "Ken Leung",
-        "Priya Kansara",
-        "Mia Soteriou"
-      ],
-      "rank": 2,
-      "id": "tt12042730",
-      "name": "Proyecto Salvación",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.611,
+      "rating": 6.226,
       "year": 2026,
       "days": null,
       "trend": {
@@ -101,11 +65,11 @@
         "Daniel Tay",
         "Faizon Love"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-      "rating": 6.676,
+      "rating": 6.678,
       "year": 2003,
       "days": null,
       "trend": {
@@ -115,32 +79,69 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Lloyd Fellow dirige a un grupo teatral se las ve y las desea para representar una función que está peligrando a causa de los conflictos personales surgidos entre sus heterogéneos y excéntricos actores y actrices.",
+      "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
       "genres": [
-        "Comedia"
+        "Ciencia ficción",
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rQGfK7jczmS3i5XOiowzsrA0ZlU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wkGsDbqPwJ3GPgcaWq1aT6uBCuN.png",
-      "runtime": "101 min",
+      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
+      "runtime": "156 min",
       "director": [
-        "Peter Bogdanovich"
+        "Phil Lord",
+        "Christopher Miller"
       ],
       "cast": [
-        "Carol Burnett",
-        "Michael Caine",
-        "Denholm Elliott",
-        "Julie Hagerty",
-        "Marilu Henner",
-        "Mark Linn-Baker",
-        "Christopher Reeve",
-        "John Ritter"
+        "Ryan Gosling",
+        "Sandra Hüller",
+        "James Ortiz",
+        "Lionel Boyce",
+        "Milana Vayntrub",
+        "Ken Leung",
+        "Priya Kansara",
+        "Mia Soteriou"
+      ],
+      "rank": 3,
+      "id": "tt12042730",
+      "name": "Proyecto Salvación",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+      "rating": 8.61,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
+      "runtime": "131 min",
+      "director": [
+        "John McTiernan"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Alan Rickman",
+        "Александр Годунов",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson",
+        "Paul Gleason",
+        "De'voreaux White",
+        "William Atherton"
       ],
       "rank": 4,
-      "id": "tt0105017",
-      "name": "¡Qué ruina de función!",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ihytTYhtkKzMEXacuYCmdQMJNd9.jpg",
-      "rating": 7.157,
-      "year": 1992,
+      "id": "tt0095016",
+      "name": "Jungla de cristal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+      "rating": 7.819,
+      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -175,7 +176,7 @@
       "id": "tt0047673",
       "name": "Navidades blancas",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3RzpPE6lhiyEF0HdEkx1QOjGWOA.jpg",
-      "rating": 7.16,
+      "rating": 7.166,
       "year": 1954,
       "days": null,
       "trend": {
@@ -211,8 +212,80 @@
       "id": "tt0038650",
       "name": "¡Qué bello es vivir!",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
-      "rating": 8.28,
+      "rating": 8.3,
       "year": 1946,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En su apartamento de urbanización prototipo de Los Angeles, Sam (Andrew Garﬁeld) anda por la vida muerto de aburrimiento. Ningún aliciente hasta ese día en que descubre a una nueva vecina sexy, deslumbrante, inquietante, misteriosa y, de repente, desaparecida. Y aún hay mayores rarezas esperando a Sam, porque por el barrio anda suelto un asesino de perros...",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/smc5oE6iRdp4hguSPT3RHsyceQH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fh8WPeaFasH5iOwMWaXvXMMgAkq.png",
+      "runtime": "139 min",
+      "director": [
+        "David Robert Mitchell"
+      ],
+      "cast": [
+        "Andrew Garfield",
+        "Riley Keough",
+        "Topher Grace",
+        "Callie Hernandez",
+        "Don McManus",
+        "Jeremy Bobb",
+        "Riki Lindhome",
+        "Patrick Fischler"
+      ],
+      "rank": 7,
+      "id": "tt5691670",
+      "name": "Lo que esconde Silver Lake",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x4pN1IVuK0o5Y0nkKWtJQhwJqo8.jpg",
+      "rating": 6.33,
+      "year": 2018,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Howard Langston es un atareado hombre de negocios que llega tarde a la clase de karate de su hijo Jamie. Para que le perdone le promete que le regalará lo que le pida por navidad: Jamie le pide un muñeco Turboman. El problema es que el juguete es el más popular y está agotado en todas las jugueterías. Con sólo unas pocas horas para Navidad, Howie inicia una cómica odisea por toda la ciudad a la caza y captura del preciado objeto.",
+      "genres": [
+        "Familia",
+        "Aventura",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/amy7uA0VHDbEBjOVenycepqEvW0.png",
+      "runtime": "89 min",
+      "director": [
+        "Brian Levant"
+      ],
+      "cast": [
+        "Arnold Schwarzenegger",
+        "Sinbad",
+        "Phil Hartman",
+        "Jake Lloyd",
+        "Rita Wilson",
+        "Robert Conrad",
+        "Martin Mull",
+        "Jim Belushi"
+      ],
+      "rank": 8,
+      "id": "tt0116705",
+      "name": "Un padre en apuros",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg",
+      "rating": 6.083,
+      "year": 1996,
       "days": null,
       "trend": {
         "dir": "same",
@@ -240,7 +313,7 @@
         "Tymika Chambliss",
         "Steve Haltom"
       ],
-      "rank": 7,
+      "rank": 9,
       "id": "tt27553457",
       "name": "Betray",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ujzvLe6qDo5byYotIGLhJhrS05O.jpg",
@@ -254,103 +327,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+      "description": "Willie, un amargado y solitario alcohólico, trabaja cada temporada de Navidad en los centros comerciales disfrazado de Papá Noel junto su compañero Marcus, que hace de duende. Cada vispera de Navidad, desconectan la alarma de seguridad después de que el centro comercial cierra, y revientan la caja fuerte. En su nuevo destino se encontrarán con un jefe de seguridad que sospecha de ellos, y con un niño muy peculiar, en cuya casa Willie se hospedará.",
       "genres": [
-        "Acción",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
-      "runtime": "131 min",
-      "director": [
-        "John McTiernan"
-      ],
-      "cast": [
-        "Bruce Willis",
-        "Alan Rickman",
-        "Александр Годунов",
-        "Bonnie Bedelia",
-        "Reginald VelJohnson",
-        "Paul Gleason",
-        "De'voreaux White",
-        "William Atherton"
-      ],
-      "rank": 8,
-      "id": "tt0095016",
-      "name": "Jungla de cristal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-      "rating": 7.818,
-      "year": 1988,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Fred Ballinger (Michael Caine), un gran director de orquesta, pasa unas vacaciones en un hotel de los Alpes con su hija Lena y su amigo Mick, un director de cine al que le cuesta acabar su última película. Fred hace tiempo que ha renunciado a su carrera musical, pero hay alguien que quiere que vuelva a trabajar; desde Londres llega un emisario de la reina Isabel, que debe convencerlo para dirigir un concierto en el Palacio de Buckingham, con motivo del cumpleaños del príncipe Felipe.",
-      "genres": [
-        "Comedia",
         "Drama",
-        "Romance"
+        "Comedia",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/7a8pKHtcHrd2NhknRW8IavSNpRz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uwpKCk4lMNrX0oTat05cCeIuh9B.png",
-      "runtime": "118 min",
+      "background": "https://image.tmdb.org/t/p/w1280/8UOJBcEHZgOK8BeyEfKnp5Vs0Dy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cyBCXlKsE7CmhEJK2FCffyVQdvw.png",
+      "runtime": "93 min",
       "director": [
-        "Paolo Sorrentino"
+        "Terry Zwigoff"
       ],
       "cast": [
-        "Michael Caine",
-        "Harvey Keitel",
-        "Rachel Weisz",
-        "Paul Dano",
-        "Jane Fonda",
-        "Mark Kozelek",
-        "Robert Seethaler",
-        "Alex Macqueen"
-      ],
-      "rank": 9,
-      "id": "tt3312830",
-      "name": "La juventud",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1oqjVdneZ49UxOor03a1wlKax8.jpg",
-      "rating": 6.919,
-      "year": 2015,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Rocky Balboa es un desconocido boxeador a quien se le ofrece la posibilidad de pelear por el título mundial de los pesos pesados. Con mucha fuerza de voluntad, Rocky se preparará concienzudamente para este combate, y también para los cambios que producirá en su vida.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wC36tEU7AqP5llAvjXkZhZ248tX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4ZMlbEpP1gY7QkW5UdeoVwk814x.png",
-      "runtime": "119 min",
-      "director": [
-        "John G. Avildsen"
-      ],
-      "cast": [
-        "Sylvester Stallone",
-        "Talia Shire",
-        "Burt Young",
-        "Carl Weathers",
-        "Burgess Meredith",
-        "Thayer David",
-        "Joe Spinell",
-        "Jimmy Gambina"
+        "Billy Bob Thornton",
+        "Tony Cox",
+        "Lauren Graham",
+        "Brett Kelly",
+        "Lauren Tom",
+        "John Ritter",
+        "Bernie Mac",
+        "Ajay Naidu"
       ],
       "rank": 10,
-      "id": "tt0075148",
-      "name": "Rocky",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yyoGappf3WxXRrHz23yNbH2MffI.jpg",
-      "rating": 7.806,
-      "year": 1976,
+      "id": "tt0307987",
+      "name": "Bad Santa",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uHGy4A2z24rSmuBBKGKVrXq2hWU.jpg",
+      "rating": 6.569,
+      "year": 2003,
       "days": null,
       "trend": {
         "dir": "same",
@@ -359,5 +363,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-04T21:40:49.817Z"
+  "rankingUpdatedAt": "2026-12-05T17:40:14.214Z"
 }

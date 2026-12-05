@@ -2,8 +2,42 @@
   "country": "spain",
   "key": "movistar",
   "list": "movie",
-  "date": "202612042251",
+  "date": "202612052231",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pXtbTukWUFdkQmYydHihDceDFcU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fhi5Qtgnuw8Y5F6AbROyJCDZ735.png",
+      "runtime": "136 min",
+      "director": [
+        "Rodrigo Sorogoyen"
+      ],
+      "cast": [
+        "Javier Bardem",
+        "Victoria Luengo",
+        "Melina Matthews",
+        "Malena Villa",
+        "Mourad Ouani",
+        "Pepa Gracia",
+        "Raúl Prieto",
+        "Pablo Gómez-Pando"
+      ],
+      "rank": 1,
+      "id": "tt33451014",
+      "name": "El ser querido",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
+      "rating": 7.019,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
@@ -28,82 +62,12 @@
         "Viola Davis",
         "Fionnula Flanagan"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.943,
+      "rating": 6.944,
       "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Danny Dravot y Peachy Carnehan son dos aventureros que viajan a la India en 1880 y sobreviven gracias al contrabando de armas y otras mercancías. Un día deciden hacer fortuna en el legendario reino de Kafiristán. Después de un durísimo viaje a través del Himalaya, alcanzan su meta justo a tiempo para hacer uso de su experiencia en el combate y salvar a un pueblo de sus asaltantes. Está inspirada en un relato de Kipling.",
-      "genres": [
-        "Aventura",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1Jgefbg5cKfCrppNbP0nPJm2TdR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1bDRLEvsrbA7d6Eycm4y1d9vPyD.png",
-      "runtime": "129 min",
-      "director": [
-        "John Huston"
-      ],
-      "cast": [
-        "Sean Connery",
-        "Michael Caine",
-        "Christopher Plummer",
-        "Saeed Jaffrey",
-        "Doghmi Larbi",
-        "Jack May",
-        "Karroom Ben Bouih",
-        "Mohammad Shamsi"
-      ],
-      "rank": 2,
-      "id": "tt0073341",
-      "name": "El hombre que pudo reinar",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aBXbJrFhhfyhdVIQbDkd8mTirvT.jpg",
-      "rating": 7.5,
-      "year": 1975,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Gabriel (Keanu Reeves), un ángel bienintencionado, pero bastante inepto, baja a la Tierra con el propósito de ayudar a Arj (Aziz Ansari), un organizador de conciertos en apuros y Jeff (Seth Rogen), un rico inversor de capital riesgo. Aunque las intenciones del angelical Gabriel son buenas, las consecuencias de sus actos no serán las esperadas…",
-      "genres": [
-        "Comedia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/q2V1q2Xxwqg3uXQKufpdCtrnAdn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/16miOxNQgjB3n57V2xGmWp1UhV2.png",
-      "runtime": "98 min",
-      "director": [
-        "Aziz Ansari"
-      ],
-      "cast": [
-        "Aziz Ansari",
-        "Keanu Reeves",
-        "Seth Rogen",
-        "Keke Palmer",
-        "Sandra Oh",
-        "Sherry Cola",
-        "Stephen McKinley Henderson",
-        "Blanca Araceli"
-      ],
-      "rank": 3,
-      "id": "tt27543578",
-      "name": "Movida Celestial",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vyjBh97MjA1yXekC4hHHLczTw6V.jpg",
-      "rating": 6.854,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -134,47 +98,12 @@
         "Bill Nighy",
         "Laura Linney"
       ],
-      "rank": 4,
+      "rank": 3,
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
       "rating": 7.098,
       "year": 2003,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Jean Valjean es enviado a prisión tras robar un trozo de pan con el que pretendía alimentar a sus sobrinos y a su hermana viuda. Adaptación del musical del mismo título que, a su vez, se basa en la obra de Victor Hugo \"Los miserables\"..",
-      "genres": [
-        "Historia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5DsO4NXQWTV7AHCMXAouRIlhRuc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tMimCHsftiZQ11f5b1Edfi6EhDq.png",
-      "runtime": "158 min",
-      "director": [
-        "Tom Hooper"
-      ],
-      "cast": [
-        "Hugh Jackman",
-        "Russell Crowe",
-        "Amanda Seyfried",
-        "Anne Hathaway",
-        "Eddie Redmayne",
-        "Sacha Baron Cohen",
-        "Helena Bonham Carter",
-        "Aaron Tveit"
-      ],
-      "rank": 5,
-      "id": "tt1707386",
-      "name": "Los miserables",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uTh8sNW6u8PqmU9CQwQVHjU7b7e.jpg",
-      "rating": 7.291,
-      "year": 2012,
       "days": null,
       "trend": {
         "dir": "same",
@@ -204,11 +133,11 @@
         "Francesco Piacentini-Smith",
         "Somerled Campbell"
       ],
-      "rank": 6,
+      "rank": 4,
       "id": "tt31514146",
       "name": "Incontrolable (I Swear)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zKv4nZRFg84yuBtnaY8MdNf67Zr.jpg",
-      "rating": 8.286,
+      "rating": 8.288,
       "year": 2025,
       "days": null,
       "trend": {
@@ -218,34 +147,68 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Stan es un corrupto agente de la DEA cuya codicia le lleva a cometer asesinatos en las calles de Nueva York. El mortal juego del gato y el ratón empieza cuando se cruza en su camino un solitario hombre, llamado León. León es asesino a sueldo, un personaje indestructible e indocumentado, que sólo bebe leche y se ocupa de sus plantas. En medio se encuentra una huerfanita de 12 años, que no puede olvidar al hombre que asesinó a su familia.",
+      "description": "Danny Dravot y Peachy Carnehan son dos aventureros que viajan a la India en 1880 y sobreviven gracias al contrabando de armas y otras mercancías. Un día deciden hacer fortuna en el legendario reino de Kafiristán. Después de un durísimo viaje a través del Himalaya, alcanzan su meta justo a tiempo para hacer uso de su experiencia en el combate y salvar a un pueblo de sus asaltantes. Está inspirada en un relato de Kipling.",
       "genres": [
-        "Crimen",
-        "Drama",
-        "Acción"
+        "Aventura",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/jRJrQ72VLyEnVsvwfep8Xjlvu8c.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qqDin4W2ghhwLA1od1BcN46ZLMa.png",
-      "runtime": "110 min",
+      "background": "https://image.tmdb.org/t/p/w1280/1Jgefbg5cKfCrppNbP0nPJm2TdR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1bDRLEvsrbA7d6Eycm4y1d9vPyD.png",
+      "runtime": "129 min",
       "director": [
-        "Luc Besson"
+        "John Huston"
       ],
       "cast": [
-        "Jean Reno",
-        "Natalie Portman",
-        "Gary Oldman",
-        "Danny Aiello",
-        "Peter Appel",
-        "Michael Badalucco",
-        "Ellen Greene",
-        "Frank Senger"
+        "Sean Connery",
+        "Michael Caine",
+        "Christopher Plummer",
+        "Saeed Jaffrey",
+        "Doghmi Larbi",
+        "Jack May",
+        "Karroom Ben Bouih",
+        "Mohammad Shamsi"
       ],
-      "rank": 7,
-      "id": "tt0110413",
-      "name": "El profesional (Léon)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9Ztxqq9mAeGiXDkyqXJPaACUcbd.jpg",
-      "rating": 8.288,
-      "year": 1994,
+      "rank": 5,
+      "id": "tt0073341",
+      "name": "El hombre que pudo reinar",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aBXbJrFhhfyhdVIQbDkd8mTirvT.jpg",
+      "rating": 7.465,
+      "year": 1975,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El profesor Albus Dumbledore sabe que el poderoso mago oscuro Gellert Grindelwald está haciendo planes para apoderarse del mundo mágico. Incapaz de detenerlo él solo, confía en el Magizoólogo Newt Scamander para dirigir un intrépido equipo de magos, brujas y un valiente panadero Muggle en una misión peligrosa, donde se encuentran con antiguos y nuevos animales y se enfrentan a una legión cada vez más numerosa de seguidores de Grindelwald.",
+      "genres": [
+        "Fantasía",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zGLHX92Gk96O1DJvLil7ObJTbaL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uQ3G9IFHcBsts67ifZQAiIOaUg3.png",
+      "runtime": "143 min",
+      "director": [
+        "David Yates"
+      ],
+      "cast": [
+        "Eddie Redmayne",
+        "Jude Law",
+        "Mads Mikkelsen",
+        "Ezra Miller",
+        "Dan Fogler",
+        "Alison Sudol",
+        "Callum Turner",
+        "Jessica Williams"
+      ],
+      "rank": 6,
+      "id": "tt4123432",
+      "name": "Animales fantásticos III. Los secretos de Dumbledore",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yOeuJdwag4bAlnvgrdweRoiuXGC.jpg",
+      "rating": 6.618,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -275,12 +238,75 @@
         "Talulah Riley",
         "Donald Sutherland"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt0414387",
       "name": "Orgullo y prejuicio",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oixzLjpyaLagLa8UREts1NiHr6F.jpg",
       "rating": 8.049,
       "year": 2005,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Gabriel (Keanu Reeves), un ángel bienintencionado, pero bastante inepto, baja a la Tierra con el propósito de ayudar a Arj (Aziz Ansari), un organizador de conciertos en apuros y Jeff (Seth Rogen), un rico inversor de capital riesgo. Aunque las intenciones del angelical Gabriel son buenas, las consecuencias de sus actos no serán las esperadas…",
+      "genres": [
+        "Comedia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/q2V1q2Xxwqg3uXQKufpdCtrnAdn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/16miOxNQgjB3n57V2xGmWp1UhV2.png",
+      "runtime": "98 min",
+      "director": [
+        "Aziz Ansari"
+      ],
+      "cast": [
+        "Aziz Ansari",
+        "Keanu Reeves",
+        "Seth Rogen",
+        "Keke Palmer",
+        "Sandra Oh",
+        "Sherry Cola",
+        "Stephen McKinley Henderson",
+        "Blanca Araceli"
+      ],
+      "rank": 8,
+      "id": "tt27543578",
+      "name": "Movida Celestial",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vyjBh97MjA1yXekC4hHHLczTw6V.jpg",
+      "rating": 6.855,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras sufrir una agresión sexual durante un masaje, la actriz Bárbara Mestanza transforma el trauma en arte: una obra de teatro cruda y sin concesiones. Frente a la pregunta —«¿Por qué no hiciste nada?»— inicia un viaje para encontrar a su agresor, cuestionar la masculinidad tóxica y reivindicar la justicia desde su propia voz.",
+      "genres": [
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/yphktRNVpxNAbfMmVbrOU2BITmi.jpg",
+      "runtime": "82 min",
+      "director": [
+        "Marc Pujolar",
+        "Bàrbara Mestanza"
+      ],
+      "cast": [
+        "Bàrbara Mestanza",
+        "Marc Pujolar"
+      ],
+      "rank": 9,
+      "id": "tt39818415",
+      "name": "Sucia. ¿Por qué no hiciste nada?",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rlOGeJH0avZoW7GUFtxgpc06KBh.jpg",
+      "rating": null,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -305,48 +331,12 @@
         "Laurence Olivier",
         "Michael Caine"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt0069281",
       "name": "La huella",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vGZrvkCm0FSKvjuPnu1svE3pNls.jpg",
-      "rating": 7.7,
+      "rating": 7.665,
       "year": 1972,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yB2hTgz9CTVYjlMWPSl3LPx5nWj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iGI91eIha7BV5qeHI3hIqY2bcIh.png",
-      "runtime": "162 min",
-      "director": [
-        "Quentin Tarantino"
-      ],
-      "cast": [
-        "Leonardo DiCaprio",
-        "Brad Pitt",
-        "Margot Robbie",
-        "Emile Hirsch",
-        "Margaret Qualley",
-        "Timothy Olyphant",
-        "Julia Butters",
-        "Austin Butler"
-      ],
-      "rank": 10,
-      "id": "tt7131622",
-      "name": "Érase una vez en… Hollywood",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
-      "rating": 7.416,
-      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -355,5 +345,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-04T21:40:49.817Z"
+  "rankingUpdatedAt": "2026-12-05T17:40:14.214Z"
 }

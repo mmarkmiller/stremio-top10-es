@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202612042251",
+  "date": "202612052231",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,8 +32,46 @@
       "id": "tt35511966",
       "name": "La bola negra",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/t1azKLExwUxKj6v6m2L535evuRa.jpg",
-      "rating": 7.8,
+      "rating": 7.821,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zRDkmww7Bu11wiz2g86RxSreiY4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yPFFbBtCI8iR39qRFBbka9SZARN.png",
+      "runtime": "85 min",
+      "director": [
+        "Yarrow Cheney",
+        "Scott Mosier"
+      ],
+      "cast": [
+        "Benedict Cumberbatch",
+        "Rashida Jones",
+        "Kenan Thompson",
+        "Cameron Seely",
+        "Angela Lansbury",
+        "Pharrell Williams",
+        "Ramone Hamilton",
+        "Sam Lavagnino"
+      ],
+      "rank": 2,
+      "id": "tt2709692",
+      "name": "El Grinch",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
+      "rating": 6.867,
+      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -63,47 +101,12 @@
         "Cam Gigandet",
         "Leah Brady"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt12003946",
       "name": "Noche de paz",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
       "rating": 7.188,
       "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
-      "genres": [
-        "Terror",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
-      "runtime": "109 min",
-      "director": [
-        "Curry Barker"
-      ],
-      "cast": [
-        "Michael Johnston",
-        "Inde Navarrette",
-        "Cooper Tomlinson",
-        "Megan Lawless",
-        "Andy Richter",
-        "Haley Fitzgerald",
-        "Darin Toonder",
-        "Anthony Pavone"
-      ],
-      "rank": 3,
-      "id": "tt37287335",
-      "name": "Obsession",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg",
-      "rating": 8.153,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -136,7 +139,7 @@
       "id": "tt37803364",
       "name": "Un amor posible",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
-      "rating": 7.174,
+      "rating": 7.155,
       "year": 2026,
       "days": null,
       "trend": {
@@ -146,33 +149,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
+      "description": "Este documental de la nominada al Óscar Ava DuVernay analiza los principios de la Decimocuarta Enmienda y los derechos de ciudadanía en Estados Unidos.",
       "genres": [
-        "Romance",
-        "Comedia",
-        "Fantasía"
+        "Documental",
+        "Historia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5namLPPLrPvjggnUdbP444kd2XT.png",
-      "runtime": "107 min",
+      "background": "https://image.tmdb.org/t/p/w1280/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3oniwbh4g05GVv5xs01pjzI5JFk.png",
+      "runtime": "108 min",
       "director": [
-        "Tiffany Paulsen"
+        "Ava DuVernay"
       ],
       "cast": [
-        "Maddie Ziegler",
-        "Graham Phillips",
-        "Rob Lowe",
-        "Elias Kacavas",
-        "Patton Oswalt",
-        "Jackie Sandler",
-        "Gil Bellows",
-        "Andrea Anders"
+        "Sherrilyn Ifill",
+        "Stacey Abrams",
+        "Alexandria Ocasio-Cortez",
+        "Jeff Flake",
+        "Hasan Piker",
+        "Alex Padilla",
+        "Anna Paulina Luna",
+        "David Blight"
       ],
       "rank": 5,
-      "id": "tt34691287",
-      "name": "Atrapada en las vacaciones",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/snenScnyZmElBoco92lOuITgl2I.jpg",
-      "rating": 7.2,
+      "id": "tt43682722",
+      "name": "Enmienda XIV",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+      "rating": 4.625,
       "year": 2026,
       "days": null,
       "trend": {
@@ -182,68 +184,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras el ataque a Pearl Harbor, cuatro estrellas del fútbol americano se alistan en el cuerpo de Marines y descubren la importancia de la camaradería y el coste de la guerra.",
+      "description": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
       "genres": [
-        "Bélica",
-        "Drama"
+        "Terror",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cYwuaMhvBbmroWsNnMNXolXoPfL.png",
-      "runtime": "129 min",
+      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
+      "runtime": "109 min",
       "director": [
-        "Peter Berg"
+        "Curry Barker"
       ],
       "cast": [
-        "Nicholas Galitzine",
-        "Bill Skarsgård",
-        "Ray Nicholson",
-        "Tom Francis",
-        "Brent Comer",
-        "Jack Ingram",
-        "Ella Newton",
-        "Peter Berg"
+        "Michael Johnston",
+        "Inde Navarrette",
+        "Cooper Tomlinson",
+        "Megan Lawless",
+        "Andy Richter",
+        "Haley Fitzgerald",
+        "Darin Toonder",
+        "Anthony Pavone"
       ],
       "rank": 6,
-      "id": "tt36413910",
-      "name": "Mosquito Bowl: Un partido en plena guerra",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "rating": 7.494,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Quedan 72 horas para el Día D y todo está listo salvo un elemento clave: el tiempo. El capitán James Stagg, jefe del servicio meteorológico británico, recibe el encargo de elaborar el pronóstico más trascendental de la historia. Unas condiciones climáticas adversas podrían arruinar la mayor invasión marítima de la historia, mientras que cualquier retraso podría suponer que los servicios de inteligencia alemanes descubran sus intenciones. El general Dwight D. Eisenhower deberá tomar la decisión que determine el destino de la Segunda Guerra Mundial.",
-      "genres": [
-        "Suspense",
-        "Historia",
-        "Bélica"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/A28r04yW2BQgEniLt5inopfryWE.png",
-      "runtime": "101 min",
-      "director": [
-        "Anthony Maras"
-      ],
-      "cast": [
-        "Andrew Scott",
-        "Brendan Fraser",
-        "Kerry Condon",
-        "Chris Messina",
-        "Damian Lewis",
-        "Tamsin Topolski",
-        "Jojo Macari",
-        "Con O'Neill"
-      ],
-      "rank": 7,
-      "id": "tt32547691",
-      "name": "Tiempo de victoria",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/byKFPj2xvKkqMKQ4i0Ayq6N7Z9E.jpg",
-      "rating": 7.7,
+      "id": "tt37287335",
+      "name": "Obsession",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg",
+      "rating": 8.151,
       "year": 2026,
       "days": null,
       "trend": {
@@ -275,7 +241,7 @@
         "Bill Nighy",
         "Laura Linney"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
@@ -289,34 +255,68 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un policía condecorado estaba decidido a renunciar, pero el resurgimiento de un viejo caso de asesinato en serie lo lleva a cambiar de opinión y a formar un equipo muy peculiar.",
+      "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
       "genres": [
         "Comedia",
-        "Romance",
-        "Crimen",
-        "Acción"
+        "Drama",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1163bJ32ptjPVyZo7hgnvAQQhBP.png",
-      "runtime": "149 min",
+      "background": "https://image.tmdb.org/t/p/w1280/yB2hTgz9CTVYjlMWPSl3LPx5nWj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iGI91eIha7BV5qeHI3hIqY2bcIh.png",
+      "runtime": "162 min",
       "director": [
-        "Jithu Madhavan"
+        "Quentin Tarantino"
       ],
       "cast": [
-        "Suriya",
-        "Nazriya Nazim",
-        "Naslen",
-        "Anandaraj",
-        "Suresh Mathiyalagan",
-        "Lal",
-        "Raj Priyan",
-        "Thilagavathi"
+        "Leonardo DiCaprio",
+        "Brad Pitt",
+        "Margot Robbie",
+        "Emile Hirsch",
+        "Margaret Qualley",
+        "Timothy Olyphant",
+        "Julia Butters",
+        "Austin Butler"
+      ],
+      "rank": 8,
+      "id": "tt7131622",
+      "name": "Érase una vez en… Hollywood",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
+      "rating": 7.416,
+      "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras el ataque a Pearl Harbor, cuatro estrellas del fútbol americano se alistan en el cuerpo de Marines y descubren la importancia de la camaradería y el coste de la guerra.",
+      "genres": [
+        "Bélica",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cYwuaMhvBbmroWsNnMNXolXoPfL.png",
+      "runtime": "129 min",
+      "director": [
+        "Peter Berg"
+      ],
+      "cast": [
+        "Nicholas Galitzine",
+        "Bill Skarsgård",
+        "Ray Nicholson",
+        "Tom Francis",
+        "Brent Comer",
+        "Jack Ingram",
+        "Ella Newton",
+        "Peter Berg"
       ],
       "rank": 9,
-      "id": "tt38192494",
-      "name": "La escena del crimen",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/f7FFHDlftxO59zoCYA5sVVc2wvK.jpg",
-      "rating": 8.1,
+      "id": "tt36413910",
+      "name": "Mosquito Bowl: Un partido en plena guerra",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "rating": 7.505,
       "year": 2026,
       "days": null,
       "trend": {
@@ -326,32 +326,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Pami, una extrabajadora sexual, ha conseguido llevar una vida tranquila junto a su hija, pero su violento ex vuelve y amenaza con destrozar lo que tanto luchó por proteger.",
+      "description": "Quedan 72 horas para el Día D y todo está listo salvo un elemento clave: el tiempo. El capitán James Stagg, jefe del servicio meteorológico británico, recibe el encargo de elaborar el pronóstico más trascendental de la historia. Unas condiciones climáticas adversas podrían arruinar la mayor invasión marítima de la historia, mientras que cualquier retraso podría suponer que los servicios de inteligencia alemanes descubran sus intenciones. El general Dwight D. Eisenhower deberá tomar la decisión que determine el destino de la Segunda Guerra Mundial.",
       "genres": [
         "Suspense",
-        "Drama"
+        "Historia",
+        "Bélica"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qTskWAqAMN1FkCR6up7oYIP6rf7.png",
-      "runtime": "129 min",
+      "background": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/A28r04yW2BQgEniLt5inopfryWE.png",
+      "runtime": "101 min",
       "director": [
-        "Ravi L. Bharwani"
+        "Anthony Maras"
       ],
       "cast": [
-        "Sha Ine Febriyanti",
-        "Abimana Aryasatya",
-        "Shenina Cinnamon",
-        "Ruth Marini",
-        "Aufa Assegaf",
-        "Alyssa Abidin",
-        "Agnes Naomi",
-        "Nelly Sukma"
+        "Andrew Scott",
+        "Brendan Fraser",
+        "Kerry Condon",
+        "Chris Messina",
+        "Damian Lewis",
+        "Tamsin Topolski",
+        "Jojo Macari",
+        "Con O'Neill"
       ],
       "rank": 10,
-      "id": "tt39370903",
-      "name": "Secretos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4q7iYt7RkGFv8DtEsTV05sHAxYn.jpg",
-      "rating": 6.7,
+      "id": "tt32547691",
+      "name": "Tiempo de victoria",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/byKFPj2xvKkqMKQ4i0Ayq6N7Z9E.jpg",
+      "rating": 7.651,
       "year": 2026,
       "days": null,
       "trend": {
@@ -361,5 +362,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-04T21:40:49.817Z"
+  "rankingUpdatedAt": "2026-12-05T17:40:14.214Z"
 }
