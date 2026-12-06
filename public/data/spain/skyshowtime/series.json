@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "skyshowtime",
   "list": "series",
-  "date": "202612052231",
+  "date": "202612062230",
   "entries": [
     {
       "artworkVersion": 4,
@@ -45,7 +45,7 @@
         "Misterio"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/jgfmzwfmMh4DTqITVSdtxBKfFE5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zmSrXguBz56KTnCR7Tvi5vLjjI1.png",
+      "logo": "https://image.tmdb.org/t/p/w500/nopDHypPiLvH03ZDZ6ngRyVp8L0.png",
       "director": [],
       "cast": [
         "Michael C. Hall",
@@ -61,7 +61,7 @@
       "id": "tt33043892",
       "name": "Dexter: Resurrección",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "rating": 8.534,
+      "rating": 8.5,
       "year": 2025,
       "days": null,
       "trend": {
@@ -94,8 +94,92 @@
       "id": "tt16358384",
       "name": "Tulsa King",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
-      "rating": 8.324,
+      "rating": 8.321,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/2lA7g4QRErrpoWfVgjixIBDR1pI.jpg",
+      "director": [],
+      "cast": [],
+      "rank": 4,
+      "id": "tt43331363",
+      "name": "Groomed: The Truth Behind the Lie",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/453LnfHfVYO2F6YBm2juDMt32Zy.jpg",
+      "rating": 7.5,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "John Dutton es el propietario del rancho más grande de Estados Unidos. Él y sus hijos entablarán una lucha sin cuartel contra una reserva india y contra el Gobierno federal de Estados Unidos que intenta expandir el parque nacional contiguo a la propiedad de los Dutton.",
+      "genres": [
+        "Western",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ynSOcgDLZfdLCZfRSYZGiTgYJVo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2u5Brr9g3YhUQp9X3pvzv927H33.png",
+      "director": [],
+      "cast": [
+        "Luke Grimes",
+        "Kelly Reilly",
+        "Wes Bentley",
+        "Cole Hauser",
+        "Kelsey Asbille",
+        "Brecken Merrill",
+        "Ryan Bingham",
+        "Finn Little"
+      ],
+      "rank": 5,
+      "id": "tt4236770",
+      "name": "Yellowstone",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
+      "rating": 8.284,
+      "year": 2018,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rT4wofiMisPvUq411oKw0PUp0iN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vss1gwHi0HuBHuA0yPyjqtFvSZy.png",
+      "director": [],
+      "cast": [
+        "Ella Purnell",
+        "Jon Pointing",
+        "Calam Lynch",
+        "Jeremy Swift",
+        "Leah Harvey",
+        "Tamsin Greig",
+        "Rish Shah",
+        "Taj Atwal"
+      ],
+      "rank": 6,
+      "id": "tt11218290",
+      "name": "Sweetpea",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
+      "rating": 7.5,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -123,7 +207,7 @@
         "Mo Brings Plenty",
         "Gil Birmingham"
       ],
-      "rank": 4,
+      "rank": 7,
       "id": "tt36849871",
       "name": "Marshals: Una historia de Yellowstone",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eYY0w7tyAQrwoAT6fpw8gIxeWhv.jpg",
@@ -137,30 +221,25 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?",
+      "description": "Una supuesta maldición perturba la relación de una pareja de recién casados que intentan concebir un hijo mientras coprotagonizan su nuevo y problemático programa de HGTV.",
       "genres": [
         "Comedia",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rT4wofiMisPvUq411oKw0PUp0iN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vss1gwHi0HuBHuA0yPyjqtFvSZy.png",
+      "background": "https://image.tmdb.org/t/p/w1280/5oY2y5VYlpKC7xjMMAbkJRRtGzw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/57b7oZy9NLVdVImhIiZcbADhQLc.png",
       "director": [],
       "cast": [
-        "Ella Purnell",
-        "Jon Pointing",
-        "Calam Lynch",
-        "Jeremy Swift",
-        "Leah Harvey",
-        "Tamsin Greig",
-        "Rish Shah",
-        "Taj Atwal"
+        "Emma Stone",
+        "Nathan Fielder",
+        "Benny Safdie"
       ],
-      "rank": 5,
-      "id": "tt11218290",
-      "name": "Sweetpea",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
-      "rating": 7.5,
-      "year": 2024,
+      "rank": 8,
+      "id": "tt13623608",
+      "name": "La maldición",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k2qJPaGFdyFXEEJpwG5HrmeNpjv.jpg",
+      "rating": 6.414,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -188,11 +267,11 @@
         "Desmond Harrington",
         "C.S. Lee"
       ],
-      "rank": 6,
+      "rank": 9,
       "id": "tt0773262",
       "name": "Dexter",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
-      "rating": 8.244,
+      "rating": 8.243,
       "year": 2006,
       "days": null,
       "trend": {
@@ -202,121 +281,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cruz Manuelos, una joven infante de marina ruda pero apasionada, es reclutada para unirse al Equipo Lioness Engagement de la CIA para ayudar a acabar con una organización terrorista desde adentro. Joe, el jefe de estación del programa Lioness, tiene la tarea de capacitar, administrar y liderar a sus agentes encubiertos.",
+      "description": "Ambientada en las proverbiales ciudades en auge del oeste de Texas, se trata de un drama sobre la búsqueda de la fortuna en el mundo de las plataformas petrolíferas basada en el podcast 'Boomtown', una historia de clases, con matones y multimillonarios salvajes que impulsan un boom tan grande que está cambiando nuestro clima, nuestra economía y nuestra geopolítica.",
       "genres": [
-        "Drama",
-        "War & Politics"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sa9vB0xb3OMU6iSMkig8RBbdESq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xCXmYvX8UwggLh0h3I1A1fbHBxI.png",
-      "director": [],
-      "cast": [
-        "Zoe Saldaña",
-        "Laysla De Oliveira",
-        "Dave Annable",
-        "Jill Wagner",
-        "LaMonica Garrett",
-        "James Jordan",
-        "Génesis Rodríguez",
-        "Michael Kelly"
-      ],
-      "rank": 7,
-      "id": "tt13111078",
-      "name": "Operaciones Especiales: Lioness",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d0r0rxI9UjMVvD5Krc5oET2O0gU.jpg",
-      "rating": 8.27,
-      "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Sigue a un misterioso anarquista que recluta a un joven programador de computadoras (Malek) que sufre de un trastorno antisocial y se conecta a la gente pirateándolos.",
-      "genres": [
-        "Crimen",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/4n0TZfTUSUELqRrOA8sZKWs9bWU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/e1Bo4txLWyOb44tcL0yVeLs50cv.png",
+      "background": "https://image.tmdb.org/t/p/w1280/lsTW6jjloPFqo7ZDTOqEYLaoLnb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wx0mQPv5C41Vo35Nw7Br8gUgi3N.png",
       "director": [],
       "cast": [
-        "Rami Malek",
-        "Christian Slater",
-        "Carly Chaikin"
-      ],
-      "rank": 8,
-      "id": "tt4158110",
-      "name": "Mr. Robot",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
-      "rating": 8.264,
-      "year": 2015,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El Chacal (Eddie Redmayne), un escurridizo y solitario asesino sin rival, se gana la vida trabajando para el mejor postor. Sin embargo, tras su último asesinato, su camino se cruza con el de una tenaz agente de inteligencia británica (Lashana Lynch), que empieza a seguirle la pista en una emocionante persecución a través de Europa, dejando un rastro de destrucción a su paso.",
-      "genres": [
-        "Drama",
-        "Action & Adventure",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/v0z2jRhWWSiPmUEs0dfg7P04m6T.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6CawcOLPAlBXcWRYA3RkNdpGhYy.png",
-      "director": [],
-      "cast": [
-        "Eddie Redmayne",
-        "Lashana Lynch",
-        "Eleanor Matsuura",
-        "Chukwudi Iwuji",
-        "Úrsula Corberó",
-        "Adoney Díaz Barajas",
-        "Rajko Radovic"
-      ],
-      "rank": 9,
-      "id": "tt24053860",
-      "name": "Chacal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/69LMkzR76BHqjQ43LW0KJo1g8RB.jpg",
-      "rating": 8.233,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "John Dutton es el propietario del rancho más grande de Estados Unidos. Él y sus hijos entablarán una lucha sin cuartel contra una reserva india y contra el Gobierno federal de Estados Unidos que intenta expandir el parque nacional contiguo a la propiedad de los Dutton.",
-      "genres": [
-        "Western",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ynSOcgDLZfdLCZfRSYZGiTgYJVo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2u5Brr9g3YhUQp9X3pvzv927H33.png",
-      "director": [],
-      "cast": [
-        "Luke Grimes",
-        "Kelly Reilly",
-        "Wes Bentley",
-        "Cole Hauser",
-        "Kelsey Asbille",
-        "Brecken Merrill",
-        "Ryan Bingham",
-        "Finn Little"
+        "Billy Bob Thornton",
+        "Demi Moore",
+        "Andy Garcia",
+        "Ali Larter",
+        "Jacob Lofland",
+        "Michelle Randolph",
+        "Paulina Chávez",
+        "Kayla Wallace"
       ],
       "rank": 10,
-      "id": "tt4236770",
-      "name": "Yellowstone",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
-      "rating": 8.284,
-      "year": 2018,
+      "id": "tt14186672",
+      "name": "Landman: Un negocio crudo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hGbYOuUVoxfXa96pmNLFJ9a7U5T.jpg",
+      "rating": 8.214,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -325,5 +312,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-05T21:39:18.281Z"
+  "rankingUpdatedAt": "2026-12-06T17:39:33.034Z"
 }

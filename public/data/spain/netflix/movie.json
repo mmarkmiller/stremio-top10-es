@@ -2,43 +2,8 @@
   "country": "spain",
   "key": "netflix",
   "list": "movie",
-  "date": "202612052231",
+  "date": "202612062230",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9124LLkc5VzlzseShFTOIn983Xd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4KJQOdPUDxY8LwuQHr35QM1iqhk.png",
-      "runtime": "94 min",
-      "director": [
-        "Cathy Yan"
-      ],
-      "cast": [
-        "Natalie Portman",
-        "Jenna Ortega",
-        "Youssef Kerkour",
-        "Zach Galifianakis",
-        "Da'Vine Joy Randolph",
-        "Lucie Fleming",
-        "Ciaran Cresswell",
-        "Lexie Baker"
-      ],
-      "rank": 1,
-      "id": "tt34382912",
-      "name": "The Gallerist",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nUtibT5DJzOUOBbBHcVquRnmEqI.jpg",
-      "rating": 6.355,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
@@ -62,11 +27,11 @@
         "Rufus Sewell",
         "Miffy Englefield"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt0457939",
       "name": "The Holiday (Vacaciones)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.099,
+      "rating": 7.098,
       "year": 2006,
       "days": null,
       "trend": {
@@ -76,32 +41,69 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras el ataque a Pearl Harbor, cuatro estrellas del fútbol americano se alistan en el cuerpo de Marines y descubren la importancia de la camaradería y el coste de la guerra.",
+      "description": "Un policía condecorado estaba decidido a renunciar, pero el resurgimiento de un viejo caso de asesinato en serie lo lleva a cambiar de opinión y a formar un equipo muy peculiar.",
       "genres": [
-        "Bélica",
-        "Drama"
+        "Comedia",
+        "Romance",
+        "Crimen",
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cYwuaMhvBbmroWsNnMNXolXoPfL.png",
-      "runtime": "129 min",
+      "background": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1163bJ32ptjPVyZo7hgnvAQQhBP.png",
+      "runtime": "149 min",
       "director": [
-        "Peter Berg"
+        "Jithu Madhavan"
       ],
       "cast": [
-        "Nicholas Galitzine",
-        "Bill Skarsgård",
-        "Ray Nicholson",
-        "Tom Francis",
-        "Brent Comer",
-        "Jack Ingram",
-        "Ella Newton",
-        "Peter Berg"
+        "Suriya",
+        "Nazriya Nazim",
+        "Naslen",
+        "Anandaraj",
+        "Suresh Mathiyalagan",
+        "Lal",
+        "Raj Priyan",
+        "Thilagavathi"
+      ],
+      "rank": 2,
+      "id": "tt38192494",
+      "name": "La escena del crimen",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/f7FFHDlftxO59zoCYA5sVVc2wvK.jpg",
+      "rating": 7.7,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/72YTxMaWFFHePwmbikNPIZhHJuK.png",
+      "runtime": "89 min",
+      "director": [
+        "Cathy Yan"
+      ],
+      "cast": [
+        "Natalie Portman",
+        "Jenna Ortega",
+        "Catherine Zeta-Jones",
+        "Da'Vine Joy Randolph",
+        "Zach Galifianakis",
+        "Sterling K. Brown",
+        "Charli xcx",
+        "Daniel Brühl"
       ],
       "rank": 3,
-      "id": "tt36413910",
-      "name": "Mosquito Bowl: Un partido en plena guerra",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "rating": 7.505,
+      "id": "tt34382912",
+      "name": "The Gallerist",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nUtibT5DJzOUOBbBHcVquRnmEqI.jpg",
+      "rating": 6.412,
       "year": 2026,
       "days": null,
       "trend": {
@@ -135,7 +137,42 @@
       "id": "tt36823912",
       "name": "El niño",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
-      "rating": 7.738,
+      "rating": 7.38,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras el ataque a Pearl Harbor, cuatro estrellas del fútbol americano se alistan en el cuerpo de Marines y descubren la importancia de la camaradería y el coste de la guerra.",
+      "genres": [
+        "Bélica",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cYwuaMhvBbmroWsNnMNXolXoPfL.png",
+      "runtime": "129 min",
+      "director": [
+        "Peter Berg"
+      ],
+      "cast": [
+        "Nicholas Galitzine",
+        "Bill Skarsgård",
+        "Ray Nicholson",
+        "Tom Francis",
+        "Brent Comer",
+        "Jack Ingram",
+        "Ella Newton",
+        "Peter Berg"
+      ],
+      "rank": 5,
+      "id": "tt36413910",
+      "name": "Mosquito Bowl: Un partido en plena guerra",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "rating": 7.503,
       "year": 2026,
       "days": null,
       "trend": {
@@ -167,11 +204,11 @@
         "Luz Valdenebro",
         "Víctor Duplá"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt38793125",
       "name": "Colisión",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sMPIiaOoyTr5o6s602KIVMJX3P2.jpg",
-      "rating": 6.3,
+      "rating": 6.233,
       "year": 2026,
       "days": null,
       "trend": {
@@ -181,32 +218,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Hank Palmer, un importante abogado, regresa a su hogar tras la muerte de su madre. Se entera entonces de que su padre, que es el juez del pueblo y de quien está distanciado, es sospechoso de haber cometido un crimen. Su decisión de investigar el caso lo lleva poco a poco a restablecer con los suyos una relación que estaba rota.",
+      "description": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
       "genres": [
-        "Drama"
+        "Romance",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/9W02KZYKLoINpqpJ2yv8ATxR1AK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4Xx7XzstHq8JMRei4uyt7tETrjx.png",
-      "runtime": "141 min",
+      "background": "https://image.tmdb.org/t/p/w1280/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kehvh3B2V1xJpFHoPAwr3wjbGNp.png",
+      "runtime": "109 min",
       "director": [
-        "David Dobkin"
+        "Elizabeth Allen Rosenbaum"
       ],
       "cast": [
-        "Robert Downey Jr.",
-        "Robert Duvall",
-        "Vera Farmiga",
-        "Vincent D'Onofrio",
-        "Jeremy Strong",
-        "Dax Shepard",
-        "Billy Bob Thornton",
-        "Leighton Meester"
+        "Leighton Meester",
+        "Jared Padalecki",
+        "Andie MacDowell",
+        "Noah LaLonde",
+        "Shaun Johnston",
+        "Toby Sandeman",
+        "Rachael Ancheril",
+        "Phil Brooks"
       ],
-      "rank": 6,
-      "id": "tt1872194",
-      "name": "El juez",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jx7hoRR16VKitQLaDQc55YvmJ2D.jpg",
-      "rating": 7.333,
-      "year": 2014,
+      "rank": 7,
+      "id": "tt6611324",
+      "name": "Guardaespaldas por navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2tDOfRHNNlQWLWlvgIgIzviHE95.jpg",
+      "rating": 6.67,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -237,11 +275,11 @@
         "Gil Bellows",
         "Andrea Anders"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt34691287",
       "name": "Atrapada en las vacaciones",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/snenScnyZmElBoco92lOuITgl2I.jpg",
-      "rating": 6.788,
+      "rating": 6.507,
       "year": 2026,
       "days": null,
       "trend": {
@@ -275,7 +313,7 @@
       "id": "tt37267166",
       "name": "Quasimodo, el alma de París",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yE4wXKB4KPB1Jpp3gDQz5zD1HCa.jpg",
-      "rating": 6.649,
+      "rating": 6.634,
       "year": 2026,
       "days": null,
       "trend": {
@@ -320,5 +358,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-05T17:40:14.214Z"
+  "rankingUpdatedAt": "2026-12-06T17:39:33.034Z"
 }

@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "skyshowtime",
   "list": "movie",
-  "date": "202612052231",
+  "date": "202612062230",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,7 +31,7 @@
       "id": "tt0457939",
       "name": "The Holiday (Vacaciones)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.099,
+      "rating": 7.098,
       "year": 2006,
       "days": null,
       "trend": {
@@ -66,7 +66,76 @@
       "id": "tt11378946",
       "name": "Michael",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uK36ujoDXOfNiJ5Yp3raVprB51.jpg",
-      "rating": 8.552,
+      "rating": 8.55,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Descubre la poderosa historia de amor que inspiró la creación de Hamlet, la intemporal obra maestra de Shakespeare.  La historia de Agnes, la esposa de William Shakespeare, en su lucha por superar la tragedia familiar que irrumpe en su vida. Una historia con el telón de fondo de la creación de una de las más conocidas e importantes obras de Shakespeare, 'Hamlet'.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/x7pKcnJHGHEJQteBpEXbuNklf79.png",
+      "runtime": "125 min",
+      "director": [
+        "Chloé Zhao"
+      ],
+      "cast": [
+        "Jessie Buckley",
+        "Paul Mescal",
+        "Emily Watson",
+        "Joe Alwyn",
+        "Jacobi Jupe",
+        "Noah Jupe",
+        "Olivia Lynes",
+        "Justine Mitchell"
+      ],
+      "rank": 3,
+      "id": "tt14905854",
+      "name": "Hamnet",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qXF968t2LfHZJ8Zrq2NgMGNomnE.jpg",
+      "rating": 7.734,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Veintiséis años después de conseguir escapar de un asesino enmascarado sospechosamente familiar, el \"Core Four\" está de vuelta en el punto de mira del asesino y ninguna película de terror está a salvo.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lj6AaDqDUbzm2XJltFNHeAm2uXN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dc4eVKjO1t5P2RqeH0D9WAM2Gt4.png",
+      "runtime": "96 min",
+      "director": [
+        "Michael Tiddes"
+      ],
+      "cast": [
+        "Anna Faris",
+        "Regina Hall",
+        "Marlon Wayans",
+        "Shawn Wayans",
+        "Olivia Rose Keegan",
+        "Cameron Scott Roberts",
+        "Savannah Lee Nassif",
+        "Sydney Park"
+      ],
+      "rank": 4,
+      "id": "tt32093575",
+      "name": "Scary Movie: Terroríficamente Incorrecta",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qhGf7btEU9hcGz3A0lneNptJKL7.jpg",
+      "rating": 6.278,
       "year": 2026,
       "days": null,
       "trend": {
@@ -97,116 +166,12 @@
         "Owen Wilson",
         "James Rebhorn"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt0212338",
       "name": "Los padres de ella",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bRMTF8DS5UlWTQk7eEHR3W44Ga1.jpg",
       "rating": 6.702,
       "year": 2000,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Descubre la poderosa historia de amor que inspiró la creación de Hamlet, la intemporal obra maestra de Shakespeare.  La historia de Agnes, la esposa de William Shakespeare, en su lucha por superar la tragedia familiar que irrumpe en su vida. Una historia con el telón de fondo de la creación de una de las más conocidas e importantes obras de Shakespeare, 'Hamlet'.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/x7pKcnJHGHEJQteBpEXbuNklf79.png",
-      "runtime": "125 min",
-      "director": [
-        "Chloé Zhao"
-      ],
-      "cast": [
-        "Jessie Buckley",
-        "Paul Mescal",
-        "Emily Watson",
-        "Joe Alwyn",
-        "Jacobi Jupe",
-        "Noah Jupe",
-        "Olivia Lynes",
-        "Justine Mitchell"
-      ],
-      "rank": 4,
-      "id": "tt14905854",
-      "name": "Hamnet",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qXF968t2LfHZJ8Zrq2NgMGNomnE.jpg",
-      "rating": 7.733,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Veintiséis años después de conseguir escapar de un asesino enmascarado sospechosamente familiar, el \"Core Four\" está de vuelta en el punto de mira del asesino y ninguna película de terror está a salvo.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/lj6AaDqDUbzm2XJltFNHeAm2uXN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dc4eVKjO1t5P2RqeH0D9WAM2Gt4.png",
-      "runtime": "96 min",
-      "director": [
-        "Michael Tiddes"
-      ],
-      "cast": [
-        "Anna Faris",
-        "Regina Hall",
-        "Marlon Wayans",
-        "Shawn Wayans",
-        "Olivia Rose Keegan",
-        "Cameron Scott Roberts",
-        "Savannah Lee Nassif",
-        "Sydney Park"
-      ],
-      "rank": 5,
-      "id": "tt32093575",
-      "name": "Scary Movie: Terroríficamente Incorrecta",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qhGf7btEU9hcGz3A0lneNptJKL7.jpg",
-      "rating": 6.278,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Hutch Mansell, un padre de familia que aguanta con resignación y sin defenderse los golpes de la vida. Un don nadie.  Una noche, cuando dos ladrones entran en su casa, Hutch decide no actuar y no trata de defenderse ni al él mismo ni a su familia, convencido de que solo así evitará una escalada de violencia. Tras el ataque, su hija adolescente Blake no oculta su decepción, y su esposa Becca se aleja todavía más.",
-      "genres": [
-        "Acción",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6zbKgwgaaCyyBXE4Sun4oWQfQmi.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2Np0AG1h2TN20WYwrfhEaYZqo40.png",
-      "runtime": "92 min",
-      "director": [
-        "Ilya Naishuller"
-      ],
-      "cast": [
-        "Bob Odenkirk",
-        "Aleksey Serebryakov",
-        "Connie Nielsen",
-        "Christopher Lloyd",
-        "Michael Ironside",
-        "Colin Salmon",
-        "RZA",
-        "Billy MacLellan"
-      ],
-      "rank": 6,
-      "id": "tt7888964",
-      "name": "Nadie",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ddO5a3tMPpQutSDQO1bESgLWadB.jpg",
-      "rating": 7.847,
-      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -237,12 +202,48 @@
         "Clint Howard",
         "Josh Ryan Evans"
       ],
-      "rank": 7,
+      "rank": 6,
       "id": "tt0170016",
       "name": "El Grinch",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
       "rating": 6.781,
       "year": 2000,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Forrest Gump es un chico con deficiencias mentales no muy profundas y con alguna incapacidad motora que, a pesar de todo, llegará a convertirse, entre otras cosas, en un héroe durante la Guerra del Vietnam. Su persistencia y bondad le llevarán a conseguir una gran fortuna, ser objeto del clamor popular y a codearse con las más altas esferas sociales y políticas del país. Siempre sin olvidar a Jenny, su gran amor desde que era niño.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ghgfzbEV7kbpbi1O8eIILKVXEA8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/as10mpHSWebQVXwMbwQfWYfR27F.png",
+      "runtime": "142 min",
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "cast": [
+        "Tom Hanks",
+        "Robin Wright",
+        "Gary Sinise",
+        "Mykelti Williamson",
+        "Sally Field",
+        "Sam Anderson",
+        "Geoffrey Blake",
+        "Peter Dobson"
+      ],
+      "rank": 7,
+      "id": "tt0109830",
+      "name": "Forrest Gump",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oiqKEhEfxl9knzWXvWecJKN3aj6.jpg",
+      "rating": 8.462,
+      "year": 1994,
       "days": null,
       "trend": {
         "dir": "same",
@@ -287,34 +288,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Narra la historia de dos asesinos a sueldo en Londres que, debido a una operación que termina mal, reciben la orden de exiliarse por un tiempo en la ciudad de Brujas, en Bélgica.",
+      "description": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
       "genres": [
-        "Comedia",
-        "Drama",
-        "Crimen"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/88atstNUnf3AHnnCn4DW2rNJnfW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/loqkFAOZ8egRaue7xcK6iQCcrVg.png",
-      "runtime": "108 min",
+      "background": "https://image.tmdb.org/t/p/w1280/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ckzfDl27l5UThXy1GUO5G3PQmlq.png",
+      "runtime": "126 min",
       "director": [
-        "Martin McDonagh"
+        "Gus Van Sant"
       ],
       "cast": [
-        "Colin Farrell",
-        "Brendan Gleeson",
-        "Ralph Fiennes",
-        "Clémence Poésy",
-        "Thekla Reuten",
-        "Jordan Prentice",
-        "Elizabeth Berrington",
-        "Jérémie Renier"
+        "Matt Damon",
+        "Robin Williams",
+        "Ben Affleck",
+        "Stellan Skarsgård",
+        "Minnie Driver",
+        "Casey Affleck",
+        "Cole Hauser",
+        "Vik Sahay"
       ],
       "rank": 9,
-      "id": "tt0780536",
-      "name": "Escondidos en Brujas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i5xoTabhskqM6syMY2CDCb5WFDm.jpg",
-      "rating": 7.503,
-      "year": 2008,
+      "id": "tt0119217",
+      "name": "El indomable Will Hunting",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
+      "rating": 8.17,
+      "year": 1997,
       "days": null,
       "trend": {
         "dir": "same",
@@ -323,34 +322,37 @@
     },
     {
       "artworkVersion": 4,
-      "description": "La desbordante alegría de las fiestas de Nochebuena va a hacer que Frank Cross sufra unas visiones fantasmagóricas en esta divertida sátira de “Un Cuento de Navidad” de Charles Dickens. Cross, que ha hecho una carrera meteórica desde lo más recóndito del departamento de envíos de una cadena de TV hasta la presidencia, es tacaño, desagradable, ingrato, implacable y con un cruel sentido del humor, cualidades idóneas para un miserable de hoy en día. Antes de que la noche termine, será visitado por un desconcertante taxista neoyorquino del pasado, un hada del presente un tanto estrafalaria y, finalmente, un sádico, enorme y descabezado mensajero del futuro.",
+      "description": "Secuela de 'Super Mario Bros: La película', basada en la saga 'Mario Galaxy'. Los hermanos Mario y Luigi y la princesa Peach emprenden una aventura hasta los confines del espacio y a través de la galaxia.",
       "genres": [
-        "Fantasía",
+        "Familia",
         "Comedia",
-        "Drama"
+        "Aventura",
+        "Fantasía",
+        "Animación"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/e1F28DgGBc7pRarStqqEAlPUXZG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dyHbJHoCbLiF7i26gaDH3kW5qMn.png",
-      "runtime": "101 min",
+      "background": "https://image.tmdb.org/t/p/w1280/9Z2uDYXqJrlmePznQQJhL6d92Rq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6iBGJAaGKJ0xDhsnowxKDROLqyK.png",
+      "runtime": "98 min",
       "director": [
-        "Richard Donner"
+        "Michael Jelenic",
+        "Aaron Horvath"
       ],
       "cast": [
-        "Bill Murray",
-        "Karen Allen",
-        "John Forsythe",
-        "John Glover",
-        "Bobcat Goldthwait",
-        "Robert Mitchum",
-        "David Johansen",
-        "Carol Kane"
+        "Chris Pratt",
+        "Charlie Day",
+        "Anya Taylor-Joy",
+        "Jack Black",
+        "Keegan-Michael Key",
+        "Benny Safdie",
+        "Donald Glover",
+        "Glen Powell"
       ],
       "rank": 10,
-      "id": "tt0096061",
-      "name": "Los fantasmas atacan al jefe",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vLMcnuYsNCWRlHARG8YNKhnNWJd.jpg",
-      "rating": 6.8,
-      "year": 1988,
+      "id": "tt28650488",
+      "name": "Super Mario Galaxy la película",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg",
+      "rating": 8.155,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -359,5 +361,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-05T17:40:14.214Z"
+  "rankingUpdatedAt": "2026-12-06T17:39:33.034Z"
 }

@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "apple",
   "list": "movie",
-  "date": "202612052231",
+  "date": "202612062230",
   "entries": [
     {
       "artworkVersion": 4,
@@ -33,42 +33,8 @@
       "id": "tt0059026",
       "name": "La Navidad de Charlie Brown",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MIBIU9T12Gwc9mfo71tlvB5V7w.jpg",
-      "rating": 7.68,
+      "rating": 7.681,
       "year": 1965,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Jake es un SEAL de la Marina herido que se convierte en el mentor de su tímido sobrino Marc. Utilizando los principios de su formación militar, Jake enseña a Marc a ser un pequeño guerrero cuando empieza el instituto.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1JL6mDxYRauwv81bLupSZczC39M.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yunrtP5iXD3PAHbkusldyu28Sjq.png",
-      "runtime": "107 min",
-      "director": [
-        "McG"
-      ],
-      "cast": [
-        "Chris Pratt",
-        "Jude Hill",
-        "Linda Cardellini",
-        "Jocko Willink",
-        "Ava Torres",
-        "Levi McConaughey",
-        "Darien Sills-Evans",
-        "Carl McDowell"
-      ],
-      "rank": 2,
-      "id": "tt32213169",
-      "name": "El camino del pequeño guerrero",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
-      "rating": 7.842,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -99,12 +65,46 @@
         "Keith David",
         "Beau Knapp"
       ],
-      "rank": 4,
+      "rank": 3,
       "id": "tt3799694",
       "name": "Dos buenos tipos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kgMpKQMKyS7oYmPffKyyOv0VqyT.jpg",
       "rating": 7.139,
       "year": 2016,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Jake es un SEAL de la Marina herido que se convierte en el mentor de su tímido sobrino Marc. Utilizando los principios de su formación militar, Jake enseña a Marc a ser un pequeño guerrero cuando empieza el instituto.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/1JL6mDxYRauwv81bLupSZczC39M.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yunrtP5iXD3PAHbkusldyu28Sjq.png",
+      "runtime": "107 min",
+      "director": [
+        "McG"
+      ],
+      "cast": [
+        "Chris Pratt",
+        "Jude Hill",
+        "Linda Cardellini",
+        "Jocko Willink",
+        "Ava Torres",
+        "Levi McConaughey",
+        "Darien Sills-Evans",
+        "Carl McDowell"
+      ],
+      "rank": 4,
+      "id": "tt32213169",
+      "name": "El camino del pequeño guerrero",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
+      "rating": 7.781,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -138,7 +138,7 @@
       "id": "tt0118655",
       "name": "Austin Powers. Misterioso agente internacional",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6vUjqYh8hDh7pVIcdQySw3SN3SH.jpg",
-      "rating": 6.612,
+      "rating": 6.613,
       "year": 1997,
       "days": null,
       "trend": {
@@ -172,8 +172,44 @@
       "id": "tt10999120",
       "name": "El espíritu de la Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v32IbOmBVViSq1dML1Tt8jV0uIY.jpg",
-      "rating": 6.815,
+      "rating": 6.816,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Verano de 1954. Los agentes judiciales Teddy Daniels y Chuck Aule son destinados a una remota isla del puerto de Boston para investigar la desaparición de una peligrosa asesina recluida en el hospital psiquiátrico Ashecliffe, un centro penitenciario para criminales perturbados dirigido por el siniestro doctor John Cawley. Pronto descubrirán que el centro guarda muchos secretos, y que la isla esconde algo más peligroso que los pacientes.",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8xt8AMb1OKC63AdhNSaYBWxB4Iq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hRtb8ju7S4xNP3s6RtDqyR1wn8j.png",
+      "runtime": "138 min",
+      "director": [
+        "Martin Scorsese"
+      ],
+      "cast": [
+        "Leonardo DiCaprio",
+        "Mark Ruffalo",
+        "Ben Kingsley",
+        "Max von Sydow",
+        "Michelle Williams",
+        "Emily Mortimer",
+        "Patricia Clarkson",
+        "Jackie Earle Haley"
+      ],
+      "rank": 7,
+      "id": "tt1130884",
+      "name": "Shutter Island",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/56utveUWJwmG12YU7c2zKw6pbRZ.jpg",
+      "rating": 8.194,
+      "year": 2010,
       "days": null,
       "trend": {
         "dir": "same",
@@ -204,11 +240,11 @@
         "Wendy Crewson",
         "Louis Cancelmi"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt28014327",
       "name": "Mayday",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i3bkXZa5Ut1uuhKa0f0GmtXdLD3.jpg",
-      "rating": 7.779,
+      "rating": 7.778,
       "year": 2026,
       "days": null,
       "trend": {
@@ -218,32 +254,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Judy Heumann, luchadora, desafiante y harta de que la traten como a una carga, convierte su indignación en una revolución. En 1977, junto con más de 100 manifestantes por los derechos de las personas con discapacidad, manda un mensaje muy firme: El sistema está dañado, no nosotros.",
+      "description": "Un hombre se embarca en una arriesgada expedición para, contra todo pronóstico, intentar cumplir el sueño de ser el primero en alcanzar la cima del Everest.",
       "genres": [
         "Drama",
-        "Historia"
+        "Historia",
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/1KBVvL6MEAiWXpMv9YkczEgTXIP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1IIQcADzsnKBEBGecnyAnQBU4Pf.png",
-      "runtime": "127 min",
+      "background": "https://image.tmdb.org/t/p/w1280/6GXqVvL20Y0MpyVP30WoI2NPK69.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oGcjxm8gwgOgRvZ5TAsrCiwdLoS.png",
+      "runtime": "126 min",
       "director": [
-        "Sian Heder"
+        "Jennifer Peedom"
       ],
       "cast": [
-        "Ruth Madeley",
-        "Mark Ruffalo",
-        "Dylan O'Brien",
-        "Madeline Delp",
-        "Roberta Colindrez",
-        "Jon Beavers",
-        "Antwan Tolliver",
-        "Ray Fisher"
+        "更登彭措",
+        "Tom Hiddleston",
+        "Willem Dafoe",
+        "Samdrup Dorje Lama",
+        "Bhuchung Kata",
+        "Johnny Flynn",
+        "Lhakpa Tsamchoe",
+        "Jampa Kalsang Tamang"
       ],
-      "rank": 8,
-      "id": "tt15095848",
-      "name": "Siendo Heumann",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2NcNYzSD436UlV7Ar8D2Fr5790.jpg",
-      "rating": 6.8,
+      "rank": 9,
+      "id": "tt6262770",
+      "name": "Tenzing",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5i3qw2aDNQP6SWl2hNQaiIoUYHE.jpg",
+      "rating": 8.122,
       "year": 2026,
       "days": null,
       "trend": {
@@ -273,7 +310,7 @@
         "J.T. Walsh",
         "Kiefer Sutherland"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt0104257",
       "name": "Algunos hombres buenos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fPDeGYYHN3Un7xK3qrpXMSOp1t8.jpg",
@@ -284,44 +321,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Eleanor Arroway perdió la fe en Dios tras la muerte de sus padres en su niñez. Sin embargo, Ellie ha desarrollado una clase distinta de fe en lo desconocido: trabaja con un grupo de científicos escrutando ondas de radio procedentes del espacio exterior en busca de señales de inteligencias extraterrestres. Su trabajo se verá recompensado cuando detecte una señal desconocida que supuestamente porta las instrucciones de fabricación de una máquina para reunirse con los creadores del mensaje.",
-      "genres": [
-        "Drama",
-        "Ciencia ficción",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yFkUPqBuUnbhYbQL8VFpTrAT9za.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3UrT4R462hRw01JkIsWNZBmgKYt.png",
-      "runtime": "150 min",
-      "director": [
-        "Robert Zemeckis"
-      ],
-      "cast": [
-        "Jodie Foster",
-        "Matthew McConaughey",
-        "James Woods",
-        "John Hurt",
-        "Tom Skerritt",
-        "William Fichtner",
-        "David Morse",
-        "Angela Bassett"
-      ],
-      "rank": 10,
-      "id": "tt0118884",
-      "name": "Contact",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rFcs0iDNWD5mAq9a6YrKn5qdsFa.jpg",
-      "rating": 7.454,
-      "year": 1997,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-05T21:39:18.281Z"
+  "rankingUpdatedAt": "2026-12-06T21:39:48.573Z"
 }
