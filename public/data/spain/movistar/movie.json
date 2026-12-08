@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "movistar",
   "list": "movie",
-  "date": "202612062230",
+  "date": "202612080443",
   "entries": [
     {
       "artworkVersion": 4,
@@ -30,7 +30,7 @@
       "id": "tt33451014",
       "name": "El ser querido",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-      "rating": 7.011,
+      "rating": 7.1,
       "year": 2026,
       "days": null,
       "trend": {
@@ -66,7 +66,7 @@
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.9,
+      "rating": 6.943,
       "year": 2023,
       "days": null,
       "trend": {
@@ -112,6 +112,41 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Un capo de la droga con un marcado estilo británico intenta vender su imperio a una dinastía de multimillonarios procedentes de Oklahoma.",
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9Qfawg9WT3cSbBXQgDRuWbYS9lj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/x7bVL113mPO6RI0oiMsPVrW6Jdc.png",
+      "runtime": "110 min",
+      "director": [
+        "Guy Ritchie"
+      ],
+      "cast": [
+        "Matthew McConaughey",
+        "Charlie Hunnam",
+        "Michelle Dockery",
+        "Jeremy Strong",
+        "Lyne Renee",
+        "Colin Farrell",
+        "Henry Golding",
+        "Tom Wu"
+      ],
+      "rank": 4,
+      "id": "tt8367814",
+      "name": "The Gentlemen: Los señores de la mafia",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nC27YUVYDF2J1GEB9IIqmh3jIvc.jpg",
+      "rating": 7.662,
+      "year": 2020,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "La historia real de John Davidson. Diagnosticado con Tourette a los 15 años, señalado como loco por sus compañeros, luchó con una condición que pocos habían presenciado. Ya adulto, hizo campaña en favor del síndrome de Tourette .",
       "genres": [
         "Drama",
@@ -133,11 +168,11 @@
         "Francesco Piacentini-Smith",
         "Somerled Campbell"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt31514146",
       "name": "Incontrolable (I Swear)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zKv4nZRFg84yuBtnaY8MdNf67Zr.jpg",
-      "rating": 8.287,
+      "rating": 8.289,
       "year": 2025,
       "days": null,
       "trend": {
@@ -168,7 +203,7 @@
         "Talulah Riley",
         "Donald Sutherland"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt0414387",
       "name": "Orgullo y prejuicio",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oixzLjpyaLagLa8UREts1NiHr6F.jpg",
@@ -182,33 +217,105 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Gabriel (Keanu Reeves), un ángel bienintencionado, pero bastante inepto, baja a la Tierra con el propósito de ayudar a Arj (Aziz Ansari), un organizador de conciertos en apuros y Jeff (Seth Rogen), un rico inversor de capital riesgo. Aunque las intenciones del angelical Gabriel son buenas, las consecuencias de sus actos no serán las esperadas…",
+      "description": "El veterano de la Guerra de Vietnam ahora cazador Llewellyn Moss descubre por casualidad una sangrienta escena en algún lugar de la frontera entre Texas y México, mientras estaba cazando algunos animales en el árido paisaje. Se trata de un negocio que se cerró mal entre contrabandistas de drogas y algunos hombres locales de la zona, provocando la muerte de varios de ellos. Además de los cuerpos y paquetes de heroína, Llewellyn descubre en una maleta algo más de dos millones de dólares. Cuando Llewellyn toma la maleta con el dinero, provoca una reacción en cadena de catastrófica violencia y una carrera sangrienta de los que quieren darle caza.",
       "genres": [
-        "Comedia",
-        "Fantasía"
+        "Crimen",
+        "Suspense",
+        "Western"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/q2V1q2Xxwqg3uXQKufpdCtrnAdn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/16miOxNQgjB3n57V2xGmWp1UhV2.png",
-      "runtime": "98 min",
+      "background": "https://image.tmdb.org/t/p/w1280/kd9jFTTabg4xJpHDgxY0h8F9BzG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zlBQtRXKCGmyqcVMNFYLw1eLPfd.png",
+      "runtime": "122 min",
       "director": [
-        "Aziz Ansari"
+        "Joel Coen",
+        "Ethan Coen"
       ],
       "cast": [
-        "Aziz Ansari",
-        "Keanu Reeves",
-        "Seth Rogen",
-        "Keke Palmer",
-        "Sandra Oh",
-        "Sherry Cola",
-        "Stephen McKinley Henderson",
-        "Blanca Araceli"
+        "Javier Bardem",
+        "Tommy Lee Jones",
+        "Josh Brolin",
+        "Woody Harrelson",
+        "Kelly Macdonald",
+        "Garret Dillahunt",
+        "Tess Harper",
+        "Barry Corbin"
       ],
-      "rank": 6,
-      "id": "tt27543578",
-      "name": "Movida Celestial",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vyjBh97MjA1yXekC4hHHLczTw6V.jpg",
-      "rating": 6.855,
-      "year": 2025,
+      "rank": 7,
+      "id": "tt0477348",
+      "name": "No es país para viejos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x9sQnOXhvec93L6cfWMGIx7BS4h.jpg",
+      "rating": 7.95,
+      "year": 2007,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "William Harford es un respetable médico neoyorquino cuya vida parece ir muy bien: está casado con una preciosa mujer, tiene una hija y tiene un trabajo que le gusta. Pero, al día siguiente de asistir a una fiesta, su esposa Alice le habla de unas fantasías eróticas y de cómo estuvo a punto de romper su matrimonio por un desconocido. Abrumado por esta confesión, acaba entrando en un local, donde un antiguo compañero le habla de una congregación secreta dedicada al hedonismo y al placer sin límites. A partir de entonces un mundo dominado por el sexo y el erotismo se abre ante él.",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/cAZ87S5bONxKMMAlPxK8LZvdOcm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iGP5p7wIVr09DucjtuNdTkCjBsT.png",
+      "runtime": "159 min",
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Nicole Kidman",
+        "Sydney Pollack",
+        "Marie Richardson",
+        "Rade Šerbedžija",
+        "Todd Field",
+        "Vinessa Shaw",
+        "Alan Cumming"
+      ],
+      "rank": 8,
+      "id": "tt0120663",
+      "name": "Eyes Wide Shut",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yPRAwhPyB0njl6hnuu3LG2iP9Nb.jpg",
+      "rating": 7.5,
+      "year": 1999,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Randle McMurphy (Jack Nicholson), un violador de espíritu libre, que vive contracorriente, es recluido en un hospital psiquiátrico. La inflexible disciplina del centro acentúa su contagiosa tendencia al desorden, que acabará desencadenando una guerra entre los pacientes y el personal de la clínica con la fría y severa enfermera Ratched (Louise Fletcher) a la cabeza. La suerte de cada paciente del pabellón está en juego.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vMylmakO2K9cZexNUze8wa9muJp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hyh70mLvjOikYGZE4IIv6u2utH6.png",
+      "runtime": "133 min",
+      "director": [
+        "Miloš Forman"
+      ],
+      "cast": [
+        "Jack Nicholson",
+        "Brad Dourif",
+        "Louise Fletcher",
+        "Danny DeVito",
+        "William Redfield",
+        "Scatman Crothers",
+        "Christopher Lloyd",
+        "Will Sampson"
+      ],
+      "rank": 9,
+      "id": "tt0073486",
+      "name": "Alguien voló sobre el nido del cuco",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lBYmCynNEPt7HVaJvuXgfHvLhbJ.jpg",
+      "rating": 8.403,
+      "year": 1975,
       "days": null,
       "trend": {
         "dir": "same",
@@ -237,119 +344,12 @@
         "Clayton Spencer",
         "Eliane Reis"
       ],
-      "rank": 7,
+      "rank": 10,
       "id": "tt26783625",
       "name": "Fin de semana salvaje (Bone Lake)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/e37XyeaR6VCEe2K0t64MmmX5R1N.jpg",
-      "rating": 5.864,
+      "rating": 5.859,
       "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Danny Dravot y Peachy Carnehan son dos aventureros que viajan a la India en 1880 y sobreviven gracias al contrabando de armas y otras mercancías. Un día deciden hacer fortuna en el legendario reino de Kafiristán. Después de un durísimo viaje a través del Himalaya, alcanzan su meta justo a tiempo para hacer uso de su experiencia en el combate y salvar a un pueblo de sus asaltantes. Está inspirada en un relato de Kipling.",
-      "genres": [
-        "Aventura",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1Jgefbg5cKfCrppNbP0nPJm2TdR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1bDRLEvsrbA7d6Eycm4y1d9vPyD.png",
-      "runtime": "129 min",
-      "director": [
-        "John Huston"
-      ],
-      "cast": [
-        "Sean Connery",
-        "Michael Caine",
-        "Christopher Plummer",
-        "Saeed Jaffrey",
-        "Doghmi Larbi",
-        "Jack May",
-        "Karroom Ben Bouih",
-        "Mohammad Shamsi"
-      ],
-      "rank": 8,
-      "id": "tt0073341",
-      "name": "El hombre que pudo reinar",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aBXbJrFhhfyhdVIQbDkd8mTirvT.jpg",
-      "rating": 7.465,
-      "year": 1975,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yB2hTgz9CTVYjlMWPSl3LPx5nWj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iGI91eIha7BV5qeHI3hIqY2bcIh.png",
-      "runtime": "162 min",
-      "director": [
-        "Quentin Tarantino"
-      ],
-      "cast": [
-        "Leonardo DiCaprio",
-        "Brad Pitt",
-        "Margot Robbie",
-        "Emile Hirsch",
-        "Margaret Qualley",
-        "Timothy Olyphant",
-        "Julia Butters",
-        "Austin Butler"
-      ],
-      "rank": 9,
-      "id": "tt7131622",
-      "name": "Érase una vez en… Hollywood",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
-      "rating": 7.417,
-      "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El profesor Se-jeong es arrojado a una pesadilla cuando un  virus en rápida mutación se libera durante una conferencia de  biotecnología, lo que lleva a las autoridades a sellar las  instalaciones. Atrapado dentro sin escapatoria, Se-jeong, junto a un  pequeño grupo de supervivientes, debe luchar por mantenerse con vida  mientras los infectados sufren transformaciones horribles.",
-      "genres": [
-        "Terror",
-        "Acción",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hpBGCnzOvdtQoMyE48gvwp2y5yx.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/d0cAVcNi369hXwwl8PKRN3QY9nY.png",
-      "runtime": "123 min",
-      "director": [
-        "Yeon Sang-ho"
-      ],
-      "cast": [
-        "전지현",
-        "구교환",
-        "지창욱",
-        "김신록",
-        "신현빈",
-        "고수",
-        "이중옥",
-        "김종태"
-      ],
-      "rank": 10,
-      "id": "tt34385135",
-      "name": "Zona cero",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xGgRmpAVe1jmkZp5Z3SS4cKeMvp.jpg",
-      "rating": 8.156,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -358,5 +358,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-06T17:39:33.034Z"
+  "rankingUpdatedAt": "2026-12-08T01:39:28.267Z"
 }

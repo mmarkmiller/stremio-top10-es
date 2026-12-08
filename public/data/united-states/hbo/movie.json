@@ -2,8 +2,40 @@
   "country": "united-states",
   "key": "hbo",
   "list": "movie",
-  "date": "202612062230",
+  "date": "202612080443",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bs32Ds4L8VADGjBVasSK1ASU7OW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gwtto1OP07OQz265gNPJfLGmn1N.png",
+      "runtime": "107 min",
+      "director": [
+        "Olivia Wilde"
+      ],
+      "cast": [
+        "Olivia Wilde",
+        "Seth Rogen",
+        "Penélope Cruz",
+        "Edward Norton"
+      ],
+      "rank": 1,
+      "id": "tt14173636",
+      "name": "La invitación",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vh2ADkA9jem0CJgH7dQjirEiLHK.jpg",
+      "rating": 7.196,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
@@ -28,11 +60,11 @@
         "Daniel Tay",
         "Faizon Love"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-      "rating": 6.679,
+      "rating": 6.68,
       "year": 2003,
       "days": null,
       "trend": {
@@ -62,44 +94,12 @@
         "E.G. Marshall",
         "Doris Roberts"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt0097958",
       "name": "¡Socorro! Ya es Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-      "rating": 7.227,
+      "rating": 7.226,
       "year": 1989,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bs32Ds4L8VADGjBVasSK1ASU7OW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gwtto1OP07OQz265gNPJfLGmn1N.png",
-      "runtime": "107 min",
-      "director": [
-        "Olivia Wilde"
-      ],
-      "cast": [
-        "Olivia Wilde",
-        "Seth Rogen",
-        "Penélope Cruz",
-        "Edward Norton"
-      ],
-      "rank": 3,
-      "id": "tt14173636",
-      "name": "La invitación",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/21JnfyCARiRkms9AZHtTXiZKbIj.jpg",
-      "rating": 7.194,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -133,7 +133,7 @@
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.788,
+      "rating": 7.8,
       "year": 2021,
       "days": null,
       "trend": {
@@ -169,7 +169,7 @@
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-      "rating": 6.963,
+      "rating": 6.956,
       "year": 2026,
       "days": null,
       "trend": {
@@ -205,7 +205,7 @@
       "id": "tt32332915",
       "name": "I Want Your Sex",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
-      "rating": 5.944,
+      "rating": 5.939,
       "year": 2026,
       "days": null,
       "trend": {
@@ -241,8 +241,80 @@
       "id": "tt26657236",
       "name": "Backrooms",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
-      "rating": 6.98,
+      "rating": 6.978,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando el misterioso gigante conocido únicamente como Bane libera a toda la galería de villanos de Batman del Manicomio de Arkham, el Cruzado Encapuchado se ve llevado al límite de su resistencia física y mental.",
+      "genres": [
+        "Animación",
+        "Acción",
+        "Aventura",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aaSn0ULgrO2wEbVarKcVlmRzWIT.png",
+      "runtime": "79 min",
+      "director": [
+        "Jeff Wamester"
+      ],
+      "cast": [
+        "Anson Mount",
+        "Michael Mando",
+        "Pablo Schreiber",
+        "Jeff Bennett",
+        "Luis Bermudez",
+        "Bruce Boxleitner",
+        "Jessica Camacho",
+        "Anthony Crivello"
+      ],
+      "rank": 8,
+      "id": "tt32333324",
+      "name": "Batman: El ocaso del Caballero Oscuro - Primera parte",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/360qdtu2hLnqMu8SVHMywn420w1.jpg",
+      "rating": 9.1,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
+      "runtime": "167 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem",
+        "Josh Brolin",
+        "Austin Butler",
+        "Florence Pugh",
+        "Dave Bautista"
+      ],
+      "rank": 9,
+      "id": "tt15239678",
+      "name": "Dune: Parte dos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+      "rating": 8.145,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -272,7 +344,7 @@
         "Michael Jibrin",
         "Rich Sommer"
       ],
-      "rank": 8,
+      "rank": 10,
       "id": "tt33095251",
       "name": "Tony",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
@@ -283,80 +355,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
-      "genres": [
-        "Aventura",
-        "Animación",
-        "Familia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vQuIi5iOCN3V6yg7nbP5HUiVnpK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vElEYlOkh84RVLh1ak73IURAb2J.png",
-      "runtime": "100 min",
-      "director": [
-        "Robert Zemeckis"
-      ],
-      "cast": [
-        "Tom Hanks",
-        "Leslie Zemeckis",
-        "Eddie Deezen",
-        "Nona Gaye",
-        "Peter Scolari",
-        "Michael Jeter",
-        "Josh Hutcherson",
-        "Daryl Sabara"
-      ],
-      "rank": 9,
-      "id": "tt0338348",
-      "name": "Polar Express",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
-      "rating": 6.7,
-      "year": 2004,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes iguales, una tierna historia con mensaje que encandila tanto a los adultos como a los más jóvenes.",
-      "genres": [
-        "Comedia",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/mScVEkY9eJyBOf81JEHPbWXJEyq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yjSKLm1V4EX1IVkXlAqUCGrJA6p.png",
-      "runtime": "94 min",
-      "director": [
-        "Bob Clark"
-      ],
-      "cast": [
-        "Melinda Dillon",
-        "Darren McGavin",
-        "Peter Billingsley",
-        "Jean Shepherd",
-        "Ian Petrella",
-        "Scott Schwartz",
-        "R.D. Robb",
-        "Tedde Moore"
-      ],
-      "rank": 10,
-      "id": "tt0085334",
-      "name": "Historias de Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6zQwRUJcDvLiLIrUjdTtt1WZUkJ.jpg",
-      "rating": 7.232,
-      "year": 1983,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-06T21:39:48.573Z"
+  "rankingUpdatedAt": "2026-12-08T01:39:28.267Z"
 }

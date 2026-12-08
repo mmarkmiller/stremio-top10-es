@@ -2,81 +2,8 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202612062230",
+  "date": "202612080443",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
-      "genres": [
-        "Animación",
-        "Comedia",
-        "Familia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zRDkmww7Bu11wiz2g86RxSreiY4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yPFFbBtCI8iR39qRFBbka9SZARN.png",
-      "runtime": "85 min",
-      "director": [
-        "Yarrow Cheney",
-        "Scott Mosier"
-      ],
-      "cast": [
-        "Benedict Cumberbatch",
-        "Rashida Jones",
-        "Kenan Thompson",
-        "Cameron Seely",
-        "Angela Lansbury",
-        "Pharrell Williams",
-        "Ramone Hamilton",
-        "Sam Lavagnino"
-      ],
-      "rank": 1,
-      "id": "tt2709692",
-      "name": "El Grinch",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
-      "rating": 6.867,
-      "year": 2018,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando un equipo de mercenarios irrumpe en Nochebuena dentro de un complejo familiar adinerado y toma como rehenes a todos los que están dentro, no estaban preparados para un defensor sorpresa: Santa Claus (David Harbour) está en el edificio y a punto de demostrar por qué este Santa Claus, no es ningún santo.",
-      "genres": [
-        "Acción",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sBOenwOZGRN5nZZGw4TxwtnfrEf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fuJyE2qVxL5ihvAt5WNH5FolGQm.png",
-      "runtime": "112 min",
-      "director": [
-        "Tommy Wirkola"
-      ],
-      "cast": [
-        "David Harbour",
-        "John Leguizamo",
-        "Beverly D'Angelo",
-        "Alex Hassell",
-        "Alexis Louder",
-        "Edi Patterson",
-        "Cam Gigandet",
-        "Leah Brady"
-      ],
-      "rank": 2,
-      "id": "tt12003946",
-      "name": "Noche de paz",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
-      "rating": 7.186,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
@@ -101,11 +28,45 @@
         "Glenn Close",
         "Julio Torres"
       ],
-      "rank": 3,
+      "rank": 1,
       "id": "tt35511966",
       "name": "La bola negra",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/t1azKLExwUxKj6v6m2L535evuRa.jpg",
-      "rating": 7.791,
+      "rating": 7.773,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un trabajador despedido y su esposa se cruzan con una documentalista y su pareja, y se enfrentan a sus deseos ocultos.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kPbyLj2OyjojqvR1jfK1VvXzabg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pnhZXqn9ZCB1J89pPqZBpeQVIa6.png",
+      "runtime": "165 min",
+      "director": [
+        "Lee Chang-dong"
+      ],
+      "cast": [
+        "전도연",
+        "설경구",
+        "조인성",
+        "Cho Yeo-jeong",
+        "조유리",
+        "최민",
+        "정섶",
+        "강창권"
+      ],
+      "rank": 2,
+      "id": "tt37803364",
+      "name": "Un amor posible",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
+      "rating": 7.1,
       "year": 2026,
       "days": null,
       "trend": {
@@ -136,11 +97,11 @@
         "Darin Toonder",
         "Anthony Pavone"
       ],
-      "rank": 4,
+      "rank": 3,
       "id": "tt37287335",
       "name": "Obsession",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg",
-      "rating": 8.1,
+      "rating": 8.146,
       "year": 2026,
       "days": null,
       "trend": {
@@ -150,34 +111,71 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
+      "description": "Cuando un equipo de mercenarios irrumpe en Nochebuena dentro de un complejo familiar adinerado y toma como rehenes a todos los que están dentro, no estaban preparados para un defensor sorpresa: Santa Claus (David Harbour) está en el edificio y a punto de demostrar por qué este Santa Claus, no es ningún santo.",
       "genres": [
-        "Comedia",
-        "Drama",
-        "Suspense"
+        "Acción",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/yB2hTgz9CTVYjlMWPSl3LPx5nWj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iGI91eIha7BV5qeHI3hIqY2bcIh.png",
-      "runtime": "162 min",
+      "background": "https://image.tmdb.org/t/p/w1280/sBOenwOZGRN5nZZGw4TxwtnfrEf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fuJyE2qVxL5ihvAt5WNH5FolGQm.png",
+      "runtime": "112 min",
       "director": [
-        "Quentin Tarantino"
+        "Tommy Wirkola"
       ],
       "cast": [
-        "Leonardo DiCaprio",
-        "Brad Pitt",
-        "Margot Robbie",
-        "Emile Hirsch",
-        "Margaret Qualley",
-        "Timothy Olyphant",
-        "Julia Butters",
-        "Austin Butler"
+        "David Harbour",
+        "John Leguizamo",
+        "Beverly D'Angelo",
+        "Alex Hassell",
+        "Alexis Louder",
+        "Edi Patterson",
+        "Cam Gigandet",
+        "Leah Brady"
+      ],
+      "rank": 4,
+      "id": "tt12003946",
+      "name": "Noche de paz",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
+      "rating": 7.184,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zRDkmww7Bu11wiz2g86RxSreiY4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yPFFbBtCI8iR39qRFBbka9SZARN.png",
+      "runtime": "85 min",
+      "director": [
+        "Yarrow Cheney",
+        "Scott Mosier"
+      ],
+      "cast": [
+        "Benedict Cumberbatch",
+        "Rashida Jones",
+        "Kenan Thompson",
+        "Cameron Seely",
+        "Angela Lansbury",
+        "Pharrell Williams",
+        "Ramone Hamilton",
+        "Sam Lavagnino"
       ],
       "rank": 5,
-      "id": "tt7131622",
-      "name": "Érase una vez en… Hollywood",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
-      "rating": 7.417,
-      "year": 2019,
+      "id": "tt2709692",
+      "name": "El Grinch",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
+      "rating": 6.9,
+      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -222,32 +220,105 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un trabajador despedido y su esposa se cruzan con una documentalista y su pareja, y se enfrentan a sus deseos ocultos.",
+      "description": "Lucy y Philip son felices: acaban de mudarse con su hijo a una casa de campo cerca de Múnich. Una mañana, su vida da un vuelco cuando la policía se presenta en su domicilio para detener a Philip y confiscar sus ordenadores. Conmocionada, Lucy busca la verdad sobre su marido. ¿Quién es realmente? ¿Debe alejarlo de su hijo?",
       "genres": [
-        "Drama"
+        "Drama",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/kPbyLj2OyjojqvR1jfK1VvXzabg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pnhZXqn9ZCB1J89pPqZBpeQVIa6.png",
-      "runtime": "165 min",
+      "background": "https://image.tmdb.org/t/p/w1280/ldJGJ6Wy0hTMls2f0j6NTrXlUIF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yUZDqNwWMHTeA95pMJqRLQLSxk0.png",
+      "runtime": "114 min",
       "director": [
-        "Lee Chang-dong"
+        "Marie Kreutzer"
       ],
       "cast": [
-        "전도연",
-        "설경구",
-        "조인성",
-        "Cho Yeo-jeong",
-        "조유리",
-        "최민",
-        "정섶",
-        "강창권"
+        "Léa Seydoux",
+        "Laurence Rupp",
+        "Malo Blanchet",
+        "Jella Haase",
+        "Catherine Deneuve",
+        "Anton Rubtsov",
+        "Nils Strunk",
+        "Sylvester Groth"
       ],
       "rank": 7,
-      "id": "tt37803364",
-      "name": "Un amor posible",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
-      "rating": 7.122,
+      "id": "tt37020296",
+      "name": "Un monstruo amable",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/tZg30lLnTwXFayKbVdgtk69zMim.jpg",
+      "rating": 6.727,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/yB2hTgz9CTVYjlMWPSl3LPx5nWj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iGI91eIha7BV5qeHI3hIqY2bcIh.png",
+      "runtime": "162 min",
+      "director": [
+        "Quentin Tarantino"
+      ],
+      "cast": [
+        "Leonardo DiCaprio",
+        "Brad Pitt",
+        "Margot Robbie",
+        "Emile Hirsch",
+        "Margaret Qualley",
+        "Timothy Olyphant",
+        "Julia Butters",
+        "Austin Butler"
+      ],
+      "rank": 8,
+      "id": "tt7131622",
+      "name": "Érase una vez en… Hollywood",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
+      "rating": 7.417,
+      "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En el Japón de la posguerra, Godzilla trae una nueva devastación a un paisaje ya abrasado. Sin intervención militar ni ayuda gubernamental a la vista, los supervivientes deben unirse frente a la desesperación y luchar contra un horror implacable.",
+      "genres": [
+        "Ciencia ficción",
+        "Terror",
+        "Acción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fY3lD0jM5AoHJMunjGWqJ0hRteI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1B3JuDMFWqk0MmILq7UP70fYNsa.png",
+      "runtime": "125 min",
+      "director": [
+        "Takashi Yamazaki"
+      ],
+      "cast": [
+        "Ryunosuke Kamiki",
+        "Minami Hamabe",
+        "山田裕貴",
+        "Munetaka Aoki",
+        "吉岡秀隆",
+        "Sakura Ando",
+        "Kuranosuke Sasaki",
+        "永谷咲笑"
+      ],
+      "rank": 9,
+      "id": "tt23289160",
+      "name": "Godzilla Minus One",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
+      "rating": 7.633,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -277,83 +348,12 @@
         "Anna Paulina Luna",
         "David Blight"
       ],
-      "rank": 8,
+      "rank": 10,
       "id": "tt43682722",
       "name": "Enmienda XIV",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
-      "rating": 5.214,
+      "rating": 5.278,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras el ataque a Pearl Harbor, cuatro estrellas del fútbol americano se alistan en el cuerpo de Marines y descubren la importancia de la camaradería y el coste de la guerra.",
-      "genres": [
-        "Bélica",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cYwuaMhvBbmroWsNnMNXolXoPfL.png",
-      "runtime": "129 min",
-      "director": [
-        "Peter Berg"
-      ],
-      "cast": [
-        "Nicholas Galitzine",
-        "Bill Skarsgård",
-        "Ray Nicholson",
-        "Tom Francis",
-        "Brent Comer",
-        "Jack Ingram",
-        "Ella Newton",
-        "Peter Berg"
-      ],
-      "rank": 9,
-      "id": "tt36413910",
-      "name": "Mosquito Bowl: Un partido en plena guerra",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "rating": 7.503,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Los niños Herdman son sin lugar a dudas los peores niños de la historia del mundo. Mienten, roban, engañan, intimidan y, en general, aterrorizan a su pequeña comunidad. Pero esta Navidad, se harán cargo del desfile de su iglesia local y, sin saberlo, podrían enseñarle a un pequeño pueblo sorprendido el verdadero significado de la Navidad..",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/F4RTbMNWsFphGb73I2KhURkua8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3CSnCoaxw8sFnASfkQQsiRSwiR.png",
-      "runtime": "99 min",
-      "director": [
-        "Dallas Jenkins"
-      ],
-      "cast": [
-        "Judy Greer",
-        "Pete Holmes",
-        "Molly Belle Wright",
-        "Beatrice Schneider",
-        "Sebastian Billingsley-Rodriguez",
-        "Matthew Lamb",
-        "Essek Moore",
-        "Kirk B.R. Woller"
-      ],
-      "rank": 10,
-      "id": "tt2347285",
-      "name": "La peor obra de navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6BA46l5rL8BDench96aN0VfjqTe.jpg",
-      "rating": 6.826,
-      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -362,5 +362,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-06T21:39:48.573Z"
+  "rankingUpdatedAt": "2026-12-08T01:39:28.267Z"
 }

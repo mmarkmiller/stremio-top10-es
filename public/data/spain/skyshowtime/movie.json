@@ -2,43 +2,8 @@
   "country": "spain",
   "key": "skyshowtime",
   "list": "movie",
-  "date": "202612062230",
+  "date": "202612080443",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
-      "runtime": "135 min",
-      "director": [
-        "Nancy Meyers"
-      ],
-      "cast": [
-        "Cameron Diaz",
-        "Kate Winslet",
-        "Jude Law",
-        "Jack Black",
-        "Eli Wallach",
-        "Edward Burns",
-        "Rufus Sewell",
-        "Miffy Englefield"
-      ],
-      "rank": 1,
-      "id": "tt0457939",
-      "name": "The Holiday (Vacaciones)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.098,
-      "year": 2006,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "El viaje de Michael Jackson más allá de la música, desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta convertirse en una visionaria estrella cuya ambición creativa despertó un incansable afán por consagrarse como el mayor icono de la industria del entretenimiento.",
@@ -62,12 +27,47 @@
         "Larenz Tate",
         "Laura Harrier"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt11378946",
       "name": "Michael",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uK36ujoDXOfNiJ5Yp3raVprB51.jpg",
       "rating": 8.55,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
+      "runtime": "135 min",
+      "director": [
+        "Nancy Meyers"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Jude Law",
+        "Jack Black",
+        "Eli Wallach",
+        "Edward Burns",
+        "Rufus Sewell",
+        "Miffy Englefield"
+      ],
+      "rank": 2,
+      "id": "tt0457939",
+      "name": "The Holiday (Vacaciones)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+      "rating": 7.098,
+      "year": 2006,
       "days": null,
       "trend": {
         "dir": "same",
@@ -111,32 +111,35 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Veintiséis años después de conseguir escapar de un asesino enmascarado sospechosamente familiar, el \"Core Four\" está de vuelta en el punto de mira del asesino y ninguna película de terror está a salvo.",
+      "description": "El veterano de la Guerra de Vietnam ahora cazador Llewellyn Moss descubre por casualidad una sangrienta escena en algún lugar de la frontera entre Texas y México, mientras estaba cazando algunos animales en el árido paisaje. Se trata de un negocio que se cerró mal entre contrabandistas de drogas y algunos hombres locales de la zona, provocando la muerte de varios de ellos. Además de los cuerpos y paquetes de heroína, Llewellyn descubre en una maleta algo más de dos millones de dólares. Cuando Llewellyn toma la maleta con el dinero, provoca una reacción en cadena de catastrófica violencia y una carrera sangrienta de los que quieren darle caza.",
       "genres": [
-        "Comedia"
+        "Crimen",
+        "Suspense",
+        "Western"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/lj6AaDqDUbzm2XJltFNHeAm2uXN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dc4eVKjO1t5P2RqeH0D9WAM2Gt4.png",
-      "runtime": "96 min",
+      "background": "https://image.tmdb.org/t/p/w1280/kd9jFTTabg4xJpHDgxY0h8F9BzG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zlBQtRXKCGmyqcVMNFYLw1eLPfd.png",
+      "runtime": "122 min",
       "director": [
-        "Michael Tiddes"
+        "Joel Coen",
+        "Ethan Coen"
       ],
       "cast": [
-        "Anna Faris",
-        "Regina Hall",
-        "Marlon Wayans",
-        "Shawn Wayans",
-        "Olivia Rose Keegan",
-        "Cameron Scott Roberts",
-        "Savannah Lee Nassif",
-        "Sydney Park"
+        "Javier Bardem",
+        "Tommy Lee Jones",
+        "Josh Brolin",
+        "Woody Harrelson",
+        "Kelly Macdonald",
+        "Garret Dillahunt",
+        "Tess Harper",
+        "Barry Corbin"
       ],
       "rank": 4,
-      "id": "tt32093575",
-      "name": "Scary Movie: Terroríficamente Incorrecta",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qhGf7btEU9hcGz3A0lneNptJKL7.jpg",
-      "rating": 6.278,
-      "year": 2026,
+      "id": "tt0477348",
+      "name": "No es país para viejos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x9sQnOXhvec93L6cfWMGIx7BS4h.jpg",
+      "rating": 7.95,
+      "year": 2007,
       "days": null,
       "trend": {
         "dir": "same",
@@ -180,114 +183,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
-      "genres": [
-        "Familia",
-        "Comedia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qSCic3CZeAJXs9Wg2HKV668Cqwd.png",
-      "runtime": "105 min",
-      "director": [
-        "Ron Howard"
-      ],
-      "cast": [
-        "Jim Carrey",
-        "Taylor Momsen",
-        "Jeffrey Tambor",
-        "Christine Baranski",
-        "Bill Irwin",
-        "Molly Shannon",
-        "Clint Howard",
-        "Josh Ryan Evans"
-      ],
-      "rank": 6,
-      "id": "tt0170016",
-      "name": "El Grinch",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
-      "rating": 6.781,
-      "year": 2000,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Forrest Gump es un chico con deficiencias mentales no muy profundas y con alguna incapacidad motora que, a pesar de todo, llegará a convertirse, entre otras cosas, en un héroe durante la Guerra del Vietnam. Su persistencia y bondad le llevarán a conseguir una gran fortuna, ser objeto del clamor popular y a codearse con las más altas esferas sociales y políticas del país. Siempre sin olvidar a Jenny, su gran amor desde que era niño.",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ghgfzbEV7kbpbi1O8eIILKVXEA8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/as10mpHSWebQVXwMbwQfWYfR27F.png",
-      "runtime": "142 min",
-      "director": [
-        "Robert Zemeckis"
-      ],
-      "cast": [
-        "Tom Hanks",
-        "Robin Wright",
-        "Gary Sinise",
-        "Mykelti Williamson",
-        "Sally Field",
-        "Sam Anderson",
-        "Geoffrey Blake",
-        "Peter Dobson"
-      ],
-      "rank": 7,
-      "id": "tt0109830",
-      "name": "Forrest Gump",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oiqKEhEfxl9knzWXvWecJKN3aj6.jpg",
-      "rating": 8.462,
-      "year": 1994,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Oskar Schindler, un hombre de enorme astucia y talento para las relaciones públicas, organiza un ambicioso plan para ganarse la simpatía de los nazis. Después de la invasión de Polonia por los alemanes, consigue, gracias a sus relaciones con los nazis, la propiedad de una fábrica de Cracovia. Allí emplea a cientos de operarios judíos, cuya explotación le hace prosperar rápidamente. Su gerente, también judío, es el verdadero director en la sombra, pues Schindler no tiene el menor conocimiento industrial.",
-      "genres": [
-        "Drama",
-        "Historia",
-        "Bélica"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/loRmRzQXZeqG78TqZuyvSlEQfZb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3zYgwmVJgV0rz7aIlVFREEJuxbm.png",
-      "runtime": "195 min",
-      "director": [
-        "Steven Spielberg"
-      ],
-      "cast": [
-        "Liam Neeson",
-        "Ben Kingsley",
-        "Ralph Fiennes",
-        "Caroline Goodall",
-        "Jonathan Sagall",
-        "Embeth Davidtz",
-        "Malgorzata Gebel",
-        "שמוליק לוי"
-      ],
-      "rank": 8,
-      "id": "tt0108052",
-      "name": "La lista de Schindler",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3Ho0pXsnMxpGJWqdOi0KDNdaTkT.jpg",
-      "rating": 8.571,
-      "year": 1993,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
       "genres": [
         "Drama"
@@ -308,7 +203,7 @@
         "Cole Hauser",
         "Vik Sahay"
       ],
-      "rank": 9,
+      "rank": 6,
       "id": "tt0119217",
       "name": "El indomable Will Hunting",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
@@ -347,12 +242,118 @@
         "Donald Glover",
         "Glen Powell"
       ],
-      "rank": 10,
+      "rank": 7,
       "id": "tt28650488",
       "name": "Super Mario Galaxy la película",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg",
-      "rating": 8.155,
+      "rating": 8.154,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
+      "genres": [
+        "Familia",
+        "Comedia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qSCic3CZeAJXs9Wg2HKV668Cqwd.png",
+      "runtime": "105 min",
+      "director": [
+        "Ron Howard"
+      ],
+      "cast": [
+        "Jim Carrey",
+        "Taylor Momsen",
+        "Jeffrey Tambor",
+        "Christine Baranski",
+        "Bill Irwin",
+        "Molly Shannon",
+        "Clint Howard",
+        "Josh Ryan Evans"
+      ],
+      "rank": 8,
+      "id": "tt0170016",
+      "name": "El Grinch",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
+      "rating": 6.781,
+      "year": 2000,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Veintiséis años después de conseguir escapar de un asesino enmascarado sospechosamente familiar, el \"Core Four\" está de vuelta en el punto de mira del asesino y ninguna película de terror está a salvo.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lj6AaDqDUbzm2XJltFNHeAm2uXN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dc4eVKjO1t5P2RqeH0D9WAM2Gt4.png",
+      "runtime": "96 min",
+      "director": [
+        "Michael Tiddes"
+      ],
+      "cast": [
+        "Anna Faris",
+        "Regina Hall",
+        "Marlon Wayans",
+        "Shawn Wayans",
+        "Olivia Rose Keegan",
+        "Cameron Scott Roberts",
+        "Savannah Lee Nassif",
+        "Sydney Park"
+      ],
+      "rank": 9,
+      "id": "tt32093575",
+      "name": "Scary Movie: Terroríficamente Incorrecta",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qhGf7btEU9hcGz3A0lneNptJKL7.jpg",
+      "rating": 6.276,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Forrest Gump es un chico con deficiencias mentales no muy profundas y con alguna incapacidad motora que, a pesar de todo, llegará a convertirse, entre otras cosas, en un héroe durante la Guerra del Vietnam. Su persistencia y bondad le llevarán a conseguir una gran fortuna, ser objeto del clamor popular y a codearse con las más altas esferas sociales y políticas del país. Siempre sin olvidar a Jenny, su gran amor desde que era niño.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ghgfzbEV7kbpbi1O8eIILKVXEA8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/as10mpHSWebQVXwMbwQfWYfR27F.png",
+      "runtime": "142 min",
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "cast": [
+        "Tom Hanks",
+        "Robin Wright",
+        "Gary Sinise",
+        "Mykelti Williamson",
+        "Sally Field",
+        "Sam Anderson",
+        "Geoffrey Blake",
+        "Peter Dobson"
+      ],
+      "rank": 10,
+      "id": "tt0109830",
+      "name": "Forrest Gump",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oiqKEhEfxl9knzWXvWecJKN3aj6.jpg",
+      "rating": 8.462,
+      "year": 1994,
       "days": null,
       "trend": {
         "dir": "same",
@@ -361,5 +362,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-06T17:39:33.034Z"
+  "rankingUpdatedAt": "2026-12-08T01:39:28.267Z"
 }

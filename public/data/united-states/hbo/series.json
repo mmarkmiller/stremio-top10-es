@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "hbo",
   "list": "series",
-  "date": "202612062230",
+  "date": "202612080443",
   "entries": [
     {
       "artworkVersion": 4,
@@ -27,8 +27,35 @@
       "id": "tt4406178",
       "name": "La edad dorada",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
-      "rating": 7.73,
+      "rating": 7.732,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cormoran Strike es un veterano de guerra que se convierte en detective privado y trabaja en una pequeña oficina en la calle Denmark de Londres, a pesar de tener heridas psicológicas y físicas. La experiencia de Cormoran como investigador de la Sección de Investigación Especial es importante en la resolución de los casos que han eludido a la policía por algún tiempo. Contará con la ayuda de su asistente de confianza Robin Ellacott.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fWhFqdQ4dTrz0pZRRx7hbYFyj1y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
+      "director": [],
+      "cast": [
+        "Tom Burke",
+        "Holliday Grainger"
+      ],
+      "rank": 2,
+      "id": "tt4276618",
+      "name": "Cormoran Strike (C.B. Strike)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg",
+      "rating": 7.3,
+      "year": 2017,
       "days": null,
       "trend": {
         "dir": "same",
@@ -53,12 +80,40 @@
         "Janelle James",
         "William Stanford Davis"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt14218830",
       "name": "Colegio Abbott",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Wzg87NuYttqYqZKLbQMtQXKy6o.jpg",
       "rating": 7.5,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "South Park es una serie de televisión estadounidense de animación, creada por Trey Parker y Matt Stone para el canal Comedy Central. Está dirigida al público adulto y se caracteriza por satirizar con humor negro la sociedad, actualidad y cultura estadounidense a través de las historias y situaciones surrealistas que les suceden a sus protagonistas, cuatro niños (Stan, Kyle, Cartman y Kenny) residentes en un pueblo ficticio de Colorado que se llama South Park.",
+      "genres": [
+        "Comedia",
+        "Animación"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/41neXsH222hV2zrsTyw8h7javon.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bvxWAJR8Tc3UTMO2h0kP5uRFwDq.png",
+      "director": [],
+      "cast": [
+        "Trey Parker",
+        "Matt Stone",
+        "Mona Marshall",
+        "Jennifer Howell"
+      ],
+      "rank": 4,
+      "id": "tt0121955",
+      "name": "South Park",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+      "rating": 8.333,
+      "year": 1997,
       "days": null,
       "trend": {
         "dir": "same",
@@ -84,7 +139,7 @@
         "Archie Renaux",
         "Emma Laird"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt37972251",
       "name": "WAR",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/df111eu7t3yAcRZLi2LO2dm3dUI.jpg",
@@ -98,53 +153,25 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cormoran Strike es un veterano de guerra que se convierte en detective privado y trabaja en una pequeña oficina en la calle Denmark de Londres, a pesar de tener heridas psicológicas y físicas. La experiencia de Cormoran como investigador de la Sección de Investigación Especial es importante en la resolución de los casos que han eludido a la policía por algún tiempo. Contará con la ayuda de su asistente de confianza Robin Ellacott.",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fWhFqdQ4dTrz0pZRRx7hbYFyj1y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
-      "director": [],
-      "cast": [
-        "Tom Burke",
-        "Holliday Grainger"
-      ],
-      "rank": 4,
-      "id": "tt4276618",
-      "name": "Cormoran Strike (C.B. Strike)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg",
-      "rating": 7.2,
-      "year": 2017,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "South Park es una serie de televisión estadounidense de animación, creada por Trey Parker y Matt Stone para el canal Comedy Central. Está dirigida al público adulto y se caracteriza por satirizar con humor negro la sociedad, actualidad y cultura estadounidense a través de las historias y situaciones surrealistas que les suceden a sus protagonistas, cuatro niños (Stan, Kyle, Cartman y Kenny) residentes en un pueblo ficticio de Colorado que se llama South Park.",
+      "description": "Nathan Fielder hace uso de su carrera en Económicas y su experiencia vital para ayudar a pequeños negocios a conseguir mayores beneficios. Pero, debido a sus métodos poco ortodoxos, los esfuerzos genuinos de Nathan por hacer buenas acciones llevan a gente corriente a vivir experiencias que van mucho más allá de lo que podían esperar.",
       "genres": [
         "Comedia",
-        "Animación"
+        "Documental"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/41neXsH222hV2zrsTyw8h7javon.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bvxWAJR8Tc3UTMO2h0kP5uRFwDq.png",
-      "director": [],
+      "background": "https://image.tmdb.org/t/p/w1280/5ix5qtVlLR2O0sgAJp5urHLbGZe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7LZniI0722OKMZ7Fxov3S1XN0J3.png",
+      "director": [
+        "Nathan Fielder"
+      ],
       "cast": [
-        "Trey Parker",
-        "Matt Stone",
-        "Mona Marshall",
-        "Jennifer Howell"
+        "Nathan Fielder"
       ],
-      "rank": 5,
-      "id": "tt0121955",
-      "name": "South Park",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
-      "rating": 8.333,
-      "year": 1997,
+      "rank": 6,
+      "id": "tt2297757",
+      "name": "Nathan al rescate",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2q04umkN6EDQ9mXHaMSRXHQ4pcu.jpg",
+      "rating": 8.254,
+      "year": 2013,
       "days": null,
       "trend": {
         "dir": "same",
@@ -168,103 +195,12 @@
         "Dougie Baldwin",
         "Jessie Prez"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt31589662",
       "name": "El primer matrimonio de Georgie y Mandy",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zsin2cqTLzXaiRtPaT3CSkCGXZy.jpg",
-      "rating": 7.99,
+      "rating": 7.997,
       "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El drama trata de una de las agencias de publicidad más prestigiosas de Nueva York a principios de los años sesenta, y se enfoca en el misterioso pero talentoso Donald Draper.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xK4mVHb3eI9fVdYogVEoVBaoIAv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yHQLEQ9LHqilyEK65yFIiWLiATp.png",
-      "director": [],
-      "cast": [
-        "Jon Hamm",
-        "Elisabeth Moss",
-        "Vincent Kartheiser",
-        "January Jones",
-        "Christina Hendricks",
-        "Aaron Staton",
-        "Rich Sommer",
-        "Kiernan Shipka"
-      ],
-      "rank": 7,
-      "id": "tt0804503",
-      "name": "Mad Men",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
-      "rating": 8.126,
-      "year": 2007,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Nochebuena de 1976. Nieve, silencio y oscuridad. Tres jóvenes mueren bajo las ruedas de un autobús mientras regresan de la misa del gallo: una chica embarazada, su esposo y su hermano menor. Nadie vio nada. O nadie quiere hablar. En lugar de respuestas, se levanta un férreo muro de silencio en toda la comunidad. Aunque el caso es cerrado oficialmente como un trágico accidente, la madre de las víctimas y un joven policía, Henryk Maczek, se niegan a creer en la versión oficial. Él arriesga su carrera; ella, lo único que le queda en la vida. Cuanto más profundo excavan, más información impactante sale a la superficie. Y la verdad... podría resultar mucho peor que la mentira.",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eAEHeiCnGGDH6yuwXDziQuZcSw1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jqWj9tAv53BNZShXv8gGmpEJwWV.png",
-      "director": [],
-      "cast": [
-        "Tomasz Schuchardt",
-        "Adam Woronowicz",
-        "Justyna Wasilewska",
-        "Tomasz Włosok",
-        "Dariusz Chojnacki",
-        "Łukasz Simlat",
-        "Jędrzej Hycnar",
-        "Ewelina Starejki"
-      ],
-      "rank": 8,
-      "id": "tt38961437",
-      "name": "Noche de Paz",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x2a7JsINbxOLiPUGEjFjOFApt7l.jpg",
-      "rating": 7.4,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Nathan Fielder hace uso de su carrera en Económicas y su experiencia vital para ayudar a pequeños negocios a conseguir mayores beneficios. Pero, debido a sus métodos poco ortodoxos, los esfuerzos genuinos de Nathan por hacer buenas acciones llevan a gente corriente a vivir experiencias que van mucho más allá de lo que podían esperar.",
-      "genres": [
-        "Comedia",
-        "Documental"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5ix5qtVlLR2O0sgAJp5urHLbGZe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7LZniI0722OKMZ7Fxov3S1XN0J3.png",
-      "director": [
-        "Nathan Fielder"
-      ],
-      "cast": [
-        "Nathan Fielder"
-      ],
-      "rank": 9,
-      "id": "tt2297757",
-      "name": "Nathan al rescate",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2q04umkN6EDQ9mXHaMSRXHQ4pcu.jpg",
-      "rating": 8.251,
-      "year": 2013,
       "days": null,
       "trend": {
         "dir": "same",
@@ -290,12 +226,72 @@
         "Gerran Howell",
         "Shabana Azeez"
       ],
-      "rank": 10,
+      "rank": 8,
       "id": "tt31938062",
       "name": "The Pitt",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-      "rating": 8.715,
+      "rating": 8.714,
       "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Las aventuras de seis jóvenes neoyorquinos unidos por una divertida amistad. Entre el amor, el trabajo y la familia, comparten sus alegrías y preocupaciones en el Central Perk, su café favorito.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yk1Xj2CdDYtRZfFIDWSvWIXU7WS.png",
+      "director": [],
+      "cast": [
+        "Jennifer Aniston",
+        "Courteney Cox",
+        "Lisa Kudrow",
+        "Matt LeBlanc",
+        "Matthew Perry",
+        "David Schwimmer"
+      ],
+      "rank": 9,
+      "id": "tt0108778",
+      "name": "Friends",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rkKCSlr8OH5tbKEdgwtzvEiemrl.jpg",
+      "rating": 8.403,
+      "year": 1994,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El drama trata de una de las agencias de publicidad más prestigiosas de Nueva York a principios de los años sesenta, y se enfoca en el misterioso pero talentoso Donald Draper.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xK4mVHb3eI9fVdYogVEoVBaoIAv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yHQLEQ9LHqilyEK65yFIiWLiATp.png",
+      "director": [],
+      "cast": [
+        "Jon Hamm",
+        "Elisabeth Moss",
+        "Vincent Kartheiser",
+        "January Jones",
+        "Christina Hendricks",
+        "Aaron Staton",
+        "Rich Sommer",
+        "Kiernan Shipka"
+      ],
+      "rank": 10,
+      "id": "tt0804503",
+      "name": "Mad Men",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
+      "rating": 8.125,
+      "year": 2007,
       "days": null,
       "trend": {
         "dir": "same",
@@ -304,5 +300,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-06T21:39:48.573Z"
+  "rankingUpdatedAt": "2026-12-08T01:39:28.267Z"
 }

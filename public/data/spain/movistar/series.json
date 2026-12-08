@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "movistar",
   "list": "series",
-  "date": "202612062230",
+  "date": "202612080443",
   "entries": [
     {
       "artworkVersion": 4,
@@ -25,7 +25,7 @@
       "id": "tt33270224",
       "name": "Cupertino",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/70AhJpOqU2oKyQF2paJA764CSje.jpg",
-      "rating": 5.9,
+      "rating": 6.013,
       "year": 2026,
       "days": null,
       "trend": {
@@ -78,8 +78,35 @@
       "id": "tt5622316",
       "name": "The Chosen (Los elegidos)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
-      "rating": 8.876,
+      "rating": 8.874,
       "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El excéntrico Siegfried Farnon decide contratar al recién licenciado James Herriot como ayudante en su consulta veterinaria en Skaldale House, Darrowby, un pueblo ubicado en los valles de Yorkshire. Junto a ellos, encontramos a Tristan, el hermano pequeño de Siegfried; la adorable Helen, hija de un granjero de la zona; y la Sra. Hall, ama de llaves de la mansión. Recuerda sus nombres, porque te vas a enamorar de todos ellos.",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jDBtipccngWA9UcSKoTMnMFz3PA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q9xT37Z478pzKaOgwgy5hHe2Lqo.png",
+      "director": [],
+      "cast": [
+        "Nicholas Ralph",
+        "Samuel West",
+        "Anna Madeley"
+      ],
+      "rank": 4,
+      "id": "tt10590066",
+      "name": "Todas las criaturas grandes y pequeñas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4OiygU4o0PAbUfVJlkj6qzsBN4L.jpg",
+      "rating": 8.107,
+      "year": 2020,
       "days": null,
       "trend": {
         "dir": "same",
@@ -104,13 +131,13 @@
         "Sophie Thatcher",
         "Sammi Hanratty",
         "Warren Kole",
-        "Christina Ricci"
+        "Courtney Eaton"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt11041332",
       "name": "Yellowjackets",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
-      "rating": 7.4,
+      "rating": 7.427,
       "year": 2021,
       "days": null,
       "trend": {
@@ -134,39 +161,12 @@
         "Valentina Vidal",
         "Raúl Arévalo"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt39216741",
       "name": "El Castillo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/Inj1tjKLEywuVGbxW1GQBCjWT2.jpg",
-      "rating": 6.2,
+      "rating": 6.167,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El excéntrico Siegfried Farnon decide contratar al recién licenciado James Herriot como ayudante en su consulta veterinaria en Skaldale House, Darrowby, un pueblo ubicado en los valles de Yorkshire. Junto a ellos, encontramos a Tristan, el hermano pequeño de Siegfried; la adorable Helen, hija de un granjero de la zona; y la Sra. Hall, ama de llaves de la mansión. Recuerda sus nombres, porque te vas a enamorar de todos ellos.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jDBtipccngWA9UcSKoTMnMFz3PA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q9xT37Z478pzKaOgwgy5hHe2Lqo.png",
-      "director": [],
-      "cast": [
-        "Nicholas Ralph",
-        "Samuel West",
-        "Anna Madeley"
-      ],
-      "rank": 6,
-      "id": "tt10590066",
-      "name": "Todas las criaturas grandes y pequeñas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4OiygU4o0PAbUfVJlkj6qzsBN4L.jpg",
-      "rating": 8.1,
-      "year": 2020,
       "days": null,
       "trend": {
         "dir": "same",
@@ -192,7 +192,7 @@
       "id": "tt4378376",
       "name": "Babylon Berlin",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hr18RHPMQSA0zbCzAZN2asIOqy5.jpg",
-      "rating": 7.757,
+      "rating": 7.758,
       "year": 2017,
       "days": null,
       "trend": {
@@ -202,26 +202,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "South Park es una serie de televisión estadounidense de animación, creada por Trey Parker y Matt Stone para el canal Comedy Central. Está dirigida al público adulto y se caracteriza por satirizar con humor negro la sociedad, actualidad y cultura estadounidense a través de las historias y situaciones surrealistas que les suceden a sus protagonistas, cuatro niños (Stan, Kyle, Cartman y Kenny) residentes en un pueblo ficticio de Colorado que se llama South Park.",
+      "description": "El vídeo viral de un grupo de música pop cristiana compuesto por varias hermanas impacta en la vida de Enric: un hombre atormentado por una infancia marcada por el fanatismo religioso y el yugo de una madre con delirios mesiánicos.",
       "genres": [
-        "Comedia",
-        "Animación"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/41neXsH222hV2zrsTyw8h7javon.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bvxWAJR8Tc3UTMO2h0kP5uRFwDq.png",
+      "background": "https://image.tmdb.org/t/p/w1280/7EamCWAoQtgtjJKDfa0bqg9av5N.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8CrNz51lEEOK3X5jABbD7RUgMUZ.png",
       "director": [],
       "cast": [
-        "Trey Parker",
-        "Matt Stone",
-        "Mona Marshall",
-        "Jennifer Howell"
+        "Roger Casamajor",
+        "Macarena García",
+        "Lola Dueñas",
+        "Carmen Machi",
+        "Ana Rujas",
+        "Albert Pla",
+        "Amaia Romero",
+        "Biel Rossell"
       ],
       "rank": 8,
-      "id": "tt0121955",
-      "name": "South Park",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
-      "rating": 8.333,
-      "year": 1997,
+      "id": "tt20096840",
+      "name": "La mesías",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3RG1JkUj42H2VqIUdUMAkZ0m4YB.jpg",
+      "rating": 7.542,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -230,30 +233,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sigue la historia de Claire Randall, una enfermera de combate casada en los años 40, que misteriosamente es arrastrada atrás en el tiempo hasta 1743, donde se lanza de inmediato a un mundo desconocido, viéndose amenazada su propia vida. Cuando se ve obligada a casarse con Jamie Fraser, un joven guerrero escocés caballeroso y romántico, Claire comienza un pasional triángulo entre dos hombres muy diferentes con dos vidas irreconciliables.",
+      "description": "Se centra en las vidas y las carreras de los que reciben las llamadas de emergencia: policías, paramédicos, bomberos, gente que arriesga su vida para salvar a otros.",
       "genres": [
         "Drama",
-        "Sci-Fi & Fantasy"
+        "Crimen",
+        "Action & Adventure"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/nf3Vlxm3C9U1aKUUQHmKFZmxPSc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/719jwF5q5QCxdZpIN5q7NUQtaj2.png",
+      "background": "https://image.tmdb.org/t/p/w1280/d8dunoo0lp2bw0R2Uea5yXy1URs.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/roX3IG6dRnodf7mkdT2JWKrtW8H.png",
       "director": [],
       "cast": [
-        "Caitríona Balfe",
-        "Sam Heughan",
-        "Sophie Skelton",
-        "Richard Rankin",
-        "John Bell",
-        "David Berry",
-        "Charles Vandervaart",
-        "Izzy Meikle-Small"
+        "Angela Bassett",
+        "Jennifer Love Hewitt",
+        "Oliver Stark",
+        "Aisha Hinds",
+        "Kenneth Choi",
+        "Ryan Guzman",
+        "Corinne Massiah",
+        "Gavin McHugh"
       ],
       "rank": 9,
-      "id": "tt3006802",
-      "name": "Outlander",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wwxKbrMlwMrC06B7aCIkDy3SAo6.jpg",
+      "id": "tt7235466",
+      "name": "9-1-1",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/n3IbaTXhPsnP68I5wsoKe7vchgS.jpg",
       "rating": 8.2,
-      "year": 2014,
+      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -262,28 +266,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Recién salido de la facultad de derecho, Rudy Baylor se enfrenta al magnate de los tribunales Leo Drummond y a su novia, Sarah. Rudy, junto con su jefe, Bruiser, y su desaliñado asistente legal, Deck, destapa dos conspiraciones relacionadas con la misteriosa muerte del hijo de su cliente.",
+      "description": "Chicago Med se describe como \"un viaje emocional a través del caos del día a día del hospital más explosivo de la ciudad y el equipo de valientes médicos que lo mantiene unido.\" La serie hace frente a casos inspirados por acontecimientos de la actualidad, además de entrelazar con los personajes de Chicago Fire y Chicago P.D.",
       "genres": [
-        "Drama",
-        "Misterio"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
+      "background": "https://image.tmdb.org/t/p/w1280/cUh0d1ev6cEQ8KxCe3YQYa8AR50.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iKt7zZRZJcd1DQxVzPMUH1Wcphn.png",
       "director": [],
       "cast": [
-        "Milo Callaghan",
-        "Lana Parrilla",
-        "Madison Iseman",
-        "P.J. Byrne",
-        "Merle Dandridge",
-        "Karen Bryson"
+        "Steven Weber",
+        "Jessy Schram",
+        "Luke Mitchell",
+        "Sarah Ramos",
+        "Darren Barnet",
+        "S. Epatha Merkerson",
+        "Oliver Platt"
       ],
       "rank": 10,
-      "id": "tt6151526",
-      "name": "Legítima defensa",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
-      "rating": 7.771,
-      "year": 2025,
+      "id": "tt4655480",
+      "name": "Chicago Med",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg",
+      "rating": 8.249,
+      "year": 2015,
       "days": null,
       "trend": {
         "dir": "same",
@@ -292,5 +296,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-06T17:39:33.034Z"
+  "rankingUpdatedAt": "2026-12-08T01:39:28.267Z"
 }
