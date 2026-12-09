@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "series",
-  "date": "202612080443",
+  "date": "202612090130",
   "entries": [
     {
       "artworkVersion": 4,
@@ -28,7 +28,7 @@
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-      "rating": 8.1,
+      "rating": 8.078,
       "year": 2026,
       "days": null,
       "trend": {
@@ -57,7 +57,7 @@
       "id": "tt37433759",
       "name": "Trinity",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "rating": 6,
+      "rating": 6.1,
       "year": 2026,
       "days": null,
       "trend": {
@@ -88,7 +88,98 @@
       "id": "tt36475261",
       "name": "Orgullo y prejuicio",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-      "rating": 6.109,
+      "rating": 6.135,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Inspirado por las aventuras de Arsène Lupin, el ladrón de guante blanco Assane Diop se propone vengar la injusticia sufrida por su padre a manos de una familia rica.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/aY7zv2pfk9H0QxaaL3PBjvalbKQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o01qTKBWHyYmXDaszRoDoKyA4Is.png",
+      "director": [],
+      "cast": [
+        "Omar Sy",
+        "Ludivine Sagnier",
+        "Antoine Gouy",
+        "Soufiane Guerrab",
+        "Shirine Boutella",
+        "Théo Christine",
+        "Laïka Blanc-Francard"
+      ],
+      "rank": 4,
+      "id": "tt2531336",
+      "name": "Lupin",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg",
+      "rating": 7.7,
+      "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
+      "director": [],
+      "cast": [
+        "Ivan Massagué",
+        "Mónica López",
+        "Miquel Fernández",
+        "Carlos Cuevas",
+        "Joana Vilapuig"
+      ],
+      "rank": 5,
+      "id": "tt38483587",
+      "name": "Génesis",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
+      "rating": 6.571,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En un futuro sin sol donde los humanos se convierten en plantas para crear oxígeno, un joven desesperado inicia la transformación... y destapa una conspiración muy arraigada.",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
+      "director": [],
+      "cast": [
+        "Koki Uchiyama",
+        "Minako Kotobuki",
+        "Junya Enoki",
+        "Aya Endo",
+        "Kiyomitsu Mizuuchi"
+      ],
+      "rank": 6,
+      "id": "tt43613803",
+      "name": "Fool Night",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
+      "rating": 8.4,
       "year": 2026,
       "days": null,
       "trend": {
@@ -115,71 +206,12 @@
         "Andrew Buchan",
         "Ella Lily Hyland"
       ],
-      "rank": 4,
+      "rank": 7,
       "id": "tt27995113",
       "name": "Palomas negras",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
-      "rating": 7.067,
+      "rating": 7.068,
       "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Inspirado por las aventuras de Arsène Lupin, el ladrón de guante blanco Assane Diop se propone vengar la injusticia sufrida por su padre a manos de una familia rica.",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/aY7zv2pfk9H0QxaaL3PBjvalbKQ.jpg",
-      "director": [],
-      "cast": [
-        "Omar Sy",
-        "Ludivine Sagnier",
-        "Antoine Gouy",
-        "Soufiane Guerrab",
-        "Shirine Boutella",
-        "Théo Christine",
-        "Laïka Blanc-Francard"
-      ],
-      "rank": 5,
-      "id": "tt2531336",
-      "name": "Lupin",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg",
-      "rating": 7.681,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
-      "director": [],
-      "cast": [
-        "Ivan Massagué",
-        "Mónica López",
-        "Miquel Fernández",
-        "Carlos Cuevas",
-        "Joana Vilapuig"
-      ],
-      "rank": 6,
-      "id": "tt38483587",
-      "name": "Génesis",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
-      "rating": 6.571,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -206,11 +238,11 @@
         "Giancarlo Esposito",
         "Benedetta Porcaroli"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt13210838",
       "name": "The Gentlemen: La serie",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ia3jqovfKDRlIwbXjiWY6mKUA18.jpg",
-      "rating": 7.881,
+      "rating": 7.882,
       "year": 2024,
       "days": null,
       "trend": {
@@ -220,61 +252,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "La reconversión de la pesca ha dejado a una parte de la flota gallega en tierra y cientos de armadores endeudados. No hay trabajo. En los muchos pueblos de pescadores que recorren la costa gallega, la falta de ingresos y los pagos cotidianos estrangula las economías familiares. Es el caldo de cultivo perfecto para que se produzca la gran transformación: los antiguos traficantes de tabaco dan el salto a algo más grande, más lucrativo, pero mucho más peligroso: las drogas.",
+      "description": "En el tranquilo pueblo de Pazos, Aniceto y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo, lo que le lleva al hospital a luchar por su vida. Elías, un sargento de la Guardia Civil, está convencido de que Aniceto es el autor del crimen.",
       "genres": [
+        "Crimen",
+        "Misterio",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/lg1a0Va8FGlgwdMVMIS1z9rIvnH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ijCsbPJFqPQFvuSIhJ0T4c6XGyv.png",
+      "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/93KTDcYWWcDmzayWig9qPKq5J9z.png",
       "director": [],
       "cast": [
-        "Javier Rey",
         "Tristán Ulloa",
         "Carlos Blanco",
-        "Jana Pérez",
-        "Tamar Novas",
-        "Celso Bugallo",
-        "Fran Lareu",
-        "Cris Iglesias"
-      ],
-      "rank": 8,
-      "id": "tt6970710",
-      "name": "Fariña",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rYHpGglzDjGlRtsqb2O52ktfnmW.jpg",
-      "rating": 7.351,
-      "year": 2018,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Drama",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/nI8uQAU8KFXYIIRz6jdL0pmC3eL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/j3mAw57sf2zI0RzBdcm2M9CEF1e.png",
-      "director": [],
-      "cast": [
-        "Walker Scobell",
-        "Leah Sava Jeffries",
-        "Aryan Simhadri",
-        "Charlie Bushnell",
-        "Tamara Smart",
-        "Levi Chrisopulos"
+        "Fer Fraga",
+        "Miguel Borines",
+        "Marta Nieto",
+        "Verónica Sánchez",
+        "Fernando Guillén Cuervo",
+        "Nacho Fresneda"
       ],
       "rank": 9,
-      "id": "tt12324366",
-      "name": "Percy Jackson y los dioses del Olimpo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-      "rating": 7.3,
-      "year": 2023,
+      "id": "tt38707741",
+      "name": "El crimen de Pazos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
+      "rating": 6.294,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -283,29 +285,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En un futuro sin sol donde los humanos se convierten en plantas para crear oxígeno, un joven desesperado inicia la transformación... y destapa una conspiración muy arraigada.",
+      "description": "Samantha y Jay se olvidan de la precaución cuando convierten su finca recién heredada en un alojamiento y desayuno. Llámalo planes extraviados. El lugar no solo se está desmoronando, sino que también está habitado por espíritus de residentes anteriores, a quienes solo Samantha puede ver y escuchar.",
       "genres": [
-        "Animación",
-        "Drama",
-        "Sci-Fi & Fantasy",
-        "Misterio"
+        "Comedia",
+        "Sci-Fi & Fantasy"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
+      "background": "https://image.tmdb.org/t/p/w1280/eUnYLiU9Nzy1116hiBRFvoy0ATf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9FpgF3S5QrbQWMGMHQZAVPVUC2I.png",
       "director": [],
       "cast": [
-        "Koki Uchiyama",
-        "Minako Kotobuki",
-        "Junya Enoki",
-        "Aya Endo",
-        "Kiyomitsu Mizuuchi"
+        "Rose McIver",
+        "Utkarsh Ambudkar",
+        "Brandon Scott Jones",
+        "Danielle Pinnock",
+        "Richie Moriarty",
+        "Asher Grodman",
+        "Rebecca Wisocky",
+        "Sheila Carrasco"
       ],
       "rank": 10,
-      "id": "tt43613803",
-      "name": "Fool Night",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-      "rating": 8.385,
-      "year": 2026,
+      "id": "tt11379026",
+      "name": "Fantasmas (US)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kFiJUxYDuFzvnVoWuTcapGgSJ0y.jpg",
+      "rating": 8.124,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -314,5 +317,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-08T01:39:28.267Z"
+  "rankingUpdatedAt": "2026-12-08T21:39:10.435Z"
 }

@@ -2,37 +2,38 @@
   "country": "spain",
   "key": "netflix",
   "list": "movie",
-  "date": "202612080443",
+  "date": "202612090130",
   "entries": [
     {
       "artworkVersion": 4,
-      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+      "description": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
       "genres": [
-        "Comedia",
-        "Romance"
+        "Drama",
+        "Suspense",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
-      "runtime": "135 min",
+      "background": "https://image.tmdb.org/t/p/w1280/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qGqq5zwljVKv8KIWpAwCZh5h52H.png",
+      "runtime": "153 min",
       "director": [
-        "Nancy Meyers"
+        "Denis Villeneuve"
       ],
       "cast": [
-        "Cameron Diaz",
-        "Kate Winslet",
-        "Jude Law",
-        "Jack Black",
-        "Eli Wallach",
-        "Edward Burns",
-        "Rufus Sewell",
-        "Miffy Englefield"
+        "Hugh Jackman",
+        "Jake Gyllenhaal",
+        "Viola Davis",
+        "Maria Bello",
+        "Terrence Howard",
+        "Melissa Leo",
+        "Paul Dano",
+        "Dylan Minnette"
       ],
       "rank": 1,
-      "id": "tt0457939",
-      "name": "The Holiday (Vacaciones)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.098,
-      "year": 2006,
+      "id": "tt1392214",
+      "name": "Prisioneros",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i6CcmOvJxBFH3mfhCHa3Njtelix.jpg",
+      "rating": 8.103,
+      "year": 2013,
       "days": null,
       "trend": {
         "dir": "same",
@@ -65,7 +66,78 @@
       "id": "tt37803364",
       "name": "Un amor posible",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
-      "rating": 7.1,
+      "rating": 7.193,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
+      "runtime": "135 min",
+      "director": [
+        "Nancy Meyers"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Jude Law",
+        "Jack Black",
+        "Eli Wallach",
+        "Edward Burns",
+        "Rufus Sewell",
+        "Miffy Englefield"
+      ],
+      "rank": 3,
+      "id": "tt0457939",
+      "name": "The Holiday (Vacaciones)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+      "rating": 7.098,
+      "year": 2006,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
+      "genres": [
+        "Romance",
+        "Comedia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5namLPPLrPvjggnUdbP444kd2XT.png",
+      "runtime": "107 min",
+      "director": [
+        "Tiffany Paulsen"
+      ],
+      "cast": [
+        "Maddie Ziegler",
+        "Graham Phillips",
+        "Rob Lowe",
+        "Elias Kacavas",
+        "Patton Oswalt",
+        "Jackie Sandler",
+        "Gil Bellows",
+        "Andrea Anders"
+      ],
+      "rank": 4,
+      "id": "tt34691287",
+      "name": "Atrapada en las vacaciones",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/snenScnyZmElBoco92lOuITgl2I.jpg",
+      "rating": 6.4,
       "year": 2026,
       "days": null,
       "trend": {
@@ -84,7 +156,7 @@
       "logo": "https://image.tmdb.org/t/p/w500/vkdQvTWf5VYYIhAz6nHLBaGWI87.png",
       "runtime": "94 min",
       "director": [
-        "閻羽茜"
+        "Cathy Yan"
       ],
       "cast": [
         "Natalie Portman",
@@ -96,11 +168,11 @@
         "Charli xcx",
         "Daniel Brühl"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt34382912",
       "name": "The Gallerist",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nUtibT5DJzOUOBbBHcVquRnmEqI.jpg",
-      "rating": 6.1,
+      "rating": 6.243,
       "year": 2026,
       "days": null,
       "trend": {
@@ -130,83 +202,11 @@
         "Karlos Aurrekoetxea",
         "Tania Medina"
       ],
-      "rank": 4,
+      "rank": 6,
       "id": "tt36823912",
       "name": "El niño",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
-      "rating": 7.463,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un hombre comienza un trabajo como guardia de seguridad nocturno en el restaurante Freddy Fazbear's Pizza, donde descubre que los animatrónicos se mueven por la noche y matan a cualquiera que vean. Adaptación de la exitosa saga de videojuegos homónima creada en 2014 por Scott Cawthon.",
-      "genres": [
-        "Terror",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/t5zCBSB5xMDKcDqe91qahCOUYVV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2he0rqCEGv6pCZdn9Hv8fG6PdxS.png",
-      "runtime": "109 min",
-      "director": [
-        "Emma Tammi"
-      ],
-      "cast": [
-        "Josh Hutcherson",
-        "Piper Rubio",
-        "Elizabeth Lail",
-        "Matthew Lillard",
-        "Mary Stuart Masterson",
-        "Kat Conner Sterling",
-        "David Lind",
-        "Christian Stokes"
-      ],
-      "rank": 5,
-      "id": "tt4589218",
-      "name": "Five Nights at Freddy's",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/t6RSJ1z8bDEYpk4fLwxfkXciUak.jpg",
-      "rating": 7.24,
-      "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un policía condecorado estaba decidido a renunciar, pero el resurgimiento de un viejo caso de asesinato en serie lo lleva a cambiar de opinión y a formar un equipo muy peculiar.",
-      "genres": [
-        "Comedia",
-        "Romance",
-        "Crimen",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1163bJ32ptjPVyZo7hgnvAQQhBP.png",
-      "runtime": "149 min",
-      "director": [
-        "Jithu Madhavan"
-      ],
-      "cast": [
-        "சூர்யா",
-        "നസ്രിയ നസീം",
-        "Naslen",
-        "Anandaraj",
-        "Suresh Mathiyalagan",
-        "Lal",
-        "Raj Priyan",
-        "Thilagavathi"
-      ],
-      "rank": 6,
-      "id": "tt38192494",
-      "name": "La escena del crimen",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/f7FFHDlftxO59zoCYA5sVVc2wvK.jpg",
-      "rating": 7.7,
+      "rating": 7.63,
       "year": 2026,
       "days": null,
       "trend": {
@@ -240,7 +240,7 @@
       "id": "tt37267166",
       "name": "Quasimodo, el alma de París",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yE4wXKB4KPB1Jpp3gDQz5zD1HCa.jpg",
-      "rating": 6.638,
+      "rating": 6.627,
       "year": 2026,
       "days": null,
       "trend": {
@@ -250,34 +250,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "España, 2013. Tras atracar un banco, un fatal accidente de auto saca a la luz la cara oculta de una banda de ladrones y desvela que las traiciones comenzaron mucho antes del robo.",
+      "description": "Laura viaja con su familia desde Buenos Aires a su pueblo natal, en España, para asistir a la boda de su hermana. Lo que iba a ser una breve visita familiar se verá trastocada por unos acontecimientos imprevistos, que sacudirán las vidas de los implicados.",
       "genres": [
-        "Suspense",
-        "Drama",
-        "Crimen"
+        "Crimen",
+        "Misterio",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/uI3kWI7kGW5E0F8WduewgQYPt34.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6UKEo5f72vf67xp60aNhyNLjIMk.png",
-      "runtime": "122 min",
+      "background": "https://image.tmdb.org/t/p/w1280/gJqQxpe03aIRZZjy8A4nbLtBpch.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/isi24ocVnP7oCUQUjAhxytrPWQ4.png",
+      "runtime": "130 min",
       "director": [
-        "Daniel Sánchez Arévalo"
+        "Asghar Farhadi"
       ],
       "cast": [
-        "Laia Costa",
-        "Karra Elejalde",
-        "Luis Zahera",
-        "Tamar Novas",
-        "Álvaro Cervantes",
-        "Lluís Homar",
-        "Luz Valdenebro",
-        "Víctor Duplá"
+        "Penélope Cruz",
+        "Javier Bardem",
+        "Ricardo Darín",
+        "Eduard Fernández",
+        "Bárbara Lennie",
+        "Inma Cuesta",
+        "Elvira Mínguez",
+        "Ramón Barea"
       ],
       "rank": 8,
-      "id": "tt38793125",
-      "name": "Colisión",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sMPIiaOoyTr5o6s602KIVMJX3P2.jpg",
-      "rating": 6.214,
-      "year": 2026,
+      "id": "tt4964788",
+      "name": "Todos lo saben",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xU7wchhbqfKwMR7y9EthYe7n0Gr.jpg",
+      "rating": 6.5,
+      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -286,32 +286,35 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
+      "description": "Un policía condecorado estaba decidido a renunciar, pero el resurgimiento de un viejo caso de asesinato en serie lo lleva a cambiar de opinión y a formar un equipo muy peculiar.",
       "genres": [
-        "Drama"
+        "Comedia",
+        "Romance",
+        "Crimen",
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ckzfDl27l5UThXy1GUO5G3PQmlq.png",
-      "runtime": "126 min",
+      "background": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1163bJ32ptjPVyZo7hgnvAQQhBP.png",
+      "runtime": "149 min",
       "director": [
-        "Gus Van Sant"
+        "Jithu Madhavan"
       ],
       "cast": [
-        "Matt Damon",
-        "Robin Williams",
-        "Ben Affleck",
-        "Stellan Skarsgård",
-        "Minnie Driver",
-        "Casey Affleck",
-        "Cole Hauser",
-        "Vik Sahay"
+        "சூர்யா",
+        "നസ്രിയ നസീം",
+        "Naslen",
+        "Anandaraj",
+        "Suresh Mathiyalagan",
+        "Lal",
+        "Raj Priyan",
+        "Thilagavathi"
       ],
       "rank": 9,
-      "id": "tt0119217",
-      "name": "El indomable Will Hunting",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
-      "rating": 8.17,
-      "year": 1997,
+      "id": "tt38192494",
+      "name": "La escena del crimen",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/f7FFHDlftxO59zoCYA5sVVc2wvK.jpg",
+      "rating": 7.6,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -320,34 +323,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
+      "description": "La joven Bella Swan siempre fue una chica muy diferente ya en sus años de niña en Phoenix. Cuando su madre se volvió a casar, la mandó a vivir con su padre, a la pequeña y lluviosa ciudad de Forks, Washington, una población sin ningún aliciente para Bella. Pero entonces conoce en el instituo al misterioso y atractivo Edward Cullen, un joven distinto a los demás que esconde un secreto...",
       "genres": [
-        "Romance",
-        "Comedia",
-        "Fantasía"
+        "Fantasía",
+        "Drama",
+        "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5namLPPLrPvjggnUdbP444kd2XT.png",
-      "runtime": "107 min",
+      "background": "https://image.tmdb.org/t/p/w1280/7eK8FJr4fqq3J5W2xvlr2GVaep2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mn8vqTBp6VYW7RgusqdVkRmZFyL.png",
+      "runtime": "122 min",
       "director": [
-        "Tiffany Paulsen"
+        "Catherine Hardwicke"
       ],
       "cast": [
-        "Maddie Ziegler",
-        "Graham Phillips",
-        "Rob Lowe",
-        "Elias Kacavas",
-        "Patton Oswalt",
-        "Jackie Sandler",
-        "Gil Bellows",
-        "Andrea Anders"
+        "Kristen Stewart",
+        "Robert Pattinson",
+        "Billy Burke",
+        "Peter Facinelli",
+        "Ashley Greene",
+        "Jackson Rathbone",
+        "Nikki Reed",
+        "Kellan Lutz"
       ],
       "rank": 10,
-      "id": "tt34691287",
-      "name": "Atrapada en las vacaciones",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/snenScnyZmElBoco92lOuITgl2I.jpg",
-      "rating": 6.435,
-      "year": 2026,
+      "id": "tt1099212",
+      "name": "Crepúsculo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/40ollvfwHaVF85lkkg522SIl3Qc.jpg",
+      "rating": 6.269,
+      "year": 2008,
       "days": null,
       "trend": {
         "dir": "same",
@@ -356,5 +359,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-08T01:39:28.267Z"
+  "rankingUpdatedAt": "2026-12-08T21:39:10.435Z"
 }
