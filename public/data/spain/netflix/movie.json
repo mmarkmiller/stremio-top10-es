@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "movie",
-  "date": "202612090130",
+  "date": "202612100559",
   "entries": [
     {
       "artworkVersion": 4,
@@ -42,40 +42,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un trabajador despedido y su esposa se cruzan con una documentalista y su pareja, y se enfrentan a sus deseos ocultos.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kPbyLj2OyjojqvR1jfK1VvXzabg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pnhZXqn9ZCB1J89pPqZBpeQVIa6.png",
-      "runtime": "165 min",
-      "director": [
-        "Lee Chang-dong"
-      ],
-      "cast": [
-        "전도연",
-        "설경구",
-        "조인성",
-        "Cho Yeo-jeong",
-        "조유리",
-        "최민",
-        "정섶",
-        "강창권"
-      ],
-      "rank": 2,
-      "id": "tt37803364",
-      "name": "Un amor posible",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
-      "rating": 7.193,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
       "genres": [
         "Comedia",
@@ -97,7 +63,7 @@
         "Rufus Sewell",
         "Miffy Englefield"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt0457939",
       "name": "The Holiday (Vacaciones)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
@@ -111,33 +77,65 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
+      "description": "En el transcurso de un día intenso, el entregado director de un reformatorio para chicos intenta mantener a raya a sus alumnos mientras afronta sus propias presiones.",
       "genres": [
-        "Romance",
-        "Comedia",
-        "Fantasía"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5namLPPLrPvjggnUdbP444kd2XT.png",
-      "runtime": "107 min",
+      "background": "https://image.tmdb.org/t/p/w1280/sb8Aq1RohASXyjT0uEOUUZJi5oI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rl4aQ4se25mgf0WAh9PP13P36xp.png",
+      "runtime": "92 min",
       "director": [
-        "Tiffany Paulsen"
+        "Tim Mielants"
       ],
       "cast": [
-        "Maddie Ziegler",
-        "Graham Phillips",
-        "Rob Lowe",
-        "Elias Kacavas",
-        "Patton Oswalt",
-        "Jackie Sandler",
-        "Gil Bellows",
-        "Andrea Anders"
+        "Cillian Murphy",
+        "Tracey Ullman",
+        "Jay Lycurgo",
+        "Little Simz",
+        "Douggie McMeekin",
+        "يوسف كركور",
+        "Roger Allam",
+        "Emily Watson"
+      ],
+      "rank": 3,
+      "id": "tt32985279",
+      "name": "Steve",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wmLoMyofbseLfxiGgk1Iz5H97c3.jpg",
+      "rating": 6.326,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un trabajador despedido y su esposa se cruzan con una documentalista y su pareja, y se enfrentan a sus deseos ocultos.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kPbyLj2OyjojqvR1jfK1VvXzabg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pnhZXqn9ZCB1J89pPqZBpeQVIa6.png",
+      "runtime": "165 min",
+      "director": [
+        "Lee Chang-dong"
+      ],
+      "cast": [
+        "전도연",
+        "설경구",
+        "조인성",
+        "Cho Yeo-jeong",
+        "조유리",
+        "최민",
+        "정섶",
+        "강창권"
       ],
       "rank": 4,
-      "id": "tt34691287",
-      "name": "Atrapada en las vacaciones",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/snenScnyZmElBoco92lOuITgl2I.jpg",
-      "rating": 6.4,
+      "id": "tt37803364",
+      "name": "Un amor posible",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
+      "rating": 7.2,
       "year": 2026,
       "days": null,
       "trend": {
@@ -172,7 +170,7 @@
       "id": "tt34382912",
       "name": "The Gallerist",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nUtibT5DJzOUOBbBHcVquRnmEqI.jpg",
-      "rating": 6.243,
+      "rating": 6.06,
       "year": 2026,
       "days": null,
       "trend": {
@@ -182,31 +180,141 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
+      "description": "En el Japón de la posguerra, Godzilla trae una nueva devastación a un paisaje ya abrasado. Sin intervención militar ni ayuda gubernamental a la vista, los supervivientes deben unirse frente a la desesperación y luchar contra un horror implacable.",
       "genres": [
-        "Drama"
+        "Ciencia ficción",
+        "Terror",
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/f4AKa9cF8Lr9Cc77gv83uELxRDt.png",
-      "runtime": "104 min",
+      "background": "https://image.tmdb.org/t/p/w1280/fY3lD0jM5AoHJMunjGWqJ0hRteI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1B3JuDMFWqk0MmILq7UP70fYNsa.png",
+      "runtime": "125 min",
       "director": [
-        "Mariano Barroso"
+        "Takashi Yamazaki"
       ],
       "cast": [
-        "Belén Cuesta",
-        "Karra Elejalde",
-        "Pep Ambròs",
-        "Raquel Ferri",
-        "Joan Solé Martí",
-        "Iñigo Azpitarte",
-        "Karlos Aurrekoetxea",
-        "Tania Medina"
+        "Ryunosuke Kamiki",
+        "Minami Hamabe",
+        "山田裕貴",
+        "Munetaka Aoki",
+        "吉岡秀隆",
+        "Sakura Ando",
+        "Kuranosuke Sasaki",
+        "永谷咲笑"
       ],
       "rank": 6,
-      "id": "tt36823912",
-      "name": "El niño",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
-      "rating": 7.63,
+      "id": "tt23289160",
+      "name": "Godzilla Minus One",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
+      "rating": 7.632,
+      "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
+      "genres": [
+        "Aventura",
+        "Animación",
+        "Familia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vQuIi5iOCN3V6yg7nbP5HUiVnpK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vElEYlOkh84RVLh1ak73IURAb2J.png",
+      "runtime": "100 min",
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "cast": [
+        "Tom Hanks",
+        "Leslie Zemeckis",
+        "Eddie Deezen",
+        "Nona Gaye",
+        "Peter Scolari",
+        "Michael Jeter",
+        "Josh Hutcherson",
+        "Daryl Sabara"
+      ],
+      "rank": 7,
+      "id": "tt0338348",
+      "name": "Polar Express",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+      "rating": 6.7,
+      "year": 2004,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una estricta guardaespaldas viaja a un rancho de Montana con el famoso actor al que protege. Pero al fingir ser pareja por Navidad surge un amor real.",
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kehvh3B2V1xJpFHoPAwr3wjbGNp.png",
+      "runtime": "109 min",
+      "director": [
+        "Elizabeth Allen Rosenbaum"
+      ],
+      "cast": [
+        "Leighton Meester",
+        "Jared Padalecki",
+        "Andie MacDowell",
+        "Noah LaLonde",
+        "Shaun Johnston",
+        "Toby Sandeman",
+        "Rachael Ancheril",
+        "Phil Brooks"
+      ],
+      "rank": 8,
+      "id": "tt6611324",
+      "name": "Guardaespaldas por navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2tDOfRHNNlQWLWlvgIgIzviHE95.jpg",
+      "rating": 6.718,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
+      "genres": [
+        "Romance",
+        "Comedia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5namLPPLrPvjggnUdbP444kd2XT.png",
+      "runtime": "107 min",
+      "director": [
+        "Tiffany Paulsen"
+      ],
+      "cast": [
+        "Maddie Ziegler",
+        "Graham Phillips",
+        "Rob Lowe",
+        "Elias Kacavas",
+        "Patton Oswalt",
+        "Jackie Sandler",
+        "Gil Bellows",
+        "Andrea Anders"
+      ],
+      "rank": 9,
+      "id": "tt34691287",
+      "name": "Atrapada en las vacaciones",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/snenScnyZmElBoco92lOuITgl2I.jpg",
+      "rating": 6.307,
       "year": 2026,
       "days": null,
       "trend": {
@@ -236,121 +344,12 @@
         "Eli Nachmani",
         "Alexis Rosenstiehl"
       ],
-      "rank": 7,
+      "rank": 10,
       "id": "tt37267166",
       "name": "Quasimodo, el alma de París",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yE4wXKB4KPB1Jpp3gDQz5zD1HCa.jpg",
-      "rating": 6.627,
+      "rating": 6.663,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Laura viaja con su familia desde Buenos Aires a su pueblo natal, en España, para asistir a la boda de su hermana. Lo que iba a ser una breve visita familiar se verá trastocada por unos acontecimientos imprevistos, que sacudirán las vidas de los implicados.",
-      "genres": [
-        "Crimen",
-        "Misterio",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/gJqQxpe03aIRZZjy8A4nbLtBpch.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/isi24ocVnP7oCUQUjAhxytrPWQ4.png",
-      "runtime": "130 min",
-      "director": [
-        "Asghar Farhadi"
-      ],
-      "cast": [
-        "Penélope Cruz",
-        "Javier Bardem",
-        "Ricardo Darín",
-        "Eduard Fernández",
-        "Bárbara Lennie",
-        "Inma Cuesta",
-        "Elvira Mínguez",
-        "Ramón Barea"
-      ],
-      "rank": 8,
-      "id": "tt4964788",
-      "name": "Todos lo saben",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xU7wchhbqfKwMR7y9EthYe7n0Gr.jpg",
-      "rating": 6.5,
-      "year": 2018,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un policía condecorado estaba decidido a renunciar, pero el resurgimiento de un viejo caso de asesinato en serie lo lleva a cambiar de opinión y a formar un equipo muy peculiar.",
-      "genres": [
-        "Comedia",
-        "Romance",
-        "Crimen",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1163bJ32ptjPVyZo7hgnvAQQhBP.png",
-      "runtime": "149 min",
-      "director": [
-        "Jithu Madhavan"
-      ],
-      "cast": [
-        "சூர்யா",
-        "നസ്രിയ നസീം",
-        "Naslen",
-        "Anandaraj",
-        "Suresh Mathiyalagan",
-        "Lal",
-        "Raj Priyan",
-        "Thilagavathi"
-      ],
-      "rank": 9,
-      "id": "tt38192494",
-      "name": "La escena del crimen",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/f7FFHDlftxO59zoCYA5sVVc2wvK.jpg",
-      "rating": 7.6,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La joven Bella Swan siempre fue una chica muy diferente ya en sus años de niña en Phoenix. Cuando su madre se volvió a casar, la mandó a vivir con su padre, a la pequeña y lluviosa ciudad de Forks, Washington, una población sin ningún aliciente para Bella. Pero entonces conoce en el instituo al misterioso y atractivo Edward Cullen, un joven distinto a los demás que esconde un secreto...",
-      "genres": [
-        "Fantasía",
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7eK8FJr4fqq3J5W2xvlr2GVaep2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mn8vqTBp6VYW7RgusqdVkRmZFyL.png",
-      "runtime": "122 min",
-      "director": [
-        "Catherine Hardwicke"
-      ],
-      "cast": [
-        "Kristen Stewart",
-        "Robert Pattinson",
-        "Billy Burke",
-        "Peter Facinelli",
-        "Ashley Greene",
-        "Jackson Rathbone",
-        "Nikki Reed",
-        "Kellan Lutz"
-      ],
-      "rank": 10,
-      "id": "tt1099212",
-      "name": "Crepúsculo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/40ollvfwHaVF85lkkg522SIl3Qc.jpg",
-      "rating": 6.269,
-      "year": 2008,
       "days": null,
       "trend": {
         "dir": "same",
@@ -359,5 +358,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-08T21:39:10.435Z"
+  "rankingUpdatedAt": "2026-12-10T01:39:27.711Z"
 }

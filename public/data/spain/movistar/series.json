@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "movistar",
   "list": "series",
-  "date": "202612090130",
+  "date": "202612100559",
   "entries": [
     {
       "artworkVersion": 4,
@@ -78,67 +78,8 @@
       "id": "tt5622316",
       "name": "The Chosen (Los elegidos)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
-      "rating": 8.875,
+      "rating": 8.876,
       "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El excéntrico Siegfried Farnon decide contratar al recién licenciado James Herriot como ayudante en su consulta veterinaria en Skaldale House, Darrowby, un pueblo ubicado en los valles de Yorkshire. Junto a ellos, encontramos a Tristan, el hermano pequeño de Siegfried; la adorable Helen, hija de un granjero de la zona; y la Sra. Hall, ama de llaves de la mansión. Recuerda sus nombres, porque te vas a enamorar de todos ellos.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jDBtipccngWA9UcSKoTMnMFz3PA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q9xT37Z478pzKaOgwgy5hHe2Lqo.png",
-      "director": [],
-      "cast": [
-        "Nicholas Ralph",
-        "Samuel West",
-        "Anna Madeley"
-      ],
-      "rank": 4,
-      "id": "tt10590066",
-      "name": "Todas las criaturas grandes y pequeñas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4OiygU4o0PAbUfVJlkj6qzsBN4L.jpg",
-      "rating": 8.107,
-      "year": 2020,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
-      "genres": [
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/t9gfV0eM9nWqJ4vMey4CSYFiqmZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
-      "director": [],
-      "cast": [
-        "Melanie Lynskey",
-        "Tawny Cypress",
-        "Sophie Nélisse",
-        "Jasmin Savoy Brown",
-        "Sophie Thatcher",
-        "Sammi Hanratty",
-        "Warren Kole",
-        "Courtney Eaton"
-      ],
-      "rank": 5,
-      "id": "tt11041332",
-      "name": "Yellowjackets",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
-      "rating": 7.427,
-      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -160,12 +101,95 @@
         "Liv Lisa Fries",
         "Ulrich Noethen"
       ],
-      "rank": 6,
+      "rank": 4,
       "id": "tt4378376",
       "name": "Babylon Berlin",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hr18RHPMQSA0zbCzAZN2asIOqy5.jpg",
       "rating": 7.761,
       "year": 2017,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El excéntrico Siegfried Farnon decide contratar al recién licenciado James Herriot como ayudante en su consulta veterinaria en Skaldale House, Darrowby, un pueblo ubicado en los valles de Yorkshire. Junto a ellos, encontramos a Tristan, el hermano pequeño de Siegfried; la adorable Helen, hija de un granjero de la zona; y la Sra. Hall, ama de llaves de la mansión. Recuerda sus nombres, porque te vas a enamorar de todos ellos.",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jDBtipccngWA9UcSKoTMnMFz3PA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q9xT37Z478pzKaOgwgy5hHe2Lqo.png",
+      "director": [],
+      "cast": [
+        "Nicholas Ralph",
+        "Samuel West",
+        "Anna Madeley"
+      ],
+      "rank": 5,
+      "id": "tt10590066",
+      "name": "Todas las criaturas grandes y pequeñas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4OiygU4o0PAbUfVJlkj6qzsBN4L.jpg",
+      "rating": 8.107,
+      "year": 2020,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Colter Shaw recorre el país en su vieja autocaravana para ayudar a la policía y a ciudadanos particulares a resolver crímenes y localizar a personas desaparecidas, hasta que su último caso lo cambia todo.",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/uVnGusAwehV4WdxgKwFg0UJql1R.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wX6mesvupLcT7gyMkp215Tm0CuD.png",
+      "director": [],
+      "cast": [
+        "Justin Hartley",
+        "Fiona Rene",
+        "Chris Lee",
+        "Cassady McClincy-Zhang"
+      ],
+      "rank": 6,
+      "id": "tt13875494",
+      "name": "Tracker",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5PXqBrCQ0FdDDtFCVhUyLDSwZYF.jpg",
+      "rating": 7.608,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Dos inspectores de la UCRIF (Unidad Central de Redes de Inmigración Ilegal y Falsedades Documentales) investigan una red de clubs de carretera en los burdeles de España, donde se explota sexualmente a mujeres de todo el mundo.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mCj3LbCPZo1ZMSKWSyjIJ8iQqsM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qqZuLcgCGqIk8VSBEoPCIEhQeCx.png",
+      "director": [],
+      "cast": [
+        "Omar Ayuso",
+        "Laia Marull",
+        "Valentina Vidal",
+        "Raúl Arévalo"
+      ],
+      "rank": 7,
+      "id": "tt39216741",
+      "name": "El Castillo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/Inj1tjKLEywuVGbxW1GQBCjWT2.jpg",
+      "rating": 5.944,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -192,7 +216,7 @@
         "Charles Vandervaart",
         "Izzy Meikle-Small"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt3006802",
       "name": "Outlander",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wwxKbrMlwMrC06B7aCIkDy3SAo6.jpg",
@@ -206,56 +230,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Chicago Med se describe como \"un viaje emocional a través del caos del día a día del hospital más explosivo de la ciudad y el equipo de valientes médicos que lo mantiene unido.\" La serie hace frente a casos inspirados por acontecimientos de la actualidad, además de entrelazar con los personajes de Chicago Fire y Chicago P.D.",
+      "description": "El espectáculo sigue las vidas de los bomberos y paramédicos que trabajan en el Departamento de Bomberos de la ciudad de Chicago en la estación de bomberos 51, formada por el Camión 81, la Brigada 3, la Ambulancia 61 y la Patrulla 25.",
       "genres": [
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/cUh0d1ev6cEQ8KxCe3YQYa8AR50.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iKt7zZRZJcd1DQxVzPMUH1Wcphn.png",
+      "background": "https://image.tmdb.org/t/p/w1280/nIRkbnnSHZhbjR01ZEKFZGyCoUc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5tJOYLdSHtS3B7uFTJ4RG9OYG.png",
       "director": [],
       "cast": [
-        "Steven Weber",
-        "Jessy Schram",
-        "Luke Mitchell",
-        "Sarah Ramos",
-        "Darren Barnet",
-        "S. Epatha Merkerson",
-        "Oliver Platt"
-      ],
-      "rank": 8,
-      "id": "tt4655480",
-      "name": "Chicago Med",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg",
-      "rating": 8.2,
-      "year": 2015,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Dos inspectores de la UCRIF (Unidad Central de Redes de Inmigración Ilegal y Falsedades Documentales) investigan una red de clubs de carretera en los burdeles de España, donde se explota sexualmente a mujeres de todo el mundo.",
-      "genres": [
-        "Crimen",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/mCj3LbCPZo1ZMSKWSyjIJ8iQqsM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qqZuLcgCGqIk8VSBEoPCIEhQeCx.png",
-      "director": [],
-      "cast": [
-        "Omar Ayuso",
-        "Laia Marull",
-        "Valentina Vidal",
-        "Raúl Arévalo"
+        "Taylor Kinney",
+        "David Eigenberg",
+        "Christian Stolte",
+        "Miranda Rae Mayo",
+        "Hanako Greensmith",
+        "Jocelyn Hudon",
+        "Brandon Larracuente",
+        "Da'Vinchi"
       ],
       "rank": 9,
-      "id": "tt39216741",
-      "name": "El Castillo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/Inj1tjKLEywuVGbxW1GQBCjWT2.jpg",
-      "rating": 6.167,
-      "year": 2026,
+      "id": "tt2261391",
+      "name": "Chicago Fire",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mqwUwexSSiBGC9qGgu38tKczFn.jpg",
+      "rating": 8.407,
+      "year": 2012,
       "days": null,
       "trend": {
         "dir": "same",
@@ -264,25 +261,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sigue los acontecimientos de \"Orgullo y prejuicio\" desde el punto de vista de Mary Bennet, antes de que la historia parta para seguir a Mary en su viaje a Londres y al Distrito de los Lagos. La hermana olvidada de la gran familia Bennet vive una aventura romántica en la Inglaterra de la época de la Regencia.",
+      "description": "En esta serie derivada de 'Big Bang', Sheldon Cooper tiene 9 años y se salta cuatro cursos para entrar directamente a la secundaria junto con su hermano mayor, menos listo que él. La vida en ella no será fácil, ya que sus compañeros, sus padres, su hermana melliza, su abuela y sus vecinos no entienden a Sheldon.",
       "genres": [
-        "Drama",
-        "Comedia"
+        "Comedia",
+        "Familia",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pDViyIzszABM1dxkWm8V39ZrjBG.png",
+      "background": "https://image.tmdb.org/t/p/w1280/nlDBlCtorM7nx130wYnfR5ZmyLX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vlGNSkzlUGfNxBFmQ1Ayrobrcsy.png",
       "director": [],
       "cast": [
-        "Ella Bruccoleri",
-        "Dónal Finn",
-        "Laurie Davidson"
+        "Iain Armitage",
+        "Zoe Perry",
+        "Lance Barber",
+        "Montana Jordan",
+        "Raegan Revord",
+        "Annie Potts",
+        "Emily Osment",
+        "Jim Parsons"
       ],
       "rank": 10,
-      "id": "tt37022512",
-      "name": "La Otra Hermana Bennet",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6ZLBXn4LoMaySsCrzxFwWUfHZlZ.jpg",
-      "rating": 8.3,
-      "year": 2026,
+      "id": "tt6226232",
+      "name": "El joven Sheldon",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/Jxl5Z1JBWnd2JWJUgYsm8FIzG4.jpg",
+      "rating": 8.016,
+      "year": 2017,
       "days": null,
       "trend": {
         "dir": "same",
@@ -291,5 +294,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-08T21:39:10.435Z"
+  "rankingUpdatedAt": "2026-12-10T01:39:27.711Z"
 }

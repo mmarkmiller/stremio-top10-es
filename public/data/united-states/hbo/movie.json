@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "hbo",
   "list": "movie",
-  "date": "202612090130",
+  "date": "202612100559",
   "entries": [
     {
       "artworkVersion": 4,
@@ -63,7 +63,7 @@
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.788,
+      "rating": 7.789,
       "year": 2021,
       "days": null,
       "trend": {
@@ -109,6 +109,40 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8TNf3mbv4Wv9t6KMkxLUkCrB6SJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kAvaJtVk4mQl1CpKLPaST4votUT.png",
+      "runtime": "97 min",
+      "director": [
+        "Jeremiah S. Chechik"
+      ],
+      "cast": [
+        "Chevy Chase",
+        "Beverly D'Angelo",
+        "Juliette Lewis",
+        "Johnny Galecki",
+        "John Randolph",
+        "Diane Ladd",
+        "E.G. Marshall",
+        "Doris Roberts"
+      ],
+      "rank": 4,
+      "id": "tt0097958",
+      "name": "¡Socorro! Ya es Navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
+      "rating": 7.226,
+      "year": 1989,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
       "genres": [
         "Ciencia ficción",
@@ -131,11 +165,11 @@
         "Hudson Meek",
         "Anne Gee Byrd"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-      "rating": 6.955,
+      "rating": 6.951,
       "year": 2026,
       "days": null,
       "trend": {
@@ -145,104 +179,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
+      "description": "Biopic del célebre chef Anthony Bourdain durante un verano en sus primeros años en la cocina mucho antes de la fama.",
       "genres": [
+        "Drama",
         "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/8TNf3mbv4Wv9t6KMkxLUkCrB6SJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kAvaJtVk4mQl1CpKLPaST4votUT.png",
-      "runtime": "97 min",
+      "background": "https://image.tmdb.org/t/p/w1280/bOqTOVkHAL4z87P0Opf6q5mIeRy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2FxtH9oC4p2ZUaO8Q656MSe0YD6.png",
+      "runtime": "107 min",
       "director": [
-        "Jeremiah S. Chechik"
+        "Matt Johnson"
       ],
       "cast": [
-        "Chevy Chase",
-        "Beverly D'Angelo",
-        "Juliette Lewis",
-        "Johnny Galecki",
-        "John Randolph",
-        "Diane Ladd",
-        "E.G. Marshall",
-        "Doris Roberts"
-      ],
-      "rank": 5,
-      "id": "tt0097958",
-      "name": "¡Socorro! Ya es Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-      "rating": 7.227,
-      "year": 1989,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando el misterioso gigante conocido únicamente como Bane libera a toda la galería de villanos de Batman del Manicomio de Arkham, el Cruzado Encapuchado se ve llevado al límite de su resistencia física y mental.",
-      "genres": [
-        "Animación",
-        "Acción",
-        "Aventura",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aaSn0ULgrO2wEbVarKcVlmRzWIT.png",
-      "runtime": "79 min",
-      "director": [
-        "Jeff Wamester"
-      ],
-      "cast": [
-        "Anson Mount",
-        "Michael Mando",
-        "Pablo Schreiber",
-        "Jeff Bennett",
-        "Luis Bermudez",
-        "Bruce Boxleitner",
-        "Jessica Camacho",
-        "Anthony Crivello"
+        "Dominic Sessa",
+        "Antonio Banderas",
+        "Emilia Jones",
+        "Stavros Halkias",
+        "Leo Woodall",
+        "Monica Raymund",
+        "Michael Jibrin",
+        "Rich Sommer"
       ],
       "rank": 6,
-      "id": "tt32333324",
-      "name": "Batman: El ocaso del Caballero Oscuro - Primera parte",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/360qdtu2hLnqMu8SVHMywn420w1.jpg",
-      "rating": 9.056,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
-      "genres": [
-        "Comedia",
-        "Suspense",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o9xJmqCCgV4CVR99GpPyhaDFl0E.png",
-      "runtime": "90 min",
-      "director": [
-        "Gregg Araki"
-      ],
-      "cast": [
-        "Olivia Wilde",
-        "Cooper Hoffman",
-        "Mason Gooding",
-        "Chase Sui Wonders",
-        "Johnny Knoxville",
-        "Margaret Cho",
-        "Roxane Mesquida",
-        "Charli xcx"
-      ],
-      "rank": 7,
-      "id": "tt32332915",
-      "name": "I Want Your Sex",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
-      "rating": 5.945,
+      "id": "tt33095251",
+      "name": "Tony",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+      "rating": 7.159,
       "year": 2026,
       "days": null,
       "trend": {
@@ -273,11 +235,11 @@
         "Florence Pugh",
         "Dave Bautista"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "rating": 8.1,
+      "rating": 8.147,
       "year": 2024,
       "days": null,
       "trend": {
@@ -309,11 +271,11 @@
         "Robert Bobroczkyi",
         "Ember Ambrose"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt26657236",
       "name": "Backrooms",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
-      "rating": 6.98,
+      "rating": 6.979,
       "year": 2026,
       "days": null,
       "trend": {
@@ -323,32 +285,68 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Biopic del célebre chef Anthony Bourdain durante un verano en sus primeros años en la cocina mucho antes de la fama.",
+      "description": "Luther Krank y su mujer deciden no celebrar la Navidad. Nada de arbolitos. ¿Lograrán manejar las reacciones que su decisión provoca en familiares y vecinos?",
       "genres": [
-        "Drama",
-        "Comedia"
+        "Comedia",
+        "Familia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/bOqTOVkHAL4z87P0Opf6q5mIeRy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2FxtH9oC4p2ZUaO8Q656MSe0YD6.png",
-      "runtime": "107 min",
+      "background": "https://image.tmdb.org/t/p/w1280/dyqKGWnIYTUdBH3HnDt4mAtH91l.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vUXSPPYeRSFgcFjBCJiCgGS77Ks.png",
+      "runtime": "99 min",
       "director": [
-        "Matt Johnson"
+        "Joe Roth"
       ],
       "cast": [
-        "Dominic Sessa",
-        "Antonio Banderas",
-        "Emilia Jones",
-        "Stavros Halkias",
-        "Leo Woodall",
-        "Monica Raymund",
-        "Michael Jibrin",
-        "Rich Sommer"
+        "Tim Allen",
+        "Jamie Lee Curtis",
+        "Dan Aykroyd",
+        "M. Emmet Walsh",
+        "Elizabeth Franz",
+        "Erik Per Sullivan",
+        "Cheech Marin",
+        "Jake Busey"
+      ],
+      "rank": 9,
+      "id": "tt0388419",
+      "name": "Una Navidad de locos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xwcvnwlVWuGefRCH7EMmciMfAjW.jpg",
+      "rating": 6.177,
+      "year": 2004,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
+      "genres": [
+        "Comedia",
+        "Suspense",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/34z9eBtEBv6QoroLuUA55cU3e8Q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o9xJmqCCgV4CVR99GpPyhaDFl0E.png",
+      "runtime": "90 min",
+      "director": [
+        "Gregg Araki"
+      ],
+      "cast": [
+        "Olivia Wilde",
+        "Cooper Hoffman",
+        "Mason Gooding",
+        "Chase Sui Wonders",
+        "Johnny Knoxville",
+        "Margaret Cho",
+        "Roxane Mesquida",
+        "Charli xcx"
       ],
       "rank": 10,
-      "id": "tt33095251",
-      "name": "Tony",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
-      "rating": 7.178,
+      "id": "tt32332915",
+      "name": "I Want Your Sex",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/elfSneOaK7vJaIr7DgLYJ0Fvj4c.jpg",
+      "rating": 5.9,
       "year": 2026,
       "days": null,
       "trend": {
@@ -358,5 +356,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-08T21:39:10.435Z"
+  "rankingUpdatedAt": "2026-12-10T01:39:27.711Z"
 }

@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "disney",
   "list": "series",
-  "date": "202612090130",
+  "date": "202612100559",
   "entries": [
     {
       "artworkVersion": 4,
@@ -19,13 +19,15 @@
         "María Pujalte",
         "Antonio Mourelos",
         "Alejandra Onieva",
-        "Miryam Gallego"
+        "Miryam Gallego",
+        "Denís Gómez",
+        "Alejandro Jato"
       ],
       "rank": 1,
       "id": "tt39000685",
       "name": "Caldas: El último barco",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vwLbBGwSaSOCBrQPJesd4gocn3i.jpg",
-      "rating": 10,
+      "rating": 7.5,
       "year": 2026,
       "days": null,
       "trend": {
@@ -53,39 +55,8 @@
       "id": "tt11691774",
       "name": "Solo asesinatos en el edificio",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/AaQuoyvGkAH9RpL3QWxLRswpoVl.jpg",
-      "rating": 8.381,
+      "rating": 8.383,
       "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Esta ficción en clave de humor afronta las aventuras y conflictos cotidianos de los vecinos de un edificio de nueva construcción en las periferias de una gran ciudad. Mirador de Montepinar es un inmueble que consta de un total de diez viviendas y de cuatro locales. Sus residentes y empleados conforman un singular y heterogéneo grupo.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6hGjXUpDLAtkMYrqL3Ai1pZmj1c.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jCZfk4d0eYcQV4Yn53gM9tr1e7m.png",
-      "director": [],
-      "cast": [
-        "María Adánez",
-        "Carlos Areces",
-        "Ana Arias",
-        "Pablo Chiapella",
-        "Mamen García",
-        "Félix Gómez",
-        "Macarena Gómez",
-        "Nacho Guerreros"
-      ],
-      "rank": 3,
-      "id": "tt0922037",
-      "name": "La que se avecina",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jTIK9JdLffUbRirQ6O29J4aAdOI.jpg",
-      "rating": 8.1,
-      "year": 2007,
       "days": null,
       "trend": {
         "dir": "same",
@@ -112,12 +83,43 @@
         "Orla Brady",
         "Henry Lewis"
       ],
-      "rank": 4,
+      "rank": 3,
       "id": "tt23112594",
       "name": "VisionQuest",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
-      "rating": 8.143,
+      "rating": 8.1,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Esta ficción en clave de humor afronta las aventuras y conflictos cotidianos de los vecinos de un edificio de nueva construcción en las periferias de una gran ciudad. Mirador de Montepinar es un inmueble que consta de un total de diez viviendas y de cuatro locales. Sus residentes y empleados conforman un singular y heterogéneo grupo.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6hGjXUpDLAtkMYrqL3Ai1pZmj1c.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jCZfk4d0eYcQV4Yn53gM9tr1e7m.png",
+      "director": [],
+      "cast": [
+        "María Adánez",
+        "Carlos Areces",
+        "Ana Arias",
+        "Pablo Chiapella",
+        "Mamen García",
+        "Félix Gómez",
+        "Macarena Gómez",
+        "Nacho Guerreros"
+      ],
+      "rank": 4,
+      "id": "tt0922037",
+      "name": "La que se avecina",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jTIK9JdLffUbRirQ6O29J4aAdOI.jpg",
+      "rating": 8.1,
+      "year": 2007,
       "days": null,
       "trend": {
         "dir": "same",
@@ -180,8 +182,36 @@
       "id": "tt12324366",
       "name": "Percy Jackson y los dioses del Olimpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-      "rating": 7.272,
+      "rating": 7.264,
       "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Colter Shaw recorre el país en su vieja autocaravana para ayudar a la policía y a ciudadanos particulares a resolver crímenes y localizar a personas desaparecidas, hasta que su último caso lo cambia todo.",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/uVnGusAwehV4WdxgKwFg0UJql1R.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wX6mesvupLcT7gyMkp215Tm0CuD.png",
+      "director": [],
+      "cast": [
+        "Justin Hartley",
+        "Fiona Rene",
+        "Chris Lee",
+        "Cassady McClincy-Zhang"
+      ],
+      "rank": 7,
+      "id": "tt13875494",
+      "name": "Tracker",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5PXqBrCQ0FdDDtFCVhUyLDSwZYF.jpg",
+      "rating": 7.608,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -201,7 +231,7 @@
         "Amanda Seyfried",
         "Naveen Andrews"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt10166622",
       "name": "The Dropout: Auge y caída de Elizabeth Holmes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qh325jz8pfSMbW88lzeg1Ikb7JK.jpg",
@@ -215,63 +245,25 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece.",
+      "description": "Los viejos amigos JD y Turk se reúnen por primera vez en mucho tiempo y descubren que la medicina ha cambiado, los internos han cambiado, pero su amistad ha resistido la prueba del tiempo.",
       "genres": [
-        "Action & Adventure",
-        "Comedia",
-        "Animación"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4Mt7WHox67uJ1yErwTBFcV8KWgG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9gpPRqhgPzxdhvgixODD8ox2JkS.png",
-      "director": [],
-      "cast": [
-        "Mayumi Tanaka",
-        "Kazuya Nakai",
-        "Akemi Okamura",
-        "Kappei Yamaguchi",
-        "Hiroaki Hirata",
-        "Ikue Otani",
-        "Yuriko Yamaguchi",
-        "Kazuki Yao"
-      ],
-      "rank": 8,
-      "id": "tt0388629",
-      "name": "One Piece",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/revXibqFO4JrwmLe34MKth1GVrd.jpg",
-      "rating": 8.8,
-      "year": 1999,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un joven chef lucha por transformar una tienda de bocadillos junto a un equipo de cocineros novatos.",
-      "genres": [
-        "Drama",
         "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/wHNwlE6ftEpgjVbdhLXOtv1hLs0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/e3gyX3RBtccpeImL7gu7esYrUQ6.png",
+      "background": "https://image.tmdb.org/t/p/w1280/em2Jzx5QyBTVI7gKipCoE0kG4ot.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6GsNbcjl08rIqGlAIJ7sMhdNRfA.png",
       "director": [],
       "cast": [
-        "Jeremy Allen White",
-        "Ebon Moss-Bachrach",
-        "Ayo Edebiri",
-        "Lionel Boyce",
-        "Abby Elliott",
-        "Matty Matheson",
-        "Liza Colón-Zayas",
-        "Edwin Lee Gibson"
+        "Zach Braff",
+        "Donald Faison",
+        "Sarah Chalke",
+        "Ava Bunn"
       ],
       "rank": 9,
-      "id": "tt14452776",
-      "name": "The Bear",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gQydLmgBPe0it7kKAIkIUjU4vCc.jpg",
-      "rating": 8.148,
-      "year": 2022,
+      "id": "tt40197357",
+      "name": "Scrubs (2026)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jpDgSz2nkCrAUmis4KxAMv1kFTF.jpg",
+      "rating": 7.682,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -280,25 +272,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Steve Carell protagoniza The Office, un fresco y divertido vistazo, con formato pseudo-documental, al día a día en la vida de unos excéntricos trabajadores de la empresa Dunder Mifflin. El serio pero despistadísimo director Michael Scott se considera un magnífico jefe y mentor, pero realmente inspira más críticas que respeto a sus empleados.",
+      "description": "Begoña Montes es una mujer que vive atrapada en un matrimonio tóxico y busca la ansiada libertad en la España de 1958.",
       "genres": [
-        "Comedia"
+        "Drama",
+        "Soap"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2M9H9guNvsACVVjNgVRZqjkN8UH.png",
+      "background": "https://image.tmdb.org/t/p/w1280/hwLrqHe74ZYukQrTyQLrbf9FIWh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xNkiZwybtfAsqnt30D5dTMZki7b.png",
       "director": [],
       "cast": [
-        "Rainn Wilson",
-        "John Krasinski",
-        "Jenna Fischer",
-        "Ed Helms"
+        "Natalia Sánchez",
+        "Dani Tatay",
+        "Nancho Novo",
+        "Marta Belmonte",
+        "Ana Fernández",
+        "Carolina Lapausa",
+        "Fernando Andina",
+        "José Milán"
       ],
       "rank": 10,
-      "id": "tt0386676",
-      "name": "The Office",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5uwetbr0X8BPRy3Wmh63S9EhsiY.jpg",
-      "rating": 8.582,
-      "year": 2005,
+      "id": "tt30002038",
+      "name": "Sueños de libertad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3LFA0eALDUdv1hdrGNE3ZWEN5f7.jpg",
+      "rating": 6.294,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -307,5 +304,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-08T21:39:10.435Z"
+  "rankingUpdatedAt": "2026-12-10T01:39:27.711Z"
 }
