@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "disney",
   "list": "movie",
-  "date": "202612100559",
+  "date": "202612110751",
   "entries": [
     {
       "artworkVersion": 4,
@@ -69,7 +69,7 @@
       "id": "tt0104940",
       "name": "Los Teleñecos en Cuento de Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uhkXuYx2V8epfkoS9CzoPsFNAH.jpg",
-      "rating": 7.467,
+      "rating": 7.47,
       "year": 1992,
       "days": null,
       "trend": {
@@ -142,7 +142,7 @@
       "id": "tt0111070",
       "name": "¡Vaya Santa Claus!",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MeuzcdtXtZtrggxq53ew5p1Ekb.jpg",
-      "rating": 6.543,
+      "rating": 6.541,
       "year": 1994,
       "days": null,
       "trend": {
@@ -178,8 +178,44 @@
       "id": "tt0104431",
       "name": "Solo en casa 2: Perdido en Nueva York",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
-      "rating": 6.804,
+      "rating": 6.803,
       "year": 1992,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Durante un desfile navideño organizado por las grandes almacenes Macy de Nueva York, el hombre que encarna a Santa Claus ha de ser sustituido porque se encuentra indispuesto. Un anciano llamado Kris Kringle es contratado para el trabajo, pero todo se complica cuando asegura que es el auténtico Santa Claus.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xGoSJGwTK9KfVwN04F5021cPgXg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oNDI9uy7pn3raPqldPWvGu9D4FX.png",
+      "runtime": "96 min",
+      "director": [
+        "George Seaton"
+      ],
+      "cast": [
+        "Maureen O'Hara",
+        "John Payne",
+        "Edmund Gwenn",
+        "Gene Lockhart",
+        "Natalie Wood",
+        "Porter Hall",
+        "William Frawley",
+        "Jerome Cowan"
+      ],
+      "rank": 6,
+      "id": "tt0039628",
+      "name": "De ilusión también se vive",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kV6xtZpp69JKy5RvFKEX0uGbP3B.jpg",
+      "rating": 7.372,
+      "year": 1947,
       "days": null,
       "trend": {
         "dir": "same",
@@ -213,11 +249,11 @@
         "Jason Schwartzman",
         "Issa Rae"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt9362722",
       "name": "Spider-Man: Cruzando el Multiverso",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/37WcNMgNOMxdhT87MFl7tq7FM1.jpg",
-      "rating": 8.344,
+      "rating": 8.343,
       "year": 2023,
       "days": null,
       "trend": {
@@ -227,34 +263,72 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Durante un desfile navideño organizado por las grandes almacenes Macy de Nueva York, el hombre que encarna a Santa Claus ha de ser sustituido porque se encuentra indispuesto. Un anciano llamado Kris Kringle es contratado para el trabajo, pero todo se complica cuando asegura que es el auténtico Santa Claus.",
+      "description": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
       "genres": [
-        "Comedia",
-        "Drama",
-        "Familia"
+        "Aventura",
+        "Ciencia ficción",
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xGoSJGwTK9KfVwN04F5021cPgXg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oNDI9uy7pn3raPqldPWvGu9D4FX.png",
-      "runtime": "96 min",
+      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pfhSNFSTFZyTgl52npRg4eszH5U.png",
+      "runtime": "181 min",
       "director": [
-        "George Seaton"
+        "Joe Russo",
+        "Anthony Russo"
       ],
       "cast": [
-        "Maureen O'Hara",
-        "John Payne",
-        "Edmund Gwenn",
-        "Gene Lockhart",
-        "Natalie Wood",
-        "Porter Hall",
-        "William Frawley",
-        "Jerome Cowan"
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Mark Ruffalo",
+        "Chris Hemsworth",
+        "Scarlett Johansson",
+        "Jeremy Renner",
+        "Josh Brolin",
+        "Don Cheadle"
       ],
-      "rank": 7,
-      "id": "tt0039628",
-      "name": "De ilusión también se vive",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kV6xtZpp69JKy5RvFKEX0uGbP3B.jpg",
-      "rating": 7.374,
-      "year": 1947,
+      "rank": 8,
+      "id": "tt4154796",
+      "name": "Vengadores: Endgame",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
+      "rating": 8.2,
+      "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Ebenezer Scrooge es un personaje malhumorado y gruñón que trata con desprecio y malos modales a su fiel empleado Bob Cratchit y a su alegre sobrino. Pero, cuando el espíritu de las Navidades pasadas, presentes y futuras lo arrastra a un viaje durante el cual descubre verdades que siempre se ha negado a ver, el corazón del viejo avaro se ilumina y se da cuenta de que debe actuar inmediatamente para contrarrestar tantos años de egoísmo y rencor. Adaptación del clásico de Charles Dickens.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Fantasía",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/Awx3ld6kRqq0iMKPPCUTt1RidCn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/l9q4JqnCOUiO4EEvB1kgf5Oi0QD.png",
+      "runtime": "95 min",
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "cast": [
+        "Jim Carrey",
+        "Gary Oldman",
+        "Colin Firth",
+        "Robin Wright",
+        "Cary Elwes",
+        "Bob Hoskins",
+        "Daryl Sabara",
+        "Steve Valentine"
+      ],
+      "rank": 9,
+      "id": "tt1067106",
+      "name": "Cuento de Navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/meN97hs1BtmChq16NFhWxOI8och.jpg",
+      "rating": 6.915,
+      "year": 2009,
       "days": null,
       "trend": {
         "dir": "same",
@@ -286,85 +360,12 @@
         "Shelby Rabara",
         "Mykal-Michelle Harris"
       ],
-      "rank": 8,
+      "rank": 10,
       "id": "tt29355505",
       "name": "Toy Story 5",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-      "rating": 8.2,
+      "rating": 8.22,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
-      "genres": [
-        "Aventura",
-        "Ciencia ficción",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pfhSNFSTFZyTgl52npRg4eszH5U.png",
-      "runtime": "181 min",
-      "director": [
-        "Anthony Russo",
-        "Joe Russo"
-      ],
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Mark Ruffalo",
-        "Chris Hemsworth",
-        "Scarlett Johansson",
-        "Jeremy Renner",
-        "Josh Brolin",
-        "Don Cheadle"
-      ],
-      "rank": 9,
-      "id": "tt4154796",
-      "name": "Vengadores: Endgame",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
-      "rating": 8.2,
-      "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando Jack Skellington, el Señor de Halloween, descubre la Navidad, se queda fascinado y decide mejorarla. Sin embargo, su visión de la festividad es totalmente contraria al espíritu navideño. Sus planes incluyen el secuestro de Santa Claus y la introducción de cambios bastante macabros. Sólo su novia Sally es consciente del error que está cometiendo.",
-      "genres": [
-        "Fantasía",
-        "Animación",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xWT5F1DNxciNLEMXRl49iq8zvN7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3wkTp790LofLcOfHBzjFxscsy50.png",
-      "runtime": "75 min",
-      "director": [
-        "Henry Selick"
-      ],
-      "cast": [
-        "Danny Elfman",
-        "Chris Sarandon",
-        "Catherine O'Hara",
-        "William Hickey",
-        "Glenn Shadix",
-        "Paul Reubens",
-        "Ken Page",
-        "Edward Ivory"
-      ],
-      "rank": 10,
-      "id": "tt0107688",
-      "name": "Pesadilla antes de Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pqFPpQ77VZ0moRgRRsxx7p39CS3.jpg",
-      "rating": 7.86,
-      "year": 1993,
       "days": null,
       "trend": {
         "dir": "same",
@@ -373,5 +374,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-10T01:39:27.711Z"
+  "rankingUpdatedAt": "2026-12-11T05:40:15.368Z"
 }

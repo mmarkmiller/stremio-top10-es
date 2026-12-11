@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "hbo",
   "list": "movie",
-  "date": "202612100559",
+  "date": "202612110751",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,8 +31,43 @@
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.789,
+      "rating": 7.788,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
+      "runtime": "167 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem",
+        "Josh Brolin",
+        "Austin Butler",
+        "Florence Pugh",
+        "Dave Bautista"
+      ],
+      "rank": 2,
+      "id": "tt15239678",
+      "name": "Dune: Parte dos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+      "rating": 8.145,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -63,12 +98,46 @@
         "Hudson Meek",
         "Anne Gee Byrd"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-      "rating": 6.951,
+      "rating": 6.947,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Allison (Pugh) es una joven cuya vida se desmorona tras su participación en un accidente mortal. En los años siguientes, será la improbable relación que establece con su posible suegro (Freeman) la que le ayudará a vivir una vida que merezca la pena.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bLZ1WGb59JXFRYRFgknOwwiPJ0l.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nvurrzIVmtuafE8uL2v0Iwsyxso.png",
+      "runtime": "128 min",
+      "director": [
+        "Zach Braff"
+      ],
+      "cast": [
+        "Florence Pugh",
+        "Morgan Freeman",
+        "Molly Shannon",
+        "Celeste O'Connor",
+        "Chinaza Uche",
+        "Zoe Lister-Jones",
+        "Nichelle Hines",
+        "Toby Onwumere"
+      ],
+      "rank": 4,
+      "id": "tt14153080",
+      "name": "Una buena persona",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gEdO8nhhn7tLPWHDd6I61imUfg0.jpg",
+      "rating": 6.977,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -99,11 +168,11 @@
         "Hannah Gross",
         "Anna Baryshnikov"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt33071426",
       "name": "El drama",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zgfBYGYCNcOZ51JDbr6tm45H8y0.jpg",
-      "rating": 6.908,
+      "rating": 6.91,
       "year": 2026,
       "days": null,
       "trend": {
@@ -113,142 +182,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+      "description": "Las meticulosas habilidades de un talentoso afinador de pianos le llevan a descubrir una inesperada aptitud para abrir cajas fuertes, lo que pone su vida patas arriba.",
       "genres": [
-        "Ciencia ficción",
-        "Aventura"
+        "Crimen",
+        "Romance",
+        "Música"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
-      "runtime": "167 min",
+      "background": "https://image.tmdb.org/t/p/w1280/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4JmGZIWUQfCGvxT1ueKeVz0707c.png",
+      "runtime": "109 min",
       "director": [
-        "Denis Villeneuve"
+        "Daniel Roher"
       ],
       "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Rebecca Ferguson",
-        "Javier Bardem",
-        "Josh Brolin",
-        "Austin Butler",
-        "Florence Pugh",
-        "Dave Bautista"
-      ],
-      "rank": 4,
-      "id": "tt15239678",
-      "name": "Dune: Parte dos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "rating": 8.147,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La intensa relación entre la cantante de pop Mary y Sam, una antigua amiga suya, diseñadora de moda, que se vuelven a reunir tras la necesidad de la primera de un vestido para su nueva gira de conciertos.",
-      "genres": [
-        "Música",
-        "Suspense",
-        "Drama",
-        "Terror"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pRrH098VPYiUtDwKOm2mVXVQZdf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8MHiD5Yig3Atm5SkbOcHF0azTSo.png",
-      "runtime": "112 min",
-      "director": [
-        "David Lowery"
-      ],
-      "cast": [
-        "Anne Hathaway",
-        "Michaela Coel",
-        "Hunter Schafer",
-        "FKA twigs",
-        "Sian Clifford",
-        "Kaia Gerber",
-        "Alba Baptista",
-        "Atheena Frizzell"
-      ],
-      "rank": 5,
-      "id": "tt27200708",
-      "name": "Mother Mary",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d4CWItPJIjdnnRsao1DPBO3u5AD.jpg",
-      "rating": 5.722,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "\"Divergente\" es la historia de una sociedad que se divide en cinco categorías: Verdad, Abnegación, Osadía, Cordialidad y Erudición. Todos los miembros de esta sociedad tienen que elegir a una edad temprana, los dieciséis años, a qué bando creen pertenecer, atendiendo a sus virtudes personales más destacadas. En este dilema se encuentra la protagonista, Beatrice, que sorprende a todos sus allegados y amigos con la decisión que toma. Beatrice, que pasa a llamarse más tarde Tris, tiene que buscar su lugar adecuado, pero ella no es como el resto. Guarda un secreto que podría ser definitivo para mantener el orden social descrito y también para salvar su propia vida.",
-      "genres": [
-        "Acción",
-        "Aventura",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ipikQozG6cAtLqhaFqRneA0LI4o.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/x5ugXdxdYxC559jk18wuz72fHWB.png",
-      "runtime": "139 min",
-      "director": [
-        "Neil Burger"
-      ],
-      "cast": [
-        "Shailene Woodley",
-        "Theo James",
-        "Ashley Judd",
-        "Jai Courtney",
-        "Ray Stevenson",
-        "Zoë Kravitz",
-        "Miles Teller",
-        "Tony Goldwyn"
+        "Leo Woodall",
+        "Dustin Hoffman",
+        "ליאור רז",
+        "Havana Rose Liu",
+        "Tovah Feldshuh",
+        "Gil Cohen",
+        "Nissan Sakira",
+        "Alisen Richmond-Peck"
       ],
       "rank": 6,
-      "id": "tt1840309",
-      "name": "Divergente",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngZAyR0qlTjcQ2IxONBQ3krxNDm.jpg",
-      "rating": 6.895,
-      "year": 2014,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Jess Aarons, un chico que se siente extraño tanto en el colegio como en su propia casa, se ha entrenado durante todo el verano para correr una carrera; pero llega al colegio Leslie Burke y le gana. A pesar de ello, pronto se hacen amigos. Leslie, aficionada a contar fantásticas y mágicas historias, le abre a Jess las puertas de un mundo dominado por la imaginación. A Jess le gusta dibujar, pero nunca había compartido esa afición con nadie. Los dos crean el reino secreto de Terabithia, un lugar mágico cuya entrada sólo ellos conocen. Allí reinan, luchan contra el Maestro Oscuro y sus criaturas y trazan planes para vengarse de los compañeros prepotentes del colegio.",
-      "genres": [
-        "Aventura",
-        "Drama",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sqpFZaPi3VSXDRRz4gRFlHfrYKy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oRrloEfGBSM5GfiHR88onkfdyfI.png",
-      "runtime": "95 min",
-      "director": [
-        "Gábor Csupó"
-      ],
-      "cast": [
-        "Josh Hutcherson",
-        "AnnaSophia Robb",
-        "Zooey Deschanel",
-        "Robert Patrick",
-        "Bailee Madison",
-        "Kate Butler",
-        "Devon Wood",
-        "Emma Fenton"
-      ],
-      "rank": 7,
-      "id": "tt0398808",
-      "name": "Un puente hacia Terabithia",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mL5Tpzxqr9hb5zwbnN3DRzVKyuY.jpg",
-      "rating": 7.358,
-      "year": 2007,
+      "id": "tt33296751",
+      "name": "Un talento único",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9cKbuFsddhNR6C8ZshNWqqVj3di.jpg",
+      "rating": 7.531,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -278,7 +239,7 @@
         "Robbie Coltrane",
         "Maggie Smith"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt0241527",
       "name": "Harry Potter y la piedra filosofal",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
@@ -292,32 +253,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Hirayama parece totalmente satisfecho con su sencilla vida de limpiador de retretes en Tokio. Fuera de su estructurada rutina diaria, disfruta de su pasión por la música y los libros. Le encantan los árboles y les hace fotos. Una serie de encuentros inesperados revelan poco a poco más de su pasado.",
+      "description": "Un equipo del FBI debe enfrentarse a una banda de criminales expertos en magia. Ellos son 'los cuatro jinetes', un grupo formado por los mejores ilusionistas del mundo, dedicado a realizar grandes robos contra hombres de negocios corruptos. Su gran golpe es pasar desapercibidos para hacer llover el dinero robado a su público. En un mundo de magia y espectáculo, nada es lo que parece.",
       "genres": [
-        "Drama"
+        "Suspense",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hjWxngV6tidwDkfJDEgMjHD2KEz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gFDe4ZbHecsA0HALXUDtQ6jHYwX.png",
-      "runtime": "124 min",
+      "background": "https://image.tmdb.org/t/p/w1280/xEY0MV2jSQBz9iOJfCFvLTiPGMA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hSOyMqkIy9nN9jypcZWHzE8Dhgu.png",
+      "runtime": "115 min",
       "director": [
-        "Wim Wenders"
+        "Louis Leterrier"
       ],
       "cast": [
-        "役所広司",
-        "柄本時生",
-        "Arisa Nakano",
-        "山田 葵",
-        "麻生祐未",
-        "石川さゆり",
-        "Tomokazu Miura",
-        "田中泯"
+        "Jesse Eisenberg",
+        "Woody Harrelson",
+        "Isla Fisher",
+        "Dave Franco",
+        "Mark Ruffalo",
+        "Mélanie Laurent",
+        "Morgan Freeman",
+        "Michael Caine"
       ],
-      "rank": 9,
-      "id": "tt27503384",
-      "name": "Días perfectos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/efnvsuEdkdwiWR7WyQ2QgcGt8mM.jpg",
-      "rating": 7.828,
-      "year": 2023,
+      "rank": 8,
+      "id": "tt1670345",
+      "name": "Ahora me ves…",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iN3fPrPLozgPDrHO1IILh1Cx0C3.jpg",
+      "rating": 7.323,
+      "year": 2013,
       "days": null,
       "trend": {
         "dir": "same",
@@ -326,34 +288,69 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Una extraña puerta aparece en el sótano de una tienda de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para intentar rescatarlo.",
+      "description": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
       "genres": [
-        "Terror",
-        "Misterio",
-        "Ciencia ficción"
+        "Aventura",
+        "Fantasía",
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/dqmMWNWfLnExDRpMtIMqI97GQFR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dIXAzWjRJC01j8yp3iRbcJYv8xE.png",
-      "runtime": "111 min",
+      "background": "https://image.tmdb.org/t/p/w1280/ua5EHfleb44L5hfHPs2BPqRAove.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n8cEyo80daKMgkz89vfYo9PCJcs.png",
+      "runtime": "179 min",
       "director": [
-        "Kane Parsons"
+        "Peter Jackson"
       ],
       "cast": [
-        "Chiwetel Ejiofor",
-        "Renate Reinsve",
-        "Finn Bennett",
-        "Lukita Maxwell",
-        "Mark Duplass",
-        "Avan Jogia",
-        "Robert Bobroczkyi",
-        "Ember Ambrose"
+        "Elijah Wood",
+        "Ian McKellen",
+        "Viggo Mortensen",
+        "Sean Astin",
+        "Ian Holm",
+        "Liv Tyler",
+        "Christopher Lee",
+        "Sean Bean"
+      ],
+      "rank": 9,
+      "id": "tt0120737",
+      "name": "El señor de los anillos: La comunidad del anillo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
+      "rating": 8.453,
+      "year": 2001,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un año después de despistar al FBI y conseguir la admiración del público con sus espectáculos mentales, los cuatro jinetes vuelven a la luz pública, pero un nuevo enemigo se propone arruinar su golpe más espectacular y peligroso hasta la fecha.",
+      "genres": [
+        "Crimen",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oFQilRMEq6yQbtMPxIYWpXeQ5ZN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/syyLyHINGhjxi566mTYhaPoEifA.png",
+      "runtime": "129 min",
+      "director": [
+        "Jon M. Chu"
+      ],
+      "cast": [
+        "Jesse Eisenberg",
+        "Mark Ruffalo",
+        "Woody Harrelson",
+        "Dave Franco",
+        "Daniel Radcliffe",
+        "Lizzy Caplan",
+        "Morgan Freeman",
+        "Jay Chou"
       ],
       "rank": 10,
-      "id": "tt26657236",
-      "name": "Backrooms",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
-      "rating": 6.979,
-      "year": 2026,
+      "id": "tt3110958",
+      "name": "Ahora me ves 2",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pjGt13AXXTLxvkmdF6SpA1feFOw.jpg",
+      "rating": 6.817,
+      "year": 2016,
       "days": null,
       "trend": {
         "dir": "same",
@@ -362,5 +359,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-10T01:39:27.711Z"
+  "rankingUpdatedAt": "2026-12-11T05:40:15.368Z"
 }

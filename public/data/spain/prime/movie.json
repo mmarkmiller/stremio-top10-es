@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "prime",
   "list": "movie",
-  "date": "202612100559",
+  "date": "202612110751",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,8 +31,79 @@
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.789,
+      "rating": 7.788,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
+      "runtime": "167 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem",
+        "Josh Brolin",
+        "Austin Butler",
+        "Florence Pugh",
+        "Dave Bautista"
+      ],
+      "rank": 2,
+      "id": "tt15239678",
+      "name": "Dune: Parte dos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+      "rating": 8.145,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Elvira, una presentadora de televisión de un programa de terror, viaja a Massachussets para recibir la herencia de su fallecida tía Morgana: una casa ruinosa, un perro y un libro de recetas. Poco después, encuentra una misteriosa carta...",
+      "genres": [
+        "Comedia",
+        "Fantasía",
+        "Terror"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/g80gHlqHbioKpYV4MLSo2Zn0hP1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9OXoi8nMHECL3gCoh8y5de1eJCG.png",
+      "runtime": "96 min",
+      "director": [
+        "James Signorelli"
+      ],
+      "cast": [
+        "Cassandra Peterson",
+        "William Morgan Sheppard",
+        "Daniel Greene",
+        "Edie McClurg",
+        "Susan Kellermann",
+        "Jeff Conaway",
+        "Ellen Dunning",
+        "Ira Heiden"
+      ],
+      "rank": 3,
+      "id": "tt0095088",
+      "name": "Elvira, la reina de las tinieblas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k3UaVqaernacRyKkvZd2NpqZdZJ.jpg",
+      "rating": 6.719,
+      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -63,11 +134,80 @@
         "Viola Davis",
         "Fionnula Flanagan"
       ],
-      "rank": 2,
+      "rank": 4,
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
       "rating": 6.9,
+      "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
+      "runtime": "135 min",
+      "director": [
+        "Nancy Meyers"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Jude Law",
+        "Jack Black",
+        "Eli Wallach",
+        "Edward Burns",
+        "Rufus Sewell",
+        "Miffy Englefield"
+      ],
+      "rank": 5,
+      "id": "tt0457939",
+      "name": "The Holiday (Vacaciones)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+      "rating": 7.097,
+      "year": 2006,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Allison (Pugh) es una joven cuya vida se desmorona tras su participación en un accidente mortal. En los años siguientes, será la improbable relación que establece con su posible suegro (Freeman) la que le ayudará a vivir una vida que merezca la pena.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bLZ1WGb59JXFRYRFgknOwwiPJ0l.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nvurrzIVmtuafE8uL2v0Iwsyxso.png",
+      "runtime": "128 min",
+      "director": [
+        "Zach Braff"
+      ],
+      "cast": [
+        "Florence Pugh",
+        "Morgan Freeman",
+        "Molly Shannon",
+        "Celeste O'Connor",
+        "Chinaza Uche",
+        "Zoe Lister-Jones",
+        "Nichelle Hines",
+        "Toby Onwumere"
+      ],
+      "rank": 6,
+      "id": "tt14153080",
+      "name": "Una buena persona",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gEdO8nhhn7tLPWHDd6I61imUfg0.jpg",
+      "rating": 6.977,
       "year": 2023,
       "days": null,
       "trend": {
@@ -99,11 +239,11 @@
         "Priya Kansara",
         "Mia Soteriou"
       ],
-      "rank": 3,
+      "rank": 7,
       "id": "tt12042730",
       "name": "Proyecto Salvación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.6,
+      "rating": 8.604,
       "year": 2026,
       "days": null,
       "trend": {
@@ -113,105 +253,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+      "description": "Las cinco hermanas Bennet han sido criadas por una madre obsesionada por encontrarles marido. Pero una de ellas, Lizzie, inteligente y con carácter, desea una vida con perspectivas más abiertas, un anhelo respaldado por su padre. Cuando el señor Bingley, un soltero rico, y su círculo de sofisticados amigos se instalan en una mansión vecina para pasar el verano, las Bennett se entusiasman con la posibilidad de encontrar pretendientes. En el baile de bienvenida, Lizzie conoce al apuesto y elegante señor Darcy, pero, a primera vista, le parece demasiado orgulloso y arrogante.",
       "genres": [
-        "Comedia",
+        "Drama",
         "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
-      "runtime": "135 min",
+      "background": "https://image.tmdb.org/t/p/w1280/x4OYcZVHggyZHOrvkCo2HH9kLkF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5Sb0buga1EaV0mDTuniU3c0fOWH.png",
+      "runtime": "127 min",
       "director": [
-        "Nancy Meyers"
+        "Joe Wright"
       ],
       "cast": [
-        "Cameron Diaz",
-        "Kate Winslet",
-        "Jude Law",
-        "Jack Black",
-        "Eli Wallach",
-        "Edward Burns",
-        "Rufus Sewell",
-        "Miffy Englefield"
+        "Keira Knightley",
+        "Matthew Macfadyen",
+        "Brenda Blethyn",
+        "Rosamund Pike",
+        "Carey Mulligan",
+        "Jena Malone",
+        "Talulah Riley",
+        "Donald Sutherland"
       ],
-      "rank": 4,
-      "id": "tt0457939",
-      "name": "The Holiday (Vacaciones)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.098,
-      "year": 2006,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
-      "genres": [
-        "Familia",
-        "Comedia",
-        "Acción",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qFpfbl1zKyZswhlHvHcwZWjSpz6.png",
-      "runtime": "114 min",
-      "director": [
-        "Adam Shankman"
-      ],
-      "cast": [
-        "Alan Ritchson",
-        "Arnold Schwarzenegger",
-        "Awkwafina",
-        "Michael Cyril Creighton",
-        "Liza Koshy",
-        "Kyle Mooney",
-        "Berkeley James",
-        "Jesmille Darbouze"
-      ],
-      "rank": 5,
-      "id": "tt16995302",
-      "name": "En busca del saco mágico",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
-      "rating": 6.493,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El vuelo comercial 298 que cubre la ruta de Nueva Orleans a Seattle acaba estrellándose y convirtiéndose en el centro de un escalofriante misterio sobrenatural. El motivo del accidente se desconoce hasta que se encuentran las grabaciones entre los restos. Lo que les sucedió a los pasajeros del vuelo 298 escapa totalmente a la razón humana...",
-      "genres": [
-        "Terror",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ce0RjYfcgzQeiT3PjaARWv5PVQO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gMEXx8iPpPkDazGwOtRusar3ndF.png",
-      "runtime": "85 min",
-      "director": [
-        "Steven Quale"
-      ],
-      "cast": [
-        "Tom Brittney",
-        "Holly White",
-        "Betsy Blue-English",
-        "Dane Whyte O'Hara",
-        "Kaja Chan",
-        "Georgina Leonidas",
-        "Hanneke Talbot",
-        "Anton Trendafilov"
-      ],
-      "rank": 6,
-      "id": "tt32315584",
-      "name": "Black Box: Vuelo 298",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aqYbvfF0BJGuK7r7CxBMd71QsDt.jpg",
-      "rating": 5.831,
-      "year": 2026,
+      "rank": 8,
+      "id": "tt0414387",
+      "name": "Orgullo y prejuicio",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oixzLjpyaLagLa8UREts1NiHr6F.jpg",
+      "rating": 8,
+      "year": 2005,
       "days": null,
       "trend": {
         "dir": "same",
@@ -242,7 +310,7 @@
         "Philip Seymour Hoffman",
         "Jeffrey Wright"
       ],
-      "rank": 7,
+      "rank": 9,
       "id": "tt1951265",
       "name": "Los Juegos del Hambre: Sinsajo - Parte 1",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wfLsciidZamFPeOb4FD8ywk1Q9c.jpg",
@@ -256,105 +324,35 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+      "description": "Ebenezer Scrooge es un hombre mezquino y desalmado. El día de Navidad se presentan en su casa los fantasmas de las Navidades Pasadas, Presentes y Futuras, que lo obligan a contemplar no sólo los errores que ha cometido, sino las consecuencias que su conducta tendrá en el futuro. Esa visión cambia el corazón del viejo Scrooge que intentará reparar todo el mal que ha hecho antes de que sea demasiado tarde. Adaptación televisiva del famoso relato del escritor inglés Charles Dickens.",
       "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
-      "runtime": "167 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Rebecca Ferguson",
-        "Javier Bardem",
-        "Josh Brolin",
-        "Austin Butler",
-        "Florence Pugh",
-        "Dave Bautista"
-      ],
-      "rank": 8,
-      "id": "tt15239678",
-      "name": "Dune: Parte dos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "rating": 8.147,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
-      "genres": [
-        "Comedia",
-        "Romance",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2XMBZCDjHRShdEhUC5btOJazCos.png",
-      "runtime": "135 min",
-      "director": [
-        "Richard Curtis"
-      ],
-      "cast": [
-        "Hugh Grant",
-        "Alan Rickman",
-        "Emma Thompson",
-        "Liam Neeson",
-        "Martine McCutcheon",
-        "Colin Firth",
-        "Bill Nighy",
-        "Laura Linney"
-      ],
-      "rank": 9,
-      "id": "tt0314331",
-      "name": "Love Actually",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.098,
-      "year": 2003,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Elvira, una presentadora de televisión de un programa de terror, viaja a Massachussets para recibir la herencia de su fallecida tía Morgana: una casa ruinosa, un perro y un libro de recetas. Poco después, encuentra una misteriosa carta...",
-      "genres": [
-        "Comedia",
+        "Drama",
         "Fantasía",
-        "Terror"
+        "Película de TV",
+        "Familia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/g80gHlqHbioKpYV4MLSo2Zn0hP1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9OXoi8nMHECL3gCoh8y5de1eJCG.png",
-      "runtime": "96 min",
+      "background": "https://image.tmdb.org/t/p/w1280/1WQ4bHXzS7DpGppkS2PcpFvpY7T.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/y0uTa08INmSD0q1Vafw5V5YMjdH.png",
+      "runtime": "100 min",
       "director": [
-        "James Signorelli"
+        "Clive Donner"
       ],
       "cast": [
-        "Cassandra Peterson",
-        "William Morgan Sheppard",
-        "Daniel Greene",
-        "Edie McClurg",
-        "Susan Kellermann",
-        "Jeff Conaway",
-        "Ellen Dunning",
-        "Ira Heiden"
+        "George C. Scott",
+        "Roger Rees",
+        "David Warner",
+        "Susannah York",
+        "Edward Woodward",
+        "Angela Pleasence",
+        "Michael Carter",
+        "Anthony Walters"
       ],
       "rank": 10,
-      "id": "tt0095088",
-      "name": "Elvira, la reina de las tinieblas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k3UaVqaernacRyKkvZd2NpqZdZJ.jpg",
-      "rating": 6.717,
-      "year": 1988,
+      "id": "tt0087056",
+      "name": "Un cuento de navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uRTI1i5X7UfTjOu6hW4SWcwVas3.jpg",
+      "rating": 7.486,
+      "year": 1984,
       "days": null,
       "trend": {
         "dir": "same",
@@ -363,5 +361,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-10T01:39:27.711Z"
+  "rankingUpdatedAt": "2026-12-11T05:40:15.368Z"
 }

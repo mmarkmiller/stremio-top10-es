@@ -2,8 +2,40 @@
   "country": "spain",
   "key": "netflix",
   "list": "series",
-  "date": "202612100559",
+  "date": "202612110751",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "El asesinato de su hija sume a Patsy y John Ramsey en el duelo y el escrutinio público. Mientras, los errores, las disputas y el acoso mediático lastran la investigación.",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7nT7epZZjHwfy863HhVJH2c0IoI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tsEOVmkWkBs8tU6m6du9TcICaMd.png",
+      "director": [],
+      "cast": [
+        "Melissa McCarthy",
+        "Clive Owen",
+        "Emily Mitchell",
+        "Garrett Hedlund",
+        "Alison Pill",
+        "Shea Whigham",
+        "Owen Teague",
+        "Clifton Collins Jr."
+      ],
+      "rank": 1,
+      "id": "tt31614143",
+      "name": "El asesinato de JonBenét Ramsey",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bKS2r1QxG3X7rOK9btOEKQhKx8w.jpg",
+      "rating": 6.8,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
@@ -24,11 +56,45 @@
         "Louisa Krause",
         "Nnamdi Asomugha"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-      "rating": 7.998,
+      "rating": 8,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/p3oeSyi6REvOEjFigVx6W182xMs.png",
+      "director": [
+        "Mateusz Rakowicz",
+        "Marek Lechki"
+      ],
+      "cast": [
+        "Borys Szyc",
+        "Filip Pławiak",
+        "Anita Szepelska",
+        "Artur Kujawa",
+        "Ryszard Kakietek",
+        "Michał Pietrzak",
+        "Michał Felczak",
+        "Jacek Poniedziałek"
+      ],
+      "rank": 3,
+      "id": "tt38681839",
+      "name": "Motín",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yi2ED8VP41XabB860wr4JVXciAc.jpg",
+      "rating": 6.429,
       "year": 2026,
       "days": null,
       "trend": {
@@ -53,11 +119,11 @@
         "J. D. Pardo",
         "Marcia Gay Harden"
       ],
-      "rank": 2,
+      "rank": 4,
       "id": "tt37433759",
       "name": "Trinity",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "rating": 6,
+      "rating": 6.03,
       "year": 2026,
       "days": null,
       "trend": {
@@ -84,11 +150,39 @@
         "Louis Partridge",
         "Rhea Norwood"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt36475261",
       "name": "Orgullo y prejuicio",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
       "rating": 5.7,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
+      "director": [],
+      "cast": [
+        "Ivan Massagué",
+        "Mónica López",
+        "Miquel Fernández",
+        "Carlos Cuevas",
+        "Joana Vilapuig"
+      ],
+      "rank": 6,
+      "id": "tt38483587",
+      "name": "Génesis",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
+      "rating": 6.571,
       "year": 2026,
       "days": null,
       "trend": {
@@ -115,11 +209,11 @@
         "Andrew Buchan",
         "Ella Lily Hyland"
       ],
-      "rank": 4,
+      "rank": 7,
       "id": "tt27995113",
       "name": "Palomas negras",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
-      "rating": 7.07,
+      "rating": 7.06,
       "year": 2024,
       "days": null,
       "trend": {
@@ -129,58 +223,24 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
+      "description": "A comienzos del siglo XX, una mujer de espíritu independiente separa a dos hermanos y desencadena una historia que marcará a dos generaciones.",
       "genres": [
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
+      "background": "https://image.tmdb.org/t/p/w1280/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kJgMYKXKreT6Lg0yWMhT7PfMqXA.png",
       "director": [],
       "cast": [
-        "Ivan Massagué",
-        "Mónica López",
-        "Miquel Fernández",
-        "Carlos Cuevas",
-        "Joana Vilapuig"
+        "Florence Pugh",
+        "Christopher Abbott",
+        "Mike Faist"
       ],
-      "rank": 5,
-      "id": "tt38483587",
-      "name": "Génesis",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
-      "rating": 6.571,
+      "rank": 8,
+      "id": "tt21097264",
+      "name": "Al este del Edén",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pPVwSNnIHiSmNzGUHMPGLRqMxW0.jpg",
+      "rating": 7.7,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Inspirado por las aventuras de Arsène Lupin, el ladrón de guante blanco Assane Diop se propone vengar la injusticia sufrida por su padre a manos de una familia rica.",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/aY7zv2pfk9H0QxaaL3PBjvalbKQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o01qTKBWHyYmXDaszRoDoKyA4Is.png",
-      "director": [],
-      "cast": [
-        "Omar Sy",
-        "Ludivine Sagnier",
-        "Antoine Gouy",
-        "Soufiane Guerrab",
-        "Shirine Boutella",
-        "Théo Christine",
-        "Laïka Blanc-Francard"
-      ],
-      "rank": 6,
-      "id": "tt2531336",
-      "name": "Lupin",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg",
-      "rating": 7.681,
-      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -207,11 +267,11 @@
         "Tamara Smart",
         "Levi Chrisopulos"
       ],
-      "rank": 7,
+      "rank": 9,
       "id": "tt12324366",
       "name": "Percy Jackson y los dioses del Olimpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-      "rating": 7.264,
+      "rating": 7.3,
       "year": 2023,
       "days": null,
       "trend": {
@@ -221,94 +281,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En un futuro sin sol donde los humanos se convierten en plantas para crear oxígeno, un joven desesperado inicia la transformación... y destapa una conspiración muy arraigada.",
-      "genres": [
-        "Animación",
-        "Drama",
-        "Sci-Fi & Fantasy",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
-      "director": [],
-      "cast": [
-        "Koki Uchiyama",
-        "Minako Kotobuki",
-        "Junya Enoki",
-        "Aya Endo",
-        "Kiyomitsu Mizuuchi"
-      ],
-      "rank": 8,
-      "id": "tt43613803",
-      "name": "Fool Night",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-      "rating": 8.433,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando Eddie hereda la finca de su aristocrática familia, descubre que alberga una enorme plantación de marihuana... y que sus propietarios no piensan marcharse.",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4wqf7y9Q6Qfia3wJh83kEt0JRb0.png",
-      "director": [],
-      "cast": [
-        "Theo James",
-        "Kaya Scodelario",
-        "Daniel Ings",
-        "Joely Richardson",
-        "Vinnie Jones",
-        "Giancarlo Esposito",
-        "Benedetta Porcaroli"
-      ],
-      "rank": 9,
-      "id": "tt13210838",
-      "name": "The Gentlemen: La serie",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ia3jqovfKDRlIwbXjiWY6mKUA18.jpg",
-      "rating": 7.9,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En el tranquilo pueblo de Pazos, Aniceto y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo, lo que le lleva al hospital a luchar por su vida. Elías, un sargento de la Guardia Civil, está convencido de que Aniceto es el autor del crimen.",
+      "description": "Inspirado por las aventuras de Arsène Lupin, el ladrón de guante blanco Assane Diop se propone vengar la injusticia sufrida por su padre a manos de una familia rica.",
       "genres": [
         "Crimen",
-        "Misterio",
-        "Drama"
+        "Drama",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/93KTDcYWWcDmzayWig9qPKq5J9z.png",
+      "background": "https://image.tmdb.org/t/p/w1280/aY7zv2pfk9H0QxaaL3PBjvalbKQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o01qTKBWHyYmXDaszRoDoKyA4Is.png",
       "director": [],
       "cast": [
-        "Tristán Ulloa",
-        "Carlos Blanco",
-        "Fer Fraga",
-        "Miguel Borines",
-        "Marta Nieto",
-        "Verónica Sánchez",
-        "Fernando Guillén Cuervo",
-        "Nacho Fresneda"
+        "Omar Sy",
+        "Ludivine Sagnier",
+        "Antoine Gouy",
+        "Soufiane Guerrab",
+        "Shirine Boutella",
+        "Théo Christine",
+        "Laïka Blanc-Francard"
       ],
       "rank": 10,
-      "id": "tt38707741",
-      "name": "El crimen de Pazos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
-      "rating": 6.286,
-      "year": 2026,
+      "id": "tt2531336",
+      "name": "Lupin",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg",
+      "rating": 7.681,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -317,5 +313,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-10T01:39:27.711Z"
+  "rankingUpdatedAt": "2026-12-11T05:40:15.368Z"
 }

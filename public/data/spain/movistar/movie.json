@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "movistar",
   "list": "movie",
-  "date": "202612100559",
+  "date": "202612110751",
   "entries": [
     {
       "artworkVersion": 4,
@@ -30,7 +30,73 @@
       "id": "tt33451014",
       "name": "El ser querido",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-      "rating": 7.053,
+      "rating": 7.045,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El 30 de diciembre del 2000, un grupo de amigos se disponen a ascender el Balandrau. El sol acompaña a los montañeros hasta que, en cuestión de minutos, todo cambia. Una ventisca imprevisible desencadena la peor de las tormentas de la historia de los Pirineos.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jU3R3buyT08P7jTnLy8RYYdQqoh.jpg",
+      "runtime": "106 min",
+      "director": [
+        "Fernando Trullols"
+      ],
+      "cast": [
+        "Álvaro Cervantes",
+        "Marc Martínez",
+        "Bruna Cusí",
+        "Anna Moliner",
+        "Pep Ambròs",
+        "Eduardo Lloveras",
+        "Francesc Garrido",
+        "Àgata Roca"
+      ],
+      "rank": 2,
+      "id": "tt35933404",
+      "name": "Balandrau, viento salvaje",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hIrew3FzpIiUrSrYjRbqFfFLYzY.jpg",
+      "rating": 7,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Alejandro, un gurú de la seducción que triunfa en Internet, asume el reto ante sus seguidores de conquistar en tres días a Mariela, comediante feminista y su máxima rival en las redes.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "logo": "https://image.tmdb.org/t/p/w500/9yCMfWwUJDqNGCxbJU3N0iryqzs.png",
+      "runtime": "85 min",
+      "director": [
+        "Joaquín Mazón"
+      ],
+      "cast": [
+        "Juan Dávila",
+        "Susana Abaitua",
+        "Conchi Albiñana Espejo",
+        "Óscar Lasarte",
+        "Jany Collado",
+        "Paula García Sabio",
+        "Beth Cohen"
+      ],
+      "rank": 3,
+      "id": "tt38991398",
+      "name": "El último mono",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ci9TmfbUjtodIzdKYhMLMmbFNGf.jpg",
+      "rating": 10,
       "year": 2026,
       "days": null,
       "trend": {
@@ -62,12 +128,77 @@
         "Viola Davis",
         "Fionnula Flanagan"
       ],
-      "rank": 2,
+      "rank": 4,
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
       "rating": 6.9,
       "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Familia"
+      ],
+      "runtime": "14 min",
+      "director": [
+        "Sophia Birdsell"
+      ],
+      "cast": [
+        "Juliana Manaro",
+        "Emma Morales",
+        "Autumn Capelli",
+        "Amelia Orozco-Irizarry",
+        "Angie Peck",
+        "Adam Perin",
+        "Sher Schreiber"
+      ],
+      "rank": 5,
+      "id": "tt43714609",
+      "name": "ALIVE",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xPIFf2Xtl4icyGeQdJCyEGe5R7F.jpg",
+      "rating": 9,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Las cinco hermanas Bennet han sido criadas por una madre obsesionada por encontrarles marido. Pero una de ellas, Lizzie, inteligente y con carácter, desea una vida con perspectivas más abiertas, un anhelo respaldado por su padre. Cuando el señor Bingley, un soltero rico, y su círculo de sofisticados amigos se instalan en una mansión vecina para pasar el verano, las Bennett se entusiasman con la posibilidad de encontrar pretendientes. En el baile de bienvenida, Lizzie conoce al apuesto y elegante señor Darcy, pero, a primera vista, le parece demasiado orgulloso y arrogante.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/x4OYcZVHggyZHOrvkCo2HH9kLkF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5Sb0buga1EaV0mDTuniU3c0fOWH.png",
+      "runtime": "127 min",
+      "director": [
+        "Joe Wright"
+      ],
+      "cast": [
+        "Keira Knightley",
+        "Matthew Macfadyen",
+        "Brenda Blethyn",
+        "Rosamund Pike",
+        "Carey Mulligan",
+        "Jena Malone",
+        "Talulah Riley",
+        "Donald Sutherland"
+      ],
+      "rank": 6,
+      "id": "tt0414387",
+      "name": "Orgullo y prejuicio",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oixzLjpyaLagLa8UREts1NiHr6F.jpg",
+      "rating": 8,
+      "year": 2005,
       "days": null,
       "trend": {
         "dir": "same",
@@ -98,11 +229,11 @@
         "Bill Nighy",
         "Laura Linney"
       ],
-      "rank": 3,
+      "rank": 7,
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.098,
+      "rating": 7.099,
       "year": 2003,
       "days": null,
       "trend": {
@@ -112,33 +243,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Las cinco hermanas Bennet han sido criadas por una madre obsesionada por encontrarles marido. Pero una de ellas, Lizzie, inteligente y con carácter, desea una vida con perspectivas más abiertas, un anhelo respaldado por su padre. Cuando el señor Bingley, un soltero rico, y su círculo de sofisticados amigos se instalan en una mansión vecina para pasar el verano, las Bennett se entusiasman con la posibilidad de encontrar pretendientes. En el baile de bienvenida, Lizzie conoce al apuesto y elegante señor Darcy, pero, a primera vista, le parece demasiado orgulloso y arrogante.",
+      "description": "Hae-Joon, un veterano detective, investiga la sospechosa muerte de un hombre en la cima de una montaña. Pronto, comenzará a sospechar de Sore, la mujer del difunto, mientras la atracción que siente por ella le desestabilizará.",
       "genres": [
-        "Drama",
+        "Suspense",
+        "Misterio",
         "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/x4OYcZVHggyZHOrvkCo2HH9kLkF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5Sb0buga1EaV0mDTuniU3c0fOWH.png",
-      "runtime": "127 min",
+      "background": "https://image.tmdb.org/t/p/w1280/A1bWhTFQKkhF1yhSKWosSyzn2Hp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2gs8jexTpsN6OkIgpwVYUmsnoWY.png",
+      "runtime": "138 min",
       "director": [
-        "Joe Wright"
+        "Park Chan-wook"
       ],
       "cast": [
-        "Keira Knightley",
-        "Matthew Macfadyen",
-        "Brenda Blethyn",
-        "Rosamund Pike",
-        "Carey Mulligan",
-        "Jena Malone",
-        "Talulah Riley",
-        "Donald Sutherland"
+        "汤唯",
+        "박해일",
+        "이정현",
+        "고경표",
+        "박용우",
+        "김신영",
+        "정영숙",
+        "Yoo Seung-mok"
       ],
-      "rank": 4,
-      "id": "tt0414387",
-      "name": "Orgullo y prejuicio",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oixzLjpyaLagLa8UREts1NiHr6F.jpg",
-      "rating": 8.049,
-      "year": 2005,
+      "rank": 8,
+      "id": "tt12477480",
+      "name": "Decision to Leave",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/z9Tk2tkXL2zmbAuYr8staL0SZWO.jpg",
+      "rating": 7.319,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -147,177 +279,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El magnate Zsa-zsa Korda es un rico empresario europeo que se ve envuelto en una trama de espionaje junto a su hija Liesl, una monja con la que mantiene una relación difícil y a la quiere dejar el negocio familiar.",
-      "genres": [
-        "Comedia",
-        "Aventura",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bajke0ThKJ2V2iHE9DDYOJGdS7a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wmgwKcaUSSc7JNd14aTpGBbEXxx.png",
-      "runtime": "102 min",
-      "director": [
-        "Wes Anderson"
-      ],
-      "cast": [
-        "Benicio del Toro",
-        "Mia Threapleton",
-        "Michael Cera",
-        "Riz Ahmed",
-        "Tom Hanks",
-        "Bryan Cranston",
-        "Mathieu Amalric",
-        "Richard Ayoade"
-      ],
-      "rank": 5,
-      "id": "tt30840798",
-      "name": "La trama fenicia",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ts8IjoVDPH4wTlhZOm8owNlPhs4.jpg",
-      "rating": 6.531,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La historia real de John Davidson. Diagnosticado con Tourette a los 15 años, señalado como loco por sus compañeros, luchó con una condición que pocos habían presenciado. Ya adulto, hizo campaña en favor del síndrome de Tourette .",
-      "genres": [
-        "Drama",
-        "Historia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fe6kkxaxn0mCU2gl1vfU44IYWsy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/94OyBY2Ldowi8BYjk9jrM3PM7xI.png",
-      "runtime": "120 min",
-      "director": [
-        "Kirk Jones"
-      ],
-      "cast": [
-        "Robert Aramayo",
-        "Maxine Peake",
-        "Peter Mullan",
-        "Shirley Henderson",
-        "Scott Ellis Watson",
-        "David Carlyle",
-        "Francesco Piacentini-Smith",
-        "Somerled Campbell"
-      ],
-      "rank": 6,
-      "id": "tt31514146",
-      "name": "Incontrolable (I Swear)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zKv4nZRFg84yuBtnaY8MdNf67Zr.jpg",
-      "rating": 8.291,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un ex revolucionario, tras años apartado de la lucha, se ve obligado a volver a la acción para enfrentar a viejos enemigos en un ambiente cargado de tensión política, racismo y violencia militar... Adaptación modernizada de la novela 'Vineland', de Thomas Pynchon (1990), sobre los movimientos radicales de los años sesenta.",
+      "description": "El misterioso y atractivo Nikolai es el chófer de una importante familia mafiosa de Europa Oriental. Semyon, el jefe del clan, detrás de una sonrisa encantadora, esconde una naturaleza fría y cruel. La estabilidad familiar se tambalea por culpa de Kirill, su alocado hijo, que hace más caso a Nikolai que a su propio padre. La vida de Nikolai cambia de golpe cuando conoce a Anna, una comadrona que trabaja en un hospital de Londres. Anna, muy afectada por la muerte en el parto de una adolescente, decide buscar a la familia sirviéndose del diario que la chica dejó escrito en ruso. Lo malo es que sus indagaciones desencadenan la ira de los mafiosos.",
       "genres": [
         "Suspense",
         "Crimen",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zpEWFNqoN8Qg1SzMMHmaGyOBTdW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qHtncEb6Zv9TXr40D2nn4xoy3ZI.png",
-      "runtime": "162 min",
-      "director": [
-        "Paul Thomas Anderson"
-      ],
-      "cast": [
-        "Leonardo DiCaprio",
-        "Sean Penn",
-        "Chase Infiniti",
-        "Benicio del Toro",
-        "Regina Hall",
-        "Teyana Taylor",
-        "Wood Harris",
-        "Tony Goldwyn"
-      ],
-      "rank": 7,
-      "id": "tt30144839",
-      "name": "Una batalla tras otra",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iZ1499F6hYxDxiqioy8oSUaxipG.jpg",
-      "rating": 7.34,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Jeanne y Simon Marwan son dos mellizos cuya madre, que lleva mucho tiempo sin hablar, está a punto de morir. Pero, antes del fatal desenlace, les da dos cartas que deben ser entregadas a un padre al que creían muerto y a un hermano cuya existencia desconocían. Ambos emprenderán un viaje al Líbano para localizarlos y encontrar respuestas a su existencia. Basada en una obra de teatro de Wajdi Mouawad.",
-      "genres": [
-        "Drama",
-        "Bélica",
         "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/f3ATwil5vmUeTsogBaMEKbBYBth.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hZNpAbwQE1HayPhYenDw69yMa8g.png",
-      "runtime": "131 min",
+      "background": "https://image.tmdb.org/t/p/w1280/1ckHUJ6ztq5XJRKM2nIAW0UjJNH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yjuVJJJISCGm679ZcUlFxg9ssUZ.png",
+      "runtime": "101 min",
       "director": [
-        "Denis Villeneuve"
+        "David Cronenberg"
       ],
       "cast": [
-        "Lubna Azabal",
-        "Mélissa Désormeaux-Poulin",
-        "Maxim Gaudette",
-        "Rémy Girard",
-        "Allen Altman",
-        "Abdelghafour Elaaziz",
-        "Dominique Briand",
-        "Frédéric Paquet"
-      ],
-      "rank": 8,
-      "id": "tt1255953",
-      "name": "Incendios",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rA40sUH6bHD5pAJ1jOcJFZPhlOe.jpg",
-      "rating": 8.1,
-      "year": 2010,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un trabajador encuentra ocasionalmente unas gafas que permiten ver a las personas en su aspecto auténtico, así descubrirá que importantes personajes de la política y social son en realidad extraterrestres. Durante su particular cruzada podrá observar como esta raza alienígena ha llenado el mundo de mensajes subliminales que pretenden convertir a los humanos en una especie esclava.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bwyLycDaQdS3rS4crpbYssYLJRy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/924JAkvCuwrsyxqNAn9nxdfhz6S.png",
-      "runtime": "93 min",
-      "director": [
-        "John Carpenter"
-      ],
-      "cast": [
-        "Roddy Piper",
-        "Keith David",
-        "Meg Foster",
-        "George Buck Flower",
-        "Peter Jason",
-        "Raymond St. Jacques",
-        "Jason Robards III",
-        "John Lawrence"
+        "Viggo Mortensen",
+        "Naomi Watts",
+        "Vincent Cassel",
+        "Armin Mueller-Stahl",
+        "Sinéad Cusack",
+        "Donald Sumpter",
+        "Jerzy Skolimowski",
+        "Josef Altin"
       ],
       "rank": 9,
-      "id": "tt0096256",
-      "name": "Están vivos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/KI0X2vFzWOaMF32TnW6zIpronv.jpg",
-      "rating": 7.31,
-      "year": 1988,
+      "id": "tt0765443",
+      "name": "Promesas del este",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7VXya7414oHrpeZKkslNQ7BMcg9.jpg",
+      "rating": 7.3,
+      "year": 2007,
       "days": null,
       "trend": {
         "dir": "same",
@@ -326,34 +315,35 @@
     },
     {
       "artworkVersion": 4,
-      "description": "William Harford es un respetable médico neoyorquino cuya vida parece ir muy bien: está casado con una preciosa mujer, tiene una hija y tiene un trabajo que le gusta. Pero, al día siguiente de asistir a una fiesta, su esposa Alice le habla de unas fantasías eróticas y de cómo estuvo a punto de romper su matrimonio por un desconocido. Abrumado por esta confesión, acaba entrando en un local, donde un antiguo compañero le habla de una congregación secreta dedicada al hedonismo y al placer sin límites. A partir de entonces un mundo dominado por el sexo y el erotismo se abre ante él.",
+      "description": "El militar Markus debe regresar a casa con su hija adolescente, Mathilde, cuando su esposa muere en un trágico accidente de tren. Todo parece ser a causa de la mala suerte, hasta que Otto, experto en matemáticas y también pasajero de tren siniestrado, aparece con sus dos excéntricos colegas, Lennart y Emmenthaler. Otto está convencido de que alguien está detrás de todo esto.",
       "genres": [
+        "Acción",
+        "Comedia",
         "Drama",
-        "Suspense",
-        "Misterio"
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/cAZ87S5bONxKMMAlPxK8LZvdOcm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iGP5p7wIVr09DucjtuNdTkCjBsT.png",
-      "runtime": "159 min",
+      "background": "https://image.tmdb.org/t/p/w1280/oZYUrxvgFZ0CmBrsL37Oiw4oRlN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4LrwMoliI4c52dRfha6zPJRlSjh.png",
+      "runtime": "116 min",
       "director": [
-        "Stanley Kubrick"
+        "Anders Thomas Jensen"
       ],
       "cast": [
-        "Tom Cruise",
-        "Nicole Kidman",
-        "Sydney Pollack",
-        "Marie Richardson",
-        "Rade Šerbedžija",
-        "Todd Field",
-        "Vinessa Shaw",
-        "Alan Cumming"
+        "Mads Mikkelsen",
+        "Nikolaj Lie Kaas",
+        "Lars Brygmann",
+        "Nicolas Bro",
+        "Andrea Heick Gadeberg",
+        "Gustav Lindh",
+        "Roland Møller",
+        "Albert Rudbeck Lindhardt"
       ],
       "rank": 10,
-      "id": "tt0120663",
-      "name": "Eyes Wide Shut",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yPRAwhPyB0njl6hnuu3LG2iP9Nb.jpg",
-      "rating": 7.481,
-      "year": 1999,
+      "id": "tt11655202",
+      "name": "Jinetes de la justicia",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2SfoAbAcXCcNb1V3GpPPJG6OLFB.jpg",
+      "rating": 7.264,
+      "year": 2020,
       "days": null,
       "trend": {
         "dir": "same",
@@ -362,5 +352,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-10T01:39:27.711Z"
+  "rankingUpdatedAt": "2026-12-11T05:40:15.368Z"
 }

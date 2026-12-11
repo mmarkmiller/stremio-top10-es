@@ -2,37 +2,106 @@
   "country": "spain",
   "key": "global",
   "list": "movie",
-  "date": "202612100559",
+  "date": "202612110751",
   "entries": [
     {
       "artworkVersion": 4,
-      "description": "En un mundo postapocalíptico, un virus aniquila a prácticamente toda la humanidad. Los supervivientes se enfrentan a unos carroñeros errantes llamados \"Segadores\". El protagonista, Hig, un piloto, sobrevivió a la gripe pero perdió a su mujer.",
+      "description": "La princesa Vespa (Daphne Zuniga) decide huir justo antes de su boda con el príncipe Valium (JM J. Bullock), para ello se lleva a su robot Dot Matrix (Lorene Yarnell) y una pequeña nave espacial. Ante esto su padre, el rey Roland de Druidia (Dick Van Patten) ofrece una recompensa a quien encuentre a su hija. La recompensa interesa mucho a Lone Starr (Bill Pullman) y a su ayudante Vomito Barf (John Candy) que deben mucho dinero a un delincuente llamado Pizza el Hutt (Dom DeLuise). En su huida la princesa Vespa es interceptada por la nave del malvado Lord Casco Oscuro (Rick Moranis) que trabaja para el presidente del planeta Spaceballs (Mel Brooks), que ansía el aire puro del planeta Druidia. Lone Starr, con la ayuda del maestro Yogurt (Mel Brooks), que le enseña a usar la suerte, debe rescatar a la princesa y acabar con los Spaceball",
       "genres": [
-        "Acción",
-        "Suspense",
+        "Comedia",
         "Ciencia ficción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/yhCHnkidQdR3lksbdyFxduRXFPK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oixOdxzI5u9qIeCr9TF2LyCCEZV.png",
-      "runtime": "119 min",
+      "background": "https://image.tmdb.org/t/p/w1280/p50q3DO1DTFhKH5CqNLRGio6zCo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zh3DvsUjGAdyS7DIs6GOCML8PHd.png",
+      "runtime": "96 min",
       "director": [
-        "Ridley Scott"
+        "Mel Brooks"
       ],
       "cast": [
-        "Jacob Elordi",
-        "Josh Brolin",
-        "Margaret Qualley",
-        "Guy Pearce",
-        "Benedict Wong",
-        "Allison Janney",
-        "Ewen Bremner",
-        "Sam Spruell"
+        "Bill Pullman",
+        "Rick Moranis",
+        "Mel Brooks",
+        "John Candy",
+        "Daphne Zuniga",
+        "Dick Van Patten",
+        "George Wyner",
+        "Michael Winslow"
       ],
       "rank": 1,
-      "id": "tt21285562",
-      "name": "La constelación del perro",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
-      "rating": 7.157,
+      "id": "tt0094012",
+      "name": "La loca historia de las galaxias",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kO0lVdkp5pawQFZl1YKCh30pXCU.jpg",
+      "rating": 6.891,
+      "year": 1987,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
+      "runtime": "155 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Rebecca Ferguson",
+        "Oscar Isaac",
+        "Jason Momoa",
+        "Stellan Skarsgård",
+        "Stephen McKinley Henderson",
+        "Josh Brolin",
+        "Javier Bardem"
+      ],
+      "rank": 2,
+      "id": "tt1160419",
+      "name": "Dune",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+      "rating": 7.788,
+      "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel.",
+      "genres": [
+        "Comedia",
+        "Acción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cKCfSdeGx14XQU6Yh6hgmhbKHnq.png",
+      "runtime": "105 min",
+      "director": [
+        "Patrik Eklund"
+      ],
+      "cast": [
+        "Björn Gustafsson",
+        "Aliette Opheim",
+        "Bahador Foladi",
+        "Marie Richardson",
+        "Vera Vitali",
+        "Peter Eggers",
+        "Maria Lundqvist",
+        "Jimmy Lindström"
+      ],
+      "rank": 3,
+      "id": "tt39396318",
+      "name": "Permafrost",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg",
+      "rating": 7.333,
       "year": 2026,
       "days": null,
       "trend": {
@@ -65,11 +134,11 @@
         "Stanley Tucci",
         "Donald Sutherland"
       ],
-      "rank": 2,
+      "rank": 4,
       "id": "tt1392170",
       "name": "Los Juegos del Hambre",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nmwpp0ykPbddqGW8WmOdBEYFImC.jpg",
-      "rating": 7.2,
+      "rating": 7.228,
       "year": 2012,
       "days": null,
       "trend": {
@@ -79,57 +148,34 @@
     },
     {
       "artworkVersion": 4,
+      "description": "En un mundo postapocalíptico, un virus aniquila a prácticamente toda la humanidad. Los supervivientes se enfrentan a unos carroñeros errantes llamados \"Segadores\". El protagonista, Hig, un piloto, sobrevivió a la gripe pero perdió a su mujer.",
       "genres": [
-        "Documental"
+        "Acción",
+        "Suspense",
+        "Ciencia ficción"
       ],
-      "runtime": "85 min",
+      "background": "https://image.tmdb.org/t/p/w1280/yhCHnkidQdR3lksbdyFxduRXFPK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oixOdxzI5u9qIeCr9TF2LyCCEZV.png",
+      "runtime": "119 min",
       "director": [
-        "Robert Darwell"
+        "Ridley Scott"
       ],
       "cast": [
-        "Dick Van Dyke"
-      ],
-      "rank": 3,
-      "id": "tt18225078",
-      "name": "The 90s Club",
-      "tmdbPosterUrl": null,
-      "rating": 10,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
-      "runtime": "155 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Rebecca Ferguson",
-        "Oscar Isaac",
-        "Jason Momoa",
-        "Stellan Skarsgård",
-        "Stephen McKinley Henderson",
+        "Jacob Elordi",
         "Josh Brolin",
-        "Javier Bardem"
+        "Margaret Qualley",
+        "Guy Pearce",
+        "Benedict Wong",
+        "Allison Janney",
+        "Ewen Bremner",
+        "Sam Spruell"
       ],
-      "rank": 4,
-      "id": "tt1160419",
-      "name": "Dune",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.789,
-      "year": 2021,
+      "rank": 5,
+      "id": "tt21285562",
+      "name": "La constelación del perro",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
+      "rating": 7.139,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -158,11 +204,11 @@
         "Raúl Prieto",
         "Pablo Gómez-Pando"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt33451014",
       "name": "El ser querido",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-      "rating": 7.053,
+      "rating": 7.045,
       "year": 2026,
       "days": null,
       "trend": {
@@ -172,34 +218,22 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
       "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
+        "Documental"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/8GnWDLn2AhnmkQ7hlQ9NJUYobSS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1oxJNGQCEA1vw0nO0xWsqFU56nn.png",
-      "runtime": "157 min",
+      "runtime": "85 min",
       "director": [
-        "Francis Lawrence"
+        "Robert Darwell"
       ],
       "cast": [
-        "Tom Blyth",
-        "Rachel Zegler",
-        "Peter Dinklage",
-        "Jason Schwartzman",
-        "Hunter Schafer",
-        "Josh Rivera",
-        "Viola Davis",
-        "Fionnula Flanagan"
+        "Dick Van Dyke"
       ],
-      "rank": 6,
-      "id": "tt10545296",
-      "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.9,
-      "year": 2023,
+      "rank": 7,
+      "id": "tt18225078",
+      "name": "The 90s Club",
+      "tmdbPosterUrl": null,
+      "rating": 10,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -208,69 +242,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
+      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
       "genres": [
-        "Drama",
-        "Suspense",
-        "Crimen"
+        "Ciencia ficción",
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qGqq5zwljVKv8KIWpAwCZh5h52H.png",
-      "runtime": "153 min",
+      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
+      "runtime": "167 min",
       "director": [
         "Denis Villeneuve"
       ],
       "cast": [
-        "Hugh Jackman",
-        "Jake Gyllenhaal",
-        "Viola Davis",
-        "Maria Bello",
-        "Terrence Howard",
-        "Melissa Leo",
-        "Paul Dano",
-        "Dylan Minnette"
-      ],
-      "rank": 7,
-      "id": "tt1392214",
-      "name": "Prisioneros",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i6CcmOvJxBFH3mfhCHa3Njtelix.jpg",
-      "rating": 8.103,
-      "year": 2013,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La princesa Vespa (Daphne Zuniga) decide huir justo antes de su boda con el príncipe Valium (JM J. Bullock), para ello se lleva a su robot Dot Matrix (Lorene Yarnell) y una pequeña nave espacial. Ante esto su padre, el rey Roland de Druidia (Dick Van Patten) ofrece una recompensa a quien encuentre a su hija. La recompensa interesa mucho a Lone Starr (Bill Pullman) y a su ayudante Vomito Barf (John Candy) que deben mucho dinero a un delincuente llamado Pizza el Hutt (Dom DeLuise). En su huida la princesa Vespa es interceptada por la nave del malvado Lord Casco Oscuro (Rick Moranis) que trabaja para el presidente del planeta Spaceballs (Mel Brooks), que ansía el aire puro del planeta Druidia. Lone Starr, con la ayuda del maestro Yogurt (Mel Brooks), que le enseña a usar la suerte, debe rescatar a la princesa y acabar con los Spaceball",
-      "genres": [
-        "Comedia",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/p50q3DO1DTFhKH5CqNLRGio6zCo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zh3DvsUjGAdyS7DIs6GOCML8PHd.png",
-      "runtime": "96 min",
-      "director": [
-        "Mel Brooks"
-      ],
-      "cast": [
-        "Bill Pullman",
-        "Rick Moranis",
-        "Mel Brooks",
-        "John Candy",
-        "Daphne Zuniga",
-        "Dick Van Patten",
-        "George Wyner",
-        "Michael Winslow"
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem",
+        "Josh Brolin",
+        "Austin Butler",
+        "Florence Pugh",
+        "Dave Bautista"
       ],
       "rank": 8,
-      "id": "tt0094012",
-      "name": "La loca historia de las galaxias",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kO0lVdkp5pawQFZl1YKCh30pXCU.jpg",
-      "rating": 6.891,
-      "year": 1987,
+      "id": "tt15239678",
+      "name": "Dune: Parte dos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+      "rating": 8.145,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -279,69 +277,71 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
-      "runtime": "156 min",
-      "director": [
-        "Phil Lord",
-        "Christopher Miller"
-      ],
-      "cast": [
-        "Ryan Gosling",
-        "Sandra Hüller",
-        "James Ortiz",
-        "Lionel Boyce",
-        "Milana Vayntrub",
-        "Ken Leung",
-        "Priya Kansara",
-        "Mia Soteriou"
-      ],
-      "rank": 9,
-      "id": "tt12042730",
-      "name": "Proyecto Salvación",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.6,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+      "description": "Elvira, una presentadora de televisión de un programa de terror, viaja a Massachussets para recibir la herencia de su fallecida tía Morgana: una casa ruinosa, un perro y un libro de recetas. Poco después, encuentra una misteriosa carta...",
       "genres": [
         "Comedia",
-        "Romance"
+        "Fantasía",
+        "Terror"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
-      "runtime": "135 min",
+      "background": "https://image.tmdb.org/t/p/w1280/g80gHlqHbioKpYV4MLSo2Zn0hP1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9OXoi8nMHECL3gCoh8y5de1eJCG.png",
+      "runtime": "96 min",
       "director": [
-        "Nancy Meyers"
+        "James Signorelli"
       ],
       "cast": [
-        "Cameron Diaz",
-        "Kate Winslet",
-        "Jude Law",
-        "Jack Black",
-        "Eli Wallach",
-        "Edward Burns",
-        "Rufus Sewell",
-        "Miffy Englefield"
+        "Cassandra Peterson",
+        "William Morgan Sheppard",
+        "Daniel Greene",
+        "Edie McClurg",
+        "Susan Kellermann",
+        "Jeff Conaway",
+        "Ellen Dunning",
+        "Ira Heiden"
+      ],
+      "rank": 9,
+      "id": "tt0095088",
+      "name": "Elvira, la reina de las tinieblas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k3UaVqaernacRyKkvZd2NpqZdZJ.jpg",
+      "rating": 6.719,
+      "year": 1988,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En la escarpada isla de Mema, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se desmarca desafiando siglos de tradición cuando entabla amistad con Desdentao, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones y desafía los cimientos de la sociedad vikinga.",
+      "genres": [
+        "Fantasía",
+        "Familia",
+        "Acción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7HqLLVjdjhXS0Qoz1SgZofhkIpE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mgCsc0k8GvgRC97XITQ6GNPM2uB.png",
+      "runtime": "125 min",
+      "director": [
+        "Dean DeBlois"
+      ],
+      "cast": [
+        "Mason Thames",
+        "Nico Parker",
+        "Gerard Butler",
+        "Nick Frost",
+        "Gabriel Howell",
+        "Julian Dennison",
+        "Bronwyn James",
+        "Harry Trevaldwyn"
       ],
       "rank": 10,
-      "id": "tt0457939",
-      "name": "The Holiday (Vacaciones)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.098,
-      "year": 2006,
+      "id": "tt26743210",
+      "name": "Cómo entrenar a tu dragón",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9Zr7ZyiMpgMhhxJQi1tQJp9LGho.jpg",
+      "rating": 7.9,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -350,5 +350,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-10T01:39:27.711Z"
+  "rankingUpdatedAt": "2026-12-11T05:40:15.368Z"
 }
