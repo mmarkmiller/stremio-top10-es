@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "hbo",
   "list": "movie",
-  "date": "202612110751",
+  "date": "202612120756",
   "entries": [
     {
       "artworkVersion": 4,
@@ -41,6 +41,42 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Las hermanas Owens deben enfrentarse a la oscura maldición que amenaza con desintegrar a su familia de una vez por todas.",
+      "genres": [
+        "Romance",
+        "Fantasía",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wE6syT1vv6W24iLGfhR4kQHnIDN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kC8JdhdFJaMmqqpTLfzWHaPECKj.png",
+      "runtime": "130 min",
+      "director": [
+        "Susanne Bier"
+      ],
+      "cast": [
+        "Sandra Bullock",
+        "Nicole Kidman",
+        "Dianne Wiest",
+        "Stockard Channing",
+        "Joey King",
+        "Lee Pace",
+        "Maisie Williams",
+        "Xolo Maridueña"
+      ],
+      "rank": 2,
+      "id": "tt32588798",
+      "name": "Prácticamente magia 2",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xCXznyg1BOAKISMuduRJLtcAgCR.jpg",
+      "rating": 7.2,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
       "genres": [
         "Ciencia ficción",
@@ -62,7 +98,7 @@
         "Florence Pugh",
         "Dave Bautista"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
@@ -98,11 +134,11 @@
         "Hudson Meek",
         "Anne Gee Byrd"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-      "rating": 6.947,
+      "rating": 6.946,
       "year": 2026,
       "days": null,
       "trend": {
@@ -112,32 +148,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Allison (Pugh) es una joven cuya vida se desmorona tras su participación en un accidente mortal. En los años siguientes, será la improbable relación que establece con su posible suegro (Freeman) la que le ayudará a vivir una vida que merezca la pena.",
+      "description": "Una extraña puerta aparece en el sótano de una tienda de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para intentar rescatarlo.",
       "genres": [
-        "Drama"
+        "Terror",
+        "Misterio",
+        "Ciencia ficción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/bLZ1WGb59JXFRYRFgknOwwiPJ0l.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nvurrzIVmtuafE8uL2v0Iwsyxso.png",
-      "runtime": "128 min",
+      "background": "https://image.tmdb.org/t/p/w1280/dqmMWNWfLnExDRpMtIMqI97GQFR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dIXAzWjRJC01j8yp3iRbcJYv8xE.png",
+      "runtime": "111 min",
       "director": [
-        "Zach Braff"
+        "Kane Parsons"
       ],
       "cast": [
-        "Florence Pugh",
-        "Morgan Freeman",
-        "Molly Shannon",
-        "Celeste O'Connor",
-        "Chinaza Uche",
-        "Zoe Lister-Jones",
-        "Nichelle Hines",
-        "Toby Onwumere"
+        "Chiwetel Ejiofor",
+        "Renate Reinsve",
+        "Finn Bennett",
+        "Lukita Maxwell",
+        "Mark Duplass",
+        "Avan Jogia",
+        "Robert Bobroczkyi",
+        "Ember Ambrose"
       ],
-      "rank": 4,
-      "id": "tt14153080",
-      "name": "Una buena persona",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gEdO8nhhn7tLPWHDd6I61imUfg0.jpg",
-      "rating": 6.977,
-      "year": 2023,
+      "rank": 5,
+      "id": "tt26657236",
+      "name": "Backrooms",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
+      "rating": 6.976,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -168,11 +206,11 @@
         "Hannah Gross",
         "Anna Baryshnikov"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt33071426",
       "name": "El drama",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zgfBYGYCNcOZ51JDbr6tm45H8y0.jpg",
-      "rating": 6.91,
+      "rating": 6.911,
       "year": 2026,
       "days": null,
       "trend": {
@@ -204,11 +242,11 @@
         "Nissan Sakira",
         "Alisen Richmond-Peck"
       ],
-      "rank": 6,
+      "rank": 8,
       "id": "tt33296751",
       "name": "Un talento único",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9cKbuFsddhNR6C8ZshNWqqVj3di.jpg",
-      "rating": 7.531,
+      "rating": 7.5,
       "year": 2026,
       "days": null,
       "trend": {
@@ -218,139 +256,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
+      "description": "Dos hermanas huérfanas son criadas por sus tías de una forma atípica: sin reglas ni obligaciones y con muchos libros de hechizos a su alrededor. Ambas saben que tienen poderes extraordinarios pero eso tiene un precio: todos los hombres que se enamoren de ellas están destinados a morir prematuramente.",
       "genres": [
-        "Aventura",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/unFarpNzmr8gKlvki8t7ELat2rs.png",
-      "runtime": "152 min",
-      "director": [
-        "Chris Columbus"
-      ],
-      "cast": [
-        "Daniel Radcliffe",
-        "Rupert Grint",
-        "Emma Watson",
-        "Richard Harris",
-        "Tom Felton",
-        "Alan Rickman",
-        "Robbie Coltrane",
-        "Maggie Smith"
-      ],
-      "rank": 7,
-      "id": "tt0241527",
-      "name": "Harry Potter y la piedra filosofal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
-      "rating": 7.904,
-      "year": 2001,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un equipo del FBI debe enfrentarse a una banda de criminales expertos en magia. Ellos son 'los cuatro jinetes', un grupo formado por los mejores ilusionistas del mundo, dedicado a realizar grandes robos contra hombres de negocios corruptos. Su gran golpe es pasar desapercibidos para hacer llover el dinero robado a su público. En un mundo de magia y espectáculo, nada es lo que parece.",
-      "genres": [
-        "Suspense",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xEY0MV2jSQBz9iOJfCFvLTiPGMA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hSOyMqkIy9nN9jypcZWHzE8Dhgu.png",
-      "runtime": "115 min",
-      "director": [
-        "Louis Leterrier"
-      ],
-      "cast": [
-        "Jesse Eisenberg",
-        "Woody Harrelson",
-        "Isla Fisher",
-        "Dave Franco",
-        "Mark Ruffalo",
-        "Mélanie Laurent",
-        "Morgan Freeman",
-        "Michael Caine"
-      ],
-      "rank": 8,
-      "id": "tt1670345",
-      "name": "Ahora me ves…",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iN3fPrPLozgPDrHO1IILh1Cx0C3.jpg",
-      "rating": 7.323,
-      "year": 2013,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
-      "genres": [
-        "Aventura",
+        "Romance",
         "Fantasía",
-        "Acción"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ua5EHfleb44L5hfHPs2BPqRAove.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/n8cEyo80daKMgkz89vfYo9PCJcs.png",
-      "runtime": "179 min",
+      "background": "https://image.tmdb.org/t/p/w1280/2W2k9vb7tyFVmQ1yEb0P2vCBSeE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iNxOxX9z0AOqRslkWKnb0f3nqg1.png",
+      "runtime": "103 min",
       "director": [
-        "Peter Jackson"
+        "Griffin Dunne"
       ],
       "cast": [
-        "Elijah Wood",
-        "Ian McKellen",
-        "Viggo Mortensen",
-        "Sean Astin",
-        "Ian Holm",
-        "Liv Tyler",
-        "Christopher Lee",
-        "Sean Bean"
+        "Sandra Bullock",
+        "Nicole Kidman",
+        "Stockard Channing",
+        "Dianne Wiest",
+        "Goran Višnjić",
+        "Aidan Quinn",
+        "Evan Rachel Wood",
+        "Alexandra Artrip"
       ],
       "rank": 9,
-      "id": "tt0120737",
-      "name": "El señor de los anillos: La comunidad del anillo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
-      "rating": 8.453,
-      "year": 2001,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un año después de despistar al FBI y conseguir la admiración del público con sus espectáculos mentales, los cuatro jinetes vuelven a la luz pública, pero un nuevo enemigo se propone arruinar su golpe más espectacular y peligroso hasta la fecha.",
-      "genres": [
-        "Crimen",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oFQilRMEq6yQbtMPxIYWpXeQ5ZN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/syyLyHINGhjxi566mTYhaPoEifA.png",
-      "runtime": "129 min",
-      "director": [
-        "Jon M. Chu"
-      ],
-      "cast": [
-        "Jesse Eisenberg",
-        "Mark Ruffalo",
-        "Woody Harrelson",
-        "Dave Franco",
-        "Daniel Radcliffe",
-        "Lizzy Caplan",
-        "Morgan Freeman",
-        "Jay Chou"
-      ],
-      "rank": 10,
-      "id": "tt3110958",
-      "name": "Ahora me ves 2",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pjGt13AXXTLxvkmdF6SpA1feFOw.jpg",
-      "rating": 6.817,
-      "year": 2016,
+      "id": "tt0120791",
+      "name": "Prácticamente magia",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ydxlpTnwmABh2jssZNFi4cEgUuM.jpg",
+      "rating": 6.835,
+      "year": 1998,
       "days": null,
       "trend": {
         "dir": "same",
@@ -359,5 +292,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-11T05:40:15.368Z"
+  "rankingUpdatedAt": "2026-12-12T05:41:44.82Z"
 }

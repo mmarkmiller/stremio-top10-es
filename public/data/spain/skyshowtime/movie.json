@@ -2,45 +2,8 @@
   "country": "spain",
   "key": "skyshowtime",
   "list": "movie",
-  "date": "202612110751",
+  "date": "202612120756",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "En la escarpada isla de Mema, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se desmarca desafiando siglos de tradición cuando entabla amistad con Desdentao, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones y desafía los cimientos de la sociedad vikinga.",
-      "genres": [
-        "Fantasía",
-        "Familia",
-        "Acción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7HqLLVjdjhXS0Qoz1SgZofhkIpE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mgCsc0k8GvgRC97XITQ6GNPM2uB.png",
-      "runtime": "125 min",
-      "director": [
-        "Dean DeBlois"
-      ],
-      "cast": [
-        "Mason Thames",
-        "Nico Parker",
-        "Gerard Butler",
-        "Nick Frost",
-        "Gabriel Howell",
-        "Julian Dennison",
-        "Bronwyn James",
-        "Harry Trevaldwyn"
-      ],
-      "rank": 1,
-      "id": "tt26743210",
-      "name": "Cómo entrenar a tu dragón",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9Zr7ZyiMpgMhhxJQi1tQJp9LGho.jpg",
-      "rating": 7.9,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
@@ -64,49 +27,12 @@
         "Rufus Sewell",
         "Miffy Englefield"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt0457939",
       "name": "The Holiday (Vacaciones)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.097,
+      "rating": 7.098,
       "year": 2006,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Siga a Adam y Emma en su viaje diario desde el pueblo de Langton a Londres, donde se encuentran con los mismos pasajeros todos los días. Una mañana, Adam rompe el tabú tácito de hablar con extraños en un tren e invita a todo el vagón a celebrar juntos su propia fiesta de Navidad.",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Romance",
-        "Película de TV"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/apdCMkv0Koq7tb9A4gELQHETy94.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ulGmbJwJmM8ejHE2yTYg7TM29Md.png",
-      "runtime": "106 min",
-      "director": [
-        "Chris Foggin"
-      ],
-      "cast": [
-        "Alfred Enoch",
-        "Kaya Scodelario",
-        "Timothy Spall",
-        "Jack Donoghue",
-        "Steve Oram",
-        "Alexandra Roach",
-        "Robert Emms",
-        "Rebecca Root"
-      ],
-      "rank": 3,
-      "id": "tt22302170",
-      "name": "Esta navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/tTJ6JcZEpQRuY7OYSEzHew2ibmx.jpg",
-      "rating": 7,
-      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -136,12 +62,49 @@
         "Larenz Tate",
         "Laura Harrier"
       ],
-      "rank": 4,
+      "rank": 2,
       "id": "tt11378946",
       "name": "Michael",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uK36ujoDXOfNiJ5Yp3raVprB51.jpg",
-      "rating": 8.549,
+      "rating": 8.539,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En la escarpada isla de Mema, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se desmarca desafiando siglos de tradición cuando entabla amistad con Desdentao, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones y desafía los cimientos de la sociedad vikinga.",
+      "genres": [
+        "Fantasía",
+        "Familia",
+        "Acción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7HqLLVjdjhXS0Qoz1SgZofhkIpE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mgCsc0k8GvgRC97XITQ6GNPM2uB.png",
+      "runtime": "125 min",
+      "director": [
+        "Dean DeBlois"
+      ],
+      "cast": [
+        "Mason Thames",
+        "Nico Parker",
+        "Gerard Butler",
+        "Nick Frost",
+        "Gabriel Howell",
+        "Julian Dennison",
+        "Bronwyn James",
+        "Harry Trevaldwyn"
+      ],
+      "rank": 3,
+      "id": "tt26743210",
+      "name": "Cómo entrenar a tu dragón",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9Zr7ZyiMpgMhhxJQi1tQJp9LGho.jpg",
+      "rating": 7.915,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -172,11 +135,11 @@
         "Stefania LaVie Owen",
         "Krista Stadler"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt3850590",
       "name": "Krampus: Maldita Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ylhJfwokavPDC0BPVe5IcM9WdSZ.jpg",
-      "rating": 6.214,
+      "rating": 6.213,
       "year": 2015,
       "days": null,
       "trend": {
@@ -186,102 +149,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Antiguos compañeros de clase se reencuentran en Navidad 15 años después y, en el proceso, se cuestionan unos a otros sobre su pasado, presente y futuro.",
+      "description": "Descubre la poderosa historia de amor que inspiró la creación de Hamlet, la intemporal obra maestra de Shakespeare.  La historia de Agnes, la esposa de William Shakespeare, en su lucha por superar la tragedia familiar que irrumpe en su vida. Una historia con el telón de fondo de la creación de una de las más conocidas e importantes obras de Shakespeare, 'Hamlet'.",
       "genres": [
-        "Película de TV",
-        "Romance",
-        "Comedia"
+        "Drama",
+        "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/gycBJ7rtVZyfR9ijkhAzNEunleI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cT0tEX0ljSgcz1zxkyfZ8SREYLg.png",
-      "runtime": "84 min",
+      "background": "https://image.tmdb.org/t/p/w1280/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/x7pKcnJHGHEJQteBpEXbuNklf79.png",
+      "runtime": "125 min",
       "director": [
-        "Jonathan A. Rosenbaum"
+        "Chloé Zhao"
       ],
       "cast": [
-        "Aimee Teegarden",
-        "Tanner Novlan",
-        "Dejan Loyola",
-        "Maya Ford",
-        "Stephanie Bennett",
-        "Marshall Williams",
-        "Dylan Archambault",
-        "Yasmeen Kelders"
+        "Jessie Buckley",
+        "Paul Mescal",
+        "Emily Watson",
+        "Joe Alwyn",
+        "Jacobi Jupe",
+        "Noah Jupe",
+        "Olivia Lynes",
+        "Justine Mitchell"
       ],
-      "rank": 6,
-      "id": "tt18884832",
-      "name": "Reunión navideña de exalumnos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/tVIx9fAEj8nPOVcr7tTMwGEEbgn.jpg",
-      "rating": 5.7,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ckzfDl27l5UThXy1GUO5G3PQmlq.png",
-      "runtime": "126 min",
-      "director": [
-        "Gus Van Sant"
-      ],
-      "cast": [
-        "Matt Damon",
-        "Robin Williams",
-        "Ben Affleck",
-        "Stellan Skarsgård",
-        "Minnie Driver",
-        "Casey Affleck",
-        "Cole Hauser",
-        "Vik Sahay"
-      ],
-      "rank": 7,
-      "id": "tt0119217",
-      "name": "El indomable Will Hunting",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
-      "rating": 8.17,
-      "year": 1997,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El pequeño Josh Waitzkin tiene verdadera pasión por el ajedrez y quiere convertirse en un nuevo Bobby Fischer, su ídolo. Sus padres, por supuesto, le ayudarán en todo lo posible, pues ven el crío un futuro maestro.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/swXvzkH1oSVHh4flmcthXnusbwc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wqAjMRbaGA8sqL1l524870bhmlT.png",
-      "runtime": "107 min",
-      "director": [
-        "Steven Zaillian"
-      ],
-      "cast": [
-        "Max Pomeranc",
-        "Joe Mantegna",
-        "Joan Allen",
-        "Ben Kingsley",
-        "Laurence Fishburne",
-        "Michael Nirenberg",
-        "Robert Stephens",
-        "David Paymer"
-      ],
-      "rank": 8,
-      "id": "tt0108065",
-      "name": "En busca de Bobby Fischer",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4esOcaumao29bL4L46pG2ZTcaE7.jpg",
-      "rating": 7.088,
-      "year": 1993,
+      "rank": 5,
+      "id": "tt14905854",
+      "name": "Hamnet",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qXF968t2LfHZJ8Zrq2NgMGNomnE.jpg",
+      "rating": 7.7,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -312,7 +206,7 @@
         "Lindsay Duncan",
         "Richard Cordery"
       ],
-      "rank": 9,
+      "rank": 6,
       "id": "tt2194499",
       "name": "Una cuestión de tiempo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dsop3YIrZJvDBwwCLplsB9PFuTQ.jpg",
@@ -326,33 +220,131 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Greg Focker es un enfermero algo patoso que, tras anunciar su compromiso con novia Pam, tiene que pasar unos días con los padres de ella, para conocerles. Su encuentro inicial no será muy afortunado, en especial por las suspicacias que Greg levanta en el estricto padre de la novia, un padre protector exagente de la CIA al que es muy difícil impresionar. Desde el principio, Jim rechaza por completo a Greg, pero a medida que lo conoce mejor, su rechazo se convierte en absoluto desprecio, y se encarga de convertirse en la peor pesadilla de este hombre que, a pesar de amar a su novia y querer dar una buena primera impresión, cada vez se hunde más en el lodo de su propia ineptitud, y deberá luchar mucho para poder cambiar la pésima opinión que tienen de él los parientes de su novia.",
+      "description": "Una solitaria novelista romántica de gira con el modelo de la portada de su último libro se ve envuelta en un intento de secuestro que llevará a ambos a una feroz aventura en la jungla.",
       "genres": [
-        "Comedia",
-        "Romance"
+        "Acción",
+        "Aventura",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/s1fDAwf6a3TxewcKJgj16pcegzZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4tSUZixFsm89z5IIXcptOxBzBUX.png",
-      "runtime": "107 min",
+      "background": "https://image.tmdb.org/t/p/w1280/hw7foD5in5YCs7qY3Pap9pdc1Vc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/Al7hXAQHXtCf3StqW5KSLHytQ1e.png",
+      "runtime": "112 min",
       "director": [
-        "Jay Roach"
+        "Aaron Nee",
+        "Adam Nee"
       ],
       "cast": [
-        "Ben Stiller",
-        "Robert De Niro",
-        "Teri Polo",
-        "Blythe Danner",
-        "Jon Abrahams",
-        "Nicole DeHuff",
-        "Owen Wilson",
-        "James Rebhorn"
+        "Sandra Bullock",
+        "Channing Tatum",
+        "Daniel Radcliffe",
+        "Da'Vine Joy Randolph",
+        "Brad Pitt",
+        "Óscar Núñez",
+        "Patti Harrison",
+        "Bowen Yang"
+      ],
+      "rank": 7,
+      "id": "tt13320622",
+      "name": "La ciudad perdida",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2qZurhERKxv2YOkZGDaSxsNN89a.jpg",
+      "rating": 6.416,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5RnTvl99XUYgfGmiLunYTkyB28u.jpg",
+      "runtime": "93 min",
+      "director": [
+        "Alberto Arvelo"
+      ],
+      "cast": [
+        "María Valverde",
+        "Bruna Cusí"
+      ],
+      "rank": 8,
+      "id": "tt36591529",
+      "name": "Todo lo que no vemos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5yvoRCS377OvnbTixnQmtMzrNUb.jpg",
+      "rating": 10,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
+      "genres": [
+        "Familia",
+        "Comedia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qSCic3CZeAJXs9Wg2HKV668Cqwd.png",
+      "runtime": "105 min",
+      "director": [
+        "Ron Howard"
+      ],
+      "cast": [
+        "Jim Carrey",
+        "Taylor Momsen",
+        "Jeffrey Tambor",
+        "Christine Baranski",
+        "Bill Irwin",
+        "Molly Shannon",
+        "Clint Howard",
+        "Josh Ryan Evans"
+      ],
+      "rank": 9,
+      "id": "tt0170016",
+      "name": "El Grinch",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
+      "rating": 6.781,
+      "year": 2000,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ckzfDl27l5UThXy1GUO5G3PQmlq.png",
+      "runtime": "126 min",
+      "director": [
+        "Gus Van Sant"
+      ],
+      "cast": [
+        "Matt Damon",
+        "Robin Williams",
+        "Ben Affleck",
+        "Stellan Skarsgård",
+        "Minnie Driver",
+        "Casey Affleck",
+        "Cole Hauser",
+        "Vik Sahay"
       ],
       "rank": 10,
-      "id": "tt0212338",
-      "name": "Los padres de ella",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bRMTF8DS5UlWTQk7eEHR3W44Ga1.jpg",
-      "rating": 6.703,
-      "year": 2000,
+      "id": "tt0119217",
+      "name": "El indomable Will Hunting",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
+      "rating": 8.17,
+      "year": 1997,
       "days": null,
       "trend": {
         "dir": "same",
@@ -361,5 +353,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-11T05:40:15.368Z"
+  "rankingUpdatedAt": "2026-12-12T05:41:44.82Z"
 }

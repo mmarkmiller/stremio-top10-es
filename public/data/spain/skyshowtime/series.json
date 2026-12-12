@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "skyshowtime",
   "list": "series",
-  "date": "202612110751",
+  "date": "202612120756",
   "entries": [
     {
       "artworkVersion": 4,
@@ -61,8 +61,41 @@
       "id": "tt16358384",
       "name": "Tulsa King",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
-      "rating": 8.321,
+      "rating": 8.3,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Kayce Dutton, un ex SEAL de la Marina, deja el rancho Yellowstone para unirse a los U.S. Marshals. Utiliza sus habilidades como vaquero y militar para luchar contra el crimen en Montana mientras lidia con los lazos familiares y el desgaste mental de las fuerzas del orden.",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Action & Adventure"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qN9ZKCJpLPDNyk65QCes5oY46FL.png",
+      "director": [],
+      "cast": [
+        "Luke Grimes",
+        "Logan Marshall-Green",
+        "Arielle Kebbel",
+        "Ash Santos",
+        "Tatanka Means",
+        "Brecken Merrill",
+        "Mo Brings Plenty",
+        "Gil Birmingham"
+      ],
+      "rank": 3,
+      "id": "tt36849871",
+      "name": "Marshals: Una historia de Yellowstone",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eYY0w7tyAQrwoAT6fpw8gIxeWhv.jpg",
+      "rating": 7.979,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -90,69 +123,12 @@
         "Kadia Saraf",
         "Dominic Fumusa"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt33043892",
       "name": "Dexter: Resurrección",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "rating": 8.544,
+      "rating": 8.542,
       "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rT4wofiMisPvUq411oKw0PUp0iN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vss1gwHi0HuBHuA0yPyjqtFvSZy.png",
-      "director": [],
-      "cast": [
-        "Ella Purnell",
-        "Jon Pointing",
-        "Calam Lynch",
-        "Jeremy Swift",
-        "Leah Harvey",
-        "Tamsin Greig",
-        "Rish Shah",
-        "Taj Atwal"
-      ],
-      "rank": 4,
-      "id": "tt11218290",
-      "name": "Sweetpea",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
-      "rating": 7.5,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El excéntrico agente del FBI Dale Cooper llega a Twin Peaks, una pequeña población montañosa, para investigar el brutal asesinato de la joven y bella Laura Palmer, la chica más popular del instituto de la localidad. Con la ayuda del sheriff del pueblo, el amable Harry S. Truman, el agente Cooper comienza a interrogar a los habitantes del pueblo y va descubriendo poco a poco que muchos de ellos esconden oscuros y misteriosos secretos.",
-      "genres": [
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jdl9v9qnozlMAux1CRn0qAewlCM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7FIVhfOPEjgb4Wver9Cfy9ETMTM.png",
-      "director": [],
-      "cast": [
-        "Kyle MacLachlan"
-      ],
-      "rank": 5,
-      "id": "tt0098936",
-      "name": "Twin Peaks",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
-      "rating": 8.336,
-      "year": 1990,
       "days": null,
       "trend": {
         "dir": "same",
@@ -179,12 +155,97 @@
         "Génesis Rodríguez",
         "Michael Kelly"
       ],
-      "rank": 6,
+      "rank": 5,
       "id": "tt13111078",
       "name": "Operaciones Especiales: Lioness",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d0r0rxI9UjMVvD5Krc5oET2O0gU.jpg",
-      "rating": 8.3,
+      "rating": 8.268,
       "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Deadwood recrea la historia de la ciudad homónima del Estado de Montana durante el siglo XIX. El pueblo de Deadwood, existente en la realidad, aún hoy mantiene vivo el recuerdo de sus primeros colonos buscadores de oro. La serie ofrece una buena combinación de personajes reales, tramas noveladas y leyendas que narran las vivencias de una ciudad sin ley en un territorio robado. La serie presenta temas clásicos del género del western: juegos de azar, tiroteos, ahorcamientos, duelos, indios y colonos, nómadas buscadores de o y las chicas del Salloon; sin dejar de lado a los míticos personajes sacados de la vida real como Calamity Jane o Wild Bill.",
+      "genres": [
+        "Western",
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/eu8wThJCSB0oyYjboHuaGZxn35z.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vEzg31gBgetdAflLKmqLDG3IxY8.png",
+      "director": [],
+      "cast": [
+        "Timothy Olyphant",
+        "Ian McShane",
+        "Molly Parker",
+        "Jim Beaver",
+        "W. Earl Brown",
+        "Dayton Callie",
+        "Kim Dickens",
+        "Brad Dourif"
+      ],
+      "rank": 6,
+      "id": "tt0348914",
+      "name": "Deadwood",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/79eCeB37RZTLQICu83RyOkjN7cr.jpg",
+      "rating": 8.119,
+      "year": 2004,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Steve Carell protagoniza The Office, un fresco y divertido vistazo, con formato pseudo-documental, al día a día en la vida de unos excéntricos trabajadores de la empresa Dunder Mifflin. El serio pero despistadísimo director Michael Scott se considera un magnífico jefe y mentor, pero realmente inspira más críticas que respeto a sus empleados.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2M9H9guNvsACVVjNgVRZqjkN8UH.png",
+      "director": [],
+      "cast": [
+        "Rainn Wilson",
+        "John Krasinski",
+        "Jenna Fischer",
+        "Ed Helms"
+      ],
+      "rank": 7,
+      "id": "tt0386676",
+      "name": "The Office",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5uwetbr0X8BPRy3Wmh63S9EhsiY.jpg",
+      "rating": 8.583,
+      "year": 2005,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El excéntrico agente del FBI Dale Cooper llega a Twin Peaks, una pequeña población montañosa, para investigar el brutal asesinato de la joven y bella Laura Palmer, la chica más popular del instituto de la localidad. Con la ayuda del sheriff del pueblo, el amable Harry S. Truman, el agente Cooper comienza a interrogar a los habitantes del pueblo y va descubriendo poco a poco que muchos de ellos esconden oscuros y misteriosos secretos.",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jdl9v9qnozlMAux1CRn0qAewlCM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7FIVhfOPEjgb4Wver9Cfy9ETMTM.png",
+      "director": [],
+      "cast": [
+        "Kyle MacLachlan"
+      ],
+      "rank": 8,
+      "id": "tt0098936",
+      "name": "Twin Peaks",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
+      "rating": 8.3,
+      "year": 1990,
       "days": null,
       "trend": {
         "dir": "same",
@@ -211,11 +272,11 @@
         "Ryan Bingham",
         "Finn Little"
       ],
-      "rank": 7,
+      "rank": 9,
       "id": "tt4236770",
       "name": "Yellowstone",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
-      "rating": 8.285,
+      "rating": 8.283,
       "year": 2018,
       "days": null,
       "trend": {
@@ -225,90 +286,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Enraizada en el conflicto entre los personajes relacionados con la deidad Santa Muerte y otros aliados con el Diablo, esta nueva saga explora una mezcla emocionante de la realidad sobrenatural y combustible de Los Ángeles de 1938, un tiempo y lugar profundamente infundido con el folklore mexicano-estadounidense y tensión social.",
+      "description": "Cuando Hugo se encuentra con la hija de su amor de juventud, se enfrenta a su pasado en Estocolmo y a la intensa relación que mantuvo con Thora y August.",
       "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama",
-        "Crimen",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/43z4F6CFzzn99yYESg7O9lI3TEi.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aPEl7PGgqMz30xyY8wNKNG1hYPW.png",
-      "director": [],
-      "cast": [
-        "Natalie Dormer",
-        "Daniel Zovatto",
-        "Kerry Bishé",
-        "Adriana Barraza",
-        "Jessica Garza",
-        "Michael Gladis",
-        "Johnathan Nieves",
-        "Rory Kinnear"
-      ],
-      "rank": 8,
-      "id": "tt10361016",
-      "name": "Penny Dreadful: City of Angels",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/w8lrENZZBMHTUpXNUlxt81Ks7G2.jpg",
-      "rating": 6.793,
-      "year": 2020,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Dos oficiales encubriertos, Crockett y Tubbs, deben luchar contra la mafia, el tráfico de drogas, el contrabando, la falsificación y la prostitución; delitos que se han apoderado de las calles de Miami.",
-      "genres": [
-        "Crimen",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/5GNQao4oCn5zJU5DR26FwkCWGI8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/roMwb0tgpeqUB43zN5EyK9EjvHe.png",
+      "background": "https://image.tmdb.org/t/p/w1280/mwLaOtZWD4XdLnzspNACo9zTdCu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mDEIroPa66sSantHDNwtI6h9GQh.png",
       "director": [],
       "cast": [
-        "Don Johnson",
-        "Philip Michael Thomas",
-        "Saundra Santiago",
-        "Olivia Brown",
-        "Michael Talbott",
-        "Edward James Olmos",
-        "Jay Cannistraci"
-      ],
-      "rank": 9,
-      "id": "tt0086759",
-      "name": "Corrupción en Miami",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8o39rEwUosmIx0GTyHenf7gJj6m.jpg",
-      "rating": 7.461,
-      "year": 1984,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Steve Carell protagoniza The Office, un fresco y divertido vistazo, con formato pseudo-documental, al día a día en la vida de unos excéntricos trabajadores de la empresa Dunder Mifflin. El serio pero despistadísimo director Michael Scott se considera un magnífico jefe y mentor, pero realmente inspira más críticas que respeto a sus empleados.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2M9H9guNvsACVVjNgVRZqjkN8UH.png",
-      "director": [],
-      "cast": [
-        "Rainn Wilson",
-        "John Krasinski",
-        "Jenna Fischer",
-        "Ed Helms"
+        "Rebecka Harper",
+        "August Wittgenstein",
+        "Adam Pålsson",
+        "Felix Sandman",
+        "Seth Manteus",
+        "Eva Röse",
+        "Nina Zanjani"
       ],
       "rank": 10,
-      "id": "tt0386676",
-      "name": "The Office",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5uwetbr0X8BPRy3Wmh63S9EhsiY.jpg",
-      "rating": 8.583,
-      "year": 2005,
+      "id": "tt38683169",
+      "name": "Trío",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6x4FyCfjeM9YXrU38sDOvHPuc6h.jpg",
+      "rating": 7.5,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -317,5 +316,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-11T05:40:15.368Z"
+  "rankingUpdatedAt": "2026-12-12T05:41:44.82Z"
 }

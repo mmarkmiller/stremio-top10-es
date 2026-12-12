@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "disney",
   "list": "movie",
-  "date": "202612110751",
+  "date": "202612120756",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,7 +31,7 @@
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.477,
+      "rating": 7.478,
       "year": 1990,
       "days": null,
       "trend": {
@@ -79,42 +79,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Howard Langston es un atareado hombre de negocios que llega tarde a la clase de karate de su hijo Jamie. Para que le perdone le promete que le regalará lo que le pida por navidad: Jamie le pide un muñeco Turboman. El problema es que el juguete es el más popular y está agotado en todas las jugueterías. Con sólo unas pocas horas para Navidad, Howie inicia una cómica odisea por toda la ciudad a la caza y captura del preciado objeto.",
-      "genres": [
-        "Familia",
-        "Aventura",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/amy7uA0VHDbEBjOVenycepqEvW0.png",
-      "runtime": "89 min",
-      "director": [
-        "Brian Levant"
-      ],
-      "cast": [
-        "Arnold Schwarzenegger",
-        "Sinbad",
-        "Phil Hartman",
-        "Jake Lloyd",
-        "Rita Wilson",
-        "Robert Conrad",
-        "Martin Mull",
-        "Jim Belushi"
-      ],
-      "rank": 3,
-      "id": "tt0116705",
-      "name": "Un padre en apuros",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg",
-      "rating": 6.086,
-      "year": 1996,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Scott Calvin es el padre divorciado de Charlie. La relación entre ellos se ha vuelto insoportable, pero en Nochebuena Santa Claus muere al caer del techo de su casa. Con la ayuda de Charlie, Scott será capaz de reemplazarle temporalmente.",
       "genres": [
         "Fantasía",
@@ -138,11 +102,11 @@
         "Mary Gross",
         "Paige Tamada"
       ],
-      "rank": 4,
+      "rank": 3,
       "id": "tt0111070",
       "name": "¡Vaya Santa Claus!",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MeuzcdtXtZtrggxq53ew5p1Ekb.jpg",
-      "rating": 6.541,
+      "rating": 6.5,
       "year": 1994,
       "days": null,
       "trend": {
@@ -174,12 +138,82 @@
         "Tim Curry",
         "Devin Ratray"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt0104431",
       "name": "Solo en casa 2: Perdido en Nueva York",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
-      "rating": 6.803,
+      "rating": 6.804,
       "year": 1992,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Howard Langston es un atareado hombre de negocios que llega tarde a la clase de karate de su hijo Jamie. Para que le perdone le promete que le regalará lo que le pida por navidad: Jamie le pide un muñeco Turboman. El problema es que el juguete es el más popular y está agotado en todas las jugueterías. Con sólo unas pocas horas para Navidad, Howie inicia una cómica odisea por toda la ciudad a la caza y captura del preciado objeto.",
+      "genres": [
+        "Familia",
+        "Aventura",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/amy7uA0VHDbEBjOVenycepqEvW0.png",
+      "runtime": "89 min",
+      "director": [
+        "Brian Levant"
+      ],
+      "cast": [
+        "Arnold Schwarzenegger",
+        "Sinbad",
+        "Phil Hartman",
+        "Jake Lloyd",
+        "Rita Wilson",
+        "Robert Conrad",
+        "Martin Mull",
+        "Jim Belushi"
+      ],
+      "rank": 5,
+      "id": "tt0116705",
+      "name": "Un padre en apuros",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg",
+      "rating": 6.086,
+      "year": 1996,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Ciencia ficción",
+        "Comedia",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/gG6J1eYz07ppY1r9uqbWmcxnbxU.jpg",
+      "runtime": "52 min",
+      "director": [
+        "Josh Fapp"
+      ],
+      "cast": [
+        "Zach King",
+        "Dom Fera",
+        "Jamie Costa",
+        "Brittney Rae",
+        "Liam King",
+        "JJ Carroll",
+        "Eric Artell",
+        "Bart Johnson"
+      ],
+      "rank": 6,
+      "id": "tmdb:1797334",
+      "name": "Cardboard Star Wars: A New Hope",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lUofR2vVKcd9pIwBg829Vzwv0Np.jpg",
+      "rating": null,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -210,11 +244,11 @@
         "William Frawley",
         "Jerome Cowan"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt0039628",
       "name": "De ilusión también se vive",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kV6xtZpp69JKy5RvFKEX0uGbP3B.jpg",
-      "rating": 7.372,
+      "rating": 7.371,
       "year": 1947,
       "days": null,
       "trend": {
@@ -224,111 +258,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras reencontrarse con Gwen Stacy, el amigable vecindario de Spider-Man de Brooklyn al completo es catapultado a través del Multiverso, donde se encuentra con un equipo de Spidermans encargados de proteger su propia existencia. Pero cuando los héroes se enfrentan sobre cómo manejar una nueva amenaza, Miles se encuentra enfrentado a las otras Arañas y debe redefinir lo que significa ser un héroe para poder salvar a la gente que más quiere.",
+      "description": "Durante un desfile navideño organizado por los grandes almacenes Macy, el hombre que encarna a Santa Claus es sustituido por indisposición. Un anciano llamado Kris se ofrece a la señora Walker, responsable del desfile, para encarnar a Santa Claus. Después del desfile es contratado por dar a la perfección el tipo de personaje, pero todo se complica cuando él asegura que es el auténtico Santa Claus. Remake del film de la Fox \"De ilusión también se vive\" (Miracle on 34th Street) de 1947.",
       "genres": [
-        "Animación",
-        "Acción",
-        "Aventura",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4HodYYKEIsGOdinkGi2Ucz6X9i0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bJUykqWBzpE7qYfmPsdMAKNa3Ap.png",
-      "runtime": "140 min",
-      "director": [
-        "Kemp Powers",
-        "Justin K. Thompson",
-        "Joaquim Dos Santos"
-      ],
-      "cast": [
-        "Shameik Moore",
-        "Hailee Steinfeld",
-        "Oscar Isaac",
-        "Brian Tyree Henry",
-        "Luna Lauren Vélez",
-        "Jake Johnson",
-        "Jason Schwartzman",
-        "Issa Rae"
-      ],
-      "rank": 7,
-      "id": "tt9362722",
-      "name": "Spider-Man: Cruzando el Multiverso",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/37WcNMgNOMxdhT87MFl7tq7FM1.jpg",
-      "rating": 8.343,
-      "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
-      "genres": [
-        "Aventura",
-        "Ciencia ficción",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pfhSNFSTFZyTgl52npRg4eszH5U.png",
-      "runtime": "181 min",
-      "director": [
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Mark Ruffalo",
-        "Chris Hemsworth",
-        "Scarlett Johansson",
-        "Jeremy Renner",
-        "Josh Brolin",
-        "Don Cheadle"
-      ],
-      "rank": 8,
-      "id": "tt4154796",
-      "name": "Vengadores: Endgame",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
-      "rating": 8.2,
-      "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Ebenezer Scrooge es un personaje malhumorado y gruñón que trata con desprecio y malos modales a su fiel empleado Bob Cratchit y a su alegre sobrino. Pero, cuando el espíritu de las Navidades pasadas, presentes y futuras lo arrastra a un viaje durante el cual descubre verdades que siempre se ha negado a ver, el corazón del viejo avaro se ilumina y se da cuenta de que debe actuar inmediatamente para contrarrestar tantos años de egoísmo y rencor. Adaptación del clásico de Charles Dickens.",
-      "genres": [
-        "Animación",
-        "Familia",
         "Fantasía",
-        "Drama"
+        "Drama",
+        "Familia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/Awx3ld6kRqq0iMKPPCUTt1RidCn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/l9q4JqnCOUiO4EEvB1kgf5Oi0QD.png",
-      "runtime": "95 min",
+      "background": "https://image.tmdb.org/t/p/w1280/oU0lGpUukjNOgZeuIqueNM3QiBE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6GO3dbrLjWlijQiwEMGzsRVMg6L.png",
+      "runtime": "114 min",
       "director": [
-        "Robert Zemeckis"
+        "Les Mayfield"
       ],
       "cast": [
-        "Jim Carrey",
-        "Gary Oldman",
-        "Colin Firth",
-        "Robin Wright",
-        "Cary Elwes",
-        "Bob Hoskins",
-        "Daryl Sabara",
-        "Steve Valentine"
+        "Richard Attenborough",
+        "Elizabeth Perkins",
+        "Dylan McDermott",
+        "J.T. Walsh",
+        "James Remar",
+        "Jane Leeves",
+        "Simon Jones",
+        "William Windom"
       ],
       "rank": 9,
-      "id": "tt1067106",
-      "name": "Cuento de Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/meN97hs1BtmChq16NFhWxOI8och.jpg",
-      "rating": 6.915,
-      "year": 2009,
+      "id": "tt0110527",
+      "name": "Milagro en la ciudad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/heYt5iHBemRHzeNCjGBy5u1YMlr.jpg",
+      "rating": 6.77,
+      "year": 1994,
       "days": null,
       "trend": {
         "dir": "same",
@@ -337,35 +294,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
+      "description": "Con un mundo retrofuturista inspirado en los años 60 como telón de fondo, la Primera Familia de Marvel deberá hacer frente a su mayor desafío hasta la fecha. Obligados a buscar el equilibrio entre su papel de héroes y sus fuertes vínculos familiares, tendrán que defender la Tierra de un hambriento dios espacial llamado Galactus y su intrigante heraldo, Estela Plateada.",
       "genres": [
-        "Animación",
-        "Familia",
-        "Comedia",
-        "Aventura"
+        "Ciencia ficción",
+        "Aventura",
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/coyHrYHD2xHhDoYD6o4uwoJ2o7b.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dpQ5yGNLRjEPh0mpX5iEYjqGEIJ.png",
-      "runtime": "102 min",
+      "background": "https://image.tmdb.org/t/p/w1280/g2Wzs93aF1LUFLxOJD7EbeZSGZt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zNJ0SoPc4ReFx8nrBLgbisNaNbx.png",
+      "runtime": "115 min",
       "director": [
-        "Andrew Stanton"
+        "Matt Shakman"
       ],
       "cast": [
-        "Joan Cusack",
-        "Tom Hanks",
-        "Tim Allen",
-        "Conan O'Brien",
-        "Scarlett Spears",
-        "Greta Lee",
-        "Shelby Rabara",
-        "Mykal-Michelle Harris"
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Ebon Moss-Bachrach",
+        "Joseph Quinn",
+        "Ralph Ineson",
+        "Julia Garner",
+        "Paul Walter Hauser",
+        "Natasha Lyonne"
       ],
       "rank": 10,
-      "id": "tt29355505",
-      "name": "Toy Story 5",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-      "rating": 8.22,
-      "year": 2026,
+      "id": "tt10676052",
+      "name": "Los Cuatro Fantásticos: Primeros pasos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ckfiXWGEMWrUP53cc6QyHijLlhl.jpg",
+      "rating": 6.9,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -374,5 +330,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-11T05:40:15.368Z"
+  "rankingUpdatedAt": "2026-12-12T05:41:44.82Z"
 }

@@ -2,43 +2,8 @@
   "country": "spain",
   "key": "netflix",
   "list": "movie",
-  "date": "202612110751",
+  "date": "202612120756",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel.",
-      "genres": [
-        "Comedia",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cKCfSdeGx14XQU6Yh6hgmhbKHnq.png",
-      "runtime": "105 min",
-      "director": [
-        "Patrik Eklund"
-      ],
-      "cast": [
-        "Björn Gustafsson",
-        "Aliette Opheim",
-        "Bahador Foladi",
-        "Marie Richardson",
-        "Vera Vitali",
-        "Peter Eggers",
-        "Maria Lundqvist",
-        "Jimmy Lindström"
-      ],
-      "rank": 1,
-      "id": "tt39396318",
-      "name": "Permafrost",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg",
-      "rating": 7.333,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
@@ -62,12 +27,47 @@
         "Rufus Sewell",
         "Miffy Englefield"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt0457939",
       "name": "The Holiday (Vacaciones)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.097,
+      "rating": 7.098,
       "year": 2006,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel.",
+      "genres": [
+        "Acción",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cKCfSdeGx14XQU6Yh6hgmhbKHnq.png",
+      "runtime": "105 min",
+      "director": [
+        "Patrik Eklund"
+      ],
+      "cast": [
+        "Björn Gustafsson",
+        "Aliette Opheim",
+        "Bahador Foladi",
+        "Marie Richardson",
+        "Vera Vitali",
+        "Peter Eggers",
+        "Maria Lundqvist",
+        "Jimmy Lindström"
+      ],
+      "rank": 2,
+      "id": "tt39396318",
+      "name": "Permafrost",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eX0x9PvaMW7IrS3Y5uGvZXPZWso.jpg",
+      "rating": 6.9,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -112,32 +112,68 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un trabajador despedido y su esposa se cruzan con una documentalista y su pareja, y se enfrentan a sus deseos ocultos.",
+      "description": "Cuenta la historia de la misión de la NASA que llevó al primer hombre a la luna, centrada en Neil Armstrong y el periodo comprendido entre los años 1961 y 1969. Un relato en primera persona, basado en la novela de James R. Hansen, que explora el sacrificio y el precio que representó, tanto para Armstrong como para Estados Unidos, una de las misiones más peligrosas de la historia.",
       "genres": [
+        "Historia",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/kPbyLj2OyjojqvR1jfK1VvXzabg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pnhZXqn9ZCB1J89pPqZBpeQVIa6.png",
-      "runtime": "165 min",
+      "background": "https://image.tmdb.org/t/p/w1280/jrudoaXcoLyHRPdolyOGemXgPEs.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4U9YptKVvJ0lm0FxRhESkeN5NS7.png",
+      "runtime": "141 min",
       "director": [
-        "Lee Chang-dong"
+        "Damien Chazelle"
       ],
       "cast": [
-        "전도연",
-        "설경구",
-        "조인성",
-        "Cho Yeo-jeong",
-        "조유리",
-        "최민",
-        "정섶",
-        "강창권"
+        "Ryan Gosling",
+        "Claire Foy",
+        "Jason Clarke",
+        "Kyle Chandler",
+        "Corey Stoll",
+        "Patrick Fugit",
+        "Christopher Abbott",
+        "Ciarán Hinds"
       ],
       "rank": 4,
-      "id": "tt37803364",
-      "name": "Un amor posible",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
-      "rating": 7.245,
-      "year": 2026,
+      "id": "tt1213641",
+      "name": "First Man (El primer hombre)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLXDrsgBqdO0xJHoRlBBMMortWL.jpg",
+      "rating": 7.042,
+      "year": 2018,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un padre de un barrio residencial (Tim Robinson) lucha por mantener su trabajo y su matrimonio a flote mientras anhela hacerse amigo de Brian, su nuevo y encantador vecino (Paul Rudd).",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/g70uNy3hRqEcU0ilBTtcuBFlizx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xxjRkLWy6DZTpCaCqR9d4TiDRUp.png",
+      "runtime": "100 min",
+      "director": [
+        "Andrew DeYoung"
+      ],
+      "cast": [
+        "Tim Robinson",
+        "Paul Rudd",
+        "Kate Mara",
+        "Jack Dylan Grazer",
+        "Rick Worthy",
+        "Whitmer Thomas",
+        "Daniel London",
+        "Eric Rahill"
+      ],
+      "rank": 5,
+      "id": "tt30505698",
+      "name": "Amigos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/p5k9BpwG6vwMsmlqXRUKqW5MCZo.jpg",
+      "rating": 6.407,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -168,11 +204,11 @@
         "Stefania LaVie Owen",
         "Krista Stadler"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt3850590",
       "name": "Krampus: Maldita Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ylhJfwokavPDC0BPVe5IcM9WdSZ.jpg",
-      "rating": 6.214,
+      "rating": 6.213,
       "year": 2015,
       "days": null,
       "trend": {
@@ -182,70 +218,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sonic, Knuckles y Tails se reúnen para enfrentarse a un nuevo y poderoso adversario, Shadow, un misterioso villano cuyos poderes no se parecen a nada de lo que nuestros héroes han conocido hasta ahora. Con sus facultades superadas en todos los sentidos, el Equipo Sonic tendrá que establecer una insólita alianza con la esperanza de detener a Shadow y proteger el planeta.",
+      "description": "Dos hermanas huérfanas son criadas por sus tías de una forma atípica: sin reglas ni obligaciones y con muchos libros de hechizos a su alrededor. Ambas saben que tienen poderes extraordinarios pero eso tiene un precio: todos los hombres que se enamoren de ellas están destinados a morir prematuramente.",
       "genres": [
-        "Acción",
-        "Ciencia ficción",
-        "Comedia",
-        "Familia"
+        "Romance",
+        "Fantasía",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/crSL7DkgwyLIaRRIb7xM2ejZbca.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fNDT6usE6CKLv1gdRv5qrH24jmh.png",
-      "runtime": "110 min",
+      "background": "https://image.tmdb.org/t/p/w1280/2W2k9vb7tyFVmQ1yEb0P2vCBSeE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iNxOxX9z0AOqRslkWKnb0f3nqg1.png",
+      "runtime": "103 min",
       "director": [
-        "Jeff Fowler"
+        "Griffin Dunne"
       ],
       "cast": [
-        "Ben Schwartz",
-        "Jim Carrey",
-        "Keanu Reeves",
-        "Idris Elba",
-        "Colleen O'Shaughnessey",
-        "James Marsden",
-        "Tika Sumpter",
-        "Lee Majdoub"
-      ],
-      "rank": 6,
-      "id": "tt18259086",
-      "name": "Sonic 3: La película",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3aDWCRXLYOCuxjrjiPfLd79tcI6.jpg",
-      "rating": 7.588,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras el ataque a Pearl Harbor, cuatro estrellas del fútbol americano se alistan en el cuerpo de Marines y descubren la importancia de la camaradería y el coste de la guerra.",
-      "genres": [
-        "Bélica",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cYwuaMhvBbmroWsNnMNXolXoPfL.png",
-      "runtime": "129 min",
-      "director": [
-        "Peter Berg"
-      ],
-      "cast": [
-        "Nicholas Galitzine",
-        "Bill Skarsgård",
-        "Ray Nicholson",
-        "Tom Francis",
-        "Brent Comer",
-        "Jack Ingram",
-        "Ella Newton",
-        "Peter Berg"
+        "Sandra Bullock",
+        "Nicole Kidman",
+        "Stockard Channing",
+        "Dianne Wiest",
+        "Goran Višnjić",
+        "Aidan Quinn",
+        "Evan Rachel Wood",
+        "Alexandra Artrip"
       ],
       "rank": 7,
-      "id": "tt36413910",
-      "name": "Mosquito Bowl: Un partido en plena guerra",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "rating": 7.39,
-      "year": 2026,
+      "id": "tt0120791",
+      "name": "Prácticamente magia",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ydxlpTnwmABh2jssZNFi4cEgUuM.jpg",
+      "rating": 6.835,
+      "year": 1998,
       "days": null,
       "trend": {
         "dir": "same",
@@ -254,33 +254,35 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Lo que comienza como un retiro VIP para que las mujeres alcancen la mejor versión de sí mismas, pronto se transforma en un viaje absurdo y peligroso.",
+      "description": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
       "genres": [
-        "Terror",
-        "Comedia",
-        "Misterio"
+        "Aventura",
+        "Animación",
+        "Familia",
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/x4SK7QQPUjDCi9Q95PCR5Ckpip1.jpg",
-      "runtime": "86 min",
+      "background": "https://image.tmdb.org/t/p/w1280/vQuIi5iOCN3V6yg7nbP5HUiVnpK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vElEYlOkh84RVLh1ak73IURAb2J.png",
+      "runtime": "100 min",
       "director": [
-        "Cíntia Domit Bittar"
+        "Robert Zemeckis"
       ],
       "cast": [
-        "Bruna Linzmeyer",
-        "Maria Galant",
-        "Juliana Lourenção",
-        "Sarah Motta",
-        "Brisa Marques",
-        "Nenê Borges",
-        "Gabriel Godoy",
-        "Fernando Bispo"
+        "Tom Hanks",
+        "Leslie Zemeckis",
+        "Eddie Deezen",
+        "Nona Gaye",
+        "Peter Scolari",
+        "Michael Jeter",
+        "Josh Hutcherson",
+        "Daryl Sabara"
       ],
       "rank": 8,
-      "id": "tt33481268",
-      "name": "Virtuosas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg",
-      "rating": 7,
-      "year": 2026,
+      "id": "tt0338348",
+      "name": "Polar Express",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+      "rating": 6.726,
+      "year": 2004,
       "days": null,
       "trend": {
         "dir": "same",
@@ -289,31 +291,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "París, 1830. Mientras el cólera se extiende, un jorobado al que persiguen para hacer experimentos médicos con él se ve atrapado entre la inestabilidad política y un amor imposible.",
+      "description": "Un trabajador despedido y su esposa se cruzan con una documentalista y su pareja, y se enfrentan a sus deseos ocultos.",
       "genres": [
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/fILFJb7okqkNdzAataH4CxywwZX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6H619zTetfYsctOazTloRH5TxoL.png",
-      "runtime": "106 min",
+      "background": "https://image.tmdb.org/t/p/w1280/kPbyLj2OyjojqvR1jfK1VvXzabg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pnhZXqn9ZCB1J89pPqZBpeQVIa6.png",
+      "runtime": "165 min",
       "director": [
-        "Jean-François Richet"
+        "Lee Chang-dong"
       ],
       "cast": [
-        "Vincent Cassel",
-        "Karim Leklou",
-        "Daphné Patakia",
-        "Benjamin Voisin",
-        "Noémie Lvovsky",
-        "Sébastien Pouderoux",
-        "Eli Nachmani",
-        "Alexis Rosenstiehl"
+        "전도연",
+        "설경구",
+        "조인성",
+        "Cho Yeo-jeong",
+        "조유리",
+        "최민",
+        "정섶",
+        "강창권"
       ],
       "rank": 9,
-      "id": "tt37267166",
-      "name": "Quasimodo, el alma de París",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yE4wXKB4KPB1Jpp3gDQz5zD1HCa.jpg",
-      "rating": 6.658,
+      "id": "tt37803364",
+      "name": "Un amor posible",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
+      "rating": 7.212,
       "year": 2026,
       "days": null,
       "trend": {
@@ -323,32 +325,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
+      "description": "Cuando todos los alumnos de una misma clase, salvo uno, desaparecen misteriosamente la misma noche y exactamente a la misma hora, la pequeña ciudad donde viven se pregunta quién o qué está detrás de su desaparición.",
       "genres": [
-        "Drama"
+        "Terror",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ckzfDl27l5UThXy1GUO5G3PQmlq.png",
-      "runtime": "126 min",
+      "background": "https://image.tmdb.org/t/p/w1280/wJ20rOZ1VgkCqv1jeOQB2Brny9k.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mU8Cf2LYGNZazwPBItkxolcEHNV.png",
+      "runtime": "129 min",
       "director": [
-        "Gus Van Sant"
+        "Zach Cregger"
       ],
       "cast": [
-        "Matt Damon",
-        "Robin Williams",
-        "Ben Affleck",
-        "Stellan Skarsgård",
-        "Minnie Driver",
-        "Casey Affleck",
-        "Cole Hauser",
-        "Vik Sahay"
+        "Julia Garner",
+        "Josh Brolin",
+        "Alden Ehrenreich",
+        "Austin Abrams",
+        "Benedict Wong",
+        "Amy Madigan",
+        "Cary Christopher",
+        "Toby Huss"
       ],
       "rank": 10,
-      "id": "tt0119217",
-      "name": "El indomable Will Hunting",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
-      "rating": 8.17,
-      "year": 1997,
+      "id": "tt26581740",
+      "name": "Weapons",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nYqEQ3ltw0hHc1kBaNWr7Rb8WNZ.jpg",
+      "rating": 7.244,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -357,5 +360,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-11T05:40:15.368Z"
+  "rankingUpdatedAt": "2026-12-12T05:41:44.82Z"
 }

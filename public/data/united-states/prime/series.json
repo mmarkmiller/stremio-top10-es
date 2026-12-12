@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "prime",
   "list": "series",
-  "date": "202612110751",
+  "date": "202612120756",
   "entries": [
     {
       "artworkVersion": 4,
@@ -51,8 +51,38 @@
       "id": "tt18224594",
       "name": "Blade Runner 2099",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "rating": 6.3,
+      "rating": 6.363,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Recién salido de la facultad de derecho, Rudy Baylor se enfrenta al magnate de los tribunales Leo Drummond y a su novia, Sarah. Rudy, junto con su jefe, Bruiser, y su desaliñado asistente legal, Deck, destapa dos conspiraciones relacionadas con la misteriosa muerte del hijo de su cliente.",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
+      "director": [],
+      "cast": [
+        "Milo Callaghan",
+        "Lana Parrilla",
+        "Madison Iseman",
+        "P.J. Byrne",
+        "Merle Dandridge",
+        "Karen Bryson"
+      ],
+      "rank": 3,
+      "id": "tt6151526",
+      "name": "Legítima defensa",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
+      "rating": 7.8,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -79,42 +109,12 @@
         "Tyroe Muhafidin",
         "Daniel Weyman"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt7631058",
       "name": "El Señor de los Anillos: Los Anillos de Poder",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
       "rating": 7.223,
       "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Recién salido de la facultad de derecho, Rudy Baylor se enfrenta al magnate de los tribunales Leo Drummond y a su novia, Sarah. Rudy, junto con su jefe, Bruiser, y su desaliñado asistente legal, Deck, destapa dos conspiraciones relacionadas con la misteriosa muerte del hijo de su cliente.",
-      "genres": [
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
-      "director": [],
-      "cast": [
-        "Milo Callaghan",
-        "Lana Parrilla",
-        "Madison Iseman",
-        "P.J. Byrne",
-        "Merle Dandridge",
-        "Karen Bryson"
-      ],
-      "rank": 4,
-      "id": "tt6151526",
-      "name": "Legítima defensa",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
-      "rating": 7.8,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -148,33 +148,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fRnDTecf5kPfdPXYvVw7zd9ZJUE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nTevaZDpqiV5PGjdD781MgmxVeA.png",
-      "director": [],
-      "cast": [
-        "Damian Hardung",
-        "Harriet Herbig-Matten",
-        "Sonja Weißer",
-        "Fedja van Huêt"
-      ],
-      "rank": 6,
-      "id": "tt27792190",
-      "name": "Maxton Hall: Un mundo entre nosotros",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-      "rating": 8.265,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
       "genres": [
         "Action & Adventure",
@@ -187,12 +160,42 @@
       "cast": [
         "Elizabeth Tabish"
       ],
-      "rank": 7,
+      "rank": 6,
       "id": "tt5622316",
       "name": "The Chosen (Los elegidos)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
-      "rating": 8.87,
+      "rating": 8.9,
       "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Narra las historias del Distrito 21 del Departamento de Policía de Chicago, hombres y mujeres que lo dan todo para proteger su comunidad El distrito 21 está compuesto por dos grupos, los uniformados que patrullan la ciudad y se enfrentan a los delitos callejeros, y la unidad de inteligencia, que combate los grandes delitos - crimen organizado, tráfico de drogas, asesinatos y más.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/t0GTpqzNZLa9xSHhPnUFw3M0EvZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mcwj8Di0nBdaraQrMji6VauMBeZ.png",
+      "director": [],
+      "cast": [
+        "Jason Beghe",
+        "Marina Squerciati",
+        "Patrick John Flueger",
+        "Benjamin Levy Aguilar",
+        "Arienne Mandi",
+        "Amy Morton"
+      ],
+      "rank": 7,
+      "id": "tt2805096",
+      "name": "Chicago P.D.",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
+      "rating": 8.417,
+      "year": 2014,
       "days": null,
       "trend": {
         "dir": "same",
@@ -219,7 +222,7 @@
         "Talia Walker Bassols",
         "Rhiannon Harper-Rafferty"
       ],
-      "rank": 8,
+      "rank": 9,
       "id": "tt14379784",
       "name": "La hora del diablo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dlpWn4myksmqq5wolzHmdlKgUjI.jpg",
@@ -233,51 +236,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Narra las historias del Distrito 21 del Departamento de Policía de Chicago, hombres y mujeres que lo dan todo para proteger su comunidad El distrito 21 está compuesto por dos grupos, los uniformados que patrullan la ciudad y se enfrentan a los delitos callejeros, y la unidad de inteligencia, que combate los grandes delitos - crimen organizado, tráfico de drogas, asesinatos y más.",
+      "description": "Cuando el exagente de la Policía Militar Jack Reacher es detenido por un asesinato que no ha cometido, se ve envuelto en una mortífera conspiración llena de policías corruptos, empresarios dudosos y políticos intrigantes. Armado solo con su ingenio, debe averiguar qué pasa en Margrave, Georgia. La primera temporada de Reacher se basa en Zona peligrosa, el superventas internacional de Lee Child.",
       "genres": [
-        "Crimen",
-        "Drama"
+        "Action & Adventure",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/t0GTpqzNZLa9xSHhPnUFw3M0EvZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mcwj8Di0nBdaraQrMji6VauMBeZ.png",
+      "background": "https://image.tmdb.org/t/p/w1280/wrhLyiY7ksW0fQCqNpa52qiOAH8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2YkCVT6opPxKh2ogEqxVrCiFgsr.png",
       "director": [],
       "cast": [
-        "Jason Beghe",
-        "Marina Squerciati",
-        "Patrick John Flueger",
-        "Benjamin Levy Aguilar",
-        "Arienne Mandi",
-        "Amy Morton"
+        "Alan Ritchson",
+        "Agnez Mo",
+        "Sydelle Noel",
+        "Anggun",
+        "Christopher Rodriguez Marquette",
+        "Kevin Corrigan"
       ],
-      "rank": 9,
-      "id": "tt2805096",
-      "name": "Chicago P.D.",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
-      "rating": 8.417,
-      "year": 2014,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Ambientada en 1889, una historia sobre los cinco clanes de vampiros restantes en Europa que se están entrenando para sobrevivir. En medio de ellos está Alisa, quien tiene el poder de elegir entre la vida eterna como vampiro o que todos los vampiros vivan como humanos.",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7cBRwe7eK812mhhWso4QBgnSg5y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2a9nQ021n7Q0501zem8dQ6G8Ofu.png",
-      "director": [],
-      "cast": [],
       "rank": 10,
-      "id": "tt8347410",
-      "name": "Herederos de la noche",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nCWOj8STsLMx3soPtcLdZI8o3s8.jpg",
-      "rating": 7.4,
-      "year": 2019,
+      "id": "tt9288030",
+      "name": "Reacher",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6iuVqg86hJPwTWAO1TDWKLxjgn4.jpg",
+      "rating": 8.124,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -286,5 +266,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-11T05:40:15.368Z"
+  "rankingUpdatedAt": "2026-12-12T05:41:44.82Z"
 }
