@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "disney",
   "list": "movie",
-  "date": "202612120756",
+  "date": "202612130608",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,7 @@
       "id": "tt21285562",
       "name": "La constelación del perro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
-      "rating": 7.146,
+      "rating": 7.141,
       "year": 2026,
       "days": null,
       "trend": {
@@ -67,45 +67,8 @@
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.478,
+      "rating": 7.479,
       "year": 1990,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El todopoderoso Thanos ha despertado con la promesa de arrasar con todo a su paso, portando el Guantelete del Infinito, que le confiere un poder incalculable. Los únicos capaces de pararle los pies son los Vengadores y el resto de superhéroes de la galaxia, que deberán estar dispuestos a sacrificarlo todo por un bien mayor. Capitán América e Ironman deberán limar sus diferencias, Black Panther apoyará con sus tropas desde Wakanda, Thor y los Guardianes de la Galaxia e incluso Spider-Man se unirán antes de que los planes de devastación y ruina pongan fin al universo. ¿Serán capaces de frenar el avance del titán del caos?",
-      "genres": [
-        "Aventura",
-        "Acción",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bOGkgRGdhrBYJSLpXaxhXVstddV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6SH4ANv9KvArYxdJ2TDvSJCvGhG.png",
-      "runtime": "149 min",
-      "director": [
-        "Anthony Russo",
-        "Joe Russo"
-      ],
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Josh Brolin",
-        "Mark Ruffalo",
-        "Scarlett Johansson",
-        "Don Cheadle",
-        "Benedict Cumberbatch"
-      ],
-      "rank": 4,
-      "id": "tt4154756",
-      "name": "Vengadores: Infinity War",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ksBQ4oHQDdJwND8H90ay8CbMihU.jpg",
-      "rating": 8.245,
-      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -137,12 +100,84 @@
         "Josh Brolin",
         "Don Cheadle"
       ],
-      "rank": 5,
+      "rank": 3,
       "id": "tt4154796",
       "name": "Vengadores: Endgame",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
       "rating": 8.246,
       "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Thomas abre los ojos y se da cuenta que está en un ascensor. Lo extraño es que no recuerda nada, ni dónde está, ni quién es. Lo único que aún permanece intacto en su memoria es su nombre, y ya es mucho. Antes de que le dé tiempo a cuestionarse algo sobre sí mismo las puertas se abrirán y aparecerá ante él un extraño mundo. Todo lo que ve son chicos de su edad que tienen su mismo estado de amnesia. Una aventura fantástica que pronto destapará la dura realidad bajo ese velo de incertidumbre: todos ellos están atrapados en un laberinto. Si quieren tener alguna posibilidad de salir de allí y recuperar su antigua vida y aquello que no son capaces de recordar deberán unir fuerzas para escapar. Un mundo post-apocalíptico que les acorralará e irá un paso por delante será el desafío que tengan que pasar estos jóvenes por la libertad.",
+      "genres": [
+        "Acción",
+        "Misterio",
+        "Ciencia ficción",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/50HEMQCJ8rZkXn5ZFVei1wZ0Pqx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gCl51ndlCdLQc2w6sShpUCS6ZW8.png",
+      "runtime": "113 min",
+      "director": [
+        "Wes Ball"
+      ],
+      "cast": [
+        "Dylan O'Brien",
+        "Kaya Scodelario",
+        "Thomas Brodie-Sangster",
+        "Ki Hong Lee",
+        "Will Poulter",
+        "Aml Ameen",
+        "Patricia Clarkson",
+        "Blake Cooper"
+      ],
+      "rank": 4,
+      "id": "tt1790864",
+      "name": "El corredor del laberinto",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/egKi4jZKKVZzR8NaaNjEwMpEgHs.jpg",
+      "rating": 7.186,
+      "year": 2014,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
+      "runtime": "131 min",
+      "director": [
+        "John McTiernan"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Alan Rickman",
+        "Александр Годунов",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson",
+        "Paul Gleason",
+        "De'voreaux White",
+        "William Atherton"
+      ],
+      "rank": 5,
+      "id": "tt0095016",
+      "name": "Jungla de cristal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+      "rating": 7.8,
+      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -188,116 +223,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
-      "genres": [
-        "Aventura",
-        "Animación",
-        "Familia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vQuIi5iOCN3V6yg7nbP5HUiVnpK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vElEYlOkh84RVLh1ak73IURAb2J.png",
-      "runtime": "100 min",
-      "director": [
-        "Robert Zemeckis"
-      ],
-      "cast": [
-        "Tom Hanks",
-        "Leslie Zemeckis",
-        "Eddie Deezen",
-        "Nona Gaye",
-        "Peter Scolari",
-        "Michael Jeter",
-        "Josh Hutcherson",
-        "Daryl Sabara"
-      ],
-      "rank": 7,
-      "id": "tt0338348",
-      "name": "Polar Express",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
-      "rating": 6.726,
-      "year": 2004,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "es una comedia navideña ambientada en el Polo Norte, en una época en la que Santa se prepara para retirarse y transmitir los reinados a su hijo Nick Claus. Sin embargo, el estrés de su futuro papel comienza a afectar a Nick, que no siente tan arraigado el espíritu navideño como los demás miembros de su familia.",
-      "genres": [
-        "Familia",
-        "Comedia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/dVM0ZSzbMbz7b0LxrNRz1gdhcGM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8WQXFAYFjTolQj1NLhMt9FNyZMh.png",
-      "runtime": "100 min",
-      "director": [
-        "Marc Lawrence"
-      ],
-      "cast": [
-        "Anna Kendrick",
-        "Bill Hader",
-        "Shirley MacLaine",
-        "Kingsley Ben-Adir",
-        "Julie Hagerty",
-        "Billy Eichner",
-        "Maceo Smedley",
-        "Diana Maria Riva"
-      ],
-      "rank": 8,
-      "id": "tt5097410",
-      "name": "Noelle",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ljxeeVQJra8O4slFsmmnf5NgFx4.jpg",
-      "rating": 6.606,
-      "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una solitaria novelista romántica de gira con el modelo de la portada de su último libro se ve envuelta en un intento de secuestro que llevará a ambos a una feroz aventura en la jungla.",
-      "genres": [
-        "Acción",
-        "Aventura",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hw7foD5in5YCs7qY3Pap9pdc1Vc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/Al7hXAQHXtCf3StqW5KSLHytQ1e.png",
-      "runtime": "112 min",
-      "director": [
-        "Aaron Nee",
-        "Adam Nee"
-      ],
-      "cast": [
-        "Sandra Bullock",
-        "Channing Tatum",
-        "Daniel Radcliffe",
-        "Da'Vine Joy Randolph",
-        "Brad Pitt",
-        "Óscar Núñez",
-        "Patti Harrison",
-        "Bowen Yang"
-      ],
-      "rank": 9,
-      "id": "tt13320622",
-      "name": "La ciudad perdida",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2qZurhERKxv2YOkZGDaSxsNN89a.jpg",
-      "rating": 6.416,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
       "genres": [
         "Aventura",
@@ -320,7 +245,7 @@
         "Christopher Lee",
         "Sean Bean"
       ],
-      "rank": 10,
+      "rank": 7,
       "id": "tt0120737",
       "name": "El señor de los anillos: La comunidad del anillo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
@@ -331,8 +256,117 @@
         "dir": "same",
         "delta": null
       }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
+      "genres": [
+        "Familia",
+        "Comedia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qSCic3CZeAJXs9Wg2HKV668Cqwd.png",
+      "runtime": "105 min",
+      "director": [
+        "Ron Howard"
+      ],
+      "cast": [
+        "Jim Carrey",
+        "Taylor Momsen",
+        "Jeffrey Tambor",
+        "Christine Baranski",
+        "Bill Irwin",
+        "Molly Shannon",
+        "Clint Howard",
+        "Josh Ryan Evans"
+      ],
+      "rank": 8,
+      "id": "tt0170016",
+      "name": "El Grinch",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
+      "rating": 6.782,
+      "year": 2000,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El todopoderoso Thanos ha despertado con la promesa de arrasar con todo a su paso, portando el Guantelete del Infinito, que le confiere un poder incalculable. Los únicos capaces de pararle los pies son los Vengadores y el resto de superhéroes de la galaxia, que deberán estar dispuestos a sacrificarlo todo por un bien mayor. Capitán América e Ironman deberán limar sus diferencias, Black Panther apoyará con sus tropas desde Wakanda, Thor y los Guardianes de la Galaxia e incluso Spider-Man se unirán antes de que los planes de devastación y ruina pongan fin al universo. ¿Serán capaces de frenar el avance del titán del caos?",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bOGkgRGdhrBYJSLpXaxhXVstddV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6SH4ANv9KvArYxdJ2TDvSJCvGhG.png",
+      "runtime": "149 min",
+      "director": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "cast": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Josh Brolin",
+        "Mark Ruffalo",
+        "Scarlett Johansson",
+        "Don Cheadle",
+        "Benedict Cumberbatch"
+      ],
+      "rank": 9,
+      "id": "tt4154756",
+      "name": "Vengadores: Infinity War",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ksBQ4oHQDdJwND8H90ay8CbMihU.jpg",
+      "rating": 8.245,
+      "year": 2018,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+      "genres": [
+        "Comedia",
+        "Familia",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/iTNS4nPPPnqGRdbnbSpnJLjg3pT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ohoC5TdWmkUedRGElebBpYUiuyI.png",
+      "runtime": "120 min",
+      "director": [
+        "Chris Columbus"
+      ],
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern",
+        "Catherine O'Hara",
+        "John Heard",
+        "Brenda Fricker",
+        "Tim Curry",
+        "Devin Ratray"
+      ],
+      "rank": 10,
+      "id": "tt0104431",
+      "name": "Solo en casa 2: Perdido en Nueva York",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
+      "rating": 6.804,
+      "year": 1992,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-12T05:41:44.82Z"
+  "rankingUpdatedAt": "2026-12-13T01:40:21.194Z"
 }

@@ -2,38 +2,8 @@
   "country": "united-states",
   "key": "hbo",
   "list": "series",
-  "date": "202612120756",
+  "date": "202612130608",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "Un grupo de profesores llenos de vocación, con una directora sorda, en su día a día mientras intentan apañárselas con el sistema de educación pública de Filadelfia. Pese a todos los obstáculos que se les ponen por delante, no tiran la toalla a la hora de intentar que sus alumnos logren el éxito en la vida. Aunque a estos increíbles esclavos del sistema público les paguen poco y algunas cosas les vengan grandes, adoran su trabajo, por mucho que la predisposición del distrito escolar por mejorar la educación de los niños brille por su ausencia.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/72NiRKJ1Xz5awTdV9MgS1jifJLn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nbi2NBv6vFNrO0mHn9k9m7pbKkl.png",
-      "director": [],
-      "cast": [
-        "Quinta Brunson",
-        "Tyler James Williams",
-        "Sheryl Lee Ralph",
-        "Lisa Ann Walter",
-        "Chris Perfetti",
-        "Janelle James",
-        "William Stanford Davis"
-      ],
-      "rank": 1,
-      "id": "tt14218830",
-      "name": "Colegio Abbott",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Wzg87NuYttqYqZKLbQMtQXKy6o.jpg",
-      "rating": 7.539,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?",
@@ -53,12 +23,42 @@
         "Kelley Curran",
         "Taissa Farmiga"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt4406178",
       "name": "La edad dorada",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
       "rating": 7.733,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un grupo de profesores llenos de vocación, con una directora sorda, en su día a día mientras intentan apañárselas con el sistema de educación pública de Filadelfia. Pese a todos los obstáculos que se les ponen por delante, no tiran la toalla a la hora de intentar que sus alumnos logren el éxito en la vida. Aunque a estos increíbles esclavos del sistema público les paguen poco y algunas cosas les vengan grandes, adoran su trabajo, por mucho que la predisposición del distrito escolar por mejorar la educación de los niños brille por su ausencia.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/72NiRKJ1Xz5awTdV9MgS1jifJLn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nbi2NBv6vFNrO0mHn9k9m7pbKkl.png",
+      "director": [],
+      "cast": [
+        "Quinta Brunson",
+        "Tyler James Williams",
+        "Sheryl Lee Ralph",
+        "Lisa Ann Walter",
+        "Chris Perfetti",
+        "Janelle James",
+        "William Stanford Davis"
+      ],
+      "rank": 2,
+      "id": "tt14218830",
+      "name": "Colegio Abbott",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Wzg87NuYttqYqZKLbQMtQXKy6o.jpg",
+      "rating": 7.5,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -123,58 +123,26 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Nochebuena de 1976. Nieve, silencio y oscuridad. Tres jóvenes mueren bajo las ruedas de un autobús mientras regresan de la misa del gallo: una chica embarazada, su esposo y su hermano menor. Nadie vio nada. O nadie quiere hablar. En lugar de respuestas, se levanta un férreo muro de silencio en toda la comunidad. Aunque el caso es cerrado oficialmente como un trágico accidente, la madre de las víctimas y un joven policía, Henryk Maczek, se niegan a creer en la versión oficial. Él arriesga su carrera; ella, lo único que le queda en la vida. Cuanto más profundo excavan, más información impactante sale a la superficie. Y la verdad... podría resultar mucho peor que la mentira.",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eAEHeiCnGGDH6yuwXDziQuZcSw1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jqWj9tAv53BNZShXv8gGmpEJwWV.png",
-      "director": [],
-      "cast": [
-        "Tomasz Schuchardt",
-        "Adam Woronowicz",
-        "Justyna Wasilewska",
-        "Tomasz Włosok",
-        "Dariusz Chojnacki",
-        "Łukasz Simlat",
-        "Jędrzej Hycnar",
-        "Ewelina Starejki"
-      ],
-      "rank": 5,
-      "id": "tt38961437",
-      "name": "Noche de Paz",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x2a7JsINbxOLiPUGEjFjOFApt7l.jpg",
-      "rating": 7.1,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Nathan Fielder hace uso de su carrera en Económicas y su experiencia vital para ayudar a pequeños negocios a conseguir mayores beneficios. Pero, debido a sus métodos poco ortodoxos, los esfuerzos genuinos de Nathan por hacer buenas acciones llevan a gente corriente a vivir experiencias que van mucho más allá de lo que podían esperar.",
+      "description": "South Park es una serie de televisión estadounidense de animación, creada por Trey Parker y Matt Stone para el canal Comedy Central. Está dirigida al público adulto y se caracteriza por satirizar con humor negro la sociedad, actualidad y cultura estadounidense a través de las historias y situaciones surrealistas que les suceden a sus protagonistas, cuatro niños (Stan, Kyle, Cartman y Kenny) residentes en un pueblo ficticio de Colorado que se llama South Park.",
       "genres": [
         "Comedia",
-        "Documental"
+        "Animación"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/5ix5qtVlLR2O0sgAJp5urHLbGZe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7LZniI0722OKMZ7Fxov3S1XN0J3.png",
-      "director": [
-        "Nathan Fielder"
-      ],
+      "background": "https://image.tmdb.org/t/p/w1280/41neXsH222hV2zrsTyw8h7javon.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bvxWAJR8Tc3UTMO2h0kP5uRFwDq.png",
+      "director": [],
       "cast": [
-        "Nathan Fielder"
+        "Trey Parker",
+        "Matt Stone",
+        "Mona Marshall",
+        "Jennifer Howell"
       ],
-      "rank": 6,
-      "id": "tt2297757",
-      "name": "Nathan al rescate",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2q04umkN6EDQ9mXHaMSRXHQ4pcu.jpg",
-      "rating": 8.252,
-      "year": 2013,
+      "rank": 5,
+      "id": "tt0121955",
+      "name": "South Park",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+      "rating": 8.331,
+      "year": 1997,
       "days": null,
       "trend": {
         "dir": "same",
@@ -200,12 +168,73 @@
         "Rich Sommer",
         "Kiernan Shipka"
       ],
-      "rank": 7,
+      "rank": 6,
       "id": "tt0804503",
       "name": "Mad Men",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
-      "rating": 8.126,
+      "rating": 8.127,
       "year": 2007,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sigue a policías novatos que trabajan en Belfast, una ciudad en la que ser policía de primera línea conlleva presiones y peligros únicos.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zIMWblj36xRkLHjAwFjZt1crdGZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9NwYkjUJQ5cHJY7pDY7NJIbG7Ks.png",
+      "director": [],
+      "cast": [
+        "Sian Brooke",
+        "Katherine Devlin",
+        "Nathan Braniff",
+        "Martin McCann",
+        "Andi Osho"
+      ],
+      "rank": 7,
+      "id": "tt14466018",
+      "name": "Blue Lights",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/e0dGmNA9Wory3p526RX6oTpMVbF.jpg",
+      "rating": 7.624,
+      "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Los supervivientes de una devastadora pandemia tratan de reconstruir sus vidas tras haber perdido todo lo que tenían.",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wJLDeUl7QT6Gs3YnIGQQ5K380r3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wS0xiX0835hiPY5JzDkJPIQkpM1.png",
+      "director": [],
+      "cast": [
+        "Mackenzie Davis",
+        "Himesh Patel",
+        "Matilda Lawler",
+        "David Wilmot",
+        "Nabhaan Rizwan",
+        "Daniel Zovatto",
+        "Philippine Velge",
+        "Lori Petty"
+      ],
+      "rank": 8,
+      "id": "tt10574236",
+      "name": "Estación Once",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/552rtld6iGDbYQtqZG9mLKNY1Az.jpg",
+      "rating": 7.042,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -229,7 +258,7 @@
         "Matthew Perry",
         "David Schwimmer"
       ],
-      "rank": 8,
+      "rank": 9,
       "id": "tt0108778",
       "name": "Friends",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
@@ -243,51 +272,29 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Una serie antológica ambientada en el elitista mundo de la abogacía londinense que sigue a dos bufetes rivales, Cathcarts y Taylor & Byrne, mientras se enfrentan en una batalla legal diferente que acapara titulares cada temporada.",
       "genres": [
-        "Documental"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/nTMAsydrl1cmzun2yfG3nmWS12W.jpg",
-      "director": [
-        "Ken Burns",
-        "Lynn Novick"
-      ],
-      "cast": [
-        "Edward Herrmann"
-      ],
-      "rank": 9,
-      "id": "tt0144937",
-      "name": "Frank Lloyd Wright",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gj97RMShjbIBspp7znVHkU5YRXd.jpg",
-      "rating": 7.479,
-      "year": 1998,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "South Park es una serie de televisión estadounidense de animación, creada por Trey Parker y Matt Stone para el canal Comedy Central. Está dirigida al público adulto y se caracteriza por satirizar con humor negro la sociedad, actualidad y cultura estadounidense a través de las historias y situaciones surrealistas que les suceden a sus protagonistas, cuatro niños (Stan, Kyle, Cartman y Kenny) residentes en un pueblo ficticio de Colorado que se llama South Park.",
-      "genres": [
-        "Comedia",
-        "Animación"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/41neXsH222hV2zrsTyw8h7javon.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bvxWAJR8Tc3UTMO2h0kP5uRFwDq.png",
+      "background": "https://image.tmdb.org/t/p/w1280/muPKymUvvBqjLCyGSacxKgjrhxN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w80ohpg5izwi0wCBW6060CH7zwP.png",
       "director": [],
       "cast": [
-        "Trey Parker",
-        "Matt Stone",
-        "Mona Marshall",
-        "Jennifer Howell"
+        "Dominic West",
+        "Sienna Miller",
+        "Phoebe Fox",
+        "James McArdle",
+        "Nina Sosanya",
+        "Pip Torrens",
+        "Archie Renaux",
+        "Emma Laird"
       ],
       "rank": 10,
-      "id": "tt0121955",
-      "name": "South Park",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
-      "rating": 8.332,
-      "year": 1997,
+      "id": "tt37972251",
+      "name": "WAR",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/df111eu7t3yAcRZLi2LO2dm3dUI.jpg",
+      "rating": 7.3,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -296,5 +303,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-12T05:41:44.82Z"
+  "rankingUpdatedAt": "2026-12-13T01:40:21.194Z"
 }

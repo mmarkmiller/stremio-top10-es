@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "movistar",
   "list": "movie",
-  "date": "202612120756",
+  "date": "202612130608",
   "entries": [
     {
       "artworkVersion": 4,
@@ -66,7 +66,7 @@
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.1,
+      "rating": 7.099,
       "year": 2003,
       "days": null,
       "trend": {
@@ -102,7 +102,7 @@
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.94,
+      "rating": 6.941,
       "year": 2023,
       "days": null,
       "trend": {
@@ -208,8 +208,44 @@
       "id": "tt12477480",
       "name": "Decision to Leave",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/z9Tk2tkXL2zmbAuYr8staL0SZWO.jpg",
-      "rating": 7.32,
+      "rating": 7.321,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Momo, una niña huérfana, debe luchar contra los desalmados Hombres Grises que se apoderan sigilosamente de su ciudad y le roban el tiempo.",
+      "genres": [
+        "Familia",
+        "Fantasía",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/yxcbiZEaVzQqWSRWVIa4OzSK0Ug.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/t8wUpAasKcN4T0H2tknjAcC0JAB.png",
+      "runtime": "93 min",
+      "director": [
+        "Christian Ditter"
+      ],
+      "cast": [
+        "Alexa Goodall",
+        "Martin Freeman",
+        "Laura Haddock",
+        "Araloyin Oshunremi",
+        "David Schütter",
+        "Claes Bang",
+        "Jennifer Amaka Pettersson",
+        "Kim Bodnia"
+      ],
+      "rank": 7,
+      "id": "tt26325131",
+      "name": "Momo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4RK77mDqTa5TOxVaVRNecfjhkAr.jpg",
+      "rating": 7.133,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -237,7 +273,7 @@
         "Paula García Sabio",
         "Beth Cohen"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt38991398",
       "name": "El último mono",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ci9TmfbUjtodIzdKYhMLMmbFNGf.jpg",
@@ -251,66 +287,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Una noche, en una discoteca, ves a una chica y te enamoras automáticamente. Se lo dices, pero no te hace caso. Insistes y consigues estar con ella el resto de la noche. La convences y terminas en la cama con ella. ¿Qué ocurriría si al día siguiente no es la chica que parecía ser?  Una noche, en una discoteca, estás cansada y viene el típico chico que dice que se ha enamorado de ti. Le dices que se vaya, pero él insiste. Compruebas que no es el típico chico, es gracioso, encantador y además se ha enamorado. Notas que te gusta y terminas accediendo a pasar la noche con él. ¿Qué ocurriría si al día siguiente no es el chico que parecía ser?",
+      "description": "Cada 5.000 años se abre una puerta entre las dimensiones. En una dimensión existe el Universo y la vida. En la otra dimensión existe un elemento que no está hecho ni de tierra, ni de fuego, ni de aire, ni de agua, sino que es una anti-energía, la anti-vida: es el quinto elemento.",
       "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ijpvcY138IqXIYLadDEp8Pe186g.jpg",
-      "runtime": "90 min",
-      "director": [
-        "Rodrigo Sorogoyen",
-        "Borja Soler"
-      ],
-      "cast": [
-        "Javier Pereira",
-        "Aura Garrido",
-        "Jesús Caba",
-        "Susana Abaitua",
-        "Miriam Marco",
-        "Lorena Mateo"
-      ],
-      "rank": 8,
-      "id": "tt2380207",
-      "name": "Stockholm",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/t4Of1tveMTF9mcobLt1IrOgVUnN.jpg",
-      "rating": 6.335,
-      "year": 2013,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El mítico piloto Sonny Hayes vuelve de su retiro, persuadido para liderar un equipo de Fórmula 1 en apuros y guiar a su joven promesa, en busca de una nueva oportunidad de éxito.",
-      "genres": [
+        "Ciencia ficción",
         "Acción",
-        "Drama"
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rZWkXnIyTLzUJpHSUpOb7vgB0BL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xOB0YAN0Z50TMY5EydztrVZ5spR.png",
-      "runtime": "155 min",
+      "background": "https://image.tmdb.org/t/p/w1280/dwN0kPGrLbFRxyL3F3J3t4ShQx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qUAggXj5MvMsc5bkbLp02VhjuwV.png",
+      "runtime": "127 min",
       "director": [
-        "Joseph Kosinski"
+        "Luc Besson"
       ],
       "cast": [
-        "Brad Pitt",
-        "Damson Idris",
-        "Javier Bardem",
-        "Kerry Condon",
-        "Tobias Menzies",
-        "Kim Bodnia",
-        "Sarah Niles",
-        "Will Merrick"
+        "Bruce Willis",
+        "Milla Jovovich",
+        "Gary Oldman",
+        "Ian Holm",
+        "Chris Tucker",
+        "Luke Perry",
+        "Brion James",
+        "Tommy Lister Jr."
       ],
       "rank": 9,
-      "id": "tt16311594",
-      "name": "F1 la película",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xq3AcnU8FF4GoBTMf2Y9pqBqdfu.jpg",
-      "rating": 7.833,
-      "year": 2025,
+      "id": "tt0119116",
+      "name": "El quinto elemento",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wnps5IL8YpeJpZvciDRXt7yZF8a.jpg",
+      "rating": 7.596,
+      "year": 1997,
       "days": null,
       "trend": {
         "dir": "same",
@@ -319,31 +323,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El 30 de diciembre del 2000, un grupo de amigos se disponen a ascender el Balandrau. El sol acompaña a los montañeros hasta que, en cuestión de minutos, todo cambia. Una ventisca imprevisible desencadena la peor de las tormentas de la historia de los Pirineos.",
+      "description": "Rand es un viajante que un día regala a su hijo Billy una tierna y extraña criatura, un mogwai. El inocente regalo, sin embargo, será el origen de toda una ola de gamberradas y fechorías en un pequeño pueblo de Estados Unidos. Todo empieza cuando son infringidas, una tras otra, las tres reglas básicas que deben seguirse para cuidar a un mogwai: no darle de comer después de medianoche, no mojarlo y evitar que le dé la luz del Sol.",
       "genres": [
-        "Drama"
+        "Fantasía",
+        "Terror",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/jU3R3buyT08P7jTnLy8RYYdQqoh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pC4yMTDailjuGZO6JOqG5Ot0G63.png",
       "runtime": "106 min",
       "director": [
-        "Fernando Trullols"
+        "Joe Dante"
       ],
       "cast": [
-        "Álvaro Cervantes",
-        "Marc Martínez",
-        "Bruna Cusí",
-        "Anna Moliner",
-        "Pep Ambròs",
-        "Eduardo Lloveras",
-        "Francesc Garrido",
-        "Àgata Roca"
+        "Zach Galligan",
+        "Phoebe Cates",
+        "Hoyt Axton",
+        "Frances Lee McCain",
+        "Corey Feldman",
+        "Keye Luke",
+        "John Louie",
+        "Dick Miller"
       ],
       "rank": 10,
-      "id": "tt35933404",
-      "name": "Balandrau, viento salvaje",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hIrew3FzpIiUrSrYjRbqFfFLYzY.jpg",
-      "rating": 7,
-      "year": 2026,
+      "id": "tt0087363",
+      "name": "Gremlins",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/73Lf0JYHyWyZQGu04wvzzM3hh0l.jpg",
+      "rating": 7.1,
+      "year": 1984,
       "days": null,
       "trend": {
         "dir": "same",
@@ -352,5 +359,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-12T05:41:44.82Z"
+  "rankingUpdatedAt": "2026-12-13T01:40:21.194Z"
 }

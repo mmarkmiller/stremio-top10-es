@@ -2,40 +2,8 @@
   "country": "spain",
   "key": "netflix",
   "list": "series",
-  "date": "202612120756",
+  "date": "202612130608",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "El asesinato de su hija sume a Patsy y John Ramsey en el duelo y el escrutinio público. Mientras, los errores, las disputas y el acoso mediático lastran la investigación.",
-      "genres": [
-        "Drama",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7nT7epZZjHwfy863HhVJH2c0IoI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tsEOVmkWkBs8tU6m6du9TcICaMd.png",
-      "director": [],
-      "cast": [
-        "Melissa McCarthy",
-        "Clive Owen",
-        "Emily Mitchell",
-        "Garrett Hedlund",
-        "Alison Pill",
-        "Shea Whigham",
-        "Owen Teague",
-        "Clifton Collins Jr."
-      ],
-      "rank": 1,
-      "id": "tt31614143",
-      "name": "El asesinato de JonBenét Ramsey",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bKS2r1QxG3X7rOK9btOEKQhKx8w.jpg",
-      "rating": 7.25,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
@@ -56,11 +24,11 @@
         "Louisa Krause",
         "Nnamdi Asomugha"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-      "rating": 8.038,
+      "rating": 8.033,
       "year": 2026,
       "days": null,
       "trend": {
@@ -70,31 +38,60 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres.",
+      "description": "El asesinato de su hija sume a Patsy y John Ramsey en el duelo y el escrutinio público. Mientras, los errores, las disputas y el acoso mediático lastran la investigación.",
       "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7nT7epZZjHwfy863HhVJH2c0IoI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tsEOVmkWkBs8tU6m6du9TcICaMd.png",
+      "director": [],
+      "cast": [
+        "Melissa McCarthy",
+        "Clive Owen",
+        "Emily Mitchell",
+        "Garrett Hedlund",
+        "Alison Pill",
+        "Shea Whigham",
+        "Owen Teague",
+        "Clifton Collins Jr."
+      ],
+      "rank": 2,
+      "id": "tt31614143",
+      "name": "El asesinato de JonBenét Ramsey",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bKS2r1QxG3X7rOK9btOEKQhKx8w.jpg",
+      "rating": 7.364,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La historia comienza tras el brutal asesinato de cuatro niños en Polonia. El caso sitúa a la comandante e investigadora principal Anna Berz y a la psiquiatra Agnieszka Grabska ante la misión de evaluar la salud mental del principal sospechoso, Mariusz Trynkiewicz. Bajo presión, ambas toman una decisión profesional que marcará y fracturará su relación.",
+      "genres": [
+        "Crimen",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/p3oeSyi6REvOEjFigVx6W182xMs.png",
-      "director": [
-        "Mateusz Rakowicz",
-        "Marek Lechki"
-      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9ims6WUxFggBrlmgA9Rew1Co5MD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tyHxcXqXV8qCFRwMFoKSL1yxjN7.png",
+      "director": [],
       "cast": [
-        "Borys Szyc",
-        "Filip Pławiak",
-        "Anita Szepelska",
-        "Artur Kujawa",
-        "Ryszard Kakietek",
-        "Michał Pietrzak",
-        "Michał Felczak",
-        "Jacek Poniedziałek"
+        "Agnieszka Grochowska",
+        "Agnieszka Żulewska",
+        "Michał Pawlik",
+        "Andrzej Chyra",
+        "Kamilla Baar",
+        "Michalina Łabacz",
+        "Jacek Beler"
       ],
       "rank": 3,
-      "id": "tt38681839",
-      "name": "Motín",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yi2ED8VP41XabB860wr4JVXciAc.jpg",
-      "rating": 7,
+      "id": "tt44079238",
+      "name": "La ley de las bestias",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/u7hQSvHz05x3Z6avbLDDhGuKgE8.jpg",
+      "rating": 6.5,
       "year": 2026,
       "days": null,
       "trend": {
@@ -126,8 +123,41 @@
       "id": "tt12324366",
       "name": "Percy Jackson y los dioses del Olimpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-      "rating": 7.273,
+      "rating": 7.27,
       "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En el tranquilo pueblo de Pazos, Aniceto y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo, lo que le lleva al hospital a luchar por su vida. Elías, un sargento de la Guardia Civil, está convencido de que Aniceto es el autor del crimen.",
+      "genres": [
+        "Crimen",
+        "Misterio",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/93KTDcYWWcDmzayWig9qPKq5J9z.png",
+      "director": [],
+      "cast": [
+        "Tristán Ulloa",
+        "Carlos Blanco",
+        "Fer Fraga",
+        "Miguel Borines",
+        "Marta Nieto",
+        "Verónica Sánchez",
+        "Fernando Guillén Cuervo",
+        "Nacho Fresneda"
+      ],
+      "rank": 5,
+      "id": "tt38707741",
+      "name": "El crimen de Pazos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
+      "rating": 6.3,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -153,11 +183,11 @@
         "Andrew Buchan",
         "Ella Lily Hyland"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt27995113",
       "name": "Palomas negras",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
-      "rating": 7.06,
+      "rating": 7.059,
       "year": 2024,
       "days": null,
       "trend": {
@@ -167,26 +197,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras conocer al secretario de Defensa, una heroica oficial de la Marina destapa un rastro de secretos que podrían vincularlo a una amenaza mundial.",
+      "description": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres.",
       "genres": [
-        "War & Politics",
-        "Drama",
-        "Crimen"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/abMj0IapWQkwcmIEN8EVAZkqNYJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sPehxroMGCSpcaGJbMgZCe7uCrA.png",
-      "director": [],
+      "background": "https://image.tmdb.org/t/p/w1280/g1Jcct4mkdxsTqmV93JcPeQGMJB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/p3oeSyi6REvOEjFigVx6W182xMs.png",
+      "director": [
+        "Mateusz Rakowicz",
+        "Marek Lechki"
+      ],
       "cast": [
-        "Gugu Mbatha-Raw",
-        "Richard Madden",
-        "J. D. Pardo",
-        "Marcia Gay Harden"
+        "Borys Szyc",
+        "Filip Pławiak",
+        "Anita Szepelska",
+        "Artur Kujawa",
+        "Ryszard Kakietek",
+        "Michał Pietrzak",
+        "Michał Felczak",
+        "Jacek Poniedziałek"
       ],
-      "rank": 6,
-      "id": "tt37433759",
-      "name": "Trinity",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "rating": 5.955,
+      "rank": 7,
+      "id": "tt38681839",
+      "name": "Motín",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yi2ED8VP41XabB860wr4JVXciAc.jpg",
+      "rating": 7,
       "year": 2026,
       "days": null,
       "trend": {
@@ -213,11 +248,11 @@
         "Louis Partridge",
         "Rhea Norwood"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt36475261",
       "name": "Orgullo y prejuicio",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-      "rating": 5.744,
+      "rating": 5.8,
       "year": 2026,
       "days": null,
       "trend": {
@@ -227,56 +262,26 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
+      "description": "Tras conocer al secretario de Defensa, una heroica oficial de la Marina destapa un rastro de secretos que podrían vincularlo a una amenaza mundial.",
       "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
-      "director": [],
-      "cast": [
-        "Ivan Massagué",
-        "Mónica López",
-        "Miquel Fernández",
-        "Carlos Cuevas",
-        "Joana Vilapuig"
-      ],
-      "rank": 8,
-      "id": "tt38483587",
-      "name": "Génesis",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
-      "rating": 6.571,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En un futuro sin sol donde los humanos se convierten en plantas para crear oxígeno, un joven desesperado inicia la transformación... y destapa una conspiración muy arraigada.",
-      "genres": [
-        "Animación",
+        "War & Politics",
         "Drama",
-        "Sci-Fi & Fantasy",
-        "Misterio"
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
+      "background": "https://image.tmdb.org/t/p/w1280/abMj0IapWQkwcmIEN8EVAZkqNYJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sPehxroMGCSpcaGJbMgZCe7uCrA.png",
       "director": [],
       "cast": [
-        "Koki Uchiyama",
-        "Minako Kotobuki",
-        "Junya Enoki",
-        "Aya Endo",
-        "Kiyomitsu Mizuuchi"
+        "Gugu Mbatha-Raw",
+        "Richard Madden",
+        "J. D. Pardo",
+        "Marcia Gay Harden"
       ],
       "rank": 9,
-      "id": "tt43613803",
-      "name": "Fool Night",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-      "rating": 8.398,
+      "id": "tt37433759",
+      "name": "Trinity",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "rating": 5.971,
       "year": 2026,
       "days": null,
       "trend": {
@@ -286,30 +291,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Samantha y Jay se olvidan de la precaución cuando convierten su finca recién heredada en un alojamiento y desayuno. Llámalo planes extraviados. El lugar no solo se está desmoronando, sino que también está habitado por espíritus de residentes anteriores, a quienes solo Samantha puede ver y escuchar.",
+      "description": "Cuando Eddie hereda la finca de su aristocrática familia, descubre que alberga una enorme plantación de marihuana... y que sus propietarios no piensan marcharse.",
       "genres": [
         "Comedia",
-        "Sci-Fi & Fantasy"
+        "Drama",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/eUnYLiU9Nzy1116hiBRFvoy0ATf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9FpgF3S5QrbQWMGMHQZAVPVUC2I.png",
+      "background": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4wqf7y9Q6Qfia3wJh83kEt0JRb0.png",
       "director": [],
       "cast": [
-        "Rose McIver",
-        "Utkarsh Ambudkar",
-        "Brandon Scott Jones",
-        "Danielle Pinnock",
-        "Richie Moriarty",
-        "Asher Grodman",
-        "Rebecca Wisocky",
-        "Sheila Carrasco"
+        "Theo James",
+        "Kaya Scodelario",
+        "Daniel Ings",
+        "Joely Richardson",
+        "Vinnie Jones",
+        "Giancarlo Esposito",
+        "Benedetta Porcaroli"
       ],
       "rank": 10,
-      "id": "tt11379026",
-      "name": "Fantasmas (US)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kFiJUxYDuFzvnVoWuTcapGgSJ0y.jpg",
-      "rating": 8.1,
-      "year": 2021,
+      "id": "tt13210838",
+      "name": "The Gentlemen: La serie",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ia3jqovfKDRlIwbXjiWY6mKUA18.jpg",
+      "rating": 7.884,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -318,5 +323,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-12T05:41:44.82Z"
+  "rankingUpdatedAt": "2026-12-13T01:40:21.194Z"
 }
