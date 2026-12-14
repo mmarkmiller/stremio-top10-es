@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "skyshowtime",
   "list": "series",
-  "date": "202612130608",
+  "date": "202612140558",
   "entries": [
     {
       "artworkVersion": 4,
@@ -28,7 +28,7 @@
       "id": "tt31510819",
       "name": "Tierra de mafiosos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xOBnonAeHiZuiTPOLBFMFSPI6jy.jpg",
-      "rating": 8.678,
+      "rating": 8.677,
       "year": 2025,
       "days": null,
       "trend": {
@@ -61,7 +61,7 @@
       "id": "tt33043892",
       "name": "Dexter: Resurrección",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "rating": 8.5,
+      "rating": 8.546,
       "year": 2025,
       "days": null,
       "trend": {
@@ -93,8 +93,8 @@
       "rank": 3,
       "id": "tt16358384",
       "name": "Tulsa King",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
-      "rating": 8.32,
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
+      "rating": 8.3,
       "year": 2022,
       "days": null,
       "trend": {
@@ -137,6 +137,39 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Dexter Morgan, un analista de patrones de salpicaduras de sangre de la Policía Metropolitana de Miami, también lleva una vida secreta como asesino en serie, persiguiendo a criminales que han escapado a la justicia.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/aSGSxGMTP893DPMCvMl9AdnEICE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rwjo9lVSmBJkZtHgyNfsYMHYBL4.png",
+      "director": [],
+      "cast": [
+        "Michael C. Hall",
+        "Jennifer Carpenter",
+        "Geoff Pierson",
+        "David Zayas",
+        "James Remar",
+        "Aimee Garcia",
+        "Desmond Harrington",
+        "C.S. Lee"
+      ],
+      "rank": 5,
+      "id": "tt0773262",
+      "name": "Dexter",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+      "rating": 8.245,
+      "year": 2006,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Steve Carell protagoniza The Office, un fresco y divertido vistazo, con formato pseudo-documental, al día a día en la vida de unos excéntricos trabajadores de la empresa Dunder Mifflin. El serio pero despistadísimo director Michael Scott se considera un magnífico jefe y mentor, pero realmente inspira más críticas que respeto a sus empleados.",
       "genres": [
         "Comedia"
@@ -150,11 +183,11 @@
         "Jenna Fischer",
         "Ed Helms"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt0386676",
       "name": "The Office",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5uwetbr0X8BPRy3Wmh63S9EhsiY.jpg",
-      "rating": 8.584,
+      "rating": 8.583,
       "year": 2005,
       "days": null,
       "trend": {
@@ -182,7 +215,7 @@
         "Rish Shah",
         "Taj Atwal"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt11218290",
       "name": "Sweetpea",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
@@ -196,61 +229,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "John Dutton es el propietario del rancho más grande de Estados Unidos. Él y sus hijos entablarán una lucha sin cuartel contra una reserva india y contra el Gobierno federal de Estados Unidos que intenta expandir el parque nacional contiguo a la propiedad de los Dutton.",
-      "genres": [
-        "Western",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ynSOcgDLZfdLCZfRSYZGiTgYJVo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2u5Brr9g3YhUQp9X3pvzv927H33.png",
-      "director": [],
-      "cast": [
-        "Luke Grimes",
-        "Kelly Reilly",
-        "Wes Bentley",
-        "Cole Hauser",
-        "Kelsey Asbille",
-        "Brecken Merrill",
-        "Ryan Bingham",
-        "Finn Little"
-      ],
-      "rank": 7,
-      "id": "tt4236770",
-      "name": "Yellowstone",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
-      "rating": 8.283,
-      "year": 2018,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La unidad de élite de la oficina del FBI en Nueva York ofrece todos sus talentos, intelecto y experiencia técnica en casos importantes para mantener a salvo a Nueva York y el país.",
+      "description": "Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles.",
       "genres": [
         "Crimen",
-        "Action & Adventure",
-        "Drama"
+        "Drama",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/stD2BtJHwc8xolJVtglrETEjD57.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uGbXiqbgvxpz33n1jJn4AfctFgV.png",
+      "background": "https://image.tmdb.org/t/p/w1280/cD9PxbrdWYgL7MUpD9eOYuiSe2P.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jLNfWoqjSTwI4qbZF7BVdAPIpqL.png",
       "director": [],
       "cast": [
-        "Missy Peregrym",
-        "Zeeko Zaki",
-        "John Boyd",
-        "Jeremy Sisto",
-        "Alana de la Garza",
-        "Juliana Aidén Martinez"
+        "Mariska Hargitay",
+        "Ice-T",
+        "Kelli Giddish",
+        "Peter Scanavino",
+        "Aimé Donna Kelly",
+        "Kevin Kane",
+        "Corey Cott"
       ],
       "rank": 8,
-      "id": "tt7491982",
-      "name": "FBI",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-      "rating": 7.913,
-      "year": 2018,
+      "id": "tt0203259",
+      "name": "Ley y orden: Unidad de Víctimas Especiales",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zvQDigyHIZMKWT8QciLn9xFtGAc.jpg",
+      "rating": 8,
+      "year": 1999,
       "days": null,
       "trend": {
         "dir": "same",
@@ -259,31 +261,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Deadwood recrea la historia de la ciudad homónima del Estado de Montana durante el siglo XIX. El pueblo de Deadwood, existente en la realidad, aún hoy mantiene vivo el recuerdo de sus primeros colonos buscadores de oro. La serie ofrece una buena combinación de personajes reales, tramas noveladas y leyendas que narran las vivencias de una ciudad sin ley en un territorio robado. La serie presenta temas clásicos del género del western: juegos de azar, tiroteos, ahorcamientos, duelos, indios y colonos, nómadas buscadores de o y las chicas del Salloon; sin dejar de lado a los míticos personajes sacados de la vida real como Calamity Jane o Wild Bill.",
+      "description": "El Chacal (Eddie Redmayne), un escurridizo y solitario asesino sin rival, se gana la vida trabajando para el mejor postor. Sin embargo, tras su último asesinato, su camino se cruza con el de una tenaz agente de inteligencia británica (Lashana Lynch), que empieza a seguirle la pista en una emocionante persecución a través de Europa, dejando un rastro de destrucción a su paso.",
       "genres": [
-        "Western",
-        "Crimen",
-        "Drama"
+        "Drama",
+        "Action & Adventure",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/eu8wThJCSB0oyYjboHuaGZxn35z.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vEzg31gBgetdAflLKmqLDG3IxY8.png",
+      "background": "https://image.tmdb.org/t/p/w1280/v0z2jRhWWSiPmUEs0dfg7P04m6T.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6CawcOLPAlBXcWRYA3RkNdpGhYy.png",
       "director": [],
       "cast": [
-        "Timothy Olyphant",
-        "Ian McShane",
-        "Molly Parker",
-        "Jim Beaver",
-        "W. Earl Brown",
-        "Dayton Callie",
-        "Kim Dickens",
-        "Brad Dourif"
+        "Eddie Redmayne",
+        "Lashana Lynch",
+        "Eleanor Matsuura",
+        "Chukwudi Iwuji",
+        "Úrsula Corberó",
+        "Adoney Díaz Barajas",
+        "Rajko Radovic"
       ],
       "rank": 9,
-      "id": "tt0348914",
-      "name": "Deadwood",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/79eCeB37RZTLQICu83RyOkjN7cr.jpg",
-      "rating": 8.118,
-      "year": 2004,
+      "id": "tt24053860",
+      "name": "Chacal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/69LMkzR76BHqjQ43LW0KJo1g8RB.jpg",
+      "rating": 8.237,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -292,25 +293,23 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sigue a un misterioso anarquista que recluta a un joven programador de computadoras (Malek) que sufre de un trastorno antisocial y se conecta a la gente pirateándolos.",
+      "description": "El excéntrico agente del FBI Dale Cooper llega a Twin Peaks, una pequeña población montañosa, para investigar el brutal asesinato de la joven y bella Laura Palmer, la chica más popular del instituto de la localidad. Con la ayuda del sheriff del pueblo, el amable Harry S. Truman, el agente Cooper comienza a interrogar a los habitantes del pueblo y va descubriendo poco a poco que muchos de ellos esconden oscuros y misteriosos secretos.",
       "genres": [
-        "Crimen",
-        "Drama"
+        "Drama",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/4n0TZfTUSUELqRrOA8sZKWs9bWU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/e1Bo4txLWyOb44tcL0yVeLs50cv.png",
+      "background": "https://image.tmdb.org/t/p/w1280/jdl9v9qnozlMAux1CRn0qAewlCM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7FIVhfOPEjgb4Wver9Cfy9ETMTM.png",
       "director": [],
       "cast": [
-        "Rami Malek",
-        "Christian Slater",
-        "Carly Chaikin"
+        "Kyle MacLachlan"
       ],
       "rank": 10,
-      "id": "tt4158110",
-      "name": "Mr. Robot",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
-      "rating": 8.264,
-      "year": 2015,
+      "id": "tt0098936",
+      "name": "Twin Peaks",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
+      "rating": 8.337,
+      "year": 1990,
       "days": null,
       "trend": {
         "dir": "same",
@@ -319,5 +318,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-13T01:40:21.194Z"
+  "rankingUpdatedAt": "2026-12-14T01:40:09.913Z"
 }

@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "hbo",
   "list": "movie",
-  "date": "202612130608",
+  "date": "202612140558",
   "entries": [
     {
       "artworkVersion": 4,
@@ -101,7 +101,7 @@
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.8,
+      "rating": 7.788,
       "year": 2021,
       "days": null,
       "trend": {
@@ -133,7 +133,7 @@
       "id": "tt14173636",
       "name": "La invitación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vh2ADkA9jem0CJgH7dQjirEiLHK.jpg",
-      "rating": 7.186,
+      "rating": 7.194,
       "year": 2026,
       "days": null,
       "trend": {
@@ -143,34 +143,68 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Las hermanas Owens deben enfrentarse a la oscura maldición que amenaza con desintegrar a su familia de una vez por todas.",
+      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
       "genres": [
-        "Romance",
-        "Fantasía",
-        "Comedia"
+        "Ciencia ficción",
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/wE6syT1vv6W24iLGfhR4kQHnIDN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kC8JdhdFJaMmqqpTLfzWHaPECKj.png",
-      "runtime": "130 min",
+      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
+      "runtime": "167 min",
       "director": [
-        "Susanne Bier"
+        "Denis Villeneuve"
       ],
       "cast": [
-        "Sandra Bullock",
-        "Nicole Kidman",
-        "Dianne Wiest",
-        "Stockard Channing",
-        "Joey King",
-        "Lee Pace",
-        "Maisie Williams",
-        "Xolo Maridueña"
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem",
+        "Josh Brolin",
+        "Austin Butler",
+        "Florence Pugh",
+        "Dave Bautista"
       ],
       "rank": 5,
-      "id": "tt32588798",
-      "name": "Prácticamente magia 2",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xCXznyg1BOAKISMuduRJLtcAgCR.jpg",
-      "rating": 7.149,
-      "year": 2026,
+      "id": "tt15239678",
+      "name": "Dune: Parte dos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+      "rating": 8.1,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes iguales, una tierna historia con mensaje que encandila tanto a los adultos como a los más jóvenes.",
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mScVEkY9eJyBOf81JEHPbWXJEyq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yjSKLm1V4EX1IVkXlAqUCGrJA6p.png",
+      "runtime": "94 min",
+      "director": [
+        "Bob Clark"
+      ],
+      "cast": [
+        "Melinda Dillon",
+        "Darren McGavin",
+        "Peter Billingsley",
+        "Jean Shepherd",
+        "Ian Petrella",
+        "Scott Schwartz",
+        "R.D. Robb",
+        "Tedde Moore"
+      ],
+      "rank": 6,
+      "id": "tt0085334",
+      "name": "Historias de Navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6zQwRUJcDvLiLIrUjdTtt1WZUkJ.jpg",
+      "rating": 7.234,
+      "year": 1983,
       "days": null,
       "trend": {
         "dir": "same",
@@ -201,11 +235,82 @@
         "Hudson Meek",
         "Anne Gee Byrd"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
       "rating": 6.949,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Luther Krank y su mujer deciden no celebrar la Navidad. Nada de arbolitos. ¿Lograrán manejar las reacciones que su decisión provoca en familiares y vecinos?",
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dyqKGWnIYTUdBH3HnDt4mAtH91l.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vUXSPPYeRSFgcFjBCJiCgGS77Ks.png",
+      "runtime": "99 min",
+      "director": [
+        "Joe Roth"
+      ],
+      "cast": [
+        "Tim Allen",
+        "Jamie Lee Curtis",
+        "Dan Aykroyd",
+        "M. Emmet Walsh",
+        "Elizabeth Franz",
+        "Erik Per Sullivan",
+        "Cheech Marin",
+        "Jake Busey"
+      ],
+      "rank": 8,
+      "id": "tt0388419",
+      "name": "Una Navidad de locos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xwcvnwlVWuGefRCH7EMmciMfAjW.jpg",
+      "rating": 6.178,
+      "year": 2004,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Las hermanas Owens deben enfrentarse a la oscura maldición que amenaza con desintegrar a su familia de una vez por todas.",
+      "genres": [
+        "Romance",
+        "Fantasía",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wE6syT1vv6W24iLGfhR4kQHnIDN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kC8JdhdFJaMmqqpTLfzWHaPECKj.png",
+      "runtime": "130 min",
+      "director": [
+        "Susanne Bier"
+      ],
+      "cast": [
+        "Sandra Bullock",
+        "Nicole Kidman",
+        "Dianne Wiest",
+        "Stockard Channing",
+        "Joey King",
+        "Lee Pace",
+        "Maisie Williams",
+        "Xolo Maridueña"
+      ],
+      "rank": 9,
+      "id": "tt32588798",
+      "name": "Prácticamente magia 2",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xCXznyg1BOAKISMuduRJLtcAgCR.jpg",
+      "rating": 7.137,
       "year": 2026,
       "days": null,
       "trend": {
@@ -238,116 +343,11 @@
         "Josh Hutcherson",
         "Daryl Sabara"
       ],
-      "rank": 7,
+      "rank": 10,
       "id": "tt0338348",
       "name": "Polar Express",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
-      "rating": 6.727,
-      "year": 2004,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes iguales, una tierna historia con mensaje que encandila tanto a los adultos como a los más jóvenes.",
-      "genres": [
-        "Comedia",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/mScVEkY9eJyBOf81JEHPbWXJEyq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yjSKLm1V4EX1IVkXlAqUCGrJA6p.png",
-      "runtime": "94 min",
-      "director": [
-        "Bob Clark"
-      ],
-      "cast": [
-        "Melinda Dillon",
-        "Darren McGavin",
-        "Peter Billingsley",
-        "Jean Shepherd",
-        "Ian Petrella",
-        "Scott Schwartz",
-        "R.D. Robb",
-        "Tedde Moore"
-      ],
-      "rank": 8,
-      "id": "tt0085334",
-      "name": "Historias de Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6zQwRUJcDvLiLIrUjdTtt1WZUkJ.jpg",
-      "rating": 7.235,
-      "year": 1983,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
-      "runtime": "167 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Rebecca Ferguson",
-        "Javier Bardem",
-        "Josh Brolin",
-        "Austin Butler",
-        "Florence Pugh",
-        "Dave Bautista"
-      ],
-      "rank": 9,
-      "id": "tt15239678",
-      "name": "Dune: Parte dos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "rating": 8.145,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Luther Krank y su mujer deciden no celebrar la Navidad. Nada de arbolitos. ¿Lograrán manejar las reacciones que su decisión provoca en familiares y vecinos?",
-      "genres": [
-        "Comedia",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/dyqKGWnIYTUdBH3HnDt4mAtH91l.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vUXSPPYeRSFgcFjBCJiCgGS77Ks.png",
-      "runtime": "99 min",
-      "director": [
-        "Joe Roth"
-      ],
-      "cast": [
-        "Tim Allen",
-        "Jamie Lee Curtis",
-        "Dan Aykroyd",
-        "M. Emmet Walsh",
-        "Elizabeth Franz",
-        "Erik Per Sullivan",
-        "Cheech Marin",
-        "Jake Busey"
-      ],
-      "rank": 10,
-      "id": "tt0388419",
-      "name": "Una Navidad de locos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xwcvnwlVWuGefRCH7EMmciMfAjW.jpg",
-      "rating": 6.178,
+      "rating": 6.728,
       "year": 2004,
       "days": null,
       "trend": {
@@ -357,5 +357,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-13T01:40:21.194Z"
+  "rankingUpdatedAt": "2026-12-14T01:40:09.913Z"
 }

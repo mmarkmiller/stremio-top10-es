@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "movistar",
   "list": "movie",
-  "date": "202612130608",
+  "date": "202612140558",
   "entries": [
     {
       "artworkVersion": 4,
@@ -30,7 +30,7 @@
       "id": "tt33451014",
       "name": "El ser querido",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-      "rating": 7.045,
+      "rating": 7.057,
       "year": 2026,
       "days": null,
       "trend": {
@@ -102,8 +102,42 @@
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.941,
+      "rating": 6.9,
       "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El querido párroco Manuel está dispuesto a dejar el clero y comenzar de nuevo, pero su pasado amenaza con salir a la luz. Debe afrontar las consecuencias y desafiar a la institución que le protegió.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kLJI574pFqKRWKhuO6SUxO7jsk9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2FiFnBgUaIt9GwNlujvkHYhn7yq.png",
+      "runtime": "117 min",
+      "director": [
+        "Fernando Franco"
+      ],
+      "cast": [
+        "Alberto San Juan",
+        "Pedro Casablanc",
+        "Miguel Rellán",
+        "Ramón Barea",
+        "Luis Callejo",
+        "María Galiana",
+        "Nacho Sánchez",
+        "Pablo Gómez-Pando"
+      ],
+      "rank": 4,
+      "id": "tt37676226",
+      "name": "La luz",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qLulDwGQElRTqCEzyhpOTlnBVpr.jpg",
+      "rating": 7.2,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -133,11 +167,11 @@
         "Francesco Piacentini-Smith",
         "Somerled Campbell"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt31514146",
       "name": "Incontrolable (I Swear)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zKv4nZRFg84yuBtnaY8MdNf67Zr.jpg",
-      "rating": 8.289,
+      "rating": 8.269,
       "year": 2025,
       "days": null,
       "trend": {
@@ -168,153 +202,12 @@
         "Talulah Riley",
         "Donald Sutherland"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt0414387",
       "name": "Orgullo y prejuicio",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oixzLjpyaLagLa8UREts1NiHr6F.jpg",
-      "rating": 8.049,
+      "rating": 8,
       "year": 2005,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Hae-Joon, un veterano detective, investiga la sospechosa muerte de un hombre en la cima de una montaña. Pronto, comenzará a sospechar de Sore, la mujer del difunto, mientras la atracción que siente por ella le desestabilizará.",
-      "genres": [
-        "Suspense",
-        "Misterio",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/A1bWhTFQKkhF1yhSKWosSyzn2Hp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2gs8jexTpsN6OkIgpwVYUmsnoWY.png",
-      "runtime": "138 min",
-      "director": [
-        "Park Chan-wook"
-      ],
-      "cast": [
-        "汤唯",
-        "박해일",
-        "이정현",
-        "고경표",
-        "박용우",
-        "김신영",
-        "정영숙",
-        "Yoo Seung-mok"
-      ],
-      "rank": 6,
-      "id": "tt12477480",
-      "name": "Decision to Leave",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/z9Tk2tkXL2zmbAuYr8staL0SZWO.jpg",
-      "rating": 7.321,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Momo, una niña huérfana, debe luchar contra los desalmados Hombres Grises que se apoderan sigilosamente de su ciudad y le roban el tiempo.",
-      "genres": [
-        "Familia",
-        "Fantasía",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yxcbiZEaVzQqWSRWVIa4OzSK0Ug.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/t8wUpAasKcN4T0H2tknjAcC0JAB.png",
-      "runtime": "93 min",
-      "director": [
-        "Christian Ditter"
-      ],
-      "cast": [
-        "Alexa Goodall",
-        "Martin Freeman",
-        "Laura Haddock",
-        "Araloyin Oshunremi",
-        "David Schütter",
-        "Claes Bang",
-        "Jennifer Amaka Pettersson",
-        "Kim Bodnia"
-      ],
-      "rank": 7,
-      "id": "tt26325131",
-      "name": "Momo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4RK77mDqTa5TOxVaVRNecfjhkAr.jpg",
-      "rating": 7.133,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Alejandro, un gurú de la seducción que triunfa en Internet, asume el reto ante sus seguidores de conquistar en tres días a Mariela, comediante feminista y su máxima rival en las redes.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ],
-      "logo": "https://image.tmdb.org/t/p/w500/9yCMfWwUJDqNGCxbJU3N0iryqzs.png",
-      "runtime": "85 min",
-      "director": [
-        "Joaquín Mazón"
-      ],
-      "cast": [
-        "Juan Dávila",
-        "Susana Abaitua",
-        "Conchi Albiñana Espejo",
-        "Óscar Lasarte",
-        "Jany Collado",
-        "Paula García Sabio",
-        "Beth Cohen"
-      ],
-      "rank": 8,
-      "id": "tt38991398",
-      "name": "El último mono",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ci9TmfbUjtodIzdKYhMLMmbFNGf.jpg",
-      "rating": 10,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cada 5.000 años se abre una puerta entre las dimensiones. En una dimensión existe el Universo y la vida. En la otra dimensión existe un elemento que no está hecho ni de tierra, ni de fuego, ni de aire, ni de agua, sino que es una anti-energía, la anti-vida: es el quinto elemento.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/dwN0kPGrLbFRxyL3F3J3t4ShQx.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qUAggXj5MvMsc5bkbLp02VhjuwV.png",
-      "runtime": "127 min",
-      "director": [
-        "Luc Besson"
-      ],
-      "cast": [
-        "Bruce Willis",
-        "Milla Jovovich",
-        "Gary Oldman",
-        "Ian Holm",
-        "Chris Tucker",
-        "Luke Perry",
-        "Brion James",
-        "Tommy Lister Jr."
-      ],
-      "rank": 9,
-      "id": "tt0119116",
-      "name": "El quinto elemento",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wnps5IL8YpeJpZvciDRXt7yZF8a.jpg",
-      "rating": 7.596,
-      "year": 1997,
       "days": null,
       "trend": {
         "dir": "same",
@@ -345,12 +238,117 @@
         "John Louie",
         "Dick Miller"
       ],
-      "rank": 10,
+      "rank": 7,
       "id": "tt0087363",
       "name": "Gremlins",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/73Lf0JYHyWyZQGu04wvzzM3hh0l.jpg",
-      "rating": 7.1,
+      "rating": 7.149,
       "year": 1984,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cada 5.000 años se abre una puerta entre las dimensiones. En una dimensión existe el Universo y la vida. En la otra dimensión existe un elemento que no está hecho ni de tierra, ni de fuego, ni de aire, ni de agua, sino que es una anti-energía, la anti-vida: es el quinto elemento.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dwN0kPGrLbFRxyL3F3J3t4ShQx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qUAggXj5MvMsc5bkbLp02VhjuwV.png",
+      "runtime": "127 min",
+      "director": [
+        "Luc Besson"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Milla Jovovich",
+        "Gary Oldman",
+        "Ian Holm",
+        "Chris Tucker",
+        "Luke Perry",
+        "Brion James",
+        "Tommy Lister Jr."
+      ],
+      "rank": 8,
+      "id": "tt0119116",
+      "name": "El quinto elemento",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wnps5IL8YpeJpZvciDRXt7yZF8a.jpg",
+      "rating": 7.596,
+      "year": 1997,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Alejandro, un gurú de la seducción que triunfa en Internet, asume el reto ante sus seguidores de conquistar en tres días a Mariela, comediante feminista y su máxima rival en las redes.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/11Byvo89SfRQyu1RsBo44TJmzzO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/59WnGe0scgHrw71O4rdKy0qEt9X.png",
+      "runtime": "85 min",
+      "director": [
+        "Joaquín Mazón"
+      ],
+      "cast": [
+        "Juan Dávila",
+        "Susana Abaitua",
+        "Conchi Albiñana Espejo",
+        "Óscar Lasarte",
+        "Jany Collado",
+        "Paula García Sabio",
+        "Beth Cohen"
+      ],
+      "rank": 9,
+      "id": "tt38991398",
+      "name": "El último mono",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/603Zy2koCMNoRhmVac95awhMF3J.jpg",
+      "rating": 7,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Con la ayuda de su antiguo entrenador, un campeón de MMA retirado e invicto regresa a la jaula para vengar la muerte de su hermano y resolver sus problemas financieros.",
+      "genres": [
+        "Acción",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vmdt6nUXYX4mM0Ahcvh4bgHOjUt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ySBBs0KsJT6RwO5HktjXObSEQKL.png",
+      "runtime": "115 min",
+      "director": [
+        "Tyler Atkins"
+      ],
+      "cast": [
+        "Daniel MacPherson",
+        "Luke Hemsworth",
+        "Russell Crowe",
+        "Mojean Aria",
+        "Kelly Gale",
+        "George Burgess",
+        "Nathan Phillips",
+        "Sol Nc Carrico"
+      ],
+      "rank": 10,
+      "id": "tt7708226",
+      "name": "Beast (La bestia)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3S32pzyZMoOJ3ADrnT2GbV4tiX4.jpg",
+      "rating": 7.5,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -359,5 +357,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-13T01:40:21.194Z"
+  "rankingUpdatedAt": "2026-12-14T01:40:09.913Z"
 }
