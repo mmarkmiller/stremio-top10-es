@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "prime",
   "list": "movie",
-  "date": "202612140558",
+  "date": "202612151218",
   "entries": [
     {
       "artworkVersion": 4,
@@ -76,42 +76,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
-      "genres": [
-        "Comedia",
-        "Romance",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2XMBZCDjHRShdEhUC5btOJazCos.png",
-      "runtime": "135 min",
-      "director": [
-        "Richard Curtis"
-      ],
-      "cast": [
-        "Hugh Grant",
-        "Alan Rickman",
-        "Emma Thompson",
-        "Liam Neeson",
-        "Martine McCutcheon",
-        "Colin Firth",
-        "Bill Nighy",
-        "Laura Linney"
-      ],
-      "rank": 3,
-      "id": "tt0314331",
-      "name": "Love Actually",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.099,
-      "year": 2003,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
       "genres": [
         "Comedia",
@@ -133,7 +97,7 @@
         "Rufus Sewell",
         "Miffy Englefield"
       ],
-      "rank": 4,
+      "rank": 3,
       "id": "tt0457939",
       "name": "The Holiday (Vacaciones)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
@@ -170,12 +134,48 @@
         "Priya Kansara",
         "Mia Soteriou"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt12042730",
       "name": "Proyecto Salvación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.602,
+      "rating": 8.601,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
+      "genres": [
+        "Comedia",
+        "Romance",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2XMBZCDjHRShdEhUC5btOJazCos.png",
+      "runtime": "135 min",
+      "director": [
+        "Richard Curtis"
+      ],
+      "cast": [
+        "Hugh Grant",
+        "Alan Rickman",
+        "Emma Thompson",
+        "Liam Neeson",
+        "Martine McCutcheon",
+        "Colin Firth",
+        "Bill Nighy",
+        "Laura Linney"
+      ],
+      "rank": 5,
+      "id": "tt0314331",
+      "name": "Love Actually",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+      "rating": 7.1,
+      "year": 2003,
       "days": null,
       "trend": {
         "dir": "same",
@@ -210,7 +210,7 @@
       "id": "tt10545296",
       "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.9,
+      "rating": 6.939,
       "year": 2023,
       "days": null,
       "trend": {
@@ -255,34 +255,70 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
+      "description": "Maggie es una mujer independiente que ha decidido vivir sin ataduras. Pero conoce a Jamie, un joven cuyo irresistible encanto funciona no sólo con las mujeres, sino también dentro del despiadado mundo de las ventas farmacéuticas. La relación entre Maggie y Jamie, para sorpresa de ambos, desemboca en amor. La película se basa en una historia real: la de Jamie Reidy, un vendedor de Pfizer (laboratorio que desarrolló la Viagra), quien sacó a la luz algunas prácticas dudosas empleadas por estas compañías farmacéuticas.",
       "genres": [
-        "Familia",
+        "Drama",
         "Comedia",
-        "Acción",
-        "Fantasía"
+        "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qFpfbl1zKyZswhlHvHcwZWjSpz6.png",
-      "runtime": "114 min",
+      "background": "https://image.tmdb.org/t/p/w1280/rsBFDOVtsVQ76dcOsRMTmREFffV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mtxRGPgtEie0QbDlCnkx0e33W8H.png",
+      "runtime": "112 min",
       "director": [
-        "Adam Shankman"
+        "Edward Zwick"
       ],
       "cast": [
-        "Alan Ritchson",
-        "Arnold Schwarzenegger",
-        "Awkwafina",
-        "Michael Cyril Creighton",
-        "Liza Koshy",
-        "Kyle Mooney",
-        "Berkeley James",
-        "Jesmille Darbouze"
+        "Jake Gyllenhaal",
+        "Anne Hathaway",
+        "Oliver Platt",
+        "Hank Azaria",
+        "Josh Gad",
+        "Gabriel Macht",
+        "Judy Greer",
+        "Jill Clayburgh"
       ],
       "rank": 8,
-      "id": "tt16995302",
-      "name": "En busca del saco mágico",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
-      "rating": 6.563,
+      "id": "tt0758752",
+      "name": "Amor y otras drogas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bzXczujSYdsddv9FZBmVhPUN65z.jpg",
+      "rating": 7.035,
+      "year": 2010,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un hombre que afirma venir del futuro llega a un pequeño restaurante en Los Ángeles. Su misión: reclutar a los humanos descontentos para que, en el transcurso de una noche, formen parte de una misión global: detener a una inteligencia artificial que se ha vuelto rebelde y amenaza la supervivencia del mundo.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sQcW0EJ7u4CJXxYpPHy7RuRUWxW.png",
+      "runtime": "134 min",
+      "director": [
+        "Gore Verbinski"
+      ],
+      "cast": [
+        "Sam Rockwell",
+        "Juno Temple",
+        "Haley Lu Richardson",
+        "Michael Peña",
+        "Zazie Beetz",
+        "Asim Chaudhry",
+        "Tom Taylor",
+        "Georgia Goodman"
+      ],
+      "rank": 9,
+      "id": "tt1341338",
+      "name": "Buena suerte, pásalo bien, no mueras",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vzJkrTx01ol7FTIhzS50pms5xEG.jpg",
+      "rating": 7.088,
       "year": 2026,
       "days": null,
       "trend": {
@@ -292,69 +328,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Katniss Everdeen se encuentra en el Distrito 13 después de destrozar los Juegos para siempre. Bajo el liderazgo de la comandante Coin y el consejo de sus amigos más leales, Katniss extiende sus alas mientras lucha por salvar a Peeta Mellark y a una nación alentada por su valentía...",
+      "description": "Eve Macarro es una asesina entrenada por la Ruska Roma desde su infancia, la misma organización criminal encargada del adiestramiento de John Wick. En esta violenta historia de venganza, Eve intentará por todos los medios averiguar quién está detrás del asesinato de su padre. En su lucha por conocer la verdad, tendrá que atenerse a las normas de la Alta Mesa y, por supuesto, a las del Hotel Continental, donde descubrirá que existen secretos ocultos sobre su pasado.",
       "genres": [
-        "Ciencia ficción",
-        "Aventura",
-        "Suspense"
+        "Acción",
+        "Suspense",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rYsdoUqkltpKZQWwCWXf55csXvL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mQEeg4ExFeg5SQYn8OjFDkgc4Pa.png",
-      "runtime": "123 min",
+      "background": "https://image.tmdb.org/t/p/w1280/oPgXVSdGR9dGwbmvIToOCMmsdc2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/d4hvNyXn2dRWv9CpjzFW4BzjQLo.png",
+      "runtime": "125 min",
       "director": [
-        "Francis Lawrence"
+        "Len Wiseman"
       ],
       "cast": [
-        "Jennifer Lawrence",
-        "Josh Hutcherson",
-        "Liam Hemsworth",
-        "Woody Harrelson",
-        "Elizabeth Banks",
-        "Julianne Moore",
-        "Philip Seymour Hoffman",
-        "Jeffrey Wright"
-      ],
-      "rank": 9,
-      "id": "tt1951265",
-      "name": "Los Juegos del Hambre: Sinsajo - Parte 1",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wfLsciidZamFPeOb4FD8ywk1Q9c.jpg",
-      "rating": 6.817,
-      "year": 2014,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando cuatro tipos fuera del sistema descubren que los grandes bancos, los medios de comunicación y el gobierno se niegan a reconocer el colapso de la economía, tienen una idea: 'La Gran Apuesta'…  pero sus inversiones de riesgo les conducen al lado oscuro de la banca moderna, donde deben poner en duda todo y a todos...",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/iof28QKa6bKFYCXSexuITxdKBvi.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fZw3SwSyolJpnzbb25HyzhC90fL.png",
-      "runtime": "130 min",
-      "director": [
-        "Adam McKay"
-      ],
-      "cast": [
-        "Steve Carell",
-        "Christian Bale",
-        "Ryan Gosling",
-        "Brad Pitt",
-        "Marisa Tomei",
-        "Melissa Leo",
-        "Hamish Linklater",
-        "John Magaro"
+        "Ana de Armas",
+        "Keanu Reeves",
+        "Ian McShane",
+        "Anjelica Huston",
+        "Gabriel Byrne",
+        "Catalina Sandino Moreno",
+        "Ava McCarthy",
+        "Juliet Doherty"
       ],
       "rank": 10,
-      "id": "tt1596363",
-      "name": "La gran apuesta",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kNjz9Ezuf8tZHP2MfMbtDzDJ8wR.jpg",
-      "rating": 7.384,
-      "year": 2015,
+      "id": "tt7181546",
+      "name": "Ballerina",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gQCrYmvCK7JCLXjCGTMRF5Lzr5c.jpg",
+      "rating": 7.247,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -363,5 +364,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-14T01:40:09.913Z"
+  "rankingUpdatedAt": "2026-12-15T09:39:32.547Z"
 }

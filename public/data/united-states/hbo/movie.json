@@ -2,8 +2,43 @@
   "country": "united-states",
   "key": "hbo",
   "list": "movie",
-  "date": "202612140558",
+  "date": "202612151218",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
+      "runtime": "155 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Rebecca Ferguson",
+        "Oscar Isaac",
+        "Jason Momoa",
+        "Stellan Skarsgård",
+        "Stephen McKinley Henderson",
+        "Josh Brolin",
+        "Javier Bardem"
+      ],
+      "rank": 1,
+      "id": "tt1160419",
+      "name": "Dune",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+      "rating": 7.788,
+      "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
@@ -28,11 +63,11 @@
         "Daniel Tay",
         "Faizon Love"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-      "rating": 6.682,
+      "rating": 6.7,
       "year": 2003,
       "days": null,
       "trend": {
@@ -62,79 +97,12 @@
         "E.G. Marshall",
         "Doris Roberts"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt0097958",
       "name": "¡Socorro! Ya es Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-      "rating": 7.227,
+      "rating": 7.222,
       "year": 1989,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
-      "runtime": "155 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Rebecca Ferguson",
-        "Oscar Isaac",
-        "Jason Momoa",
-        "Stellan Skarsgård",
-        "Stephen McKinley Henderson",
-        "Josh Brolin",
-        "Javier Bardem"
-      ],
-      "rank": 3,
-      "id": "tt1160419",
-      "name": "Dune",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.788,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bs32Ds4L8VADGjBVasSK1ASU7OW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gwtto1OP07OQz265gNPJfLGmn1N.png",
-      "runtime": "107 min",
-      "director": [
-        "Olivia Wilde"
-      ],
-      "cast": [
-        "Olivia Wilde",
-        "Seth Rogen",
-        "Penélope Cruz",
-        "Edward Norton"
-      ],
-      "rank": 4,
-      "id": "tt14173636",
-      "name": "La invitación",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vh2ADkA9jem0CJgH7dQjirEiLHK.jpg",
-      "rating": 7.194,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -164,7 +132,7 @@
         "Florence Pugh",
         "Dave Bautista"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
@@ -178,33 +146,66 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes iguales, una tierna historia con mensaje que encandila tanto a los adultos como a los más jóvenes.",
+      "description": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
       "genres": [
         "Comedia",
-        "Familia"
+        "Drama",
+        "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/mScVEkY9eJyBOf81JEHPbWXJEyq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yjSKLm1V4EX1IVkXlAqUCGrJA6p.png",
-      "runtime": "94 min",
+      "background": "https://image.tmdb.org/t/p/w1280/bs32Ds4L8VADGjBVasSK1ASU7OW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gwtto1OP07OQz265gNPJfLGmn1N.png",
+      "runtime": "107 min",
       "director": [
-        "Bob Clark"
+        "Olivia Wilde"
       ],
       "cast": [
-        "Melinda Dillon",
-        "Darren McGavin",
-        "Peter Billingsley",
-        "Jean Shepherd",
-        "Ian Petrella",
-        "Scott Schwartz",
-        "R.D. Robb",
-        "Tedde Moore"
+        "Olivia Wilde",
+        "Seth Rogen",
+        "Penélope Cruz",
+        "Edward Norton"
+      ],
+      "rank": 5,
+      "id": "tt14173636",
+      "name": "La invitación",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vh2ADkA9jem0CJgH7dQjirEiLHK.jpg",
+      "rating": 7.196,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Alfred Kralik es el tímido jefe de vendedores de Matuschek y Compañía, una tienda de Budapest. Todas las mañanas, los empleados esperan juntos la llegada de su jefe, Hugo Matuschek. A pesar de su timidez, Alfred responde al anuncio de un periódico y mantiene un romance por carta. Su jefe decide contratar a una tal Klara Novak en contra de la opinión de Alfred. En el trabajo, Alfred discute constantemente con ella, sin sospechar que es su corresponsal secreta.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/qsnGen9gXiL7VPQHCEY0Ltx2W1t.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8lHU9LuXobq0lZto4XEczDEUErP.png",
+      "runtime": "94 min",
+      "director": [
+        "Ernst Lubitsch"
+      ],
+      "cast": [
+        "Margaret Sullavan",
+        "James Stewart",
+        "Frank Morgan",
+        "Joseph Schildkraut",
+        "Sara Haden",
+        "Felix Bressart",
+        "William Tracy",
+        "Inez Courtney"
       ],
       "rank": 6,
-      "id": "tt0085334",
-      "name": "Historias de Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6zQwRUJcDvLiLIrUjdTtt1WZUkJ.jpg",
-      "rating": 7.234,
-      "year": 1983,
+      "id": "tt0033045",
+      "name": "El bazar de las sorpresas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ylExFY65lH1WIg7KQrTa8Zqz6nc.jpg",
+      "rating": 8,
+      "year": 1940,
       "days": null,
       "trend": {
         "dir": "same",
@@ -239,43 +240,8 @@
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-      "rating": 6.949,
+      "rating": 6.948,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Luther Krank y su mujer deciden no celebrar la Navidad. Nada de arbolitos. ¿Lograrán manejar las reacciones que su decisión provoca en familiares y vecinos?",
-      "genres": [
-        "Comedia",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/dyqKGWnIYTUdBH3HnDt4mAtH91l.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vUXSPPYeRSFgcFjBCJiCgGS77Ks.png",
-      "runtime": "99 min",
-      "director": [
-        "Joe Roth"
-      ],
-      "cast": [
-        "Tim Allen",
-        "Jamie Lee Curtis",
-        "Dan Aykroyd",
-        "M. Emmet Walsh",
-        "Elizabeth Franz",
-        "Erik Per Sullivan",
-        "Cheech Marin",
-        "Jake Busey"
-      ],
-      "rank": 8,
-      "id": "tt0388419",
-      "name": "Una Navidad de locos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xwcvnwlVWuGefRCH7EMmciMfAjW.jpg",
-      "rating": 6.178,
-      "year": 2004,
       "days": null,
       "trend": {
         "dir": "same",
@@ -306,11 +272,11 @@
         "Maisie Williams",
         "Xolo Maridueña"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt32588798",
       "name": "Prácticamente magia 2",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xCXznyg1BOAKISMuduRJLtcAgCR.jpg",
-      "rating": 7.137,
+      "rating": 7.141,
       "year": 2026,
       "days": null,
       "trend": {
@@ -320,35 +286,69 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
+      "description": "Rand es un viajante que un día regala a su hijo Billy una tierna y extraña criatura, un mogwai. El inocente regalo, sin embargo, será el origen de toda una ola de gamberradas y fechorías en un pequeño pueblo de Estados Unidos. Todo empieza cuando son infringidas, una tras otra, las tres reglas básicas que deben seguirse para cuidar a un mogwai: no darle de comer después de medianoche, no mojarlo y evitar que le dé la luz del Sol.",
       "genres": [
-        "Aventura",
-        "Animación",
-        "Familia",
-        "Fantasía"
+        "Fantasía",
+        "Terror",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/vQuIi5iOCN3V6yg7nbP5HUiVnpK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vElEYlOkh84RVLh1ak73IURAb2J.png",
-      "runtime": "100 min",
+      "background": "https://image.tmdb.org/t/p/w1280/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pC4yMTDailjuGZO6JOqG5Ot0G63.png",
+      "runtime": "106 min",
       "director": [
-        "Robert Zemeckis"
+        "Joe Dante"
       ],
       "cast": [
-        "Tom Hanks",
-        "Leslie Zemeckis",
-        "Eddie Deezen",
-        "Nona Gaye",
-        "Peter Scolari",
-        "Michael Jeter",
-        "Josh Hutcherson",
-        "Daryl Sabara"
+        "Zach Galligan",
+        "Phoebe Cates",
+        "Hoyt Axton",
+        "Frances Lee McCain",
+        "Corey Feldman",
+        "Keye Luke",
+        "John Louie",
+        "Dick Miller"
+      ],
+      "rank": 9,
+      "id": "tt0087363",
+      "name": "Gremlins",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/73Lf0JYHyWyZQGu04wvzzM3hh0l.jpg",
+      "rating": 7.1,
+      "year": 1984,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes iguales, una tierna historia con mensaje que encandila tanto a los adultos como a los más jóvenes.",
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mScVEkY9eJyBOf81JEHPbWXJEyq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yjSKLm1V4EX1IVkXlAqUCGrJA6p.png",
+      "runtime": "94 min",
+      "director": [
+        "Bob Clark"
+      ],
+      "cast": [
+        "Melinda Dillon",
+        "Darren McGavin",
+        "Peter Billingsley",
+        "Jean Shepherd",
+        "Ian Petrella",
+        "Scott Schwartz",
+        "R.D. Robb",
+        "Tedde Moore"
       ],
       "rank": 10,
-      "id": "tt0338348",
-      "name": "Polar Express",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
-      "rating": 6.728,
-      "year": 2004,
+      "id": "tt0085334",
+      "name": "Historias de Navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6zQwRUJcDvLiLIrUjdTtt1WZUkJ.jpg",
+      "rating": 7.234,
+      "year": 1983,
       "days": null,
       "trend": {
         "dir": "same",
@@ -357,5 +357,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-14T01:40:09.913Z"
+  "rankingUpdatedAt": "2026-12-15T09:39:32.547Z"
 }

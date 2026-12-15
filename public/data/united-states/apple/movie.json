@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "apple",
   "list": "movie",
-  "date": "202612140558",
+  "date": "202612151218",
   "entries": [
     {
       "artworkVersion": 4,
@@ -99,7 +99,7 @@
         "Keith David",
         "Beau Knapp"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt3799694",
       "name": "Dos buenos tipos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kgMpKQMKyS7oYmPffKyyOv0VqyT.jpg",
@@ -115,9 +115,9 @@
       "artworkVersion": 4,
       "description": "Verano de 1954. Los agentes judiciales Teddy Daniels y Chuck Aule son destinados a una remota isla del puerto de Boston para investigar la desaparición de una peligrosa asesina recluida en el hospital psiquiátrico Ashecliffe, un centro penitenciario para criminales perturbados dirigido por el siniestro doctor John Cawley. Pronto descubrirán que el centro guarda muchos secretos, y que la isla esconde algo más peligroso que los pacientes.",
       "genres": [
-        "Drama",
         "Suspense",
-        "Misterio"
+        "Misterio",
+        "Crimen"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/8xt8AMb1OKC63AdhNSaYBWxB4Iq.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hRtb8ju7S4xNP3s6RtDqyR1wn8j.png",
@@ -173,8 +173,111 @@
       "id": "tt32213169",
       "name": "El camino del pequeño guerrero",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
-      "rating": 7.8,
+      "rating": 7.776,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La película consta de nueve tramas paralelas que tienen lugar en el Valle de San Fernando, en Los Angeles: un niño prodigio, el presentador de un concurso de televisión, un ex-niño prodigio, un moribundo, su hijo perdido, la mujer y el enfermero del moribundo. Son historias aparentemente independientes, pero que guardan entre sí una extraña relación. Magnolia es el retrato de la vida americana visto a través de una serie de viñetas cómicas y conmovedoras.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4qpYhfkhWR1lFFtxjmmG9SrPDUs.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qIOG8kOOqjWlCV5tPRTepDek5DJ.png",
+      "runtime": "188 min",
+      "director": [
+        "Paul Thomas Anderson"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Philip Baker Hall",
+        "Philip Seymour Hoffman",
+        "Julianne Moore",
+        "William H. Macy",
+        "John C. Reilly",
+        "Melora Walters",
+        "Jeremy Blackman"
+      ],
+      "rank": 7,
+      "id": "tt0175880",
+      "name": "Magnolia",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wzy5ssxNL5OlPjITaY1OeOeeFyR.jpg",
+      "rating": 7.72,
+      "year": 1999,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En una residencia de ancianos, un hombre mayor lee a una mujer una historia de amor escrita en su viejo libro de notas. El libro cuenta la vida en los años 40 de Noah Calhoun y Allie Nelson, dos jóvenes adolescentes de Carolina del Norte que, a pesar de vivir en dos ambientes sociales muy diferentes, pasaron un verano idílico juntos y profundamente enamorados, antes de ser separados, primero por sus padres, y más tarde por la Segunda Guerra Mundial.",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/qom1SZSENdmHFNZBXbtJAU0WTlC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vl3LqBNVLVQgfsAZjmHTYx3c5dN.png",
+      "runtime": "124 min",
+      "director": [
+        "Nick Cassavetes"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Rachel McAdams",
+        "Gena Rowlands",
+        "James Garner",
+        "Joan Allen",
+        "David Thornton",
+        "James Marsden",
+        "Kevin Connolly"
+      ],
+      "rank": 8,
+      "id": "tt0332280",
+      "name": "El diario de Noa",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gFCnDKfsZWzyv9sweizVC4EWn06.jpg",
+      "rating": 7.885,
+      "year": 2004,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El teniente Daniel Kaffee es un joven y prometedor abogado de la Marina que tiene una excelente reputación. Sus superiores le confían la defensa de dos marines acusados de asesinato. A primera vista, el caso no parece complicado. Pero cuando tenga que vérselas con el Coronel Nathan R. Jessup, comandante en jefe de la base de Guantánamo, saldrán a la luz nuevas pistas que harán que el caso adquiera dimensiones insospechadas.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/H40nWdJngUc6gtytMAbElm9HOu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/imKjIkNeCNGRgeS5Z0tZ3ORMtsE.png",
+      "runtime": "138 min",
+      "director": [
+        "Rob Reiner"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Jack Nicholson",
+        "Demi Moore",
+        "Kevin Bacon",
+        "Kevin Pollak",
+        "James Marshall",
+        "J.T. Walsh",
+        "Kiefer Sutherland"
+      ],
+      "rank": 9,
+      "id": "tt0104257",
+      "name": "Algunos hombres buenos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fPDeGYYHN3Un7xK3qrpXMSOp1t8.jpg",
+      "rating": 7.564,
+      "year": 1992,
       "days": null,
       "trend": {
         "dir": "same",
@@ -204,7 +307,7 @@
         "Fabiana Udenio",
         "Mindy Sterling"
       ],
-      "rank": 7,
+      "rank": 10,
       "id": "tt0118655",
       "name": "Austin Powers. Misterioso agente internacional",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6vUjqYh8hDh7pVIcdQySw3SN3SH.jpg",
@@ -215,115 +318,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Jack, un joven artista, gana en una partida de cartas un pasaje para viajar a América en el Titanic, el transatlántico más grande y seguro jamás construido. A bordo conoce a Rose, una joven de una buena familia venida a menos que va a contraer un matrimonio de conveniencia con Cal, un millonario engreído a quien sólo interesa el prestigioso apellido de su prometida. Jack y Rose se enamoran, pero el prometido y la madre de ella ponen todo tipo de trabas a su relación. Mientras, el gigantesco y lujoso transatlántico se aproxima hacia un inmenso iceberg.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rzdPqYx7Um4FUZeD8wpXqjAUcEm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ce9WIzV5NkPWUxA4ZCQ3HWEhAEv.png",
-      "runtime": "194 min",
-      "director": [
-        "James Cameron"
-      ],
-      "cast": [
-        "Leonardo DiCaprio",
-        "Kate Winslet",
-        "Billy Zane",
-        "Kathy Bates",
-        "Frances Fisher",
-        "Gloria Stuart",
-        "Bill Paxton",
-        "Bernard Hill"
-      ],
-      "rank": 8,
-      "id": "tt0120338",
-      "name": "Titanic",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rBTJZrf5UWaxzg5YJd2eqpeaSvm.jpg",
-      "rating": 7.9,
-      "year": 1997,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando un piloto de la Marina estadounidense en misión ultrasecreta durante la Guerra Fría queda atrapado tras las líneas enemigas, su única oportunidad de sobrevivir es aliarse con un excéntrico exagente del KGB.",
-      "genres": [
-        "Acción",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pGv2k86yKzO4viRfKvRlYbbedQ2.png",
-      "runtime": "111 min",
-      "director": [
-        "Jonathan Goldstein",
-        "John Francis Daley"
-      ],
-      "cast": [
-        "Ryan Reynolds",
-        "Kenneth Branagh",
-        "Marcin Dorociński",
-        "Maria Bakalova",
-        "David Morse",
-        "Clark Johnson",
-        "Wendy Crewson",
-        "Louis Cancelmi"
-      ],
-      "rank": 9,
-      "id": "tt28014327",
-      "name": "Mayday",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i3bkXZa5Ut1uuhKa0f0GmtXdLD3.jpg",
-      "rating": 7.762,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Eleanor Arroway perdió la fe en Dios tras la muerte de sus padres en su niñez. Sin embargo, Ellie ha desarrollado una clase distinta de fe en lo desconocido: trabaja con un grupo de científicos escrutando ondas de radio procedentes del espacio exterior en busca de señales de inteligencias extraterrestres. Su trabajo se verá recompensado cuando detecte una señal desconocida que supuestamente porta las instrucciones de fabricación de una máquina para reunirse con los creadores del mensaje.",
-      "genres": [
-        "Drama",
-        "Ciencia ficción",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yFkUPqBuUnbhYbQL8VFpTrAT9za.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3UrT4R462hRw01JkIsWNZBmgKYt.png",
-      "runtime": "150 min",
-      "director": [
-        "Robert Zemeckis"
-      ],
-      "cast": [
-        "Jodie Foster",
-        "Matthew McConaughey",
-        "James Woods",
-        "John Hurt",
-        "Tom Skerritt",
-        "William Fichtner",
-        "David Morse",
-        "Angela Bassett"
-      ],
-      "rank": 10,
-      "id": "tt0118884",
-      "name": "Contact",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rFcs0iDNWD5mAq9a6YrKn5qdsFa.jpg",
-      "rating": 7.454,
-      "year": 1997,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-14T01:40:09.913Z"
+  "rankingUpdatedAt": "2026-12-15T09:39:32.547Z"
 }

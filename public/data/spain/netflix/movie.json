@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "movie",
-  "date": "202612140558",
+  "date": "202612151218",
   "entries": [
     {
       "artworkVersion": 4,
@@ -10,7 +10,7 @@
       "genres": [
         "Misterio",
         "Suspense",
-        "Drama"
+        "Crimen"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/9TzYoWg1zQ3LgUQdlB04mN1ufpc.png",
@@ -31,8 +31,8 @@
       "rank": 1,
       "id": "tt38973703",
       "name": "En nombre de otro",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/90DQ2n1DbTsJSYowJAVynB0Kmtd.jpg",
-      "rating": 7.995,
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jDvblc6nOYnOY21gOADJwxMJMgj.jpg",
+      "rating": 8.025,
       "year": 2026,
       "days": null,
       "trend": {
@@ -66,7 +66,7 @@
       "id": "tt37593192",
       "name": "Un mal día",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
-      "rating": 6.194,
+      "rating": 6.093,
       "year": 2026,
       "days": null,
       "trend": {
@@ -111,6 +111,39 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Utilizando el archivo personal del escritor albaceteño Juan Ramírez de Lucas, el director Manuel Menchón reconstruye su relación con el poeta granadino Federico García Lorca. Ambos planeaban huir de España, pero Lorca fue asesinado el 18 de agosto de 1936 por elemento del bando sublevado tras el golpe de Estado de julio.",
+      "genres": [
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kxJAwtDKfirUVcQc5l3OI7IuOXI.jpg",
+      "runtime": "88 min",
+      "director": [
+        "Manuel Menchón"
+      ],
+      "cast": [
+        "Álvaro Morte",
+        "Francesco Carril",
+        "Joaquín Notario",
+        "Víctor Clavijo Cobos",
+        "Verónica Sánchez",
+        "Pedro Casablanc",
+        "María Galiana",
+        "Alberto San Juan"
+      ],
+      "rank": 4,
+      "id": "tt42055039",
+      "name": "La voz quebrada",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4cPhWQu79dUJnVrxJRAtVp94Bda.jpg",
+      "rating": null,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
       "genres": [
         "Drama",
@@ -133,11 +166,11 @@
         "Paul Dano",
         "Dylan Minnette"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt1392214",
       "name": "Prisioneros",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i6CcmOvJxBFH3mfhCHa3Njtelix.jpg",
-      "rating": 8.103,
+      "rating": 8.1,
       "year": 2013,
       "days": null,
       "trend": {
@@ -147,72 +180,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Los Ángeles, 1948. Ezekiel \"Easy\" Rawlins busca un trabajo honrado para poder sufragar los gastos de su casa. Acuciado por la falta de dinero, se ve obligado a aceptar el encargo de encontrar a una mujer blanca desaparecida hace pocos días. Sólo cuenta con una pista: la mujer en cuestión es muy aficionada a frecuentar los clubes nocturnos de jazz. Lo que en principio parece un trabajo fácil se convierte en una pesadilla al verse involucrado en dos violentos asesinatos que apuntan a una misteriosa mujer vestida de azul.",
+      "description": "El 13 de octubre de 1972, el vuelo 571 de la Fuerza Aérea Uruguaya, fletado para llevar a un equipo de rugby a Chile, se estrella en un glaciar en el corazón de los Andes.",
       "genres": [
-        "Suspense",
-        "Crimen",
         "Drama",
-        "Misterio"
+        "Historia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/116bqpMui0uJ2DIZnKczsG9LSQf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7lRmHTdWcsavQCyMyjA2T9KczTK.png",
-      "runtime": "102 min",
+      "background": "https://image.tmdb.org/t/p/w1280/md848EEPm3dHZOqwGxxTVwH2vu5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jxH7A3roYFEjprxdN4qKvELAP7w.png",
+      "runtime": "143 min",
       "director": [
-        "Carl Franklin"
+        "J. A. Bayona"
       ],
       "cast": [
-        "Denzel Washington",
-        "Tom Sizemore",
-        "Jennifer Beals",
-        "Don Cheadle",
-        "Maury Chaykin",
-        "Terry Kinney",
-        "Mel Winkler",
-        "Albert Hall"
-      ],
-      "rank": 5,
-      "id": "tt0112857",
-      "name": "El demonio vestido de azul",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fxzA7U1eQK7fr5z7rF6df4vn1ZR.jpg",
-      "rating": 6.464,
-      "year": 1995,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "The Spirit es la historia de Denny Colt, un policía que fue asesinado y que misteriosamente vuelve a la vida como el enmascarado luchador contra el crimen llamado Spirit. Determinado a mantener a su amada Central City a salvo, Spirit persigue a los villanos de Central City desde las sombras y busca terminar con el peor de todos ellos: el psicótico megalómano conocido como Octopus. A pesar de lo ocupado que lo mantiene esta misión, el deslumbrante guerrero siempre se las arregla para tener tiempo para las bellas mujeres, aunque nunca está seguro de si ellas quieren seducirlo, amarlo o matarlo. Pero hay una dama que nunca lo traicionará y a la que siempre será fiel: Central City, la vieja y orgullosa metrópoli donde nació… dos veces.",
-      "genres": [
-        "Acción",
-        "Fantasía",
-        "Crimen",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6XH4LjwVQmo4aU2uTUkOpwyAauR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iYGF6yS4YA8BJbicRYXzwA8KKAP.png",
-      "runtime": "103 min",
-      "director": [
-        "Frank Miller"
-      ],
-      "cast": [
-        "Gabriel Macht",
-        "Eva Mendes",
-        "Samuel L. Jackson",
-        "Scarlett Johansson",
-        "Sarah Paulson",
-        "Dan Lauria",
-        "Paz Vega",
-        "Eric Balfour"
+        "Enzo Vogrincic",
+        "Agustín Pardella",
+        "Matías Recalt",
+        "Esteban Bigliardi",
+        "Diego Vegezzi",
+        "Fernando Contigiani García",
+        "Esteban Kukuriczka",
+        "Francisco Romero"
       ],
       "rank": 6,
-      "id": "tt0831887",
-      "name": "The Spirit",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iod00lNL9V9p24GGngR6jVoHqiu.jpg",
-      "rating": 4.772,
-      "year": 2008,
+      "id": "tt16277242",
+      "name": "La sociedad de la nieve",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg",
+      "rating": 7.956,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -221,68 +215,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Perseguido por su turbulento pasado, Mad Max cree que la mejor forma de sobrevivir es ir solo por el mundo. Sin embargo, se ve arrastrado a formar parte de un grupo que huye a través del desierto en un War Rig conducido por una Emperatriz de élite: Furiosa. Escapan de una Ciudadela tiranizada por Immortan Joe, a quien han arrebatado algo irreemplazable. Enfurecido, el Señor de la Guerra moviliza a todas sus bandas y persigue implacablemente a los rebeldes en una 'guerra de la carretera' de altas revoluciones.",
+      "description": "Alice Gould, una investigadora privada, simula que padece una enfermedad mental con objeto de ingresar en un hospital psiquiátrico y recabar pruebas del caso en el que trabaja: la muerte de un paciente en circunstancias poco claras.",
       "genres": [
-        "Acción",
-        "Aventura",
-        "Ciencia ficción"
+        "Drama",
+        "Misterio",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4YdkDF2Topc44pVKdClyeXZEqBg.png",
-      "runtime": "120 min",
+      "background": "https://image.tmdb.org/t/p/w1280/c5iPQhmZaq8eC8duhPTN373duEr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9ScrrerAd3CShHSPgowPXcnvso6.png",
+      "runtime": "155 min",
       "director": [
-        "George Miller"
+        "Oriol Paulo"
       ],
       "cast": [
-        "Tom Hardy",
-        "Charlize Theron",
-        "Nicholas Hoult",
-        "Hugh Keays-Byrne",
-        "Josh Helman",
-        "Nathan Jones",
-        "Zoë Kravitz",
-        "Rosie Huntington-Whiteley"
+        "Bárbara Lennie",
+        "Eduard Fernández",
+        "Loreto Mauleón",
+        "Javier Beltrán",
+        "Pablo Derqui",
+        "Federico Aguado",
+        "Adelfa Calvo",
+        "Antonio Buíl"
       ],
       "rank": 7,
-      "id": "tt1392190",
-      "name": "Mad Max: Furia en la carretera",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fnY0VRsb31A5RLVCBjuR6EFUlo2.jpg",
-      "rating": 7.644,
-      "year": 2015,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/f4AKa9cF8Lr9Cc77gv83uELxRDt.png",
-      "runtime": "104 min",
-      "director": [
-        "Mariano Barroso"
-      ],
-      "cast": [
-        "Belén Cuesta",
-        "Karra Elejalde",
-        "Pep Ambròs",
-        "Raquel Ferri",
-        "Joan Solé Martí",
-        "Iñigo Azpitarte",
-        "Karlos Aurrekoetxea",
-        "Tania Medina"
-      ],
-      "rank": 8,
-      "id": "tt36823912",
-      "name": "El niño",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
-      "rating": 7.621,
-      "year": 2026,
+      "id": "tt13229894",
+      "name": "Los renglones torcidos de Dios",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hB2VqiLDiHAyLdZ1dlXIGqDJy06.jpg",
+      "rating": 7.278,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -311,11 +271,11 @@
         "정섶",
         "강창권"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt37803364",
       "name": "Un amor posible",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
-      "rating": 7.221,
+      "rating": 7.24,
       "year": 2026,
       "days": null,
       "trend": {
@@ -325,33 +285,71 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel.",
+      "description": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
       "genres": [
-        "Acción",
-        "Comedia"
+        "Familia",
+        "Comedia",
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cKCfSdeGx14XQU6Yh6hgmhbKHnq.png",
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qSCic3CZeAJXs9Wg2HKV668Cqwd.png",
       "runtime": "105 min",
       "director": [
-        "Patrik Eklund"
+        "Ron Howard"
       ],
       "cast": [
-        "Björn Gustafsson",
-        "Aliette Opheim",
-        "Bahador Foladi",
-        "Marie Richardson",
-        "Vera Vitali",
-        "Peter Eggers",
-        "Maria Lundqvist",
-        "Jimmy Lindström"
+        "Jim Carrey",
+        "Taylor Momsen",
+        "Jeffrey Tambor",
+        "Christine Baranski",
+        "Bill Irwin",
+        "Molly Shannon",
+        "Clint Howard",
+        "Josh Ryan Evans"
+      ],
+      "rank": 9,
+      "id": "tt0170016",
+      "name": "El Grinch",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
+      "rating": 6.8,
+      "year": 2000,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Durante una misteriosa tormenta eléctrica, Vera, una joven madre, logra salvar una vida en peligro, pero su buena acción crea una perturbadora cadena de inesperadas consecuencias.",
+      "genres": [
+        "Suspense",
+        "Drama",
+        "Misterio",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vU43BQihl4lcLWHqb3NdpsDL32U.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ztO14JOI8NINd2av88j1vLfSHRH.png",
+      "runtime": "129 min",
+      "director": [
+        "Oriol Paulo"
+      ],
+      "cast": [
+        "Adriana Ugarte",
+        "Chino Darín",
+        "Javier Gutiérrez",
+        "Álvaro Morte",
+        "Nora Navas",
+        "Miquel Fernández",
+        "Clara Segura",
+        "Mima Riera"
       ],
       "rank": 10,
-      "id": "tt39396318",
-      "name": "Permafrost",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
-      "rating": 6.828,
-      "year": 2026,
+      "id": "tt6908274",
+      "name": "Durante la tormenta",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/c7nki04Co6DUXWAB2GXDjg0E5km.jpg",
+      "rating": 7.451,
+      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -360,5 +358,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-14T01:40:09.913Z"
+  "rankingUpdatedAt": "2026-12-15T09:39:32.547Z"
 }
