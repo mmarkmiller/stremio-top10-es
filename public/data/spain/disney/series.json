@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "disney",
   "list": "series",
-  "date": "202612160733",
+  "date": "202612162249",
   "entries": [
     {
       "artworkVersion": 4,
@@ -34,29 +34,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Esta ficción en clave de humor afronta las aventuras y conflictos cotidianos de los vecinos de un edificio de nueva construcción en las periferias de una gran ciudad. Mirador de Montepinar es un inmueble que consta de un total de diez viviendas y de cuatro locales. Sus residentes y empleados conforman un singular y heterogéneo grupo.",
+      "description": "Tras reiniciarse, Visión ha estado huyendo de quienes pretenden convertirlo en un arma y ahora se encuentra escondido. Buscando un nuevo propósito, pide consejo a las distintas IA que están integradas en su programación, incluidos Friday, Edith, Jarvis y el infame Ultrón. Su discreta existencia llega a su fin cuando una recompensa por su cabeza le obliga a huir junto a Thomas Shepard, un misterioso joven que podría ser la reencarnación de su hijo. Mientras evita ser capturado, Visión tendrá que enfrentarse a su propia naturaleza, resistirse a la influencia de Ultrón y desentrañar el misterio que rodea a su joven compañero si quiere sobrevivir.",
       "genres": [
-        "Comedia"
+        "Sci-Fi & Fantasy",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/6hGjXUpDLAtkMYrqL3Ai1pZmj1c.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jCZfk4d0eYcQV4Yn53gM9tr1e7m.png",
+      "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/skoYQABun0gdw4VpN85ZbTIclmT.png",
       "director": [],
       "cast": [
-        "María Adánez",
-        "Carlos Areces",
-        "Ana Arias",
-        "Pablo Chiapella",
-        "Mamen García",
-        "Félix Gómez",
-        "Macarena Gómez",
-        "Nacho Guerreros"
+        "Paul Bettany",
+        "James Spader",
+        "Ruaridh Mollica",
+        "Todd Stashwick",
+        "Lauren Morais",
+        "T'Nia Miller",
+        "Orla Brady",
+        "Henry Lewis"
       ],
       "rank": 2,
-      "id": "tt0922037",
-      "name": "La que se avecina",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jTIK9JdLffUbRirQ6O29J4aAdOI.jpg",
-      "rating": 8.1,
-      "year": 2007,
+      "id": "tt23112594",
+      "name": "VisionQuest",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
+      "rating": 8.138,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -96,29 +97,56 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras reiniciarse, Visión ha estado huyendo de quienes pretenden convertirlo en un arma y ahora se encuentra escondido. Buscando un nuevo propósito, pide consejo a las distintas IA que están integradas en su programación, incluidos Friday, Edith, Jarvis y el infame Ultrón. Su discreta existencia llega a su fin cuando una recompensa por su cabeza le obliga a huir junto a Thomas Shepard, un misterioso joven que podría ser la reencarnación de su hijo. Mientras evita ser capturado, Visión tendrá que enfrentarse a su propia naturaleza, resistirse a la influencia de Ultrón y desentrañar el misterio que rodea a su joven compañero si quiere sobrevivir.",
+      "description": "Esta ficción en clave de humor afronta las aventuras y conflictos cotidianos de los vecinos de un edificio de nueva construcción en las periferias de una gran ciudad. Mirador de Montepinar es un inmueble que consta de un total de diez viviendas y de cuatro locales. Sus residentes y empleados conforman un singular y heterogéneo grupo.",
       "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/skoYQABun0gdw4VpN85ZbTIclmT.png",
+      "background": "https://image.tmdb.org/t/p/w1280/6hGjXUpDLAtkMYrqL3Ai1pZmj1c.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jCZfk4d0eYcQV4Yn53gM9tr1e7m.png",
       "director": [],
       "cast": [
-        "Paul Bettany",
-        "James Spader",
-        "Ruaridh Mollica",
-        "Todd Stashwick",
-        "Lauren Morais",
-        "T'Nia Miller",
-        "Orla Brady",
-        "Henry Lewis"
+        "María Adánez",
+        "Carlos Areces",
+        "Ana Arias",
+        "Pablo Chiapella",
+        "Mamen García",
+        "Félix Gómez",
+        "Macarena Gómez",
+        "Nacho Guerreros"
       ],
       "rank": 4,
-      "id": "tt23112594",
-      "name": "VisionQuest",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
-      "rating": 8.138,
+      "id": "tt0922037",
+      "name": "La que se avecina",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jTIK9JdLffUbRirQ6O29J4aAdOI.jpg",
+      "rating": 8.1,
+      "year": 2007,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Alice Black, una agente del FBI, persigue a una misteriosa y metódica asesina en serie. Ambas recorren su propio camino hacia la justicia y, a medida que sus vidas comienzan a entrelazarse, la línea entre el bien y el mal empieza a difuminarse.",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/iAOPgUlh7inOebFrUFHAjnFRCGS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/t70Qj9WkIGVVNA0qjgwbK4elsZp.png",
+      "director": [],
+      "cast": [
+        "Emmy Rossum",
+        "Lola Petticrew",
+        "Scoot McNairy",
+        "Quincy Tyler Bernstine"
+      ],
+      "rank": 5,
+      "id": "tt36303968",
+      "name": "Furious",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xnxxrEKtBaIcI1ewq50pLkOMU6u.jpg",
+      "rating": 7.5,
       "year": 2026,
       "days": null,
       "trend": {
@@ -146,7 +174,7 @@
         "Tamara Smart",
         "Levi Chrisopulos"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt12324366",
       "name": "Percy Jackson y los dioses del Olimpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
@@ -176,7 +204,7 @@
         "Ke Huy Quan",
         "Owen Wilson"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt9140554",
       "name": "Loki",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mLNTzVTF6lREjMWYaCVrhdvnF3C.jpg",
@@ -208,7 +236,7 @@
         "Silma López",
         "Esther Mejorada"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt32485172",
       "name": "Física o química: La nueva generación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kgn9UvDKpBNiVUDlksX4tk5rvXX.jpg",
@@ -222,31 +250,25 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece.",
+      "description": "Los viejos amigos JD y Turk se reúnen por primera vez en mucho tiempo y descubren que la medicina ha cambiado, los internos han cambiado, pero su amistad ha resistido la prueba del tiempo.",
       "genres": [
-        "Action & Adventure",
-        "Comedia",
-        "Animación"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/4Mt7WHox67uJ1yErwTBFcV8KWgG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9gpPRqhgPzxdhvgixODD8ox2JkS.png",
+      "background": "https://image.tmdb.org/t/p/w1280/em2Jzx5QyBTVI7gKipCoE0kG4ot.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6GsNbcjl08rIqGlAIJ7sMhdNRfA.png",
       "director": [],
       "cast": [
-        "Mayumi Tanaka",
-        "Kazuya Nakai",
-        "Akemi Okamura",
-        "Kappei Yamaguchi",
-        "Hiroaki Hirata",
-        "Ikue Otani",
-        "Yuriko Yamaguchi",
-        "Kazuki Yao"
+        "Zach Braff",
+        "Donald Faison",
+        "Sarah Chalke",
+        "Ava Bunn"
       ],
-      "rank": 8,
-      "id": "tt0388629",
-      "name": "One Piece",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/revXibqFO4JrwmLe34MKth1GVrd.jpg",
-      "rating": 8.754,
-      "year": 1999,
+      "rank": 9,
+      "id": "tt40197357",
+      "name": "Scrubs",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jpDgSz2nkCrAUmis4KxAMv1kFTF.jpg",
+      "rating": 7.7,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -266,7 +288,7 @@
         "Amanda Seyfried",
         "Naveen Andrews"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt10166622",
       "name": "The Dropout: Auge y caída de Elizabeth Holmes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qh325jz8pfSMbW88lzeg1Ikb7JK.jpg",
@@ -277,41 +299,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Se centra en las vidas y las carreras de los que reciben las llamadas de emergencia: policías, paramédicos, bomberos, gente que arriesga su vida para salvar a otros.",
-      "genres": [
-        "Drama",
-        "Crimen",
-        "Action & Adventure"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/d8dunoo0lp2bw0R2Uea5yXy1URs.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/roX3IG6dRnodf7mkdT2JWKrtW8H.png",
-      "director": [],
-      "cast": [
-        "Angela Bassett",
-        "Jennifer Love Hewitt",
-        "Oliver Stark",
-        "Aisha Hinds",
-        "Kenneth Choi",
-        "Ryan Guzman",
-        "Corinne Massiah",
-        "Gavin McHugh"
-      ],
-      "rank": 10,
-      "id": "tt7235466",
-      "name": "9-1-1",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/n3IbaTXhPsnP68I5wsoKe7vchgS.jpg",
-      "rating": 8.2,
-      "year": 2018,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-16T05:40:05.244Z"
+  "rankingUpdatedAt": "2026-12-16T21:40:14.551Z"
 }

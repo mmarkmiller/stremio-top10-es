@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "movie",
-  "date": "202612160733",
+  "date": "202612162249",
   "entries": [
     {
       "artworkVersion": 4,
@@ -42,6 +42,42 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qGqq5zwljVKv8KIWpAwCZh5h52H.png",
+      "runtime": "153 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Hugh Jackman",
+        "Jake Gyllenhaal",
+        "Viola Davis",
+        "Maria Bello",
+        "Terrence Howard",
+        "Melissa Leo",
+        "Paul Dano",
+        "Dylan Minnette"
+      ],
+      "rank": 2,
+      "id": "tt1392214",
+      "name": "Prisioneros",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i6CcmOvJxBFH3mfhCHa3Njtelix.jpg",
+      "rating": 8.102,
+      "year": 2013,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Una joven que viaja a Detroit para una entrevista de trabajo alquila una casa para pasar la noche. Pero cuando llega a altas horas de la noche, descubre que la casa está doblemente reservada y que un hombre extraño ya se está quedando allí. En contra de su buen juicio, decide pasar la noche allí, pero pronto descubre que hay mucho más que temer que un invitado inesperado.",
       "genres": [
         "Terror",
@@ -64,7 +100,7 @@
         "Kurt Braunohler",
         "Sophie Sörensen"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt15791034",
       "name": "Barbarian",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1YyGqOsEkWjdkBMeUrxhtiLRvlD.jpg",
@@ -98,7 +134,7 @@
         "Emma Pearson",
         "Ben Schwartz"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt37593192",
       "name": "Un mal día",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
@@ -112,70 +148,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+      "description": "Sara es una chica estadounidense que busca a su hermana gemela desaparecida en el bosque Aokigahara, a los pies del Monte Fuji en Japón. A pesar de las advertencias de todo el mundo para que no entre en el bosque, la joven acaba yendo para descubrir la verdad sobre lo sucedido y averiguar el destino de su hermana. Sin embargo, se tendrá que enfrentar a almas atormentadas y muertos que se aprovechan de cualquier persona que vaga por ese bosque.",
       "genres": [
-        "Comedia",
-        "Romance"
+        "Terror",
+        "Suspense",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
-      "runtime": "135 min",
+      "background": "https://image.tmdb.org/t/p/w1280/c6GGumaw3bvhX15NXK30heuCnaC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vgtTK4MRXGOM3lYyPXVvWg5oFcI.png",
+      "runtime": "94 min",
       "director": [
-        "Nancy Meyers"
+        "Jason Zada"
       ],
       "cast": [
-        "Cameron Diaz",
-        "Kate Winslet",
-        "Jude Law",
-        "Jack Black",
-        "Eli Wallach",
-        "Edward Burns",
-        "Rufus Sewell",
-        "Miffy Englefield"
-      ],
-      "rank": 4,
-      "id": "tt0457939",
-      "name": "The Holiday (Vacaciones)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.099,
-      "year": 2006,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El robot Número Cinco, más conocido como Johnny Cinco, sale muy animado en busca de un poco de \"input urbano\", pero unos pandilleros, un banquero codicioso y una banda de rateros ven en su ingenuidad un billete de alta tecnología hacia una vida resuelta.",
-      "genres": [
-        "Comedia",
-        "Familia",
-        "Ciencia ficción",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ygvEqM9DBcHgGMlp99XMRq83ESh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vvsHI2Jsg1HZ08zYLOlkQDZscaE.png",
-      "runtime": "115 min",
-      "director": [
-        "Kenneth Johnson"
-      ],
-      "cast": [
-        "Tim Blaney",
-        "Fisher Stevens",
-        "Michael McKean",
-        "Cynthia Gibb",
-        "Jack Weston",
-        "Dee McCafferty",
-        "David Hemblen",
-        "Don Lake"
+        "Natalie Dormer",
+        "Eoin Macken",
+        "Stephanie Vogt",
+        "Osamu Tanpopo",
+        "Yasuo Tobishima",
+        "Ibuki Kaneda",
+        "岩瀬顕子",
+        "Kikuo Ichikawa"
       ],
       "rank": 5,
-      "id": "tt0096101",
-      "name": "Cortocircuito 2",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/w9GNBKn3FNLbhl8CmNOq5El0Ekf.jpg",
-      "rating": 6.237,
-      "year": 1988,
+      "id": "tt3387542",
+      "name": "El bosque de los suicidios",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bDvt0kVvdO0NsIM8xZve7qHjjim.jpg",
+      "rating": 5.232,
+      "year": 2016,
       "days": null,
       "trend": {
         "dir": "same",
@@ -218,34 +218,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
+      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
       "genres": [
-        "Ciencia ficción",
-        "Aventura",
-        "Acción"
+        "Comedia",
+        "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hqrwXs3KqPuU5rWoconbmQUn6rh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cuPqCy06tjODpBvlI2DEI81TOaw.png",
-      "runtime": "112 min",
+      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
+      "runtime": "135 min",
       "director": [
-        "J Blakeson"
+        "Nancy Meyers"
       ],
       "cast": [
-        "Chloë Grace Moretz",
-        "Nick Robinson",
-        "Alex Roe",
-        "Zackary Arthur",
-        "Ron Livingston",
-        "Maggie Siff",
-        "Maria Bello",
-        "Liev Schreiber"
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Jude Law",
+        "Jack Black",
+        "Eli Wallach",
+        "Edward Burns",
+        "Rufus Sewell",
+        "Miffy Englefield"
       ],
       "rank": 7,
-      "id": "tt2304933",
-      "name": "La quinta ola",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
-      "rating": 5.951,
-      "year": 2016,
+      "id": "tt0457939",
+      "name": "The Holiday (Vacaciones)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+      "rating": 7.099,
+      "year": 2006,
       "days": null,
       "trend": {
         "dir": "same",
@@ -288,34 +287,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
+      "description": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
       "genres": [
-        "Drama",
-        "Suspense",
-        "Crimen"
+        "Ciencia ficción",
+        "Aventura",
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qGqq5zwljVKv8KIWpAwCZh5h52H.png",
-      "runtime": "153 min",
+      "background": "https://image.tmdb.org/t/p/w1280/hqrwXs3KqPuU5rWoconbmQUn6rh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cuPqCy06tjODpBvlI2DEI81TOaw.png",
+      "runtime": "112 min",
       "director": [
-        "Denis Villeneuve"
+        "J Blakeson"
       ],
       "cast": [
-        "Hugh Jackman",
-        "Jake Gyllenhaal",
-        "Viola Davis",
+        "Chloë Grace Moretz",
+        "Nick Robinson",
+        "Alex Roe",
+        "Zackary Arthur",
+        "Ron Livingston",
+        "Maggie Siff",
         "Maria Bello",
-        "Terrence Howard",
-        "Melissa Leo",
-        "Paul Dano",
-        "Dylan Minnette"
+        "Liev Schreiber"
       ],
       "rank": 9,
-      "id": "tt1392214",
-      "name": "Prisioneros",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i6CcmOvJxBFH3mfhCHa3Njtelix.jpg",
-      "rating": 8.102,
-      "year": 2013,
+      "id": "tt2304933",
+      "name": "La quinta ola",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
+      "rating": 5.951,
+      "year": 2016,
       "days": null,
       "trend": {
         "dir": "same",
@@ -360,5 +359,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-16T05:40:05.244Z"
+  "rankingUpdatedAt": "2026-12-16T21:40:14.551Z"
 }

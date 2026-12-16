@@ -2,43 +2,8 @@
   "country": "united-states",
   "key": "global",
   "list": "movie",
-  "date": "202612160733",
+  "date": "202612162249",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
-      "runtime": "135 min",
-      "director": [
-        "Nancy Meyers"
-      ],
-      "cast": [
-        "Cameron Diaz",
-        "Kate Winslet",
-        "Jude Law",
-        "Jack Black",
-        "Eli Wallach",
-        "Edward Burns",
-        "Rufus Sewell",
-        "Miffy Englefield"
-      ],
-      "rank": 1,
-      "id": "tt0457939",
-      "name": "The Holiday (Vacaciones)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.099,
-      "year": 2006,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
@@ -62,12 +27,47 @@
         "Josh Brolin",
         "Javier Bardem"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
       "rating": 7.8,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
+      "runtime": "135 min",
+      "director": [
+        "Nancy Meyers"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Jude Law",
+        "Jack Black",
+        "Eli Wallach",
+        "Edward Burns",
+        "Rufus Sewell",
+        "Miffy Englefield"
+      ],
+      "rank": 2,
+      "id": "tt0457939",
+      "name": "The Holiday (Vacaciones)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+      "rating": 7.099,
+      "year": 2006,
       "days": null,
       "trend": {
         "dir": "same",
@@ -254,6 +254,38 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bs32Ds4L8VADGjBVasSK1ASU7OW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gwtto1OP07OQz265gNPJfLGmn1N.png",
+      "runtime": "107 min",
+      "director": [
+        "Olivia Wilde"
+      ],
+      "cast": [
+        "Olivia Wilde",
+        "Seth Rogen",
+        "Penélope Cruz",
+        "Edward Norton"
+      ],
+      "rank": 8,
+      "id": "tt14173636",
+      "name": "La invitación",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vh2ADkA9jem0CJgH7dQjirEiLHK.jpg",
+      "rating": 7.19,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
       "genres": [
         "Comedia"
@@ -274,7 +306,7 @@
         "E.G. Marshall",
         "Doris Roberts"
       ],
-      "rank": 8,
+      "rank": 9,
       "id": "tt0097958",
       "name": "¡Socorro! Ya es Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
@@ -288,65 +320,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Latif, un sicario profundamente religioso, lucha por equilibrar el trabajo, la fe y su papel como padre. Tras la muerte de su esposa, emprende un viaje desesperado por Houston para proteger a sus hijos, enfrentándose tanto a las fuerzas que lo acorralan como a las creencias que amenazan con desmoronarse en su interior.",
+      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
       "genres": [
-        "Crimen",
+        "Acción",
         "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yhONPgYSsEvEvFxbpzzcj9BANgM.png",
-      "runtime": "112 min",
+      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
+      "runtime": "131 min",
       "director": [
-        "Bassam Tariq"
+        "John McTiernan"
       ],
       "cast": [
-        "Mahershala Ali",
-        "John Cho",
-        "Giancarlo Esposito",
-        "Abubakr Ali",
-        "Laith Nakli",
-        "Adia",
-        "Jahleel Kamara",
-        "Tiffany Boone"
-      ],
-      "rank": 9,
-      "id": "tt35856037",
-      "name": "Tu madre, tu madre, tu madre",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/l7hlmt6L0CMURJjIU4MZfvvb2v0.jpg",
-      "rating": 6.6,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bs32Ds4L8VADGjBVasSK1ASU7OW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gwtto1OP07OQz265gNPJfLGmn1N.png",
-      "runtime": "107 min",
-      "director": [
-        "Olivia Wilde"
-      ],
-      "cast": [
-        "Olivia Wilde",
-        "Seth Rogen",
-        "Penélope Cruz",
-        "Edward Norton"
+        "Bruce Willis",
+        "Alan Rickman",
+        "Александр Годунов",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson",
+        "Paul Gleason",
+        "De'voreaux White",
+        "William Atherton"
       ],
       "rank": 10,
-      "id": "tt14173636",
-      "name": "La invitación",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vh2ADkA9jem0CJgH7dQjirEiLHK.jpg",
-      "rating": 7.19,
-      "year": 2026,
+      "id": "tt0095016",
+      "name": "Jungla de cristal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+      "rating": 7.82,
+      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -355,5 +355,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-16T05:40:05.244Z"
+  "rankingUpdatedAt": "2026-12-16T21:40:14.551Z"
 }

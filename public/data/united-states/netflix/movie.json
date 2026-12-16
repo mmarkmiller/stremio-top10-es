@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202612160733",
+  "date": "202612162249",
   "entries": [
     {
       "artworkVersion": 4,
@@ -42,41 +42,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando un equipo de mercenarios irrumpe en Nochebuena dentro de un complejo familiar adinerado y toma como rehenes a todos los que están dentro, no estaban preparados para un defensor sorpresa: Santa Claus (David Harbour) está en el edificio y a punto de demostrar por qué este Santa Claus, no es ningún santo.",
-      "genres": [
-        "Acción",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sBOenwOZGRN5nZZGw4TxwtnfrEf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fuJyE2qVxL5ihvAt5WNH5FolGQm.png",
-      "runtime": "112 min",
-      "director": [
-        "Tommy Wirkola"
-      ],
-      "cast": [
-        "David Harbour",
-        "John Leguizamo",
-        "Beverly D'Angelo",
-        "Alex Hassell",
-        "Alexis Louder",
-        "Edi Patterson",
-        "Cam Gigandet",
-        "Leah Brady"
-      ],
-      "rank": 2,
-      "id": "tt12003946",
-      "name": "Noche de paz",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
-      "rating": 7.183,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
       "genres": [
         "Animación",
@@ -101,7 +66,7 @@
         "Ramone Hamilton",
         "Sam Lavagnino"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt2709692",
       "name": "El Grinch",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
@@ -136,12 +101,83 @@
         "Darin Toonder",
         "Anthony Pavone"
       ],
-      "rank": 4,
+      "rank": 3,
       "id": "tt37287335",
       "name": "Obsession",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
       "rating": 8.1,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando Ashley (Ashley Greene) y su pequeña hija Sarah (Thalia Campbell) se ven atrapadas en una trampa que pone sus vidas en riesgo, ella recurre a la única persona que puede ayudarles: su padre separado Matt (Nicolas Cage), que actualmente vive la vida de un vagabundo retirado en la playa en las Islas Caimán.",
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/436mzGC6sSM1YsHxdtHD6jVtGxX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mvZatpIJbZufny8iGoFWdmCgs8E.png",
+      "runtime": "103 min",
+      "director": [
+        "Tim Brown"
+      ],
+      "cast": [
+        "Nicolas Cage",
+        "Ashley Greene",
+        "Thalia Campbell",
+        "Ron Perlman",
+        "Jackie Earle Haley",
+        "Ernie Hudson",
+        "Grace Byers",
+        "Lynn Whitfield"
+      ],
+      "rank": 4,
+      "id": "tt14827638",
+      "name": "El último objetivo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bzNwXKRn8lmpS8HmQYxmT42OlGr.jpg",
+      "rating": 5.8,
+      "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando un equipo de mercenarios irrumpe en Nochebuena dentro de un complejo familiar adinerado y toma como rehenes a todos los que están dentro, no estaban preparados para un defensor sorpresa: Santa Claus (David Harbour) está en el edificio y a punto de demostrar por qué este Santa Claus, no es ningún santo.",
+      "genres": [
+        "Acción",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sBOenwOZGRN5nZZGw4TxwtnfrEf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fuJyE2qVxL5ihvAt5WNH5FolGQm.png",
+      "runtime": "112 min",
+      "director": [
+        "Tommy Wirkola"
+      ],
+      "cast": [
+        "David Harbour",
+        "John Leguizamo",
+        "Beverly D'Angelo",
+        "Alex Hassell",
+        "Alexis Louder",
+        "Edi Patterson",
+        "Cam Gigandet",
+        "Leah Brady"
+      ],
+      "rank": 5,
+      "id": "tt12003946",
+      "name": "Noche de paz",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
+      "rating": 7.183,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -170,7 +206,7 @@
         "Emma Pearson",
         "Ben Schwartz"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt37593192",
       "name": "Un mal día",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
@@ -206,49 +242,12 @@
         "Bill Nighy",
         "Laura Linney"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
       "rating": 7.1,
       "year": 2003,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Dos jóvenes agentes de la ley se hacen pasar por alumnos de instituto para desarticular una red de narcotráfico. Schmidt y Jenko fueron enemigos en el colegio pero, cuando años más tarde se reencuentran en la academia de policía, terminan haciéndose amigos. Puede que no sean los mejores agentes, pero les llega su gran oportunidad de demostrar lo que valen cuando se unen a la unidad de la policía secreta Jump Street, comandada por el capitán Dickson. Entonces cambian sus armas e insignias por las mochilas y utilizan su apariencia juvenil para infiltrarse en un instituto. El problema es que los jóvenes de hoy no se parecen en nada a los de años atrás, y Schmidt y Jenko descubren que todo lo que creían saber sobre la adolescencia, el sexo, las drogas y el rock and roll era completamente erróneo.",
-      "genres": [
-        "Acción",
-        "Comedia",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ligjpndLDsWMw5UjfWILlAKTH93.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hEw9jWA191KmCfiqnGtvBSn095H.png",
-      "runtime": "109 min",
-      "director": [
-        "Phil Lord",
-        "Christopher Miller"
-      ],
-      "cast": [
-        "Jonah Hill",
-        "Channing Tatum",
-        "Brie Larson",
-        "Dave Franco",
-        "Rob Riggle",
-        "DeRay Davis",
-        "Ice Cube",
-        "Dax Flame"
-      ],
-      "rank": 7,
-      "id": "tt1232829",
-      "name": "Infiltrados en clase",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wnznvBLkpin6L8D4plfAS8EbJx3.jpg",
-      "rating": 6.887,
-      "year": 2012,
       "days": null,
       "trend": {
         "dir": "same",
@@ -291,35 +290,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Dan Lawson, un detective de Chicago, viaja a Escocia para reunirse con el detective escocés Glen Boyd, tras el regreso de un asesino en serie cuyos crímenes coinciden con un caso sin resolver que él investigó cinco años antes en Chicago.",
+      "description": "Un cartero egoísta y un juguetero huraño forjan una amistad muy especial, que sembrará la alegría en un pueblo frío y oscuro.",
       "genres": [
-        "Acción",
-        "Drama",
-        "Suspense",
-        "Crimen"
+        "Animación",
+        "Familia",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hPU12uDcsVyaz368yjxa4BjDHXB.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eRDxVr9odAaax88eCdFu3RnNXJc.png",
-      "runtime": "98 min",
+      "background": "https://image.tmdb.org/t/p/w1280/mlxKite1x1PgmIhJgAxNS9eHmH8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7fqtf9iQCrmF05Nsk2qjZsgxOpu.png",
+      "runtime": "97 min",
       "director": [
-        "Terry McDonough"
+        "Sergio Pablos"
       ],
       "cast": [
-        "Samuel L. Jackson",
-        "Vincent Cassel",
-        "Gianni Capaldi",
-        "Kate Dickie",
-        "John Hannah",
-        "Laura Haddock",
-        "Brian McCardie",
-        "Elaine C. Smith"
+        "Jason Schwartzman",
+        "J.K. Simmons",
+        "Rashida Jones",
+        "Joan Cusack",
+        "Norm Macdonald",
+        "Will Sasso",
+        "Sergio Pablos",
+        "Mila Brener"
       ],
       "rank": 9,
-      "id": "tt27304026",
-      "name": "Herido",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qqndPiOVIj8gHt61On2vwBlKInt.jpg",
-      "rating": 5.57,
-      "year": 2024,
+      "id": "tt4729430",
+      "name": "Klaus",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aLniylyJlbXEdxvaGSuQkRACWUx.jpg",
+      "rating": 8.21,
+      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -328,34 +326,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
       "genres": [
-        "Ciencia ficción",
-        "Aventura",
-        "Acción"
+        "Comedia",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hqrwXs3KqPuU5rWoconbmQUn6rh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cuPqCy06tjODpBvlI2DEI81TOaw.png",
-      "runtime": "112 min",
+      "background": "https://image.tmdb.org/t/p/w1280/39RIvioR4KJWMnzjjZGUWOoQxzv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5gAkimGDnvnBnFrqCZQt2Zdtd6y.png",
+      "runtime": "100 min",
       "director": [
-        "J Blakeson"
+        "John Early"
       ],
       "cast": [
-        "Chloë Grace Moretz",
-        "Nick Robinson",
-        "Alex Roe",
-        "Zackary Arthur",
-        "Ron Livingston",
-        "Maggie Siff",
-        "Maria Bello",
-        "Liev Schreiber"
+        "John Early",
+        "Kate Berlant",
+        "Eric Rahill",
+        "Kristen Johnston",
+        "Claudia O'Doherty",
+        "Conner O'Malley",
+        "Vanessa Bayer",
+        "Chris Bauer"
       ],
       "rank": 10,
-      "id": "tt2304933",
-      "name": "La quinta ola",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
-      "rating": 5.951,
-      "year": 2016,
+      "id": "tt37675037",
+      "name": "Maddie's Secret",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vADal7sH7E9xFr4w2k4V3EPSzF6.jpg",
+      "rating": 5.02,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -364,5 +360,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-16T05:40:05.244Z"
+  "rankingUpdatedAt": "2026-12-16T21:40:14.551Z"
 }
