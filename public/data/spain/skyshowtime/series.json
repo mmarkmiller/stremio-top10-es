@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "skyshowtime",
   "list": "series",
-  "date": "202612151218",
+  "date": "202612160733",
   "entries": [
     {
       "artworkVersion": 4,
@@ -27,8 +27,8 @@
       "rank": 1,
       "id": "tt31510819",
       "name": "Tierra de mafiosos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xOBnonAeHiZuiTPOLBFMFSPI6jy.jpg",
-      "rating": 8.676,
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eTPbSopejE9fQeloyJiBTOSFKKh.jpg",
+      "rating": 8.677,
       "year": 2025,
       "days": null,
       "trend": {
@@ -71,28 +71,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Precuela contemporánea de la película Psicosis, que nos hace un retrato íntimo de cómo se desarrolla la psique de Norman Bates durante sus años de adolescencia. Los fans descubrirán su historia de trasfondo oscuro y retorcido y conocerán de primera mano cuán profundamente intrincada es la relación con su madre, Norma, y cómo ello ayudó a forjar a uno de los asesinos en serie más famoso de todos los tiempos.",
+      "description": "Unidos por una llamada a medianoche, un agente del FBI y una experta en ciberseguridad deben desentrañar una intrincada red de conspiraciones políticas.",
       "genres": [
+        "Action & Adventure",
         "Drama",
-        "Crimen",
         "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/s3pypVJf05ELPCUA6jSW381nLwm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eD3qupWtmXXVxczzX6UuoGF5nft.png",
+      "background": "https://image.tmdb.org/t/p/w1280/vLN520GJvHJJQOFqqV7RjZNBwi7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/m3sS9wIfntjqkKCxrAvXNCbQuGG.png",
       "director": [],
       "cast": [
-        "Vera Farmiga",
-        "Freddie Highmore",
-        "Max Thieriot",
-        "Olivia Cooke",
-        "Nestor Carbonell"
+        "Gabriel Basso",
+        "Fola Evans-Akingbola",
+        "Louis Herthum",
+        "Génesis Rodríguez",
+        "Albert Jones",
+        "Ward Horton",
+        "David Lyons",
+        "Jennifer Morrison"
       ],
       "rank": 3,
-      "id": "tt2188671",
-      "name": "Bates Motel",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xXKcfZE7ulYxgjjYv51s0zDG69s.jpg",
-      "rating": 8,
-      "year": 2013,
+      "id": "tt13918776",
+      "name": "El agente nocturno",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gIzqJ74h9AK82eId2dE91muZdwk.jpg",
+      "rating": 7.672,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -134,29 +137,55 @@
     },
     {
       "artworkVersion": 4,
-      "description": "De vuelta al cuerpo de policía tras ser suspendido, Vicenzo Palmieri, famoso por su rudo encanto, adopta formas creativas para llevar a los criminales ante la justicia.",
+      "description": "Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?",
       "genres": [
         "Comedia",
-        "Action & Adventure",
-        "Crimen"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/sIE9fqOtxCImHPdNiP4CWHheLd1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ors5cHDBtr9sb6oMmXU2aks5ZOo.png",
+      "background": "https://image.tmdb.org/t/p/w1280/rT4wofiMisPvUq411oKw0PUp0iN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vss1gwHi0HuBHuA0yPyjqtFvSZy.png",
       "director": [],
       "cast": [
-        "Salvatore Esposito",
-        "Silvia D'Amico",
-        "Fabio Balsamo",
-        "Susy Del Giudice",
-        "Massimiliano Rossi",
-        "Gaia Scodellaro"
+        "Ella Purnell",
+        "Jon Pointing",
+        "Calam Lynch",
+        "Jeremy Swift",
+        "Leah Harvey",
+        "Tamsin Greig",
+        "Rish Shah",
+        "Taj Atwal"
       ],
       "rank": 5,
-      "id": "tt34482495",
-      "name": "Piedone: A Cop in Naples",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7uVwAwcyIh5NpeRjHROEkPb6yBJ.jpg",
-      "rating": 6.1,
+      "id": "tt11218290",
+      "name": "Sweetpea",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
+      "rating": 7.479,
       "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El excéntrico agente del FBI Dale Cooper llega a Twin Peaks, una pequeña población montañosa, para investigar el brutal asesinato de la joven y bella Laura Palmer, la chica más popular del instituto de la localidad. Con la ayuda del sheriff del pueblo, el amable Harry S. Truman, el agente Cooper comienza a interrogar a los habitantes del pueblo y va descubriendo poco a poco que muchos de ellos esconden oscuros y misteriosos secretos.",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jdl9v9qnozlMAux1CRn0qAewlCM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7FIVhfOPEjgb4Wver9Cfy9ETMTM.png",
+      "director": [],
+      "cast": [
+        "Kyle MacLachlan"
+      ],
+      "rank": 6,
+      "id": "tt0098936",
+      "name": "Twin Peaks",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
+      "rating": 8.3,
+      "year": 1990,
       "days": null,
       "trend": {
         "dir": "same",
@@ -184,7 +213,7 @@
         "Mo Brings Plenty",
         "Gil Birmingham"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt36849871",
       "name": "Marshals: Una historia de Yellowstone",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eYY0w7tyAQrwoAT6fpw8gIxeWhv.jpg",
@@ -198,30 +227,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cruz Manuelos, una joven infante de marina ruda pero apasionada, es reclutada para unirse al Equipo Lioness Engagement de la CIA para ayudar a acabar con una organización terrorista desde adentro. Joe, el jefe de estación del programa Lioness, tiene la tarea de capacitar, administrar y liderar a sus agentes encubiertos.",
+      "description": "Precuela contemporánea de la película Psicosis, que nos hace un retrato íntimo de cómo se desarrolla la psique de Norman Bates durante sus años de adolescencia. Los fans descubrirán su historia de trasfondo oscuro y retorcido y conocerán de primera mano cuán profundamente intrincada es la relación con su madre, Norma, y cómo ello ayudó a forjar a uno de los asesinos en serie más famoso de todos los tiempos.",
       "genres": [
         "Drama",
-        "War & Politics"
+        "Crimen",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/sa9vB0xb3OMU6iSMkig8RBbdESq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xCXmYvX8UwggLh0h3I1A1fbHBxI.png",
+      "background": "https://image.tmdb.org/t/p/w1280/s3pypVJf05ELPCUA6jSW381nLwm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eD3qupWtmXXVxczzX6UuoGF5nft.png",
       "director": [],
       "cast": [
-        "Zoe Saldaña",
-        "Laysla De Oliveira",
-        "Dave Annable",
-        "Jill Wagner",
-        "LaMonica Garrett",
-        "James Jordan",
-        "Génesis Rodríguez",
-        "Michael Kelly"
+        "Vera Farmiga",
+        "Freddie Highmore",
+        "Max Thieriot",
+        "Olivia Cooke",
+        "Nestor Carbonell"
       ],
-      "rank": 7,
-      "id": "tt13111078",
-      "name": "Operaciones Especiales: Lioness",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d0r0rxI9UjMVvD5Krc5oET2O0gU.jpg",
-      "rating": 8.27,
-      "year": 2023,
+      "rank": 8,
+      "id": "tt2188671",
+      "name": "Bates Motel",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xXKcfZE7ulYxgjjYv51s0zDG69s.jpg",
+      "rating": 8,
+      "year": 2013,
       "days": null,
       "trend": {
         "dir": "same",
@@ -230,30 +257,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "John Dutton es el propietario del rancho más grande de Estados Unidos. Él y sus hijos entablarán una lucha sin cuartel contra una reserva india y contra el Gobierno federal de Estados Unidos que intenta expandir el parque nacional contiguo a la propiedad de los Dutton.",
+      "description": "Una unidad especial de la policía de Nueva York se dedica a investigar delitos de carácter sexual: violaciones, pedofilia y malos tratos infantiles.",
       "genres": [
-        "Western",
-        "Drama"
+        "Crimen",
+        "Drama",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ynSOcgDLZfdLCZfRSYZGiTgYJVo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2u5Brr9g3YhUQp9X3pvzv927H33.png",
+      "background": "https://image.tmdb.org/t/p/w1280/cD9PxbrdWYgL7MUpD9eOYuiSe2P.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jLNfWoqjSTwI4qbZF7BVdAPIpqL.png",
       "director": [],
       "cast": [
-        "Luke Grimes",
-        "Kelly Reilly",
-        "Wes Bentley",
-        "Cole Hauser",
-        "Kelsey Asbille",
-        "Brecken Merrill",
-        "Ryan Bingham",
-        "Finn Little"
+        "Mariska Hargitay",
+        "Ice-T",
+        "Kelli Giddish",
+        "Peter Scanavino",
+        "Aimé Donna Kelly",
+        "Kevin Kane",
+        "Corey Cott"
       ],
-      "rank": 8,
-      "id": "tt4236770",
-      "name": "Yellowstone",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
-      "rating": 8.285,
-      "year": 2018,
+      "rank": 9,
+      "id": "tt0203259",
+      "name": "Ley y orden: Unidad de Víctimas Especiales",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zvQDigyHIZMKWT8QciLn9xFtGAc.jpg",
+      "rating": 7.96,
+      "year": 1999,
       "days": null,
       "trend": {
         "dir": "same",
@@ -281,44 +308,12 @@
         "Desmond Harrington",
         "C.S. Lee"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt0773262",
       "name": "Dexter",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
-      "rating": 8.245,
+      "rating": 8.246,
       "year": 2006,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rT4wofiMisPvUq411oKw0PUp0iN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vss1gwHi0HuBHuA0yPyjqtFvSZy.png",
-      "director": [],
-      "cast": [
-        "Ella Purnell",
-        "Jon Pointing",
-        "Calam Lynch",
-        "Jeremy Swift",
-        "Leah Harvey",
-        "Tamsin Greig",
-        "Rish Shah",
-        "Taj Atwal"
-      ],
-      "rank": 10,
-      "id": "tt11218290",
-      "name": "Sweetpea",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
-      "rating": 7.5,
-      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -327,5 +322,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-15T09:39:32.547Z"
+  "rankingUpdatedAt": "2026-12-16T05:40:05.244Z"
 }

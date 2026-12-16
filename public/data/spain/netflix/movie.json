@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "movie",
-  "date": "202612151218",
+  "date": "202612160733",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,9 +31,45 @@
       "rank": 1,
       "id": "tt38973703",
       "name": "En nombre de otro",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jDvblc6nOYnOY21gOADJwxMJMgj.jpg",
-      "rating": 8.025,
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+      "rating": 7.926,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una joven que viaja a Detroit para una entrevista de trabajo alquila una casa para pasar la noche. Pero cuando llega a altas horas de la noche, descubre que la casa está doblemente reservada y que un hombre extraño ya se está quedando allí. En contra de su buen juicio, decide pasar la noche allí, pero pronto descubre que hay mucho más que temer que un invitado inesperado.",
+      "genres": [
+        "Terror",
+        "Misterio",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kSeU4uk19t82k6Cao7hc6ktDYhF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2gTrV1VoeYkVYzKBEYGHVhDN56B.png",
+      "runtime": "103 min",
+      "director": [
+        "Zach Cregger"
+      ],
+      "cast": [
+        "Georgina Campbell",
+        "Justin Long",
+        "Bill Skarsgård",
+        "Richard Brake",
+        "Matthew Patrick Davis",
+        "Jaymes Butler",
+        "Kurt Braunohler",
+        "Sophie Sörensen"
+      ],
+      "rank": 2,
+      "id": "tt15791034",
+      "name": "Barbarian",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1YyGqOsEkWjdkBMeUrxhtiLRvlD.jpg",
+      "rating": 6.886,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -62,11 +98,11 @@
         "Emma Pearson",
         "Ben Schwartz"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt37593192",
       "name": "Un mal día",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
-      "rating": 6.093,
+      "rating": 6.08,
       "year": 2026,
       "days": null,
       "trend": {
@@ -97,11 +133,11 @@
         "Rufus Sewell",
         "Miffy Englefield"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt0457939",
       "name": "The Holiday (Vacaciones)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.098,
+      "rating": 7.099,
       "year": 2006,
       "days": null,
       "trend": {
@@ -111,67 +147,35 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Utilizando el archivo personal del escritor albaceteño Juan Ramírez de Lucas, el director Manuel Menchón reconstruye su relación con el poeta granadino Federico García Lorca. Ambos planeaban huir de España, pero Lorca fue asesinado el 18 de agosto de 1936 por elemento del bando sublevado tras el golpe de Estado de julio.",
+      "description": "El robot Número Cinco, más conocido como Johnny Cinco, sale muy animado en busca de un poco de \"input urbano\", pero unos pandilleros, un banquero codicioso y una banda de rateros ven en su ingenuidad un billete de alta tecnología hacia una vida resuelta.",
       "genres": [
-        "Documental"
+        "Comedia",
+        "Familia",
+        "Ciencia ficción",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/kxJAwtDKfirUVcQc5l3OI7IuOXI.jpg",
-      "runtime": "88 min",
+      "background": "https://image.tmdb.org/t/p/w1280/ygvEqM9DBcHgGMlp99XMRq83ESh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vvsHI2Jsg1HZ08zYLOlkQDZscaE.png",
+      "runtime": "115 min",
       "director": [
-        "Manuel Menchón"
+        "Kenneth Johnson"
       ],
       "cast": [
-        "Álvaro Morte",
-        "Francesco Carril",
-        "Joaquín Notario",
-        "Víctor Clavijo Cobos",
-        "Verónica Sánchez",
-        "Pedro Casablanc",
-        "María Galiana",
-        "Alberto San Juan"
-      ],
-      "rank": 4,
-      "id": "tt42055039",
-      "name": "La voz quebrada",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4cPhWQu79dUJnVrxJRAtVp94Bda.jpg",
-      "rating": null,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
-      "genres": [
-        "Drama",
-        "Suspense",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qGqq5zwljVKv8KIWpAwCZh5h52H.png",
-      "runtime": "153 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Hugh Jackman",
-        "Jake Gyllenhaal",
-        "Viola Davis",
-        "Maria Bello",
-        "Terrence Howard",
-        "Melissa Leo",
-        "Paul Dano",
-        "Dylan Minnette"
+        "Tim Blaney",
+        "Fisher Stevens",
+        "Michael McKean",
+        "Cynthia Gibb",
+        "Jack Weston",
+        "Dee McCafferty",
+        "David Hemblen",
+        "Don Lake"
       ],
       "rank": 5,
-      "id": "tt1392214",
-      "name": "Prisioneros",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i6CcmOvJxBFH3mfhCHa3Njtelix.jpg",
-      "rating": 8.1,
-      "year": 2013,
+      "id": "tt0096101",
+      "name": "Cortocircuito 2",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/w9GNBKn3FNLbhl8CmNOq5El0Ekf.jpg",
+      "rating": 6.237,
+      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -180,33 +184,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El 13 de octubre de 1972, el vuelo 571 de la Fuerza Aérea Uruguaya, fletado para llevar a un equipo de rugby a Chile, se estrella en un glaciar en el corazón de los Andes.",
+      "description": "Basada en el best seller de la escritora Gong Ji Young, trata un caso real de violación y abusos sexuales ocurridos en una escuela para sordomudos en Gwangju. Gong Yoo interpreta el papel de un profesor que descubre el caso al lado de una activista de derechos humanos, interpretada por Jeong Yu Mi. Juntos intentarán por todos los medios dar a conocer los hechos, a pesar de que para ello deban enfrentarse al personal docente y algunos oficiales que tratan de ocultar el incidente.",
       "genres": [
-        "Drama",
-        "Historia"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/md848EEPm3dHZOqwGxxTVwH2vu5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jxH7A3roYFEjprxdN4qKvELAP7w.png",
-      "runtime": "143 min",
+      "background": "https://image.tmdb.org/t/p/w1280/e5MvOQIIouSgQcBHCMNA6Rsbwnd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/niwScyh1AcOn9KkroEeNKLoVcn9.png",
+      "runtime": "125 min",
       "director": [
-        "J. A. Bayona"
+        "Hwang Dong-hyuk"
       ],
       "cast": [
-        "Enzo Vogrincic",
-        "Agustín Pardella",
-        "Matías Recalt",
-        "Esteban Bigliardi",
-        "Diego Vegezzi",
-        "Fernando Contigiani García",
-        "Esteban Kukuriczka",
-        "Francisco Romero"
+        "공유",
+        "정유미",
+        "김현수",
+        "정인서",
+        "백승환",
+        "Jang Kwang",
+        "김주령",
+        "김민상"
       ],
       "rank": 6,
-      "id": "tt16277242",
-      "name": "La sociedad de la nieve",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9tkJPQb4X4VoU3S5nqLDohZijPj.jpg",
-      "rating": 7.956,
-      "year": 2023,
+      "id": "tt2070649",
+      "name": "Silenced",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mbMp0oIFmYnw0i5gzRoKt8cH5ve.jpg",
+      "rating": 8.166,
+      "year": 2011,
       "days": null,
       "trend": {
         "dir": "same",
@@ -215,34 +218,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Alice Gould, una investigadora privada, simula que padece una enfermedad mental con objeto de ingresar en un hospital psiquiátrico y recabar pruebas del caso en el que trabaja: la muerte de un paciente en circunstancias poco claras.",
+      "description": "Tras una planificada invasión extraterrestre de la Tierra en 4 oleadas que ha acabado casi con toda la humanidad, la joven Cassie Sullivan intenta encontrar a su hermano pequeño mientras trata de sobrevivir junto a otros supervivientes.",
       "genres": [
-        "Drama",
-        "Misterio",
-        "Suspense"
+        "Ciencia ficción",
+        "Aventura",
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/c5iPQhmZaq8eC8duhPTN373duEr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9ScrrerAd3CShHSPgowPXcnvso6.png",
-      "runtime": "155 min",
+      "background": "https://image.tmdb.org/t/p/w1280/hqrwXs3KqPuU5rWoconbmQUn6rh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cuPqCy06tjODpBvlI2DEI81TOaw.png",
+      "runtime": "112 min",
       "director": [
-        "Oriol Paulo"
+        "J Blakeson"
       ],
       "cast": [
-        "Bárbara Lennie",
-        "Eduard Fernández",
-        "Loreto Mauleón",
-        "Javier Beltrán",
-        "Pablo Derqui",
-        "Federico Aguado",
-        "Adelfa Calvo",
-        "Antonio Buíl"
+        "Chloë Grace Moretz",
+        "Nick Robinson",
+        "Alex Roe",
+        "Zackary Arthur",
+        "Ron Livingston",
+        "Maggie Siff",
+        "Maria Bello",
+        "Liev Schreiber"
       ],
       "rank": 7,
-      "id": "tt13229894",
-      "name": "Los renglones torcidos de Dios",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hB2VqiLDiHAyLdZ1dlXIGqDJy06.jpg",
-      "rating": 7.278,
-      "year": 2022,
+      "id": "tt2304933",
+      "name": "La quinta ola",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6uM9vb68EcEHJ6DCOBTKUpwtvoO.jpg",
+      "rating": 5.951,
+      "year": 2016,
       "days": null,
       "trend": {
         "dir": "same",
@@ -285,34 +288,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
+      "description": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
       "genres": [
-        "Familia",
-        "Comedia",
-        "Fantasía"
+        "Drama",
+        "Suspense",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qSCic3CZeAJXs9Wg2HKV668Cqwd.png",
-      "runtime": "105 min",
+      "background": "https://image.tmdb.org/t/p/w1280/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qGqq5zwljVKv8KIWpAwCZh5h52H.png",
+      "runtime": "153 min",
       "director": [
-        "Ron Howard"
+        "Denis Villeneuve"
       ],
       "cast": [
-        "Jim Carrey",
-        "Taylor Momsen",
-        "Jeffrey Tambor",
-        "Christine Baranski",
-        "Bill Irwin",
-        "Molly Shannon",
-        "Clint Howard",
-        "Josh Ryan Evans"
+        "Hugh Jackman",
+        "Jake Gyllenhaal",
+        "Viola Davis",
+        "Maria Bello",
+        "Terrence Howard",
+        "Melissa Leo",
+        "Paul Dano",
+        "Dylan Minnette"
       ],
       "rank": 9,
-      "id": "tt0170016",
-      "name": "El Grinch",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
-      "rating": 6.8,
-      "year": 2000,
+      "id": "tt1392214",
+      "name": "Prisioneros",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i6CcmOvJxBFH3mfhCHa3Njtelix.jpg",
+      "rating": 8.102,
+      "year": 2013,
       "days": null,
       "trend": {
         "dir": "same",
@@ -321,35 +324,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Durante una misteriosa tormenta eléctrica, Vera, una joven madre, logra salvar una vida en peligro, pero su buena acción crea una perturbadora cadena de inesperadas consecuencias.",
+      "description": "Alice Gould, una investigadora privada, simula que padece una enfermedad mental con objeto de ingresar en un hospital psiquiátrico y recabar pruebas del caso en el que trabaja: la muerte de un paciente en circunstancias poco claras.",
       "genres": [
-        "Suspense",
         "Drama",
         "Misterio",
-        "Fantasía"
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/vU43BQihl4lcLWHqb3NdpsDL32U.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ztO14JOI8NINd2av88j1vLfSHRH.png",
-      "runtime": "129 min",
+      "background": "https://image.tmdb.org/t/p/w1280/c5iPQhmZaq8eC8duhPTN373duEr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9ScrrerAd3CShHSPgowPXcnvso6.png",
+      "runtime": "155 min",
       "director": [
         "Oriol Paulo"
       ],
       "cast": [
-        "Adriana Ugarte",
-        "Chino Darín",
-        "Javier Gutiérrez",
-        "Álvaro Morte",
-        "Nora Navas",
-        "Miquel Fernández",
-        "Clara Segura",
-        "Mima Riera"
+        "Bárbara Lennie",
+        "Eduard Fernández",
+        "Loreto Mauleón",
+        "Javier Beltrán",
+        "Pablo Derqui",
+        "Federico Aguado",
+        "Adelfa Calvo",
+        "Antonio Buíl"
       ],
       "rank": 10,
-      "id": "tt6908274",
-      "name": "Durante la tormenta",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/c7nki04Co6DUXWAB2GXDjg0E5km.jpg",
-      "rating": 7.451,
-      "year": 2018,
+      "id": "tt13229894",
+      "name": "Los renglones torcidos de Dios",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hB2VqiLDiHAyLdZ1dlXIGqDJy06.jpg",
+      "rating": 7.278,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -358,5 +360,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-15T09:39:32.547Z"
+  "rankingUpdatedAt": "2026-12-16T05:40:05.244Z"
 }

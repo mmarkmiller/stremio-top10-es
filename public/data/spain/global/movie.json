@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "global",
   "list": "movie",
-  "date": "202612151218",
+  "date": "202612160733",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,9 +31,44 @@
       "rank": 1,
       "id": "tt38973703",
       "name": "En nombre de otro",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jDvblc6nOYnOY21gOADJwxMJMgj.jpg",
-      "rating": 8.025,
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+      "rating": 7.926,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Marta y Antonio son una pareja que se separa tras lo que parece una discusión trivial. Marta (Alba Rohrwacher) reacciona a la ruptura encerrándose en sí misma. El único síntoma que no puede ignorar es su repentina falta de apetito. Mientras, Antonio (Elio Germano), un chef al alza, no consigue olvidarla a pesar de haber sido él quien terminó la relación.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/AjnySWm7IlujGTwnjfOa9vwuki3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pYOpDRcl2RTlzsLZJ7UfUAmlea7.png",
+      "runtime": "120 min",
+      "director": [
+        "Isabel Coixet"
+      ],
+      "cast": [
+        "Alba Rohrwacher",
+        "Elio Germano",
+        "Francesco Carril",
+        "Silvia D'Amico",
+        "Sarita Choudhury",
+        "Pietro Sparvoli",
+        "Matteo Carlomagno",
+        "Giuseppe Pestillo"
+      ],
+      "rank": 2,
+      "id": "tt35705184",
+      "name": "Tres adioses",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ooJChz3CumTevKFMd6fTETcmIm.jpg",
+      "rating": 7.105,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -63,12 +98,79 @@
         "Josh Brolin",
         "Javier Bardem"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.788,
+      "rating": 7.8,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pXtbTukWUFdkQmYydHihDceDFcU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fhi5Qtgnuw8Y5F6AbROyJCDZ735.png",
+      "runtime": "136 min",
+      "director": [
+        "Rodrigo Sorogoyen"
+      ],
+      "cast": [
+        "Javier Bardem",
+        "Victoria Luengo",
+        "Melina Matthews",
+        "Malena Villa",
+        "Mourad Ouani",
+        "Pepa Gracia",
+        "Raúl Prieto",
+        "Pablo Gómez-Pando"
+      ],
+      "rank": 4,
+      "id": "tt33451014",
+      "name": "El ser querido",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
+      "rating": 7.057,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "A sus 18 años, Claudia no quiere ser una heroína. La enfermedad de su madre irrumpe como una tormenta silenciosa que obliga a redefinir los roles en una familia que lleva tiempo desconectada. Entre el deber de cuidar y el deseo de vivir como cualquier chica de su edad, Claudia busca un modo de habitar esa nueva realidad, que transformará los vínculos entre toda la familia.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/uFb6uM9QqUTExBF0RpYFtWMqX5d.jpg",
+      "runtime": "94 min",
+      "director": [
+        "Marta Matute"
+      ],
+      "cast": [
+        "Júlia Mascort",
+        "Sonia Almarcha",
+        "Tomás del Estal",
+        "Laura Weissmahr",
+        "Guillermo Benet",
+        "Marc Domingo",
+        "Lorea Intxausti",
+        "Sonia Ocampo"
+      ],
+      "rank": 5,
+      "id": "tt29299092",
+      "name": "Yo no moriré de amor",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aIXjk30LJPQY1iDojD6FWOlFrnK.jpg",
+      "rating": 6.364,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -100,7 +202,7 @@
         "Stanley Tucci",
         "Donald Sutherland"
       ],
-      "rank": 3,
+      "rank": 6,
       "id": "tt1392170",
       "name": "Los Juegos del Hambre",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nmwpp0ykPbddqGW8WmOdBEYFImC.jpg",
@@ -135,12 +237,47 @@
         "Florence Pugh",
         "Dave Bautista"
       ],
-      "rank": 4,
+      "rank": 7,
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
       "rating": 8.1,
       "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras el fallecimiento de su madre en diciembre, Elsa, directora de publicidad, se sumerge en el trabajo para afrontar la situación. Cuando un ataque de pánico la obliga a tomarse un descanso, decide viajar a Lanzarote con su amiga Patricia mientras su pareja se queda en Madrid.",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/j6GnzALSDL0qtbErMVMgTQK7Zbh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wnltuibn7FZg3sSlhQFXppVV30I.png",
+      "runtime": "111 min",
+      "director": [
+        "Pedro Almodóvar"
+      ],
+      "cast": [
+        "Bárbara Lennie",
+        "Leonardo Sbaraglia",
+        "Aitana Sánchez-Gijón",
+        "Victoria Luengo",
+        "Patrick Criado",
+        "Milena Smit",
+        "Quim Gutiérrez",
+        "Rossy de Palma"
+      ],
+      "rank": 8,
+      "id": "tt28088049",
+      "name": "Amarga Navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg",
+      "rating": 6.1,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -159,7 +296,7 @@
       "cast": [
         "Dick Van Dyke"
       ],
-      "rank": 5,
+      "rank": 9,
       "id": "tt18225078",
       "name": "The 90s Club",
       "tmdbPosterUrl": null,
@@ -173,170 +310,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
+      "description": "Una joven que viaja a Detroit para una entrevista de trabajo alquila una casa para pasar la noche. Pero cuando llega a altas horas de la noche, descubre que la casa está doblemente reservada y que un hombre extraño ya se está quedando allí. En contra de su buen juicio, decide pasar la noche allí, pero pronto descubre que hay mucho más que temer que un invitado inesperado.",
       "genres": [
-        "Drama"
+        "Terror",
+        "Misterio",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/pXtbTukWUFdkQmYydHihDceDFcU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fhi5Qtgnuw8Y5F6AbROyJCDZ735.png",
-      "runtime": "136 min",
-      "director": [
-        "Rodrigo Sorogoyen"
-      ],
-      "cast": [
-        "Javier Bardem",
-        "Victoria Luengo",
-        "Melina Matthews",
-        "Malena Villa",
-        "Mourad Ouani",
-        "Pepa Gracia",
-        "Raúl Prieto",
-        "Pablo Gómez-Pando"
-      ],
-      "rank": 6,
-      "id": "tt33451014",
-      "name": "El ser querido",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-      "rating": 7.057,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sywwfvzUNcavsGyewi0vkbvLm8x.png",
+      "background": "https://image.tmdb.org/t/p/w1280/kSeU4uk19t82k6Cao7hc6ktDYhF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2gTrV1VoeYkVYzKBEYGHVhDN56B.png",
       "runtime": "103 min",
       "director": [
-        "Jake Szymanski"
+        "Zach Cregger"
       ],
       "cast": [
-        "Cameron Diaz",
-        "Rhenzy Feliz",
-        "Danielle Brooks",
-        "Jessica Belkin",
-        "Ed O'Neill",
-        "John Higgins",
-        "Emma Pearson",
-        "Ben Schwartz"
-      ],
-      "rank": 7,
-      "id": "tt37593192",
-      "name": "Un mal día",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
-      "rating": 6.093,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
-      "runtime": "135 min",
-      "director": [
-        "Nancy Meyers"
-      ],
-      "cast": [
-        "Cameron Diaz",
-        "Kate Winslet",
-        "Jude Law",
-        "Jack Black",
-        "Eli Wallach",
-        "Edward Burns",
-        "Rufus Sewell",
-        "Miffy Englefield"
-      ],
-      "rank": 8,
-      "id": "tt0457939",
-      "name": "The Holiday (Vacaciones)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.098,
-      "year": 2006,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En un mundo postapocalíptico, un virus aniquila a prácticamente toda la humanidad. Los supervivientes se enfrentan a unos carroñeros errantes llamados \"Segadores\". El protagonista, Hig, un piloto, sobrevivió a la gripe pero perdió a su mujer.",
-      "genres": [
-        "Acción",
-        "Suspense",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yhCHnkidQdR3lksbdyFxduRXFPK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oixOdxzI5u9qIeCr9TF2LyCCEZV.png",
-      "runtime": "119 min",
-      "director": [
-        "Ridley Scott"
-      ],
-      "cast": [
-        "Jacob Elordi",
-        "Josh Brolin",
-        "Margaret Qualley",
-        "Guy Pearce",
-        "Benedict Wong",
-        "Allison Janney",
-        "Ewen Bremner",
-        "Sam Spruell"
-      ],
-      "rank": 9,
-      "id": "tt21285562",
-      "name": "La constelación del perro",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
-      "rating": 7.143,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Utilizando el archivo personal del escritor albaceteño Juan Ramírez de Lucas, el director Manuel Menchón reconstruye su relación con el poeta granadino Federico García Lorca. Ambos planeaban huir de España, pero Lorca fue asesinado el 18 de agosto de 1936 por elemento del bando sublevado tras el golpe de Estado de julio.",
-      "genres": [
-        "Documental"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kxJAwtDKfirUVcQc5l3OI7IuOXI.jpg",
-      "runtime": "88 min",
-      "director": [
-        "Manuel Menchón"
-      ],
-      "cast": [
-        "Álvaro Morte",
-        "Francesco Carril",
-        "Joaquín Notario",
-        "Víctor Clavijo Cobos",
-        "Verónica Sánchez",
-        "Pedro Casablanc",
-        "María Galiana",
-        "Alberto San Juan"
+        "Georgina Campbell",
+        "Justin Long",
+        "Bill Skarsgård",
+        "Richard Brake",
+        "Matthew Patrick Davis",
+        "Jaymes Butler",
+        "Kurt Braunohler",
+        "Sophie Sörensen"
       ],
       "rank": 10,
-      "id": "tt42055039",
-      "name": "La voz quebrada",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4cPhWQu79dUJnVrxJRAtVp94Bda.jpg",
-      "rating": null,
-      "year": 2026,
+      "id": "tt15791034",
+      "name": "Barbarian",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1YyGqOsEkWjdkBMeUrxhtiLRvlD.jpg",
+      "rating": 6.886,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -345,5 +346,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-15T09:39:32.547Z"
+  "rankingUpdatedAt": "2026-12-16T05:40:05.244Z"
 }

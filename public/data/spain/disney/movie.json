@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "disney",
   "list": "movie",
-  "date": "202612151218",
+  "date": "202612160733",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,40 +32,7 @@
       "id": "tt21285562",
       "name": "La constelación del perro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
-      "rating": 7.143,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sxQvnQCwcU6RIMkSGOPLWe3HH4g.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gQqR0YdH4o398dABzeXgMYQ1n0v.png",
-      "runtime": "88 min",
-      "director": [
-        "Togan Gökbakar"
-      ],
-      "cast": [
-        "Şahan Gökbakar",
-        "Nurullah Çelebi",
-        "İrfan Kangı",
-        "Kerem Poyraz Kayaalp",
-        "Eray Türk",
-        "Bülent Özgen",
-        "Fatma Tezcan",
-        "Sonat Tokuç"
-      ],
-      "rank": 2,
-      "id": "tt49892305",
-      "name": "Recep İvedik 8 - Bölüm 1: Veresiye",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
-      "rating": 5.1,
+      "rating": 7.139,
       "year": 2026,
       "days": null,
       "trend": {
@@ -96,12 +63,85 @@
         "Angela Goethals",
         "Devin Ratray"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.5,
+      "rating": 7.481,
       "year": 1990,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un grupo de supervillanos poco convencional es reclutado para hacer misiones para el gobierno: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de verse atrapados en una trampa mortal urdida por Valentina Allegra de Fontaine, estos marginados deben embarcarse en una peligrosa misión que les obligará a enfrentarse a los recovecos más oscuros de su pasado.",
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4sUkCkcG4MPBEJLC7OAhRwKir2.png",
+      "runtime": "127 min",
+      "director": [
+        "Jake Schreier"
+      ],
+      "cast": [
+        "Florence Pugh",
+        "Sebastian Stan",
+        "Julia Louis-Dreyfus",
+        "Lewis Pullman",
+        "David Harbour",
+        "Wyatt Russell",
+        "Hannah John-Kamen",
+        "Ольга Куриленко"
+      ],
+      "rank": 3,
+      "id": "tt20969586",
+      "name": "Thunderbolts*",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yDWU8YyFkPnlVY627QXPvct8bz9.jpg",
+      "rating": 7.281,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
+      "genres": [
+        "Aventura",
+        "Ciencia ficción",
+        "Acción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pfhSNFSTFZyTgl52npRg4eszH5U.png",
+      "runtime": "181 min",
+      "director": [
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "cast": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Mark Ruffalo",
+        "Chris Hemsworth",
+        "Scarlett Johansson",
+        "Jeremy Renner",
+        "Josh Brolin",
+        "Don Cheadle"
+      ],
+      "rank": 4,
+      "id": "tt4154796",
+      "name": "Vengadores: Endgame",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
+      "rating": 8.246,
+      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -132,49 +172,12 @@
         "Clint Howard",
         "Josh Ryan Evans"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt0170016",
       "name": "El Grinch",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
-      "rating": 6.8,
+      "rating": 6.785,
       "year": 2000,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
-      "genres": [
-        "Aventura",
-        "Ciencia ficción",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pfhSNFSTFZyTgl52npRg4eszH5U.png",
-      "runtime": "181 min",
-      "director": [
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Mark Ruffalo",
-        "Chris Hemsworth",
-        "Scarlett Johansson",
-        "Jeremy Renner",
-        "Josh Brolin",
-        "Don Cheadle"
-      ],
-      "rank": 5,
-      "id": "tt4154796",
-      "name": "Vengadores: Endgame",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
-      "rating": 8.246,
-      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -209,8 +212,44 @@
       "id": "tt10676052",
       "name": "Los Cuatro Fantásticos: Primeros pasos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ckfiXWGEMWrUP53cc6QyHijLlhl.jpg",
-      "rating": 6.917,
+      "rating": 6.918,
       "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Brad y Kate son una guapa y exitosa pareja de San Francisco que ven cómo sus planes iniciales de pasar el día de Navidad en un lugar exótico, alejados de su ciudad y de sus propias familias, se convierten en algo muy diferente. Obligados y sin escapatoria, ambos se ven envueltos en una Navidad de lo más familiar. Pero no será una única celebración familiar, sino que serán cuatro en el mismo día. Cuatro celebraciones en las que saldrán a la luz los miedos de la infancia, se reabrirán las heridas de la adolescencia... y se pondrá en peligro la relación de Brad y Kate. Pero mientras Brad cuenta las horas para quitarse de encima ese mundo de padres, suegros, sobrinos y hermanos, Kate empieza a ver las cosas de un modo diferente y, al final del día, puede que se pregunte si la vida que ha elegido el resto de su familia no es tan mala después de todo.",
+      "genres": [
+        "Comedia",
+        "Romance",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nOwpM0Bf15Z3h4p93BciERdEhPW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/l9vs4aYzQvb0hNrhS5bH9uN73sU.png",
+      "runtime": "88 min",
+      "director": [
+        "Seth Gordon"
+      ],
+      "cast": [
+        "Vince Vaughn",
+        "Reese Witherspoon",
+        "Robert Duvall",
+        "Sissy Spacek",
+        "Mary Steenburgen",
+        "Jon Voight",
+        "Kristin Chenoweth",
+        "Jon Favreau"
+      ],
+      "rank": 7,
+      "id": "tt0369436",
+      "name": "Como en casa en ningún sitio",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4ZxcajNypqeZuHXE9NOA7zuSBF.jpg",
+      "rating": 5.8,
+      "year": 2008,
       "days": null,
       "trend": {
         "dir": "same",
@@ -242,11 +281,11 @@
         "Patricia Clarkson",
         "Blake Cooper"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt1790864",
       "name": "El corredor del laberinto",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/egKi4jZKKVZzR8NaaNjEwMpEgHs.jpg",
-      "rating": 7.187,
+      "rating": 7.186,
       "year": 2014,
       "days": null,
       "trend": {
@@ -256,34 +295,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando un enemigo inesperado surge como una gran amenaza para la seguridad mundial, Nick Fury, director de la Agencia SHIELD, decide reclutar a un equipo para salvar al mundo de un desastre casi seguro.",
+      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
       "genres": [
-        "Ciencia ficción",
         "Acción",
-        "Aventura"
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dtUA9kpuW8Rlh1pKelD3rHQtNzh.png",
-      "runtime": "143 min",
+      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
+      "runtime": "131 min",
       "director": [
-        "Joss Whedon"
+        "John McTiernan"
       ],
       "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Mark Ruffalo",
-        "Chris Hemsworth",
-        "Scarlett Johansson",
-        "Jeremy Renner",
-        "Tom Hiddleston",
-        "Clark Gregg"
+        "Bruce Willis",
+        "Alan Rickman",
+        "Александр Годунов",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson",
+        "Paul Gleason",
+        "De'voreaux White",
+        "William Atherton"
       ],
-      "rank": 8,
-      "id": "tt0848228",
-      "name": "Vengadores",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ugX4WZJO3jEvTOerctAWJLinujo.jpg",
-      "rating": 8.088,
-      "year": 2012,
+      "rank": 9,
+      "id": "tt0095016",
+      "name": "Jungla de cristal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+      "rating": 7.82,
+      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -314,7 +352,7 @@
         "Christopher Lee",
         "Sean Bean"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt0120737",
       "name": "El señor de los anillos: La comunidad del anillo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
@@ -325,45 +363,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
-      "genres": [
-        "Aventura",
-        "Ciencia ficción",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pfhSNFSTFZyTgl52npRg4eszH5U.png",
-      "runtime": "181 min",
-      "director": [
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Mark Ruffalo",
-        "Chris Hemsworth",
-        "Scarlett Johansson",
-        "Jeremy Renner",
-        "Josh Brolin",
-        "Don Cheadle"
-      ],
-      "rank": 10,
-      "id": "tt4154796",
-      "name": "Vengadores: Endgame",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
-      "rating": 8.246,
-      "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-15T09:39:32.547Z"
+  "rankingUpdatedAt": "2026-12-16T05:40:05.244Z"
 }
