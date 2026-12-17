@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "global",
   "list": "movie",
-  "date": "202612162249",
+  "date": "202612172006",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,7 @@
       "id": "tt38973703",
       "name": "En nombre de otro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "rating": 7.926,
+      "rating": 7.9,
       "year": 2026,
       "days": null,
       "trend": {
@@ -67,7 +67,7 @@
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.8,
+      "rating": 7.787,
       "year": 2021,
       "days": null,
       "trend": {
@@ -102,8 +102,66 @@
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "rating": 8.1,
+      "rating": 8.143,
       "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Documental"
+      ],
+      "runtime": "85 min",
+      "director": [
+        "Robert Darwell"
+      ],
+      "cast": [
+        "Dick Van Dyke"
+      ],
+      "rank": 4,
+      "id": "tt18225078",
+      "name": "The 90s Club",
+      "tmdbPosterUrl": null,
+      "rating": 10,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pXtbTukWUFdkQmYydHihDceDFcU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fhi5Qtgnuw8Y5F6AbROyJCDZ735.png",
+      "runtime": "136 min",
+      "director": [
+        "Rodrigo Sorogoyen"
+      ],
+      "cast": [
+        "Javier Bardem",
+        "Victoria Luengo",
+        "Melina Matthews",
+        "Malena Villa",
+        "Mourad Ouani",
+        "Pepa Gracia",
+        "Raúl Prieto",
+        "Pablo Gómez-Pando"
+      ],
+      "rank": 5,
+      "id": "tt33451014",
+      "name": "El ser querido",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
+      "rating": 7.1,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -133,12 +191,84 @@
         "Matteo Carlomagno",
         "Giuseppe Pestillo"
       ],
-      "rank": 4,
+      "rank": 6,
       "id": "tt35705184",
       "name": "Tres adioses",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ooJChz3CumTevKFMd6fTETcmIm.jpg",
-      "rating": 7.105,
+      "rating": 7.1,
       "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "\"Big Fish\" cuenta la historia entre un padre moribundo, Edward Bloom (Albert Finney), y su hijo Will (Ewan McGregor), quien trata de aprender más acerca de su progenitor, reuniendo las distintas historias que este le ha contado. Así, Will recrea su vida en una serie de leyendas y mitos inspirados por los pocos hechos que conoce. Pero a partir del deseo de su madre Sandy, por reunir al padre con su hijo, este comienza a comprender la debacle de su padre. En sus relatos hay viajes alrededor del mundo, y delirios que incluyen gigantes, tornados y brujas.",
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bLqUd0tBvKezDr9MEla7k34i3rp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/684tP1QeKrgHWvNKlCYpu7zD1cv.png",
+      "runtime": "125 min",
+      "director": [
+        "Tim Burton"
+      ],
+      "cast": [
+        "Ewan McGregor",
+        "Albert Finney",
+        "Billy Crudup",
+        "Jessica Lange",
+        "Helena Bonham Carter",
+        "Alison Lohman",
+        "Robert Guillaume",
+        "Marion Cotillard"
+      ],
+      "rank": 7,
+      "id": "tt0319061",
+      "name": "Big Fish",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m4gYCeV4GfGDw4PpMgU9kFIaNxP.jpg",
+      "rating": 7.745,
+      "year": 2003,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En un mundo postapocalíptico, un virus aniquila a prácticamente toda la humanidad. Los supervivientes se enfrentan a unos carroñeros errantes llamados \"Segadores\". El protagonista, Hig, un piloto, sobrevivió a la gripe pero perdió a su mujer.",
+      "genres": [
+        "Acción",
+        "Suspense",
+        "Ciencia ficción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/yhCHnkidQdR3lksbdyFxduRXFPK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oixOdxzI5u9qIeCr9TF2LyCCEZV.png",
+      "runtime": "119 min",
+      "director": [
+        "Ridley Scott"
+      ],
+      "cast": [
+        "Jacob Elordi",
+        "Josh Brolin",
+        "Margaret Qualley",
+        "Guy Pearce",
+        "Benedict Wong",
+        "Allison Janney",
+        "Ewen Bremner",
+        "Sam Spruell"
+      ],
+      "rank": 8,
+      "id": "tt21285562",
+      "name": "La constelación del perro",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
+      "rating": 7.134,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -170,106 +300,12 @@
         "Stanley Tucci",
         "Donald Sutherland"
       ],
-      "rank": 5,
+      "rank": 9,
       "id": "tt1392170",
       "name": "Los Juegos del Hambre",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nmwpp0ykPbddqGW8WmOdBEYFImC.jpg",
       "rating": 7.229,
       "year": 2012,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pXtbTukWUFdkQmYydHihDceDFcU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fhi5Qtgnuw8Y5F6AbROyJCDZ735.png",
-      "runtime": "136 min",
-      "director": [
-        "Rodrigo Sorogoyen"
-      ],
-      "cast": [
-        "Javier Bardem",
-        "Victoria Luengo",
-        "Melina Matthews",
-        "Malena Villa",
-        "Mourad Ouani",
-        "Pepa Gracia",
-        "Raúl Prieto",
-        "Pablo Gómez-Pando"
-      ],
-      "rank": 6,
-      "id": "tt33451014",
-      "name": "El ser querido",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-      "rating": 7.057,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En un mundo postapocalíptico, un virus aniquila a prácticamente toda la humanidad. Los supervivientes se enfrentan a unos carroñeros errantes llamados \"Segadores\". El protagonista, Hig, un piloto, sobrevivió a la gripe pero perdió a su mujer.",
-      "genres": [
-        "Acción",
-        "Suspense",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yhCHnkidQdR3lksbdyFxduRXFPK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oixOdxzI5u9qIeCr9TF2LyCCEZV.png",
-      "runtime": "119 min",
-      "director": [
-        "Ridley Scott"
-      ],
-      "cast": [
-        "Jacob Elordi",
-        "Josh Brolin",
-        "Margaret Qualley",
-        "Guy Pearce",
-        "Benedict Wong",
-        "Allison Janney",
-        "Ewen Bremner",
-        "Sam Spruell"
-      ],
-      "rank": 7,
-      "id": "tt21285562",
-      "name": "La constelación del perro",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
-      "rating": 7.139,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "genres": [
-        "Documental"
-      ],
-      "runtime": "85 min",
-      "director": [
-        "Robert Darwell"
-      ],
-      "cast": [
-        "Dick Van Dyke"
-      ],
-      "rank": 8,
-      "id": "tt18225078",
-      "name": "The 90s Club",
-      "tmdbPosterUrl": null,
-      "rating": 10,
-      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -300,48 +336,12 @@
         "Dominique Briand",
         "Frédéric Paquet"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt1255953",
       "name": "Incendios",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rA40sUH6bHD5pAJ1jOcJFZPhlOe.jpg",
-      "rating": 8.104,
+      "rating": 8.1,
       "year": 2010,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
-      "genres": [
-        "Drama",
-        "Suspense",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qGqq5zwljVKv8KIWpAwCZh5h52H.png",
-      "runtime": "153 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Hugh Jackman",
-        "Jake Gyllenhaal",
-        "Viola Davis",
-        "Maria Bello",
-        "Terrence Howard",
-        "Melissa Leo",
-        "Paul Dano",
-        "Dylan Minnette"
-      ],
-      "rank": 10,
-      "id": "tt1392214",
-      "name": "Prisioneros",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i6CcmOvJxBFH3mfhCHa3Njtelix.jpg",
-      "rating": 8.102,
-      "year": 2013,
       "days": null,
       "trend": {
         "dir": "same",
@@ -350,5 +350,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-16T21:40:14.551Z"
+  "rankingUpdatedAt": "2026-12-17T17:39:46.236Z"
 }

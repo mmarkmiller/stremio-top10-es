@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "disney",
   "list": "series",
-  "date": "202612162249",
+  "date": "202612172006",
   "entries": [
     {
       "artworkVersion": 4,
@@ -23,9 +23,40 @@
       "rank": 1,
       "id": "tt11691774",
       "name": "Solo asesinatos en el edificio",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/AaQuoyvGkAH9RpL3QWxLRswpoVl.jpg",
-      "rating": 8.4,
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fOEiX00L6uw4GSYKD0JrxRr7Zrc.jpg",
+      "rating": 8.386,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El inspector Leo Caldas y su nuevo ayudante Estévez se encargan de la investigación de la desaparición de Mónica Andrade, hija de un prestigioso cirujano de Vigo.",
+      "genres": [
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fbujjLUgnRRolcWeLS0o9T56SO2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/t1WxcLsslm0aw6PRD366Vn6JMTF.png",
+      "director": [],
+      "cast": [
+        "Javier Gutiérrez",
+        "Hovik Keuchkerian",
+        "María Pujalte",
+        "Antonio Mourelos",
+        "Alejandra Onieva",
+        "Miryam Gallego",
+        "Denís Gómez",
+        "Alejandro Jato"
+      ],
+      "rank": 2,
+      "id": "tt39000685",
+      "name": "Caldas: El último barco",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vwLbBGwSaSOCBrQPJesd4gocn3i.jpg",
+      "rating": 7.143,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -52,42 +83,11 @@
         "Orla Brady",
         "Henry Lewis"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt23112594",
       "name": "VisionQuest",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
-      "rating": 8.138,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El inspector Leo Caldas y su nuevo ayudante Estévez se encargan de la investigación de la desaparición de Mónica Andrade, hija de un prestigioso cirujano de Vigo.",
-      "genres": [
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fbujjLUgnRRolcWeLS0o9T56SO2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/t1WxcLsslm0aw6PRD366Vn6JMTF.png",
-      "director": [],
-      "cast": [
-        "Javier Gutiérrez",
-        "Hovik Keuchkerian",
-        "María Pujalte",
-        "Antonio Mourelos",
-        "Alejandra Onieva",
-        "Miryam Gallego",
-        "Denís Gómez",
-        "Alejandro Jato"
-      ],
-      "rank": 3,
-      "id": "tt39000685",
-      "name": "Caldas: El último barco",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vwLbBGwSaSOCBrQPJesd4gocn3i.jpg",
-      "rating": 7.143,
+      "rating": 8.1,
       "year": 2026,
       "days": null,
       "trend": {
@@ -128,26 +128,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Alice Black, una agente del FBI, persigue a una misteriosa y metódica asesina en serie. Ambas recorren su propio camino hacia la justicia y, a medida que sus vidas comienzan a entrelazarse, la línea entre el bien y el mal empieza a difuminarse.",
+      "description": "Loki es llevado ante la misteriosa organización llamada AVT (Autoridad de Variación Temporal) después de los acontecimientos  ocurridos en  \"Avengers: Endgame (2019)\" y  se le da a elegir  enfrentarse a ser borrado de la existencia debido a que es una \"variante de tiempo\" o ayudar a arreglar la línea de tiempo y detener una amenaza mayor.",
       "genres": [
         "Drama",
-        "Crimen"
+        "Sci-Fi & Fantasy"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/iAOPgUlh7inOebFrUFHAjnFRCGS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/t70Qj9WkIGVVNA0qjgwbK4elsZp.png",
+      "background": "https://image.tmdb.org/t/p/w1280/Afp8OhiO0Ajb3NPoCBvfu2pqaeO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6yb7XUr6l7ctCwf8OJ9NN5brQ53.png",
       "director": [],
       "cast": [
-        "Emmy Rossum",
-        "Lola Petticrew",
-        "Scoot McNairy",
-        "Quincy Tyler Bernstine"
+        "Tom Hiddleston",
+        "Sophia Di Martino",
+        "Wunmi Mosaku",
+        "Eugene Cordero",
+        "Ke Huy Quan",
+        "Owen Wilson"
       ],
       "rank": 5,
-      "id": "tt36303968",
-      "name": "Furious",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xnxxrEKtBaIcI1ewq50pLkOMU6u.jpg",
-      "rating": 7.5,
-      "year": 2026,
+      "id": "tt9140554",
+      "name": "Loki",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mLNTzVTF6lREjMWYaCVrhdvnF3C.jpg",
+      "rating": 8.183,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -178,38 +180,8 @@
       "id": "tt12324366",
       "name": "Percy Jackson y los dioses del Olimpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-      "rating": 7.276,
+      "rating": 7.281,
       "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Loki es llevado ante la misteriosa organización llamada AVT (Autoridad de Variación Temporal) después de los acontecimientos  ocurridos en  \"Avengers: Endgame (2019)\" y  se le da a elegir  enfrentarse a ser borrado de la existencia debido a que es una \"variante de tiempo\" o ayudar a arreglar la línea de tiempo y detener una amenaza mayor.",
-      "genres": [
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/Afp8OhiO0Ajb3NPoCBvfu2pqaeO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6yb7XUr6l7ctCwf8OJ9NN5brQ53.png",
-      "director": [],
-      "cast": [
-        "Tom Hiddleston",
-        "Sophia Di Martino",
-        "Wunmi Mosaku",
-        "Eugene Cordero",
-        "Ke Huy Quan",
-        "Owen Wilson"
-      ],
-      "rank": 7,
-      "id": "tt9140554",
-      "name": "Loki",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mLNTzVTF6lREjMWYaCVrhdvnF3C.jpg",
-      "rating": 8.184,
-      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -236,7 +208,7 @@
         "Silma López",
         "Esther Mejorada"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt32485172",
       "name": "Física o química: La nueva generación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kgn9UvDKpBNiVUDlksX4tk5rvXX.jpg",
@@ -250,25 +222,62 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Los viejos amigos JD y Turk se reúnen por primera vez en mucho tiempo y descubren que la medicina ha cambiado, los internos han cambiado, pero su amistad ha resistido la prueba del tiempo.",
+      "description": "Un joven y temerario abogado es reclutado por la CIA al salir de la facultad de Derecho y se adentra sin preparación en el peligroso mundo del espionaje internacional.",
       "genres": [
-        "Comedia"
+        "Drama",
+        "Crimen",
+        "Action & Adventure"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/em2Jzx5QyBTVI7gKipCoE0kG4ot.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6GsNbcjl08rIqGlAIJ7sMhdNRfA.png",
+      "background": "https://image.tmdb.org/t/p/w1280/iHOcan8YvFjYyAMqiF9OjQp0Anh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qGXm5SnKs3bOO3kB0m4rZjUS1lo.png",
       "director": [],
       "cast": [
-        "Zach Braff",
-        "Donald Faison",
-        "Sarah Chalke",
-        "Ava Bunn"
+        "Noah Centineo",
+        "Colton Dunn",
+        "Aarti Mann",
+        "Fivel Stewart",
+        "Kristian Bruun",
+        "Kaylah Zander",
+        "Maddie Hasson",
+        "Angel Parker"
+      ],
+      "rank": 8,
+      "id": "tt16030542",
+      "name": "El nuevo empleado",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sgCe7wVP5AxU2aNofxLhRn1XfwD.jpg",
+      "rating": 7.451,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hospital Grace de Seattle, el programa de prácticas más duro de la Facultad de Medicina de Harvard. Y ella lo va a comprobar. Pero no estará sola. Un elenco de compañeros de promoción tendrán que superar la misma prueba. Ahora están en el mundo real, son doctores del hospital. Y en un mundo donde la experiencia en el trabajo puede ser un factor de vida o muerte, todos ellos tendrán que lidiar con los altibajos de sus vidas personales.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nmg2lY4QuyXQrAnrC2lRblK5rT6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/diEU9IVkTyPrSUQdBDZcpEWu3gi.png",
+      "director": [],
+      "cast": [
+        "Ellen Pompeo",
+        "Chandra Wilson",
+        "James Pickens Jr.",
+        "Caterina Scorsone",
+        "Camilla Luddington",
+        "Jason George",
+        "Chris Carmack",
+        "Anthony Hill"
       ],
       "rank": 9,
-      "id": "tt40197357",
-      "name": "Scrubs",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jpDgSz2nkCrAUmis4KxAMv1kFTF.jpg",
-      "rating": 7.7,
-      "year": 2026,
+      "id": "tt0413573",
+      "name": "Anatomía de Grey",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qn9yYUX73MqHRoivOiq1sAhcdbG.jpg",
+      "rating": 8.197,
+      "year": 2005,
       "days": null,
       "trend": {
         "dir": "same",
@@ -302,5 +311,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-16T21:40:14.551Z"
+  "rankingUpdatedAt": "2026-12-17T17:39:46.236Z"
 }

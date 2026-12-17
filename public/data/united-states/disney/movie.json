@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "disney",
   "list": "movie",
-  "date": "202612162249",
+  "date": "202612172006",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,7 +31,7 @@
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.481,
+      "rating": 7.482,
       "year": 1990,
       "days": null,
       "trend": {
@@ -79,6 +79,42 @@
     },
     {
       "artworkVersion": 4,
+      "description": "es una comedia navideña ambientada en el Polo Norte, en una época en la que Santa se prepara para retirarse y transmitir los reinados a su hijo Nick Claus. Sin embargo, el estrés de su futuro papel comienza a afectar a Nick, que no siente tan arraigado el espíritu navideño como los demás miembros de su familia.",
+      "genres": [
+        "Familia",
+        "Comedia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dVM0ZSzbMbz7b0LxrNRz1gdhcGM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8WQXFAYFjTolQj1NLhMt9FNyZMh.png",
+      "runtime": "100 min",
+      "director": [
+        "Marc Lawrence"
+      ],
+      "cast": [
+        "Anna Kendrick",
+        "Bill Hader",
+        "Shirley MacLaine",
+        "Kingsley Ben-Adir",
+        "Julie Hagerty",
+        "Billy Eichner",
+        "Maceo Smedley",
+        "Diana Maria Riva"
+      ],
+      "rank": 3,
+      "id": "tt5097410",
+      "name": "Noelle",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ljxeeVQJra8O4slFsmmnf5NgFx4.jpg",
+      "rating": 6.6,
+      "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Scott Calvin es el padre divorciado de Charlie. La relación entre ellos se ha vuelto insoportable, pero en Nochebuena Santa Claus muere al caer del techo de su casa. Con la ayuda de Charlie, Scott será capaz de reemplazarle temporalmente.",
       "genres": [
         "Fantasía",
@@ -102,48 +138,12 @@
         "Mary Gross",
         "Paige Tamada"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt0111070",
       "name": "¡Vaya Santa Claus!",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MeuzcdtXtZtrggxq53ew5p1Ekb.jpg",
-      "rating": 6.539,
+      "rating": 6.5,
       "year": 1994,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "es una comedia navideña ambientada en el Polo Norte, en una época en la que Santa se prepara para retirarse y transmitir los reinados a su hijo Nick Claus. Sin embargo, el estrés de su futuro papel comienza a afectar a Nick, que no siente tan arraigado el espíritu navideño como los demás miembros de su familia.",
-      "genres": [
-        "Familia",
-        "Comedia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/dVM0ZSzbMbz7b0LxrNRz1gdhcGM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8WQXFAYFjTolQj1NLhMt9FNyZMh.png",
-      "runtime": "100 min",
-      "director": [
-        "Marc Lawrence"
-      ],
-      "cast": [
-        "Anna Kendrick",
-        "Bill Hader",
-        "Shirley MacLaine",
-        "Kingsley Ben-Adir",
-        "Julie Hagerty",
-        "Billy Eichner",
-        "Maceo Smedley",
-        "Diana Maria Riva"
-      ],
-      "rank": 4,
-      "id": "tt5097410",
-      "name": "Noelle",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ljxeeVQJra8O4slFsmmnf5NgFx4.jpg",
-      "rating": 6.61,
-      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -178,7 +178,7 @@
       "id": "tt0116705",
       "name": "Un padre en apuros",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg",
-      "rating": 6.088,
+      "rating": 6.089,
       "year": 1996,
       "days": null,
       "trend": {
@@ -214,7 +214,7 @@
       "id": "tt0104431",
       "name": "Solo en casa 2: Perdido en Nueva York",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
-      "rating": 6.807,
+      "rating": 6.808,
       "year": 1992,
       "days": null,
       "trend": {
@@ -250,7 +250,7 @@
       "id": "tt0039628",
       "name": "De ilusión también se vive",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kV6xtZpp69JKy5RvFKEX0uGbP3B.jpg",
-      "rating": 7.362,
+      "rating": 7.365,
       "year": 1947,
       "days": null,
       "trend": {
@@ -286,7 +286,7 @@
       "id": "tt10676052",
       "name": "Los Cuatro Fantásticos: Primeros pasos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ckfiXWGEMWrUP53cc6QyHijLlhl.jpg",
-      "rating": 6.918,
+      "rating": 6.9,
       "year": 2025,
       "days": null,
       "trend": {
@@ -322,7 +322,7 @@
       "id": "tt20969586",
       "name": "Thunderbolts*",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yDWU8YyFkPnlVY627QXPvct8bz9.jpg",
-      "rating": 7.281,
+      "rating": 7.28,
       "year": 2025,
       "days": null,
       "trend": {
@@ -358,7 +358,7 @@
       "id": "tt0363771",
       "name": "Las crónicas de Narnia: El león, la bruja y el armario",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WNqb7C6EX5r752mKjnfzxGvWui.jpg",
-      "rating": 7.1,
+      "rating": 7.145,
       "year": 2005,
       "days": null,
       "trend": {
@@ -368,5 +368,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-16T21:40:14.551Z"
+  "rankingUpdatedAt": "2026-12-17T17:39:46.236Z"
 }

@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "prime",
   "list": "series",
-  "date": "202612162249",
+  "date": "202612172006",
   "entries": [
     {
       "artworkVersion": 4,
@@ -33,6 +33,31 @@
     },
     {
       "artworkVersion": 4,
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vsOydwg5IEpR91VTTwdlAVHung8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2Aate4roFhXo2SDNawDEFABOh5E.png",
+      "director": [],
+      "cast": [
+        "Sam Neill",
+        "Evan James Williams"
+      ],
+      "rank": 2,
+      "id": "tt13589004",
+      "name": "The Twelve",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mmhTRyNiAVGoTY8PU7cPobSI3pN.jpg",
+      "rating": 7.125,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
       "genres": [
         "Sci-Fi & Fantasy",
@@ -47,11 +72,11 @@
         "Dimitri Abold",
         "Lewis Gribben"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt18224594",
       "name": "Blade Runner 2099",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "rating": 6.411,
+      "rating": 6.457,
       "year": 2026,
       "days": null,
       "trend": {
@@ -61,23 +86,53 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!",
       "genres": [
-        "Crimen",
-        "Drama"
+        "Reality"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/vsOydwg5IEpR91VTTwdlAVHung8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2Aate4roFhXo2SDNawDEFABOh5E.png",
+      "background": "https://image.tmdb.org/t/p/w1280/xyg5Hv0H9B35jMIq3qk8RMx0q31.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vcpcDisOXKsPuvBALsgJrnd5XBB.png",
       "director": [],
       "cast": [
-        "Sam Neill",
-        "Evan James Williams"
+        "Jimmy Donaldson",
+        "Chandler Hallow",
+        "Karl Jacobs",
+        "Nolan Hansen",
+        "Tareq Salameh",
+        "Mack Hopkins",
+        "Sean Klitzner"
       ],
-      "rank": 3,
-      "id": "tt13589004",
-      "name": "The Twelve",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mmhTRyNiAVGoTY8PU7cPobSI3pN.jpg",
-      "rating": 7.125,
-      "year": 2022,
+      "rank": 4,
+      "id": "tt31812476",
+      "name": "Beast Games",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1t8GJTiZXYUXfEvLlHRXrCUuuUc.jpg",
+      "rating": 7.3,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pvMdabTLJXvcjToTiVDp5kT81lH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/AohnOYfL24Sc9DiLI21fVqFrI72.png",
+      "director": [],
+      "cast": [
+        "Sophie Turner",
+        "Frank Dillane"
+      ],
+      "rank": 5,
+      "id": "tt23541316",
+      "name": "Joan",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x0l9OYTcwO2BvCZcFWEnAA8YEZ1.jpg",
+      "rating": 6.673,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -104,93 +159,12 @@
         "Tyroe Muhafidin",
         "Daniel Weyman"
       ],
-      "rank": 4,
+      "rank": 6,
       "id": "tt7631058",
       "name": "El Señor de los Anillos: Los Anillos de Poder",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-      "rating": 7.222,
+      "rating": 7.221,
       "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Recién salido de la facultad de derecho, Rudy Baylor se enfrenta al magnate de los tribunales Leo Drummond y a su novia, Sarah. Rudy, junto con su jefe, Bruiser, y su desaliñado asistente legal, Deck, destapa dos conspiraciones relacionadas con la misteriosa muerte del hijo de su cliente.",
-      "genres": [
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
-      "director": [],
-      "cast": [
-        "Milo Callaghan",
-        "Lana Parrilla",
-        "Madison Iseman",
-        "P.J. Byrne",
-        "Merle Dandridge",
-        "Karen Bryson"
-      ],
-      "rank": 5,
-      "id": "tt6151526",
-      "name": "Legítima defensa",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
-      "rating": 7.775,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "genres": [
-        "Drama",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pvMdabTLJXvcjToTiVDp5kT81lH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/AohnOYfL24Sc9DiLI21fVqFrI72.png",
-      "director": [],
-      "cast": [
-        "Sophie Turner",
-        "Frank Dillane"
-      ],
-      "rank": 6,
-      "id": "tt23541316",
-      "name": "Joan",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x0l9OYTcwO2BvCZcFWEnAA8YEZ1.jpg",
-      "rating": 6.667,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
-      "genres": [
-        "Action & Adventure",
-        "Familia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5rNWC2tOqDsvwq6sNHaNmCo39Ly.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5ty90Joo554sp34iZgmR44Ec7zd.png",
-      "director": [],
-      "cast": [
-        "Elizabeth Tabish"
-      ],
-      "rank": 7,
-      "id": "tt5622316",
-      "name": "The Chosen (Los elegidos)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
-      "rating": 8.9,
-      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -215,7 +189,7 @@
         "Sofia Ledarp",
         "Jacob Ericksson"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt1634549",
       "name": "Millennium: La serie",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4gQnaJQqjKtPTfRWQjKGoKdjYqy.jpg",
@@ -229,28 +203,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando el exagente de la Policía Militar Jack Reacher es detenido por un asesinato que no ha cometido, se ve envuelto en una mortífera conspiración llena de policías corruptos, empresarios dudosos y políticos intrigantes. Armado solo con su ingenio, debe averiguar qué pasa en Margrave, Georgia. La primera temporada de Reacher se basa en Zona peligrosa, el superventas internacional de Lee Child.",
+      "description": "Recién salido de la facultad de derecho, Rudy Baylor se enfrenta al magnate de los tribunales Leo Drummond y a su novia, Sarah. Rudy, junto con su jefe, Bruiser, y su desaliñado asistente legal, Deck, destapa dos conspiraciones relacionadas con la misteriosa muerte del hijo de su cliente.",
       "genres": [
-        "Action & Adventure",
-        "Crimen"
+        "Drama",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/wrhLyiY7ksW0fQCqNpa52qiOAH8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2YkCVT6opPxKh2ogEqxVrCiFgsr.png",
+      "background": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
       "director": [],
       "cast": [
-        "Alan Ritchson",
-        "Agnez Mo",
-        "Sydelle Noel",
-        "Anggun",
-        "Christopher Rodriguez Marquette",
-        "Kevin Corrigan"
+        "Milo Callaghan",
+        "Lana Parrilla",
+        "Madison Iseman",
+        "P.J. Byrne",
+        "Merle Dandridge",
+        "Karen Bryson"
       ],
-      "rank": 9,
-      "id": "tt9288030",
-      "name": "Reacher",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6iuVqg86hJPwTWAO1TDWKLxjgn4.jpg",
-      "rating": 8.123,
-      "year": 2022,
+      "rank": 8,
+      "id": "tt6151526",
+      "name": "Legítima defensa",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
+      "rating": 7.8,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -259,27 +233,25 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
       "genres": [
-        "Action & Adventure",
-        "Familia",
-        "Comedia",
-        "Sci-Fi & Fantasy"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/eXK3Lr7kY6p7I4e1chcN6S2upCG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fRnDTecf5kPfdPXYvVw7zd9ZJUE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nTevaZDpqiV5PGjdD781MgmxVeA.png",
       "director": [],
       "cast": [
-        "Sloane Morgan Siegel",
-        "Caitlin Carmichael",
-        "Joel McCrary",
-        "Danielle Bisutti",
-        "Evan Hofer"
+        "Damian Hardung",
+        "Harriet Herbig-Matten",
+        "Sonja Weißer",
+        "Fedja van Huêt"
       ],
-      "rank": 10,
-      "id": "tt8690580",
-      "name": "Dwight in Shining Armor",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2x1exozQWhZ5fXmKpY4uhA7JpBj.jpg",
-      "rating": 7.9,
-      "year": 2019,
+      "rank": 9,
+      "id": "tt27792190",
+      "name": "Maxton Hall: Un mundo entre nosotros",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
+      "rating": 8.265,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -288,5 +260,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-16T21:40:14.551Z"
+  "rankingUpdatedAt": "2026-12-17T17:39:46.236Z"
 }

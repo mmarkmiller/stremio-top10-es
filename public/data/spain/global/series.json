@@ -2,41 +2,8 @@
   "country": "spain",
   "key": "global",
   "list": "series",
-  "date": "202612162249",
+  "date": "202612172006",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dKJeL6j6DQJWNFs08mK92V0IPGs.png",
-      "director": [],
-      "cast": [
-        "Stephen Graham",
-        "Liev Schreiber",
-        "Zazie Beetz",
-        "Chrissy Metz",
-        "Gary Carr",
-        "Rory Culkin",
-        "Poorna Jagannathan",
-        "Landon Valentin"
-      ],
-      "rank": 1,
-      "id": "tt26598805",
-      "name": "Nocturno",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
-      "rating": 7.609,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "Un oso aparece muerto misteriosamente en el Valle de Arán durante el confinamiento por la pandemia del coronavirus. A partir de ese suceso, se inicia una investigación judicial sin precedentes en España, en la que la muerte del animal es tratada como un asesinato. Este hecho saca a la luz profundas tensiones entre los habitantes del valle, el ecologismo y las políticas europeas. Pues los sospechosos son los habitantes del lugar, donde solo unos pocos lucharán por evitar que el conflicto estalle con consecuencias irreparables.",
@@ -60,7 +27,7 @@
         "Pol López",
         "Miki Esparbé"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt37522545",
       "name": "Matar a un oso",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bRtvuNPAfmDeIVSEvbL6vCqwvCp.jpg",
@@ -74,31 +41,48 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un grupo de amigos de la clase trabajadora que encuentra formas poco convencionales de ganar en la vida en los suburbios del norte. Estos muchachos se han enfrentado, estafado, sobornado y engañado durante su adolescencia, pero ahora, al borde de la edad adulta, su trato y robo los está alcanzando y una gran cantidad de problemas se dirigen hacia ellos.",
+      "description": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
       "genres": [
-        "Comedia",
+        "Crimen",
         "Drama",
-        "Crimen"
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xMpVkgJSQ5IbD57XpwYcAnnOXTK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nRuuOapeH1yLr9QAsNN2JFtk9Fy.png",
+      "background": "https://image.tmdb.org/t/p/w1280/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dKJeL6j6DQJWNFs08mK92V0IPGs.png",
       "director": [],
       "cast": [
-        "Joseph Gilgun",
-        "Michelle Keegan",
-        "Steve Evets",
-        "Tom Hanson",
-        "Aaron Heffernan",
-        "Parth Thakerar",
-        "Ryan Sampson",
-        "Dominic West"
+        "Stephen Graham",
+        "Liev Schreiber",
+        "Zazie Beetz",
+        "Chrissy Metz",
+        "Gary Carr",
+        "Rory Culkin",
+        "Poorna Jagannathan",
+        "Landon Valentin"
       ],
+      "rank": 2,
+      "id": "tt26598805",
+      "name": "Nocturno",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
+      "rating": 7.57,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [],
+      "director": [],
+      "cast": [],
       "rank": 3,
-      "id": "tt9174582",
-      "name": "Brassic",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/tnIq3yiLMZJpaJyRs8FNV7WJs6V.jpg",
-      "rating": 8.299,
-      "year": 2019,
+      "id": "tmdb:214179",
+      "name": "U.S. Navy SEALs",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2gFudkKXifsJr65gL46MZ5M6rML.jpg",
+      "rating": null,
+      "year": 1996,
       "days": null,
       "trend": {
         "dir": "same",
@@ -129,25 +113,8 @@
       "id": "tt31510819",
       "name": "Tierra de mafiosos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eTPbSopejE9fQeloyJiBTOSFKKh.jpg",
-      "rating": 8.677,
+      "rating": 8.678,
       "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "genres": [],
-      "director": [],
-      "cast": [],
-      "rank": 5,
-      "id": "tmdb:214179",
-      "name": "U.S. Navy SEALs",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2gFudkKXifsJr65gL46MZ5M6rML.jpg",
-      "rating": null,
-      "year": 1996,
       "days": null,
       "trend": {
         "dir": "same",
@@ -174,11 +141,11 @@
         "Tyroe Muhafidin",
         "Daniel Weyman"
       ],
-      "rank": 6,
+      "rank": 5,
       "id": "tt7631058",
       "name": "El Señor de los Anillos: Los Anillos de Poder",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-      "rating": 7.222,
+      "rating": 7.221,
       "year": 2022,
       "days": null,
       "trend": {
@@ -206,11 +173,11 @@
         "Louisa Krause",
         "Nnamdi Asomugha"
       ],
-      "rank": 7,
+      "rank": 6,
       "id": "tt8014982",
       "name": "El cuerpo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
-      "rating": 8.027,
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
+      "rating": 8,
       "year": 2026,
       "days": null,
       "trend": {
@@ -234,34 +201,11 @@
         "Dimitri Abold",
         "Lewis Gribben"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt18224594",
       "name": "Blade Runner 2099",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "rating": 6.411,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Marbella no es solo una ciudad. Es un estilo de vida identificado con lujo, aristocracia y fiestas. Muchas fiestas. Es un lugar para ver y ser visto. Pero en la Costa del Sol también hay crimen organizado, narcotráfico, blanqueo de dinero, ajustes de cuentas y sicarios. Esta historia estalla el día de una primera comunión, pero venía de lejos.",
-      "genres": [
-        "Documental",
-        "Crimen",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/x2sRsj6TC3CbCFyYtDLoPOoE8uj.jpg",
-      "director": [],
-      "cast": [],
-      "rank": 9,
-      "id": "tt50827833",
-      "name": "Sicarios",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dSPPab7ijse6YJZxBN3afreGXdw.jpg",
-      "rating": 6.5,
+      "rating": 6.457,
       "year": 2026,
       "days": null,
       "trend": {
@@ -285,12 +229,75 @@
         "Martin Short",
         "Selena Gómez"
       ],
-      "rank": 10,
+      "rank": 8,
       "id": "tt11691774",
       "name": "Solo asesinatos en el edificio",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/AaQuoyvGkAH9RpL3QWxLRswpoVl.jpg",
-      "rating": 8.4,
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fOEiX00L6uw4GSYKD0JrxRr7Zrc.jpg",
+      "rating": 8.386,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El inspector Leo Caldas y su nuevo ayudante Estévez se encargan de la investigación de la desaparición de Mónica Andrade, hija de un prestigioso cirujano de Vigo.",
+      "genres": [
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fbujjLUgnRRolcWeLS0o9T56SO2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/t1WxcLsslm0aw6PRD366Vn6JMTF.png",
+      "director": [],
+      "cast": [
+        "Javier Gutiérrez",
+        "Hovik Keuchkerian",
+        "María Pujalte",
+        "Antonio Mourelos",
+        "Alejandra Onieva",
+        "Miryam Gallego",
+        "Denís Gómez",
+        "Alejandro Jato"
+      ],
+      "rank": 9,
+      "id": "tt39000685",
+      "name": "Caldas: El último barco",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vwLbBGwSaSOCBrQPJesd4gocn3i.jpg",
+      "rating": 7.143,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras reiniciarse, Visión ha estado huyendo de quienes pretenden convertirlo en un arma y ahora se encuentra escondido. Buscando un nuevo propósito, pide consejo a las distintas IA que están integradas en su programación, incluidos Friday, Edith, Jarvis y el infame Ultrón. Su discreta existencia llega a su fin cuando una recompensa por su cabeza le obliga a huir junto a Thomas Shepard, un misterioso joven que podría ser la reencarnación de su hijo. Mientras evita ser capturado, Visión tendrá que enfrentarse a su propia naturaleza, resistirse a la influencia de Ultrón y desentrañar el misterio que rodea a su joven compañero si quiere sobrevivir.",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/skoYQABun0gdw4VpN85ZbTIclmT.png",
+      "director": [],
+      "cast": [
+        "Paul Bettany",
+        "James Spader",
+        "Ruaridh Mollica",
+        "Todd Stashwick",
+        "Lauren Morais",
+        "T'Nia Miller",
+        "Orla Brady",
+        "Henry Lewis"
+      ],
+      "rank": 10,
+      "id": "tt23112594",
+      "name": "VisionQuest",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
+      "rating": 8.1,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -299,5 +306,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-16T21:40:14.551Z"
+  "rankingUpdatedAt": "2026-12-17T17:39:46.236Z"
 }

@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "movistar",
   "list": "movie",
-  "date": "202612162249",
+  "date": "202612172006",
   "entries": [
     {
       "artworkVersion": 4,
@@ -30,8 +30,44 @@
       "id": "tt33451014",
       "name": "El ser querido",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-      "rating": 7.057,
+      "rating": 7.1,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "\"Big Fish\" cuenta la historia entre un padre moribundo, Edward Bloom (Albert Finney), y su hijo Will (Ewan McGregor), quien trata de aprender más acerca de su progenitor, reuniendo las distintas historias que este le ha contado. Así, Will recrea su vida en una serie de leyendas y mitos inspirados por los pocos hechos que conoce. Pero a partir del deseo de su madre Sandy, por reunir al padre con su hijo, este comienza a comprender la debacle de su padre. En sus relatos hay viajes alrededor del mundo, y delirios que incluyen gigantes, tornados y brujas.",
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bLqUd0tBvKezDr9MEla7k34i3rp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/684tP1QeKrgHWvNKlCYpu7zD1cv.png",
+      "runtime": "125 min",
+      "director": [
+        "Tim Burton"
+      ],
+      "cast": [
+        "Ewan McGregor",
+        "Albert Finney",
+        "Billy Crudup",
+        "Jessica Lange",
+        "Helena Bonham Carter",
+        "Alison Lohman",
+        "Robert Guillaume",
+        "Marion Cotillard"
+      ],
+      "rank": 2,
+      "id": "tt0319061",
+      "name": "Big Fish",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m4gYCeV4GfGDw4PpMgU9kFIaNxP.jpg",
+      "rating": 7.745,
+      "year": 2003,
       "days": null,
       "trend": {
         "dir": "same",
@@ -62,46 +98,12 @@
         "Dominique Briand",
         "Frédéric Paquet"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt1255953",
       "name": "Incendios",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rA40sUH6bHD5pAJ1jOcJFZPhlOe.jpg",
-      "rating": 8.104,
+      "rating": 8.1,
       "year": 2010,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El querido párroco Manuel está dispuesto a dejar el clero y comenzar de nuevo, pero su pasado amenaza con salir a la luz. Debe afrontar las consecuencias y desafiar a la institución que le protegió.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kLJI574pFqKRWKhuO6SUxO7jsk9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2FiFnBgUaIt9GwNlujvkHYhn7yq.png",
-      "runtime": "117 min",
-      "director": [
-        "Fernando Franco"
-      ],
-      "cast": [
-        "Alberto San Juan",
-        "Pedro Casablanc",
-        "Miguel Rellán",
-        "Ramón Barea",
-        "Luis Callejo",
-        "María Galiana",
-        "Nacho Sánchez",
-        "Pablo Gómez-Pando"
-      ],
-      "rank": 3,
-      "id": "tt37676226",
-      "name": "La luz",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qLulDwGQElRTqCEzyhpOTlnBVpr.jpg",
-      "rating": 7.2,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -136,8 +138,113 @@
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.1,
+      "rating": 7.101,
       "year": 2003,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El querido párroco Manuel está dispuesto a dejar el clero y comenzar de nuevo, pero su pasado amenaza con salir a la luz. Debe afrontar las consecuencias y desafiar a la institución que le protegió.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kLJI574pFqKRWKhuO6SUxO7jsk9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2FiFnBgUaIt9GwNlujvkHYhn7yq.png",
+      "runtime": "117 min",
+      "director": [
+        "Fernando Franco"
+      ],
+      "cast": [
+        "Alberto San Juan",
+        "Pedro Casablanc",
+        "Miguel Rellán",
+        "Ramón Barea",
+        "Luis Callejo",
+        "María Galiana",
+        "Nacho Sánchez",
+        "Pablo Gómez-Pando"
+      ],
+      "rank": 5,
+      "id": "tt37676226",
+      "name": "La luz",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qLulDwGQElRTqCEzyhpOTlnBVpr.jpg",
+      "rating": 7.2,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Los Hoover son una familia conflictiva: el abuelo esnifa cocaína y suelta palabrotas, el padre da cursos sobre el éxito con estrepitoso fracaso, la madre no da abasto, el tío se recupera de un suicidio frustrado al ser abandonado por su novio, el hijo adolescente lee a Nietzsche y se niega a hablar, y la hija pequeña, Olive, gafotas y ligeramente gordinflona, quiere ser una belleza. Cuando un golpe de suerte lleva a Olive a ser invitada a participar en el muy competitivo concurso de 'Pequeña Miss Sunshine' en California, toda la familia Hoover se reúne para ir con ella. Se apilan en su oxidada furgoneta Volkswagen y se dirigen hacia el Oeste en un trágicómico periplo de tres días lleno de locas sorpresas que les lleva al gran debut de Olive, el cual cambiará a esta familia de inadaptados de una forma que nunca hubieran imaginado.",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4YzGG8IPduUQRVnQ0vN5laHA1rH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oPfFiq8VidEXQCifnN3hOMMDfPw.png",
+      "runtime": "101 min",
+      "director": [
+        "Valerie Faris",
+        "Jonathan Dayton"
+      ],
+      "cast": [
+        "Greg Kinnear",
+        "Toni Collette",
+        "Steve Carell",
+        "Paul Dano",
+        "Abigail Breslin",
+        "Alan Arkin",
+        "Bryan Cranston",
+        "Beth Grant"
+      ],
+      "rank": 6,
+      "id": "tt0449059",
+      "name": "Pequeña Miss Sunshine",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qE2ii6o1ndrhpI5ZYpxStvF5sKN.jpg",
+      "rating": 7.692,
+      "year": 2006,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Max, el propietario de un restaurante de éxito, y Véro, su ecologista mujer, invitan, como todos los años, a un grupo de amigos a su bella casa de la playa para celebrar el comienzo de las vacaciones. Pero este año, justo cuando iban a abandonar París, un amigo común, el carismático Ludo, sufre un gravísimo accidente.",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/aDKuDfEAYa2VENKd155D4ZoAl7c.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1YE3fKzsMFSxjP69v8SIGnxh3PX.png",
+      "runtime": "154 min",
+      "director": [
+        "Guillaume Canet"
+      ],
+      "cast": [
+        "François Cluzet",
+        "Marion Cotillard",
+        "Benoît Magimel",
+        "Gilles Lellouche",
+        "Jean Dujardin",
+        "Valérie Bonneton",
+        "Joël Dupuch",
+        "Laurent Lafitte"
+      ],
+      "rank": 7,
+      "id": "tt1440232",
+      "name": "Pequeñas mentiras sin importancia",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ygVyhbTc3Cm3hJirOyLPOKERrAJ.jpg",
+      "rating": 7.093,
+      "year": 2010,
       "days": null,
       "trend": {
         "dir": "same",
@@ -167,11 +274,11 @@
         "Francesco Piacentini-Smith",
         "Somerled Campbell"
       ],
-      "rank": 5,
+      "rank": 8,
       "id": "tt31514146",
       "name": "Incontrolable (I Swear)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zKv4nZRFg84yuBtnaY8MdNf67Zr.jpg",
-      "rating": 8.3,
+      "rating": 8.269,
       "year": 2025,
       "days": null,
       "trend": {
@@ -181,160 +288,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "A sus 18 años, Claudia no quiere ser una heroína. La enfermedad de su madre irrumpe como una tormenta silenciosa que obliga a redefinir los roles en una familia que lleva tiempo desconectada. Entre el deber de cuidar y el deseo de vivir como cualquier chica de su edad, Claudia busca un modo de habitar esa nueva realidad, que transformará los vínculos entre toda la familia.",
+      "description": "Un acto de disidencia pacífica y el movimiento vecinal de base en 1978 transformó Barcelona y cambió la imagen de sus suburbios para siempre. Manolo Vital, un conductor de autobús que se adueñó del bus de la línea 47 para desmontar una mentira que el Ayuntamiento se empeñaba en repetir: los autobuses no podían subir las cuestas del distrito de Torre Baró. Un acto de rebeldía que demostró ser un catalizador para el cambio, de que las personas se enorgullecen de sus raíces, de una lucha del vecindario, de la clase trabajadora que ayudó a crear la Barcelona moderna de los años setenta.",
       "genres": [
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/uFb6uM9QqUTExBF0RpYFtWMqX5d.jpg",
-      "runtime": "94 min",
+      "background": "https://image.tmdb.org/t/p/w1280/4fKEH1eeLv6NsLD4adCsFqJaRo0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ss0E1SspvOUireBwXWcVl8xl8y3.png",
+      "runtime": "110 min",
       "director": [
-        "Marta Matute"
+        "Marcel Barrena"
       ],
       "cast": [
-        "Júlia Mascort",
-        "Sonia Almarcha",
-        "Tomás del Estal",
-        "Laura Weissmahr",
-        "Guillermo Benet",
-        "Marc Domingo",
-        "Lorea Intxausti",
-        "Sonia Ocampo"
+        "Eduard Fernández",
+        "Clara Segura",
+        "Zoe Bonafonte",
+        "Salva Reina",
+        "Óscar de la Fuente",
+        "David Verdaguer",
+        "Carlos Cuevas",
+        "Betsy Túrnez"
       ],
-      "rank": 6,
-      "id": "tt29299092",
-      "name": "Yo no moriré de amor",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aIXjk30LJPQY1iDojD6FWOlFrnK.jpg",
-      "rating": 6.364,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras el fallecimiento de su madre en diciembre, Elsa, directora de publicidad, se sumerge en el trabajo para afrontar la situación. Cuando un ataque de pánico la obliga a tomarse un descanso, decide viajar a Lanzarote con su amiga Patricia mientras su pareja se queda en Madrid.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/j6GnzALSDL0qtbErMVMgTQK7Zbh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wnltuibn7FZg3sSlhQFXppVV30I.png",
-      "runtime": "111 min",
-      "director": [
-        "Pedro Almodóvar"
-      ],
-      "cast": [
-        "Bárbara Lennie",
-        "Leonardo Sbaraglia",
-        "Aitana Sánchez-Gijón",
-        "Victoria Luengo",
-        "Patrick Criado",
-        "Milena Smit",
-        "Quim Gutiérrez",
-        "Rossy de Palma"
-      ],
-      "rank": 7,
-      "id": "tt28088049",
-      "name": "Amarga Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg",
-      "rating": 6.1,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8GnWDLn2AhnmkQ7hlQ9NJUYobSS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1oxJNGQCEA1vw0nO0xWsqFU56nn.png",
-      "runtime": "157 min",
-      "director": [
-        "Francis Lawrence"
-      ],
-      "cast": [
-        "Tom Blyth",
-        "Rachel Zegler",
-        "Peter Dinklage",
-        "Jason Schwartzman",
-        "Hunter Schafer",
-        "Josh Rivera",
-        "Viola Davis",
-        "Fionnula Flanagan"
-      ],
-      "rank": 8,
-      "id": "tt10545296",
-      "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.941,
-      "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El profesor Albus Dumbledore sabe que el poderoso mago oscuro Gellert Grindelwald está haciendo planes para apoderarse del mundo mágico. Incapaz de detenerlo él solo, confía en el Magizoólogo Newt Scamander para dirigir un intrépido equipo de magos, brujas y un valiente panadero Muggle en una misión peligrosa, donde se encuentran con antiguos y nuevos animales y se enfrentan a una legión cada vez más numerosa de seguidores de Grindelwald.",
-      "genres": [
-        "Fantasía",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zGLHX92Gk96O1DJvLil7ObJTbaL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uQ3G9IFHcBsts67ifZQAiIOaUg3.png",
-      "runtime": "143 min",
-      "director": [
-        "David Yates"
-      ],
-      "cast": [
-        "Eddie Redmayne",
-        "Jude Law",
-        "Mads Mikkelsen",
-        "Ezra Miller",
-        "Dan Fogler",
-        "Alison Sudol",
-        "Callum Turner",
-        "Jessica Williams"
-      ],
-      "rank": 9,
-      "id": "tt4123432",
-      "name": "Animales fantásticos III. Los secretos de Dumbledore",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yOeuJdwag4bAlnvgrdweRoiuXGC.jpg",
-      "rating": 6.616,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "genres": [
-        "Música"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/u3QiRNU6jWXXwr8a2aFJjJiN4hl.jpg",
-      "runtime": "6 min",
-      "director": [
-        "Beverly Bradley"
-      ],
-      "cast": [],
       "rank": 10,
-      "id": "tmdb:1823119",
-      "name": "Alive",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oie3vizpTaeUfDpY6bAfv0jNsOq.jpg",
-      "rating": null,
-      "year": 2026,
+      "id": "tt27751957",
+      "name": "El 47",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gzdhZFz3gUTu5MneQZYozmbKsLf.jpg",
+      "rating": 7.389,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -343,5 +322,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-16T21:40:14.551Z"
+  "rankingUpdatedAt": "2026-12-17T17:39:46.236Z"
 }
