@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "disney",
   "list": "movie",
-  "date": "202612172006",
+  "date": "202612182013",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,7 +31,7 @@
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.482,
+      "rating": 7.483,
       "year": 1990,
       "days": null,
       "trend": {
@@ -69,44 +69,8 @@
       "id": "tt0104940",
       "name": "Los Teleñecos en Cuento de Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uhkXuYx2V8epfkoS9CzoPsFNAH.jpg",
-      "rating": 7.5,
+      "rating": 7.47,
       "year": 1992,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "es una comedia navideña ambientada en el Polo Norte, en una época en la que Santa se prepara para retirarse y transmitir los reinados a su hijo Nick Claus. Sin embargo, el estrés de su futuro papel comienza a afectar a Nick, que no siente tan arraigado el espíritu navideño como los demás miembros de su familia.",
-      "genres": [
-        "Familia",
-        "Comedia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/dVM0ZSzbMbz7b0LxrNRz1gdhcGM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8WQXFAYFjTolQj1NLhMt9FNyZMh.png",
-      "runtime": "100 min",
-      "director": [
-        "Marc Lawrence"
-      ],
-      "cast": [
-        "Anna Kendrick",
-        "Bill Hader",
-        "Shirley MacLaine",
-        "Kingsley Ben-Adir",
-        "Julie Hagerty",
-        "Billy Eichner",
-        "Maceo Smedley",
-        "Diana Maria Riva"
-      ],
-      "rank": 3,
-      "id": "tt5097410",
-      "name": "Noelle",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ljxeeVQJra8O4slFsmmnf5NgFx4.jpg",
-      "rating": 6.6,
-      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -138,11 +102,11 @@
         "Mary Gross",
         "Paige Tamada"
       ],
-      "rank": 4,
+      "rank": 3,
       "id": "tt0111070",
       "name": "¡Vaya Santa Claus!",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MeuzcdtXtZtrggxq53ew5p1Ekb.jpg",
-      "rating": 6.5,
+      "rating": 6.542,
       "year": 1994,
       "days": null,
       "trend": {
@@ -174,11 +138,11 @@
         "Martin Mull",
         "Jim Belushi"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt0116705",
       "name": "Un padre en apuros",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg",
-      "rating": 6.089,
+      "rating": 6.091,
       "year": 1996,
       "days": null,
       "trend": {
@@ -188,34 +152,27 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
-      "genres": [
-        "Comedia",
-        "Familia",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/iTNS4nPPPnqGRdbnbSpnJLjg3pT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ohoC5TdWmkUedRGElebBpYUiuyI.png",
-      "runtime": "120 min",
-      "director": [
-        "Chris Columbus"
-      ],
+      "genres": [],
+      "background": "https://image.tmdb.org/t/p/w1280/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oIbOUoGt1XCYaBB3gDswKVkuwsg.png",
+      "runtime": "82 min",
+      "director": [],
       "cast": [
-        "Macaulay Culkin",
-        "Joe Pesci",
-        "Daniel Stern",
-        "Catherine O'Hara",
-        "John Heard",
-        "Brenda Fricker",
-        "Tim Curry",
-        "Devin Ratray"
+        "Reece Feldman",
+        "Tamara Krinsky",
+        "Anthony Carboni",
+        "Drew Afualo",
+        "James Arthur M.",
+        "Letitia Wright",
+        "Simu Liu",
+        "Anthony Russo"
       ],
-      "rank": 6,
-      "id": "tt0104431",
-      "name": "Solo en casa 2: Perdido en Nueva York",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
-      "rating": 6.808,
-      "year": 1992,
+      "rank": 5,
+      "id": "tmdb:1870711",
+      "name": "Avengers: Doomsday World Premiere",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+      "rating": 5.833,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -246,11 +203,11 @@
         "William Frawley",
         "Jerome Cowan"
       ],
-      "rank": 7,
+      "rank": 6,
       "id": "tt0039628",
       "name": "De ilusión también se vive",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kV6xtZpp69JKy5RvFKEX0uGbP3B.jpg",
-      "rating": 7.365,
+      "rating": 7.364,
       "year": 1947,
       "days": null,
       "trend": {
@@ -260,34 +217,70 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Con un mundo retrofuturista inspirado en los años 60 como telón de fondo, la Primera Familia de Marvel deberá hacer frente a su mayor desafío hasta la fecha. Obligados a buscar el equilibrio entre su papel de héroes y sus fuertes vínculos familiares, tendrán que defender la Tierra de un hambriento dios espacial llamado Galactus y su intrigante heraldo, Estela Plateada.",
+      "description": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
       "genres": [
-        "Ciencia ficción",
-        "Aventura",
-        "Acción"
+        "Comedia",
+        "Familia",
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/g2Wzs93aF1LUFLxOJD7EbeZSGZt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zNJ0SoPc4ReFx8nrBLgbisNaNbx.png",
-      "runtime": "115 min",
+      "background": "https://image.tmdb.org/t/p/w1280/iTNS4nPPPnqGRdbnbSpnJLjg3pT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ohoC5TdWmkUedRGElebBpYUiuyI.png",
+      "runtime": "120 min",
       "director": [
-        "Matt Shakman"
+        "Chris Columbus"
       ],
       "cast": [
-        "Pedro Pascal",
-        "Vanessa Kirby",
-        "Ebon Moss-Bachrach",
-        "Joseph Quinn",
-        "Ralph Ineson",
-        "Julia Garner",
-        "Paul Walter Hauser",
-        "Natasha Lyonne"
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern",
+        "Catherine O'Hara",
+        "John Heard",
+        "Brenda Fricker",
+        "Tim Curry",
+        "Devin Ratray"
+      ],
+      "rank": 7,
+      "id": "tt0104431",
+      "name": "Solo en casa 2: Perdido en Nueva York",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
+      "rating": 6.808,
+      "year": 1992,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "es una comedia navideña ambientada en el Polo Norte, en una época en la que Santa se prepara para retirarse y transmitir los reinados a su hijo Nick Claus. Sin embargo, el estrés de su futuro papel comienza a afectar a Nick, que no siente tan arraigado el espíritu navideño como los demás miembros de su familia.",
+      "genres": [
+        "Familia",
+        "Comedia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dVM0ZSzbMbz7b0LxrNRz1gdhcGM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8WQXFAYFjTolQj1NLhMt9FNyZMh.png",
+      "runtime": "100 min",
+      "director": [
+        "Marc Lawrence"
+      ],
+      "cast": [
+        "Anna Kendrick",
+        "Bill Hader",
+        "Shirley MacLaine",
+        "Kingsley Ben-Adir",
+        "Julie Hagerty",
+        "Billy Eichner",
+        "Maceo Smedley",
+        "Diana Maria Riva"
       ],
       "rank": 8,
-      "id": "tt10676052",
-      "name": "Los Cuatro Fantásticos: Primeros pasos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ckfiXWGEMWrUP53cc6QyHijLlhl.jpg",
-      "rating": 6.9,
-      "year": 2025,
+      "id": "tt5097410",
+      "name": "Noelle",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ljxeeVQJra8O4slFsmmnf5NgFx4.jpg",
+      "rating": 6.6,
+      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -322,7 +315,7 @@
       "id": "tt20969586",
       "name": "Thunderbolts*",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yDWU8YyFkPnlVY627QXPvct8bz9.jpg",
-      "rating": 7.28,
+      "rating": 7.3,
       "year": 2025,
       "days": null,
       "trend": {
@@ -358,7 +351,7 @@
       "id": "tt0363771",
       "name": "Las crónicas de Narnia: El león, la bruja y el armario",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WNqb7C6EX5r752mKjnfzxGvWui.jpg",
-      "rating": 7.145,
+      "rating": 7.146,
       "year": 2005,
       "days": null,
       "trend": {
@@ -368,5 +361,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-17T17:39:46.236Z"
+  "rankingUpdatedAt": "2026-12-18T17:40:20.89Z"
 }

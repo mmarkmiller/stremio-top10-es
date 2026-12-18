@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "series",
-  "date": "202612172006",
+  "date": "202612182013",
   "entries": [
     {
       "artworkVersion": 4,
@@ -28,7 +28,7 @@
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
-      "rating": 8,
+      "rating": 8.01,
       "year": 2026,
       "days": null,
       "trend": {
@@ -60,7 +60,35 @@
       "id": "tt31614143",
       "name": "El asesinato de JonBenét Ramsey",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bKS2r1QxG3X7rOK9btOEKQhKx8w.jpg",
-      "rating": 7.196,
+      "rating": 7.313,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
+      "director": [],
+      "cast": [
+        "Ivan Massagué",
+        "Mónica López",
+        "Miquel Fernández",
+        "Carlos Cuevas",
+        "Joana Vilapuig"
+      ],
+      "rank": 3,
+      "id": "tt38483587",
+      "name": "Génesis",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
+      "rating": 6.571,
       "year": 2026,
       "days": null,
       "trend": {
@@ -87,7 +115,7 @@
         "Maxi Iglesias",
         "Megan Montaner"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt5266278",
       "name": "La embajada",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mVKzUchsNdBMrpzyW8cF5Kngmlz.jpg",
@@ -101,62 +129,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres.",
+      "description": "En un Japón alternativo, la vida del presentador de un concurso mortal en el que se gana o se pierde todo se desmorona cuando unos rebeldes lo señalan como objetivo.",
       "genres": [
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/g1Jcct4mkdxsTqmV93JcPeQGMJB.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/p3oeSyi6REvOEjFigVx6W182xMs.png",
+      "background": "https://image.tmdb.org/t/p/w1280/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yuPwSsctYMgT9bqiSpfNVFiEJjv.png",
       "director": [
-        "Mateusz Rakowicz",
-        "Marek Lechki"
+        "吉田照幸"
       ],
       "cast": [
-        "Borys Szyc",
-        "Filip Pławiak",
-        "Anita Szepelska",
-        "Artur Kujawa",
-        "Ryszard Kakietek",
-        "Michał Pietrzak",
-        "Michał Felczak",
-        "Jacek Poniedziałek"
-      ],
-      "rank": 4,
-      "id": "tt38681839",
-      "name": "Motín",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yi2ED8VP41XabB860wr4JVXciAc.jpg",
-      "rating": 7.5,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4HTcKNDdXUhZHlwquvSZAFxbGgG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8edJROu9HTo1Khiraz5npdrz12d.png",
-      "director": [],
-      "cast": [
-        "Emma Corrin",
-        "Jack Lowden",
-        "Rufus Sewell",
-        "Olivia Colman",
-        "Freya Mavor",
-        "Daryl McCormack",
-        "Louis Partridge",
-        "Rhea Norwood"
+        "山田孝之",
+        "倉科カナ",
+        "Riko Ishida",
+        "Koji Seto",
+        "小池栄子",
+        "Toshinori Omi",
+        "髙嶋政宏",
+        "石橋蓮司"
       ],
       "rank": 5,
-      "id": "tt36475261",
-      "name": "Orgullo y prejuicio",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-      "rating": 5.87,
+      "id": "tt35609216",
+      "name": "Quiztopía",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+      "rating": 4.4,
       "year": 2026,
       "days": null,
       "trend": {
@@ -166,25 +162,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
+      "description": "Parul Chaudhury (Frieda Pinto), esposa y madre, renunció a su primer amor de la universidad para respetar la voluntad de su padre. Tras un diagnóstico de cáncer que lo cambia todo, regresa con su familia desde la India al único lugar donde se sintió verdaderamente en casa: Cambridge, Massachusetts. Decidida a retomar el camino que dejó atrás, toma decisiones radicales que ponen patas arriba la vida de todos sus seres queridos y alteran para siempre el tejido de esta comunidad inmigrante. Inspirada en la célebre colección de relatos homónima de Jhumpa Lahiri.",
       "genres": [
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
-      "director": [],
+      "background": "https://image.tmdb.org/t/p/w1280/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/v27ZgqTWCa0cUvuTOoiXstbc1Go.png",
+      "director": [
+        "Ritesh Batra"
+      ],
       "cast": [
-        "Ivan Massagué",
-        "Mónica López",
-        "Miquel Fernández",
-        "Carlos Cuevas",
-        "Joana Vilapuig"
+        "Freida Pinto",
+        "சித்தார்த்",
+        "Indraneil Sengupta",
+        "Parveen Kaur",
+        "Sarayu Blue",
+        "Justin Bartha",
+        "Adi Roy",
+        "Iyla Sundarsingh McKaig"
       ],
       "rank": 6,
-      "id": "tt38483587",
-      "name": "Génesis",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
-      "rating": 6.571,
+      "id": "tt36634761",
+      "name": "Tierra desacostumbrada",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+      "rating": 5.8,
       "year": 2026,
       "days": null,
       "trend": {
@@ -194,29 +195,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En un futuro sin sol donde los humanos se convierten en plantas para crear oxígeno, un joven desesperado inicia la transformación... y destapa una conspiración muy arraigada.",
+      "description": "Orestes viaja a una pequeña isla durante la pandemia para montar un festival de música desde cero. Enfrentado a la pequeña sociedad de la isla, se verá envuelto en una historia de amor extremo.",
       "genres": [
-        "Animación",
         "Drama",
-        "Sci-Fi & Fantasy",
-        "Misterio"
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
+      "background": "https://image.tmdb.org/t/p/w1280/lMIIAqdNUOiyIDlqs8p9H3SHj0G.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6DJenFog1UC4X5GiGOf5ZSRc9R9.png",
       "director": [],
       "cast": [
-        "Koki Uchiyama",
-        "Minako Kotobuki",
-        "Junya Enoki",
-        "Aya Endo",
-        "Kiyomitsu Mizuuchi"
+        "Christoforos Papakaliatis",
+        "Κλέλια Ανδριολάτου",
+        "Ορέστης Χαλκιάς",
+        "Φάνης Μουρατίδης",
+        "Μαρίσσα Τριανταφυλλίδου",
+        "Yannis Tsortekis",
+        "Μαρία Καβογιάννη",
+        "Γιώργος Μπένος"
       ],
       "rank": 7,
-      "id": "tt43613803",
-      "name": "Fool Night",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-      "rating": 8.313,
-      "year": 2026,
+      "id": "tt16447750",
+      "name": "Sinfonía en azul",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/tArsBIPvP90oUmP5fe9o8tNSwOq.jpg",
+      "rating": 6.6,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -225,58 +227,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando Eddie hereda la finca de su aristocrática familia, descubre que alberga una enorme plantación de marihuana... y que sus propietarios no piensan marcharse.",
+      "description": "Cuando un asesinato llega a manos de una periodista intrépida, los enrevesados vínculos y los secretos ocultos de un tranquilo pueblecito salen a la luz, una verdad devastadora tras otra.",
       "genres": [
-        "Comedia",
         "Drama",
+        "Misterio",
         "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4wqf7y9Q6Qfia3wJh83kEt0JRb0.png",
+      "background": "https://image.tmdb.org/t/p/w1280/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fHw37GHJmRyluBnvz4m58kgwmMm.png",
       "director": [],
       "cast": [
-        "Theo James",
-        "Kaya Scodelario",
-        "Daniel Ings",
-        "Joely Richardson",
-        "Vinnie Jones",
-        "Giancarlo Esposito",
-        "Benedetta Porcaroli"
+        "Şevval Sam",
+        "Okan Yalabık",
+        "Fırat Çelik",
+        "Cem Yiğit Üzümoğlu",
+        "Mert Fırat",
+        "Uğur Aslan",
+        "Serkan Keskin",
+        "Başak Daşman"
       ],
       "rank": 8,
-      "id": "tt13210838",
-      "name": "The Gentlemen: La serie",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ia3jqovfKDRlIwbXjiWY6mKUA18.jpg",
-      "rating": 7.88,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tras conocer al secretario de Defensa, una heroica oficial de la Marina destapa un rastro de secretos que podrían vincularlo a una amenaza mundial.",
-      "genres": [
-        "War & Politics",
-        "Drama",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/abMj0IapWQkwcmIEN8EVAZkqNYJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sPehxroMGCSpcaGJbMgZCe7uCrA.png",
-      "director": [],
-      "cast": [
-        "Gugu Mbatha-Raw",
-        "Richard Madden",
-        "J. D. Pardo",
-        "Marcia Gay Harden"
-      ],
-      "rank": 9,
-      "id": "tt37433759",
-      "name": "Trinity",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "rating": 6.104,
+      "id": "tt39973316",
+      "name": "Hasta verlo con los ojos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+      "rating": 6,
       "year": 2026,
       "days": null,
       "trend": {
@@ -286,30 +260,63 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
+      "description": "Inspirado por las aventuras de Arsène Lupin, el ladrón de guante blanco Assane Diop se propone vengar la injusticia sufrida por su padre a manos de una familia rica.",
       "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
+        "Crimen",
         "Drama",
-        "Familia"
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/nI8uQAU8KFXYIIRz6jdL0pmC3eL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/j3mAw57sf2zI0RzBdcm2M9CEF1e.png",
+      "background": "https://image.tmdb.org/t/p/w1280/aY7zv2pfk9H0QxaaL3PBjvalbKQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o01qTKBWHyYmXDaszRoDoKyA4Is.png",
       "director": [],
       "cast": [
-        "Walker Scobell",
-        "Leah Sava Jeffries",
-        "Aryan Simhadri",
-        "Charlie Bushnell",
-        "Tamara Smart",
-        "Levi Chrisopulos"
+        "Omar Sy",
+        "Ludivine Sagnier",
+        "Antoine Gouy",
+        "Soufiane Guerrab",
+        "Shirine Boutella",
+        "Théo Christine",
+        "Laïka Blanc-Francard"
+      ],
+      "rank": 9,
+      "id": "tt2531336",
+      "name": "Lupin",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg",
+      "rating": 7.7,
+      "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En el tranquilo pueblo de Pazos, Aniceto y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo, lo que le lleva al hospital a luchar por su vida. Elías, un sargento de la Guardia Civil, está convencido de que Aniceto es el autor del crimen.",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/93KTDcYWWcDmzayWig9qPKq5J9z.png",
+      "director": [],
+      "cast": [
+        "Tristán Ulloa",
+        "Carlos Blanco",
+        "Fer Fraga",
+        "Miguel Borines",
+        "Marta Nieto",
+        "Verónica Sánchez",
+        "Fernando Guillén Cuervo",
+        "Nacho Fresneda"
       ],
       "rank": 10,
-      "id": "tt12324366",
-      "name": "Percy Jackson y los dioses del Olimpo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-      "rating": 7.281,
-      "year": 2023,
+      "id": "tt38707741",
+      "name": "El crimen de Pazos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nCUdwl7cOOC6sAFgQQghhAK3kSO.jpg",
+      "rating": 6.3,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -318,5 +325,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-17T17:39:46.236Z"
+  "rankingUpdatedAt": "2026-12-18T17:40:20.89Z"
 }

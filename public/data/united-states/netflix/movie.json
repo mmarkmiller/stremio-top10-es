@@ -2,8 +2,46 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202612172006",
+  "date": "202612182013",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zRDkmww7Bu11wiz2g86RxSreiY4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yPFFbBtCI8iR39qRFBbka9SZARN.png",
+      "runtime": "85 min",
+      "director": [
+        "Yarrow Cheney",
+        "Scott Mosier"
+      ],
+      "cast": [
+        "Benedict Cumberbatch",
+        "Cameron Seely",
+        "Rashida Jones",
+        "Kenan Thompson",
+        "Sam Lavagnino",
+        "Angela Lansbury",
+        "Pharrell Williams",
+        "Ramone Hamilton"
+      ],
+      "rank": 1,
+      "id": "tt2709692",
+      "name": "El Grinch",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
+      "rating": 6.87,
+      "year": 2018,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
@@ -28,11 +66,11 @@
         "Glenn Close",
         "Julio Torres"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt35511966",
       "name": "La bola negra",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
-      "rating": 7.776,
+      "rating": 7.8,
       "year": 2026,
       "days": null,
       "trend": {
@@ -64,86 +102,12 @@
         "Bill Nighy",
         "Laura Linney"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.101,
+      "rating": 7.1,
       "year": 2003,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
-      "genres": [
-        "Animación",
-        "Comedia",
-        "Familia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zRDkmww7Bu11wiz2g86RxSreiY4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yPFFbBtCI8iR39qRFBbka9SZARN.png",
-      "runtime": "85 min",
-      "director": [
-        "Yarrow Cheney",
-        "Scott Mosier"
-      ],
-      "cast": [
-        "Benedict Cumberbatch",
-        "Cameron Seely",
-        "Rashida Jones",
-        "Kenan Thompson",
-        "Sam Lavagnino",
-        "Angela Lansbury",
-        "Pharrell Williams",
-        "Ramone Hamilton"
-      ],
-      "rank": 3,
-      "id": "tt2709692",
-      "name": "El Grinch",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
-      "rating": 6.9,
-      "year": 2018,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando Ashley (Ashley Greene) y su pequeña hija Sarah (Thalia Campbell) se ven atrapadas en una trampa que pone sus vidas en riesgo, ella recurre a la única persona que puede ayudarles: su padre separado Matt (Nicolas Cage), que actualmente vive la vida de un vagabundo retirado en la playa en las Islas Caimán.",
-      "genres": [
-        "Acción",
-        "Comedia",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/436mzGC6sSM1YsHxdtHD6jVtGxX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mvZatpIJbZufny8iGoFWdmCgs8E.png",
-      "runtime": "103 min",
-      "director": [
-        "Tim Brown"
-      ],
-      "cast": [
-        "Nicolas Cage",
-        "Ashley Greene",
-        "Thalia Campbell",
-        "Ron Perlman",
-        "Jackie Earle Haley",
-        "Ernie Hudson",
-        "Grace Byers",
-        "Lynn Whitfield"
-      ],
-      "rank": 4,
-      "id": "tt14827638",
-      "name": "El último objetivo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bzNwXKRn8lmpS8HmQYxmT42OlGr.jpg",
-      "rating": 5.8,
-      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -173,11 +137,11 @@
         "Darin Toonder",
         "Anthony Pavone"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt37287335",
       "name": "Obsession",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
-      "rating": 8.143,
+      "rating": 8.1,
       "year": 2026,
       "days": null,
       "trend": {
@@ -208,7 +172,7 @@
         "Cam Gigandet",
         "Leah Brady"
       ],
-      "rank": 6,
+      "rank": 5,
       "id": "tt12003946",
       "name": "Noche de paz",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
@@ -242,11 +206,11 @@
         "Emma Pearson",
         "Ben Schwartz"
       ],
-      "rank": 7,
+      "rank": 6,
       "id": "tt37593192",
       "name": "Un mal día",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
-      "rating": 6.1,
+      "rating": 6.119,
       "year": 2026,
       "days": null,
       "trend": {
@@ -276,45 +240,11 @@
         "정섶",
         "강창권"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt37803364",
       "name": "Un amor posible",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
-      "rating": 7.266,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xS0JpHjhYf2mxsWYvDKDYF8yw5M.png",
-      "runtime": "97 min",
-      "director": [
-        "Tasha Smith"
-      ],
-      "cast": [
-        "Taraji P. Henson",
-        "Joey Bada$$",
-        "Aunjanue Ellis-Taylor",
-        "Russell Hornsby",
-        "Alexis Louder",
-        "Arischa Conner",
-        "Caroline Avery Granger",
-        "Tasha Smith"
-      ],
-      "rank": 9,
-      "id": "tt38884617",
-      "name": "Dulce Destino",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
-      "rating": 6.929,
+      "rating": 7.258,
       "year": 2026,
       "days": null,
       "trend": {
@@ -346,12 +276,84 @@
         "Amy Brenneman",
         "Ashley Judd"
       ],
-      "rank": 10,
+      "rank": 8,
       "id": "tt0113277",
       "name": "Heat",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kRfh1NCkDXGFrWzL6zDmVnHjRKh.jpg",
-      "rating": 7.951,
+      "rating": 7.952,
       "year": 1995,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando Ashley (Ashley Greene) y su pequeña hija Sarah (Thalia Campbell) se ven atrapadas en una trampa que pone sus vidas en riesgo, ella recurre a la única persona que puede ayudarles: su padre separado Matt (Nicolas Cage), que actualmente vive la vida de un vagabundo retirado en la playa en las Islas Caimán.",
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/436mzGC6sSM1YsHxdtHD6jVtGxX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mvZatpIJbZufny8iGoFWdmCgs8E.png",
+      "runtime": "103 min",
+      "director": [
+        "Tim Brown"
+      ],
+      "cast": [
+        "Nicolas Cage",
+        "Ashley Greene",
+        "Thalia Campbell",
+        "Ron Perlman",
+        "Jackie Earle Haley",
+        "Ernie Hudson",
+        "Grace Byers",
+        "Lynn Whitfield"
+      ],
+      "rank": 9,
+      "id": "tt14827638",
+      "name": "El último objetivo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bzNwXKRn8lmpS8HmQYxmT42OlGr.jpg",
+      "rating": 5.8,
+      "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
+      "genres": [
+        "Misterio",
+        "Suspense",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9TzYoWg1zQ3LgUQdlB04mN1ufpc.png",
+      "runtime": "126 min",
+      "director": [
+        "Oriol Paulo"
+      ],
+      "cast": [
+        "Eduard Fernández",
+        "Mario Casas",
+        "Blanca Suárez",
+        "Nicolás Francella",
+        "Alexandra Jiménez",
+        "Blanca Parés",
+        "Javier Beltrán",
+        "Ana Wagener"
+      ],
+      "rank": 10,
+      "id": "tt38973703",
+      "name": "En nombre de otro",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+      "rating": 7.925,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -360,5 +362,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-17T17:39:46.236Z"
+  "rankingUpdatedAt": "2026-12-18T17:40:20.89Z"
 }

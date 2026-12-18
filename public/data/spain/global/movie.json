@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "global",
   "list": "movie",
-  "date": "202612172006",
+  "date": "202612182013",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,7 @@
       "id": "tt38973703",
       "name": "En nombre de otro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "rating": 7.9,
+      "rating": 7.925,
       "year": 2026,
       "days": null,
       "trend": {
@@ -67,7 +67,7 @@
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.787,
+      "rating": 7.788,
       "year": 2021,
       "days": null,
       "trend": {
@@ -102,7 +102,7 @@
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "rating": 8.143,
+      "rating": 8.142,
       "year": 2024,
       "days": null,
       "trend": {
@@ -112,127 +112,34 @@
     },
     {
       "artworkVersion": 4,
+      "description": "El agente Ethan Hunt continúa su misión de impedir que Gabriel controle el tecnológicamente omnipotente programa de IA conocido como La Entidad.",
       "genres": [
-        "Documental"
+        "Acción",
+        "Suspense",
+        "Aventura"
       ],
-      "runtime": "85 min",
+      "background": "https://image.tmdb.org/t/p/w1280/xPNDRM50a58uvv1il2GVZrtWjkZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q7R1iTKFhYAevIj2ODUTPsFg4G8.png",
+      "runtime": "169 min",
       "director": [
-        "Robert Darwell"
+        "Christopher McQuarrie"
       ],
       "cast": [
-        "Dick Van Dyke"
+        "Tom Cruise",
+        "Hayley Atwell",
+        "Ving Rhames",
+        "Simon Pegg",
+        "Esai Morales",
+        "Pom Klementieff",
+        "Henry Czerny",
+        "Holt McCallany"
       ],
       "rank": 4,
-      "id": "tt18225078",
-      "name": "The 90s Club",
-      "tmdbPosterUrl": null,
-      "rating": 10,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pXtbTukWUFdkQmYydHihDceDFcU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fhi5Qtgnuw8Y5F6AbROyJCDZ735.png",
-      "runtime": "136 min",
-      "director": [
-        "Rodrigo Sorogoyen"
-      ],
-      "cast": [
-        "Javier Bardem",
-        "Victoria Luengo",
-        "Melina Matthews",
-        "Malena Villa",
-        "Mourad Ouani",
-        "Pepa Gracia",
-        "Raúl Prieto",
-        "Pablo Gómez-Pando"
-      ],
-      "rank": 5,
-      "id": "tt33451014",
-      "name": "El ser querido",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-      "rating": 7.1,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Marta y Antonio son una pareja que se separa tras lo que parece una discusión trivial. Marta (Alba Rohrwacher) reacciona a la ruptura encerrándose en sí misma. El único síntoma que no puede ignorar es su repentina falta de apetito. Mientras, Antonio (Elio Germano), un chef al alza, no consigue olvidarla a pesar de haber sido él quien terminó la relación.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/AjnySWm7IlujGTwnjfOa9vwuki3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pYOpDRcl2RTlzsLZJ7UfUAmlea7.png",
-      "runtime": "120 min",
-      "director": [
-        "Isabel Coixet"
-      ],
-      "cast": [
-        "Alba Rohrwacher",
-        "Elio Germano",
-        "Francesco Carril",
-        "Silvia D'Amico",
-        "Sarita Choudhury",
-        "Pietro Sparvoli",
-        "Matteo Carlomagno",
-        "Giuseppe Pestillo"
-      ],
-      "rank": 6,
-      "id": "tt35705184",
-      "name": "Tres adioses",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ooJChz3CumTevKFMd6fTETcmIm.jpg",
-      "rating": 7.1,
+      "id": "tt9603208",
+      "name": "Misión: Imposible - Sentencia final",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mKK7cVNg4mQmKl0Qry9fvr5AqP7.jpg",
+      "rating": 7.162,
       "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "\"Big Fish\" cuenta la historia entre un padre moribundo, Edward Bloom (Albert Finney), y su hijo Will (Ewan McGregor), quien trata de aprender más acerca de su progenitor, reuniendo las distintas historias que este le ha contado. Así, Will recrea su vida en una serie de leyendas y mitos inspirados por los pocos hechos que conoce. Pero a partir del deseo de su madre Sandy, por reunir al padre con su hijo, este comienza a comprender la debacle de su padre. En sus relatos hay viajes alrededor del mundo, y delirios que incluyen gigantes, tornados y brujas.",
-      "genres": [
-        "Aventura",
-        "Fantasía",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bLqUd0tBvKezDr9MEla7k34i3rp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/684tP1QeKrgHWvNKlCYpu7zD1cv.png",
-      "runtime": "125 min",
-      "director": [
-        "Tim Burton"
-      ],
-      "cast": [
-        "Ewan McGregor",
-        "Albert Finney",
-        "Billy Crudup",
-        "Jessica Lange",
-        "Helena Bonham Carter",
-        "Alison Lohman",
-        "Robert Guillaume",
-        "Marion Cotillard"
-      ],
-      "rank": 7,
-      "id": "tt0319061",
-      "name": "Big Fish",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m4gYCeV4GfGDw4PpMgU9kFIaNxP.jpg",
-      "rating": 7.745,
-      "year": 2003,
       "days": null,
       "trend": {
         "dir": "same",
@@ -263,11 +170,70 @@
         "Ewen Bremner",
         "Sam Spruell"
       ],
-      "rank": 8,
+      "rank": 5,
       "id": "tt21285562",
       "name": "La constelación del perro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
-      "rating": 7.134,
+      "rating": 7.121,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ljO2FYMtNgOzgCW5kSriLgbQaPU.jpg",
+      "runtime": "85 min",
+      "director": [
+        "Robert Darwell"
+      ],
+      "cast": [
+        "Dick Van Dyke"
+      ],
+      "rank": 6,
+      "id": "tt18225078",
+      "name": "The 90s Club",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2O9vSsjtyt7cpC4BUpXDYxyPxTM.jpg",
+      "rating": 10,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pXtbTukWUFdkQmYydHihDceDFcU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fhi5Qtgnuw8Y5F6AbROyJCDZ735.png",
+      "runtime": "136 min",
+      "director": [
+        "Rodrigo Sorogoyen"
+      ],
+      "cast": [
+        "Javier Bardem",
+        "Victoria Luengo",
+        "Melina Matthews",
+        "Malena Villa",
+        "Mourad Ouani",
+        "Pepa Gracia",
+        "Raúl Prieto",
+        "Pablo Gómez-Pando"
+      ],
+      "rank": 7,
+      "id": "tt33451014",
+      "name": "El ser querido",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
+      "rating": 7.056,
       "year": 2026,
       "days": null,
       "trend": {
@@ -300,7 +266,7 @@
         "Stanley Tucci",
         "Donald Sutherland"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt1392170",
       "name": "Los Juegos del Hambre",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nmwpp0ykPbddqGW8WmOdBEYFImC.jpg",
@@ -314,34 +280,69 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Jeanne y Simon Marwan son dos mellizos cuya madre, que lleva mucho tiempo sin hablar, está a punto de morir. Pero, antes del fatal desenlace, les da dos cartas que deben ser entregadas a un padre al que creían muerto y a un hermano cuya existencia desconocían. Ambos emprenderán un viaje al Líbano para localizarlos y encontrar respuestas a su existencia. Basada en una obra de teatro de Wajdi Mouawad.",
+      "description": "Ambientada en Los Ángeles durante los años 70. El detective Holland March y el matón a sueldo Jackson Healy se ven obligados a colaborar para resolver varios casos: la desaparición de una joven, la muerte de una estrella porno y una conspiración criminal que llega hasta las altas esferas.",
       "genres": [
-        "Drama",
-        "Bélica",
-        "Misterio"
+        "Comedia",
+        "Crimen",
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/f3ATwil5vmUeTsogBaMEKbBYBth.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hZNpAbwQE1HayPhYenDw69yMa8g.png",
-      "runtime": "131 min",
+      "background": "https://image.tmdb.org/t/p/w1280/vTNzXPvFRn8Z4vn2myhkNpq26J6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tc830a4cFdOOxDuGHbArDcihqxK.png",
+      "runtime": "116 min",
       "director": [
-        "Denis Villeneuve"
+        "Shane Black"
       ],
       "cast": [
-        "Lubna Azabal",
-        "Mélissa Désormeaux-Poulin",
-        "Maxim Gaudette",
-        "Rémy Girard",
-        "Allen Altman",
-        "Abdelghafour Elaaziz",
-        "Dominique Briand",
-        "Frédéric Paquet"
+        "Russell Crowe",
+        "Ryan Gosling",
+        "Angourie Rice",
+        "Matt Bomer",
+        "Margaret Qualley",
+        "Yaya DaCosta",
+        "Keith David",
+        "Beau Knapp"
+      ],
+      "rank": 9,
+      "id": "tt3799694",
+      "name": "Dos buenos tipos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kgMpKQMKyS7oYmPffKyyOv0VqyT.jpg",
+      "rating": 7.141,
+      "year": 2016,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6uLhSLXzB1ooJ3522ydrBZ2Hh0W.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q66unRGQW2J1PASP1tlW7JRM8vP.png",
+      "runtime": "102 min",
+      "director": [
+        "Chris Columbus"
+      ],
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern",
+        "John Heard",
+        "Roberts Blossom",
+        "Catherine O'Hara",
+        "Angela Goethals",
+        "Devin Ratray"
       ],
       "rank": 10,
-      "id": "tt1255953",
-      "name": "Incendios",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rA40sUH6bHD5pAJ1jOcJFZPhlOe.jpg",
-      "rating": 8.1,
-      "year": 2010,
+      "id": "tt0099785",
+      "name": "Solo en casa",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
+      "rating": 7.483,
+      "year": 1990,
       "days": null,
       "trend": {
         "dir": "same",
@@ -350,5 +351,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-17T17:39:46.236Z"
+  "rankingUpdatedAt": "2026-12-18T17:40:20.89Z"
 }
