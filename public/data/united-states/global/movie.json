@@ -2,8 +2,45 @@
   "country": "united-states",
   "key": "global",
   "list": "movie",
-  "date": "202612182013",
+  "date": "202612191924",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
+      "genres": [
+        "Animación",
+        "Ciencia ficción",
+        "Crimen",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
+      "runtime": "120 min",
+      "director": [
+        "Brad Bird"
+      ],
+      "cast": [
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits",
+        "Bobby Cannavale",
+        "Alan Tudyk",
+        "Matt Berry",
+        "Michelle Rodríguez",
+        "Michael Chernus"
+      ],
+      "rank": 1,
+      "id": "tt18270542",
+      "name": "Ray Gunn",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+      "rating": 8.032,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
@@ -27,118 +64,12 @@
         "Josh Brolin",
         "Javier Bardem"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.788,
+      "rating": 7.789,
       "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
-      "runtime": "167 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Rebecca Ferguson",
-        "Javier Bardem",
-        "Josh Brolin",
-        "Austin Butler",
-        "Florence Pugh",
-        "Dave Bautista"
-      ],
-      "rank": 2,
-      "id": "tt15239678",
-      "name": "Dune: Parte dos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "rating": 8.142,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
-      "genres": [
-        "Familia",
-        "Comedia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qSCic3CZeAJXs9Wg2HKV668Cqwd.png",
-      "runtime": "105 min",
-      "director": [
-        "Ron Howard"
-      ],
-      "cast": [
-        "Jim Carrey",
-        "Taylor Momsen",
-        "Jeffrey Tambor",
-        "Christine Baranski",
-        "Bill Irwin",
-        "Molly Shannon",
-        "Clint Howard",
-        "Josh Ryan Evans"
-      ],
-      "rank": 3,
-      "id": "tt0170016",
-      "name": "El Grinch",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
-      "rating": 6.785,
-      "year": 2000,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
-      "genres": [
-        "Comedia",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6uLhSLXzB1ooJ3522ydrBZ2Hh0W.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q66unRGQW2J1PASP1tlW7JRM8vP.png",
-      "runtime": "102 min",
-      "director": [
-        "Chris Columbus"
-      ],
-      "cast": [
-        "Macaulay Culkin",
-        "Joe Pesci",
-        "Daniel Stern",
-        "John Heard",
-        "Roberts Blossom",
-        "Catherine O'Hara",
-        "Angela Goethals",
-        "Devin Ratray"
-      ],
-      "rank": 5,
-      "id": "tt0099785",
-      "name": "Solo en casa",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.483,
-      "year": 1990,
       "days": null,
       "trend": {
         "dir": "same",
@@ -169,7 +100,7 @@
         "Daniel Tay",
         "Faizon Love"
       ],
-      "rank": 6,
+      "rank": 4,
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
@@ -183,33 +114,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+      "description": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
       "genres": [
+        "Familia",
         "Comedia",
-        "Romance"
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
-      "runtime": "135 min",
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qSCic3CZeAJXs9Wg2HKV668Cqwd.png",
+      "runtime": "105 min",
       "director": [
-        "Nancy Meyers"
+        "Ron Howard"
       ],
       "cast": [
-        "Cameron Diaz",
-        "Kate Winslet",
-        "Jude Law",
-        "Jack Black",
-        "Eli Wallach",
-        "Edward Burns",
-        "Rufus Sewell",
-        "Miffy Englefield"
+        "Jim Carrey",
+        "Taylor Momsen",
+        "Jeffrey Tambor",
+        "Christine Baranski",
+        "Bill Irwin",
+        "Molly Shannon",
+        "Clint Howard",
+        "Josh Ryan Evans"
       ],
-      "rank": 7,
-      "id": "tt0457939",
-      "name": "The Holiday (Vacaciones)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.099,
-      "year": 2006,
+      "rank": 5,
+      "id": "tt0170016",
+      "name": "El Grinch",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
+      "rating": 6.784,
+      "year": 2000,
       "days": null,
       "trend": {
         "dir": "same",
@@ -218,36 +150,103 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
+      "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
       "genres": [
-        "Animación",
         "Comedia",
-        "Familia",
-        "Fantasía"
+        "Familia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/zRDkmww7Bu11wiz2g86RxSreiY4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yPFFbBtCI8iR39qRFBbka9SZARN.png",
-      "runtime": "85 min",
+      "background": "https://image.tmdb.org/t/p/w1280/6uLhSLXzB1ooJ3522ydrBZ2Hh0W.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q66unRGQW2J1PASP1tlW7JRM8vP.png",
+      "runtime": "102 min",
       "director": [
-        "Yarrow Cheney",
-        "Scott Mosier"
+        "Chris Columbus"
       ],
       "cast": [
-        "Benedict Cumberbatch",
-        "Cameron Seely",
-        "Rashida Jones",
-        "Kenan Thompson",
-        "Sam Lavagnino",
-        "Angela Lansbury",
-        "Pharrell Williams",
-        "Ramone Hamilton"
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern",
+        "John Heard",
+        "Roberts Blossom",
+        "Catherine O'Hara",
+        "Angela Goethals",
+        "Devin Ratray"
+      ],
+      "rank": 6,
+      "id": "tt0099785",
+      "name": "Solo en casa",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
+      "rating": 7.484,
+      "year": 1990,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
+      "runtime": "167 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem",
+        "Josh Brolin",
+        "Austin Butler",
+        "Florence Pugh",
+        "Dave Bautista"
+      ],
+      "rank": 7,
+      "id": "tt15239678",
+      "name": "Dune: Parte dos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+      "rating": 8.143,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
+      "runtime": "131 min",
+      "director": [
+        "John McTiernan"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Alan Rickman",
+        "Александр Годунов",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson",
+        "Paul Gleason",
+        "De'voreaux White",
+        "William Atherton"
       ],
       "rank": 8,
-      "id": "tt2709692",
-      "name": "El Grinch",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
-      "rating": 6.87,
-      "year": 2018,
+      "id": "tt0095016",
+      "name": "Jungla de cristal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+      "rating": 7.82,
+      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -280,7 +279,7 @@
       "id": "tt0097958",
       "name": "¡Socorro! Ya es Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-      "rating": 7.225,
+      "rating": 7.228,
       "year": 1989,
       "days": null,
       "trend": {
@@ -290,34 +289,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
+      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
       "genres": [
-        "Drama",
-        "Familia",
-        "Fantasía"
+        "Comedia",
+        "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ceuo16lDGl8uugle3qfVuVNYgvf.png",
-      "runtime": "129 min",
+      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
+      "runtime": "135 min",
       "director": [
-        "Frank Capra"
+        "Nancy Meyers"
       ],
       "cast": [
-        "James Stewart",
-        "Donna Reed",
-        "Lionel Barrymore",
-        "Thomas Mitchell",
-        "Henry Travers",
-        "Beulah Bondi",
-        "Frank Faylen",
-        "Ward Bond"
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Jude Law",
+        "Jack Black",
+        "Eli Wallach",
+        "Edward Burns",
+        "Rufus Sewell",
+        "Miffy Englefield"
       ],
       "rank": 10,
-      "id": "tt0038650",
-      "name": "¡Qué bello es vivir!",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
-      "rating": 8.279,
-      "year": 1946,
+      "id": "tt0457939",
+      "name": "The Holiday (Vacaciones)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+      "rating": 7.1,
+      "year": 2006,
       "days": null,
       "trend": {
         "dir": "same",
@@ -326,5 +324,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-18T17:40:20.89Z"
+  "rankingUpdatedAt": "2026-12-19T17:41:59.504Z"
 }

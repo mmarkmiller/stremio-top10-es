@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "prime",
   "list": "movie",
-  "date": "202612182013",
+  "date": "202612191924",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,7 +31,7 @@
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.788,
+      "rating": 7.789,
       "year": 2021,
       "days": null,
       "trend": {
@@ -66,7 +66,7 @@
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "rating": 8.142,
+      "rating": 8.143,
       "year": 2024,
       "days": null,
       "trend": {
@@ -76,34 +76,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Ambientada en Los Ángeles durante los años 70. El detective Holland March y el matón a sueldo Jackson Healy se ven obligados a colaborar para resolver varios casos: la desaparición de una joven, la muerte de una estrella porno y una conspiración criminal que llega hasta las altas esferas.",
+      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
       "genres": [
         "Comedia",
-        "Crimen",
-        "Acción"
+        "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/vTNzXPvFRn8Z4vn2myhkNpq26J6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tc830a4cFdOOxDuGHbArDcihqxK.png",
-      "runtime": "116 min",
+      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
+      "runtime": "135 min",
       "director": [
-        "Shane Black"
+        "Nancy Meyers"
       ],
       "cast": [
-        "Russell Crowe",
-        "Ryan Gosling",
-        "Angourie Rice",
-        "Matt Bomer",
-        "Margaret Qualley",
-        "Yaya DaCosta",
-        "Keith David",
-        "Beau Knapp"
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Jude Law",
+        "Jack Black",
+        "Eli Wallach",
+        "Edward Burns",
+        "Rufus Sewell",
+        "Miffy Englefield"
       ],
       "rank": 3,
-      "id": "tt3799694",
-      "name": "Dos buenos tipos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kgMpKQMKyS7oYmPffKyyOv0VqyT.jpg",
-      "rating": 7.141,
-      "year": 2016,
+      "id": "tt0457939",
+      "name": "The Holiday (Vacaciones)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+      "rating": 7.1,
+      "year": 2006,
       "days": null,
       "trend": {
         "dir": "same",
@@ -138,8 +137,44 @@
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.1,
+      "rating": 7.101,
       "year": 2003,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Ambientada en Los Ángeles durante los años 70. El detective Holland March y el matón a sueldo Jackson Healy se ven obligados a colaborar para resolver varios casos: la desaparición de una joven, la muerte de una estrella porno y una conspiración criminal que llega hasta las altas esferas.",
+      "genres": [
+        "Comedia",
+        "Crimen",
+        "Acción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/vTNzXPvFRn8Z4vn2myhkNpq26J6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tc830a4cFdOOxDuGHbArDcihqxK.png",
+      "runtime": "116 min",
+      "director": [
+        "Shane Black"
+      ],
+      "cast": [
+        "Russell Crowe",
+        "Ryan Gosling",
+        "Angourie Rice",
+        "Matt Bomer",
+        "Margaret Qualley",
+        "Yaya DaCosta",
+        "Keith David",
+        "Beau Knapp"
+      ],
+      "rank": 5,
+      "id": "tt3799694",
+      "name": "Dos buenos tipos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kgMpKQMKyS7oYmPffKyyOv0VqyT.jpg",
+      "rating": 7.142,
+      "year": 2016,
       "days": null,
       "trend": {
         "dir": "same",
@@ -171,11 +206,11 @@
         "Priya Kansara",
         "Mia Soteriou"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt12042730",
       "name": "Proyecto Salvación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.6,
+      "rating": 8.599,
       "year": 2026,
       "days": null,
       "trend": {
@@ -185,69 +220,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "La historia de dos hermanos gemelos gangsters, Reggie y Ronnie Kray, dos de los criminales más famosos en la historia de Londres y el imperio del crimen organizado que crearon en los años 60.",
+      "description": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
       "genres": [
-        "Crimen",
-        "Suspense"
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xPq3LDgamUT1aKLTeGJk9ccwfwr.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/chGr6KUgn3nb11DZFBZ2RgfJq9O.png",
-      "runtime": "127 min",
+      "background": "https://image.tmdb.org/t/p/w1280/8GnWDLn2AhnmkQ7hlQ9NJUYobSS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1oxJNGQCEA1vw0nO0xWsqFU56nn.png",
+      "runtime": "157 min",
       "director": [
-        "Brian Helgeland"
+        "Francis Lawrence"
       ],
       "cast": [
-        "Tom Hardy",
-        "Emily Browning",
-        "Christopher Eccleston",
-        "David Thewlis",
-        "Taron Egerton",
-        "Chazz Palminteri",
-        "Colin Morgan",
-        "Paul Bettany"
-      ],
-      "rank": 6,
-      "id": "tt3569230",
-      "name": "Legend",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/grolIiQjCFeXCTUGe5vWx85uyw0.jpg",
-      "rating": 7.045,
-      "year": 2015,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Greta es una joven americana que acepta trabajar como niñera en Inglaterra huyendo de su pasado. Para su sorpresa, el niño al que tiene que cuidar es un muñeco a tamaño real. Además, en el cumplimiento de su trabajo tiene que seguir unas reglas muy estrictas. Cuando se queda sola, Greta desobedece las normas, lo que desencadena una serie de eventos perturbadores que le llevarán a convencerse de que el muñeco podría estar vivo.",
-      "genres": [
-        "Terror",
-        "Misterio",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/mRUW8rmpCS2kH22eihPbbMIbFxU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jN4pLxhZ4EAiqDtDWPHcgAQMusB.png",
-      "runtime": "97 min",
-      "director": [
-        "William Brent Bell"
-      ],
-      "cast": [
-        "Lauren Cohan",
-        "Rupert Evans",
-        "James Russell",
-        "Jim Norton",
-        "Diana Hardcastle",
-        "Ben Robson",
-        "Jett Klyne",
-        "Lily Pater"
+        "Tom Blyth",
+        "Rachel Zegler",
+        "Peter Dinklage",
+        "Jason Schwartzman",
+        "Hunter Schafer",
+        "Josh Rivera",
+        "Viola Davis",
+        "Fionnula Flanagan"
       ],
       "rank": 7,
-      "id": "tt3882082",
-      "name": "The Boy",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i8BexaL67WNDhUMNN6XK3QSTumA.jpg",
-      "rating": 6,
-      "year": 2016,
+      "id": "tt10545296",
+      "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
+      "rating": 6.94,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -256,33 +256,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+      "description": "Un oficial de policía de Minnesota cruza su camino con el de un comprometido e incansable justiciero mientras sigue el rastro de un despiadado depredador responsable de varios secuestros y asesinatos.",
       "genres": [
-        "Comedia",
-        "Romance"
+        "Drama",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
-      "runtime": "135 min",
+      "background": "https://image.tmdb.org/t/p/w1280/8knaRrDd1FM1pbSLaViEQSxodi5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aQw9Ze9dQHUcxOIGvFSCWQhJhZQ.png",
+      "runtime": "95 min",
       "director": [
-        "Nancy Meyers"
+        "David Raymond"
       ],
       "cast": [
-        "Cameron Diaz",
-        "Kate Winslet",
-        "Jude Law",
-        "Jack Black",
-        "Eli Wallach",
-        "Edward Burns",
-        "Rufus Sewell",
-        "Miffy Englefield"
+        "Henry Cavill",
+        "Ben Kingsley",
+        "Alexandra Daddario",
+        "Stanley Tucci",
+        "Brendan Fletcher",
+        "Minka Kelly",
+        "Nathan Fillion",
+        "Mpho Koaho"
       ],
       "rank": 8,
-      "id": "tt0457939",
-      "name": "The Holiday (Vacaciones)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.099,
-      "year": 2006,
+      "id": "tt6533240",
+      "name": "El juego del asesino",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4J5KBjOrWbpIzOkShZ8cK08W1YL.jpg",
+      "rating": 6.55,
+      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -291,33 +291,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El capitán Joe Glass, un hombre firme pero justo y con un código moral muy exigente, se va a encargar de liderar una importante misión. Junto con un grupo de Navy Seals, y desde un submarino de los Estados Unidos, deberá rescatar al presidente de Rusia que ha sido hecho prisionero tras un golpe militar. Glass y su equipo deberán evitar a toda costa que la situación desemboque en una Tercera Guerra Mundial.",
+      "description": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
       "genres": [
-        "Acción",
-        "Suspense"
+        "Aventura",
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hE6Jh9FJiBrakHcT3vmWxM0GVpv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yelomg41wu9ZUS0R0HI1qMY4DaT.png",
-      "runtime": "122 min",
+      "background": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/unFarpNzmr8gKlvki8t7ELat2rs.png",
+      "runtime": "152 min",
       "director": [
-        "Donovan Marsh"
+        "Chris Columbus"
       ],
       "cast": [
-        "Gerard Butler",
-        "Gary Oldman",
-        "Toby Stephens",
-        "Common",
-        "Linda Cardellini",
-        "David Gyasi",
-        "Gabriel Chavarria",
-        "Ryan McPartlin"
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson",
+        "Richard Harris",
+        "Tom Felton",
+        "Alan Rickman",
+        "Robbie Coltrane",
+        "Maggie Smith"
       ],
       "rank": 9,
-      "id": "tt1846589",
-      "name": "Hunter Killer: Caza en las profundidades",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nzC37wvOkZr0utsuEvJjH0P9URV.jpg",
-      "rating": 6.89,
-      "year": 2018,
+      "id": "tt0241527",
+      "name": "Harry Potter y la piedra filosofal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
+      "rating": 7.903,
+      "year": 2001,
       "days": null,
       "trend": {
         "dir": "same",
@@ -326,33 +326,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El dueño de un club nocturno está a punto de dejar atrás su peligroso pasado para volver a vivir con su novia. Cuando unos pistoleros enmascarados le roban y se ve acorralado por despiadados cárteles, llega un misterioso hombre interesado en comprar el negocio. Con el peligro acechándole por todos lados, deberá atravesar una mortífera red de engaños, poder y supervivencia, de la que escapar puede que ya no sea una opción.",
+      "description": "Una pareja que acaba de ser padres y no pasa por el mejor momento de su relación. Pero lo que no imaginan es que la compra de una mesita para el comedor se convertirá en la peor decisión de sus vidas.",
       "genres": [
-        "Acción",
-        "Suspense"
+        "Drama",
+        "Terror",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/mDVnHFcxxUJC9TQFVeKh1TJNBzh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pjA8lbB4D3cBtrdW2rs36WAqXIU.png",
-      "runtime": "96 min",
+      "background": "https://image.tmdb.org/t/p/w1280/7mij6m3a2rmaj7SvQf1dPyu7mqZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uTDZInLreQqsKAiAKRJvQe1yTQ6.png",
+      "runtime": "90 min",
       "director": [
-        "Derrick Borte"
+        "Caye Casas"
       ],
       "cast": [
-        "Russell Crowe",
-        "Luke Evans",
-        "Teresa Palmer",
-        "Daniel Zovatto",
-        "Josh McConville",
-        "Benedict Hardie",
-        "Nina Dobrev",
-        "Aaron Paul"
+        "David Pareja",
+        "Estefanía de los Santos",
+        "Josep Maria Riera",
+        "Claudia Riera",
+        "Eduardo Antuña",
+        "Gala Flores",
+        "Cristina Dilla",
+        "Itziar Castro"
       ],
       "rank": 10,
-      "id": "tt32321803",
-      "name": "Territorio salvaje",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8xwEJ5BGQz5CNS07RGjmQmiIoAS.jpg",
-      "rating": 6.4,
-      "year": 2026,
+      "id": "tt21874760",
+      "name": "La mesita del comedor",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4JsWIiIOwDbhfFQCV7LQWUfSd5O.jpg",
+      "rating": 6.961,
+      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -361,5 +362,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-18T17:40:20.89Z"
+  "rankingUpdatedAt": "2026-12-19T17:41:59.504Z"
 }

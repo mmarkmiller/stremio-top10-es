@@ -2,8 +2,45 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202612182013",
+  "date": "202612191924",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
+      "genres": [
+        "Animación",
+        "Ciencia ficción",
+        "Crimen",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
+      "runtime": "120 min",
+      "director": [
+        "Brad Bird"
+      ],
+      "cast": [
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits",
+        "Bobby Cannavale",
+        "Alan Tudyk",
+        "Matt Berry",
+        "Michelle Rodríguez",
+        "Michael Chernus"
+      ],
+      "rank": 1,
+      "id": "tt18270542",
+      "name": "Ray Gunn",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+      "rating": 8.032,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "El Grinch, la película de animación basada en el popular clásico navideño del Dr. Seuss, cuenta la historia de un cínico cascarrabias que se propone robar la Navidad hasta que el desbordante espíritu navideño de una niña le hace cambiar de opinión. Divertida, enternecedora y visualmente impactante, se trata de una historia universal sobre el indómito poder del optimismo.",
@@ -30,7 +67,7 @@
         "Pharrell Williams",
         "Ramone Hamilton"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt2709692",
       "name": "El Grinch",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
@@ -66,7 +103,7 @@
         "Glenn Close",
         "Julio Torres"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt35511966",
       "name": "La bola negra",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
@@ -102,47 +139,12 @@
         "Bill Nighy",
         "Laura Linney"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.1,
+      "rating": 7.101,
       "year": 2003,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
-      "genres": [
-        "Terror",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
-      "runtime": "109 min",
-      "director": [
-        "Curry Barker"
-      ],
-      "cast": [
-        "Michael Johnston",
-        "Inde Navarrette",
-        "Cooper Tomlinson",
-        "Megan Lawless",
-        "Andy Richter",
-        "Haley Fitzgerald",
-        "Darin Toonder",
-        "Anthony Pavone"
-      ],
-      "rank": 4,
-      "id": "tt37287335",
-      "name": "Obsession",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
-      "rating": 8.1,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -186,31 +188,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
+      "description": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
       "genres": [
-        "Comedia"
+        "Terror",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sywwfvzUNcavsGyewi0vkbvLm8x.png",
-      "runtime": "103 min",
+      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
+      "runtime": "109 min",
       "director": [
-        "Jake Szymanski"
+        "Curry Barker"
       ],
       "cast": [
-        "Cameron Diaz",
-        "Rhenzy Feliz",
-        "Danielle Brooks",
-        "Jessica Belkin",
-        "Ed O'Neill",
-        "John Higgins",
-        "Emma Pearson",
-        "Ben Schwartz"
+        "Michael Johnston",
+        "Inde Navarrette",
+        "Cooper Tomlinson",
+        "Megan Lawless",
+        "Andy Richter",
+        "Haley Fitzgerald",
+        "Darin Toonder",
+        "Anthony Pavone"
       ],
       "rank": 6,
-      "id": "tt37593192",
-      "name": "Un mal día",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
-      "rating": 6.119,
+      "id": "tt37287335",
+      "name": "Obsession",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
+      "rating": 8.139,
       "year": 2026,
       "days": null,
       "trend": {
@@ -254,34 +257,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Neil McCauley es un experto ladrón. Su filosofía consiste en vivir sin ataduras que puedan constituir un obstáculo, si las cosas se complican. Su banda la forman criminales profesionales tan cualificados que pueden impresionar incluso al detective Vincent Hanna. Pero Hannah vive tan obsesionado con su trabajo que llega incluso a poner en peligro su relación sentimental. Cuando la banda de McCauley prepara el golpe definitivo y el equipo de Hannah intenta evitarlo, cada uno de ellos comprende que tiene que vérselas con una de las mentes más brillantes a la que se ha enfrentado en su carrera.",
+      "description": "Un cartero egoísta y un juguetero huraño forjan una amistad muy especial, que sembrará la alegría en un pueblo frío y oscuro.",
       "genres": [
-        "Crimen",
-        "Drama",
-        "Acción"
+        "Animación",
+        "Familia",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/kMRdsjSHifqGZPfHdZIS8YfNMk0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wfd1ahFR6bbTE1M91h3o2gUsiYL.png",
-      "runtime": "170 min",
+      "background": "https://image.tmdb.org/t/p/w1280/mlxKite1x1PgmIhJgAxNS9eHmH8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7fqtf9iQCrmF05Nsk2qjZsgxOpu.png",
+      "runtime": "97 min",
       "director": [
-        "Michael Mann"
+        "Sergio Pablos"
       ],
       "cast": [
-        "Al Pacino",
-        "Robert De Niro",
-        "Val Kilmer",
-        "Jon Voight",
-        "Tom Sizemore",
-        "Diane Venora",
-        "Amy Brenneman",
-        "Ashley Judd"
+        "Jason Schwartzman",
+        "J.K. Simmons",
+        "Rashida Jones",
+        "Joan Cusack",
+        "Norm Macdonald",
+        "Will Sasso",
+        "Sergio Pablos",
+        "Mila Brener"
       ],
       "rank": 8,
-      "id": "tt0113277",
-      "name": "Heat",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kRfh1NCkDXGFrWzL6zDmVnHjRKh.jpg",
-      "rating": 7.952,
-      "year": 1995,
+      "id": "tt4729430",
+      "name": "Klaus",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aLniylyJlbXEdxvaGSuQkRACWUx.jpg",
+      "rating": 8.21,
+      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -290,34 +293,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando Ashley (Ashley Greene) y su pequeña hija Sarah (Thalia Campbell) se ven atrapadas en una trampa que pone sus vidas en riesgo, ella recurre a la única persona que puede ayudarles: su padre separado Matt (Nicolas Cage), que actualmente vive la vida de un vagabundo retirado en la playa en las Islas Caimán.",
+      "description": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
       "genres": [
-        "Acción",
-        "Comedia",
-        "Crimen"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/436mzGC6sSM1YsHxdtHD6jVtGxX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mvZatpIJbZufny8iGoFWdmCgs8E.png",
+      "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sywwfvzUNcavsGyewi0vkbvLm8x.png",
       "runtime": "103 min",
       "director": [
-        "Tim Brown"
+        "Jake Szymanski"
       ],
       "cast": [
-        "Nicolas Cage",
-        "Ashley Greene",
-        "Thalia Campbell",
-        "Ron Perlman",
-        "Jackie Earle Haley",
-        "Ernie Hudson",
-        "Grace Byers",
-        "Lynn Whitfield"
+        "Cameron Diaz",
+        "Rhenzy Feliz",
+        "Danielle Brooks",
+        "Jessica Belkin",
+        "Ed O'Neill",
+        "John Higgins",
+        "Emma Pearson",
+        "Ben Schwartz"
       ],
       "rank": 9,
-      "id": "tt14827638",
-      "name": "El último objetivo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bzNwXKRn8lmpS8HmQYxmT42OlGr.jpg",
-      "rating": 5.8,
-      "year": 2023,
+      "id": "tt37593192",
+      "name": "Un mal día",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
+      "rating": 6.1,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -326,33 +327,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
+      "description": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
       "genres": [
-        "Misterio",
-        "Suspense",
-        "Crimen"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9TzYoWg1zQ3LgUQdlB04mN1ufpc.png",
-      "runtime": "126 min",
+      "background": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xS0JpHjhYf2mxsWYvDKDYF8yw5M.png",
+      "runtime": "97 min",
       "director": [
-        "Oriol Paulo"
+        "Tasha Smith"
       ],
       "cast": [
-        "Eduard Fernández",
-        "Mario Casas",
-        "Blanca Suárez",
-        "Nicolás Francella",
-        "Alexandra Jiménez",
-        "Blanca Parés",
-        "Javier Beltrán",
-        "Ana Wagener"
+        "Taraji P. Henson",
+        "Joey Bada$$",
+        "Aunjanue Ellis-Taylor",
+        "Russell Hornsby",
+        "Tasha Smith",
+        "DeVon Franklin",
+        "Alexis Louder",
+        "Semaj Prather"
       ],
       "rank": 10,
-      "id": "tt38973703",
-      "name": "En nombre de otro",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "rating": 7.925,
+      "id": "tt38884617",
+      "name": "Dulce Destino",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
+      "rating": 7.9,
       "year": 2026,
       "days": null,
       "trend": {
@@ -362,5 +361,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-18T17:40:20.89Z"
+  "rankingUpdatedAt": "2026-12-19T17:41:59.504Z"
 }

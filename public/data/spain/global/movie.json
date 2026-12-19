@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "global",
   "list": "movie",
-  "date": "202612182013",
+  "date": "202612191924",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,7 @@
       "id": "tt38973703",
       "name": "En nombre de otro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "rating": 7.925,
+      "rating": 7.928,
       "year": 2026,
       "days": null,
       "trend": {
@@ -67,8 +67,45 @@
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.788,
+      "rating": 7.789,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
+      "genres": [
+        "Animación",
+        "Ciencia ficción",
+        "Crimen",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
+      "runtime": "120 min",
+      "director": [
+        "Brad Bird"
+      ],
+      "cast": [
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits",
+        "Bobby Cannavale",
+        "Alan Tudyk",
+        "Matt Berry",
+        "Michelle Rodríguez",
+        "Michael Chernus"
+      ],
+      "rank": 3,
+      "id": "tt18270542",
+      "name": "Ray Gunn",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+      "rating": 8.032,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -98,48 +135,12 @@
         "Florence Pugh",
         "Dave Bautista"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "rating": 8.142,
+      "rating": 8.143,
       "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El agente Ethan Hunt continúa su misión de impedir que Gabriel controle el tecnológicamente omnipotente programa de IA conocido como La Entidad.",
-      "genres": [
-        "Acción",
-        "Suspense",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xPNDRM50a58uvv1il2GVZrtWjkZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q7R1iTKFhYAevIj2ODUTPsFg4G8.png",
-      "runtime": "169 min",
-      "director": [
-        "Christopher McQuarrie"
-      ],
-      "cast": [
-        "Tom Cruise",
-        "Hayley Atwell",
-        "Ving Rhames",
-        "Simon Pegg",
-        "Esai Morales",
-        "Pom Klementieff",
-        "Henry Czerny",
-        "Holt McCallany"
-      ],
-      "rank": 4,
-      "id": "tt9603208",
-      "name": "Misión: Imposible - Sentencia final",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mKK7cVNg4mQmKl0Qry9fvr5AqP7.jpg",
-      "rating": 7.162,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -174,7 +175,7 @@
       "id": "tt21285562",
       "name": "La constelación del perro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
-      "rating": 7.121,
+      "rating": 7.115,
       "year": 2026,
       "days": null,
       "trend": {
@@ -184,57 +185,33 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
       "genres": [
-        "Documental"
+        "Comedia",
+        "Familia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ljO2FYMtNgOzgCW5kSriLgbQaPU.jpg",
-      "runtime": "85 min",
+      "background": "https://image.tmdb.org/t/p/w1280/6uLhSLXzB1ooJ3522ydrBZ2Hh0W.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q66unRGQW2J1PASP1tlW7JRM8vP.png",
+      "runtime": "102 min",
       "director": [
-        "Robert Darwell"
+        "Chris Columbus"
       ],
       "cast": [
-        "Dick Van Dyke"
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern",
+        "John Heard",
+        "Roberts Blossom",
+        "Catherine O'Hara",
+        "Angela Goethals",
+        "Devin Ratray"
       ],
       "rank": 6,
-      "id": "tt18225078",
-      "name": "The 90s Club",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2O9vSsjtyt7cpC4BUpXDYxyPxTM.jpg",
-      "rating": 10,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pXtbTukWUFdkQmYydHihDceDFcU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fhi5Qtgnuw8Y5F6AbROyJCDZ735.png",
-      "runtime": "136 min",
-      "director": [
-        "Rodrigo Sorogoyen"
-      ],
-      "cast": [
-        "Javier Bardem",
-        "Victoria Luengo",
-        "Melina Matthews",
-        "Malena Villa",
-        "Mourad Ouani",
-        "Pepa Gracia",
-        "Raúl Prieto",
-        "Pablo Gómez-Pando"
-      ],
-      "rank": 7,
-      "id": "tt33451014",
-      "name": "El ser querido",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-      "rating": 7.056,
-      "year": 2026,
+      "id": "tt0099785",
+      "name": "Solo en casa",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
+      "rating": 7.484,
+      "year": 1990,
       "days": null,
       "trend": {
         "dir": "same",
@@ -266,7 +243,7 @@
         "Stanley Tucci",
         "Donald Sutherland"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt1392170",
       "name": "Los Juegos del Hambre",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nmwpp0ykPbddqGW8WmOdBEYFImC.jpg",
@@ -280,34 +257,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Ambientada en Los Ángeles durante los años 70. El detective Holland March y el matón a sueldo Jackson Healy se ven obligados a colaborar para resolver varios casos: la desaparición de una joven, la muerte de una estrella porno y una conspiración criminal que llega hasta las altas esferas.",
+      "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
       "genres": [
-        "Comedia",
-        "Crimen",
-        "Acción"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/vTNzXPvFRn8Z4vn2myhkNpq26J6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tc830a4cFdOOxDuGHbArDcihqxK.png",
-      "runtime": "116 min",
+      "background": "https://image.tmdb.org/t/p/w1280/pXtbTukWUFdkQmYydHihDceDFcU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fhi5Qtgnuw8Y5F6AbROyJCDZ735.png",
+      "runtime": "136 min",
       "director": [
-        "Shane Black"
+        "Rodrigo Sorogoyen"
       ],
       "cast": [
-        "Russell Crowe",
-        "Ryan Gosling",
-        "Angourie Rice",
-        "Matt Bomer",
-        "Margaret Qualley",
-        "Yaya DaCosta",
-        "Keith David",
-        "Beau Knapp"
+        "Javier Bardem",
+        "Victoria Luengo",
+        "Melina Matthews",
+        "Malena Villa",
+        "Mourad Ouani",
+        "Pepa Gracia",
+        "Raúl Prieto",
+        "Pablo Gómez-Pando"
       ],
-      "rank": 9,
-      "id": "tt3799694",
-      "name": "Dos buenos tipos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kgMpKQMKyS7oYmPffKyyOv0VqyT.jpg",
-      "rating": 7.141,
-      "year": 2016,
+      "rank": 8,
+      "id": "tt33451014",
+      "name": "El ser querido",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
+      "rating": 7.1,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -316,33 +291,63 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
-      "genres": [
-        "Comedia",
-        "Familia"
+      "genres": [],
+      "background": "https://image.tmdb.org/t/p/w1280/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oIbOUoGt1XCYaBB3gDswKVkuwsg.png",
+      "runtime": "82 min",
+      "director": [],
+      "cast": [
+        "Reece Feldman",
+        "Tamara Krinsky",
+        "Anthony Carboni",
+        "Drew Afualo",
+        "James Arthur M.",
+        "Letitia Wright",
+        "Simu Liu",
+        "Anthony Russo"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/6uLhSLXzB1ooJ3522ydrBZ2Hh0W.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q66unRGQW2J1PASP1tlW7JRM8vP.png",
-      "runtime": "102 min",
+      "rank": 9,
+      "id": "tmdb:1870711",
+      "name": "Avengers: Doomsday World Premiere",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+      "rating": 6.4,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
+      "genres": [
+        "Ciencia ficción",
+        "Misterio",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/b9q9VmbXDvJmTziRqkwdEmFdwhr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3v2tqcDJmJRYrsMYJ1dregKCpdo.png",
+      "runtime": "100 min",
       "director": [
-        "Chris Columbus"
+        "David Robert Mitchell"
       ],
       "cast": [
-        "Macaulay Culkin",
-        "Joe Pesci",
-        "Daniel Stern",
-        "John Heard",
-        "Roberts Blossom",
-        "Catherine O'Hara",
-        "Angela Goethals",
-        "Devin Ratray"
+        "Anne Hathaway",
+        "Ewan McGregor",
+        "Maisy Stella",
+        "Christian Convery",
+        "Jordan Alexa Davis",
+        "P.J. Byrne",
+        "Hudson Meek",
+        "Anne Gee Byrd"
       ],
       "rank": 10,
-      "id": "tt0099785",
-      "name": "Solo en casa",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.483,
-      "year": 1990,
+      "id": "tt27165187",
+      "name": "El final de Oak Street",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
+      "rating": 6.939,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -351,5 +356,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-18T17:40:20.89Z"
+  "rankingUpdatedAt": "2026-12-19T17:41:59.504Z"
 }

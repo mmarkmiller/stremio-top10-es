@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "movie",
-  "date": "202612182013",
+  "date": "202612191924",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,7 @@
       "id": "tt38973703",
       "name": "En nombre de otro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "rating": 7.925,
+      "rating": 7.928,
       "year": 2026,
       "days": null,
       "trend": {
@@ -67,8 +67,80 @@
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.788,
+      "rating": 7.789,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
+      "genres": [
+        "Animación",
+        "Ciencia ficción",
+        "Crimen",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
+      "runtime": "120 min",
+      "director": [
+        "Brad Bird"
+      ],
+      "cast": [
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits",
+        "Bobby Cannavale",
+        "Alan Tudyk",
+        "Matt Berry",
+        "Michelle Rodríguez",
+        "Michael Chernus"
+      ],
+      "rank": 3,
+      "id": "tt18270542",
+      "name": "Ray Gunn",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+      "rating": 8.032,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
+      "runtime": "135 min",
+      "director": [
+        "Nancy Meyers"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Kate Winslet",
+        "Jude Law",
+        "Jack Black",
+        "Eli Wallach",
+        "Edward Burns",
+        "Rufus Sewell",
+        "Miffy Englefield"
+      ],
+      "rank": 4,
+      "id": "tt0457939",
+      "name": "The Holiday (Vacaciones)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
+      "rating": 7.1,
+      "year": 2006,
       "days": null,
       "trend": {
         "dir": "same",
@@ -99,7 +171,7 @@
         "Henry Czerny",
         "Holt McCallany"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt9603208",
       "name": "Misión: Imposible - Sentencia final",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mKK7cVNg4mQmKl0Qry9fvr5AqP7.jpg",
@@ -113,207 +185,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Ambientada en las zonas rurales del sur de Ohio y Virginia Occidental,  sigue a un elenco de personajes cautivadores y extraños desde el final de la Segunda Guerra Mundial hasta la década de 1960.",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/2bQWDNIxr8LYLNqGwcb0USS7TH6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mcaS1ik3Pqr4R2e5qqaZnNPXJGP.png",
-      "runtime": "138 min",
-      "director": [
-        "Antonio Campos"
-      ],
-      "cast": [
-        "Tom Holland",
-        "Robert Pattinson",
-        "Bill Skarsgård",
-        "Riley Keough",
-        "Jason Clarke",
-        "Sebastian Stan",
-        "Haley Bennett",
-        "Harry Melling"
-      ],
-      "rank": 4,
-      "id": "tt7395114",
-      "name": "El diablo a todas horas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4gfFjejpblRN1xOpvZjF9m224dz.jpg",
-      "rating": 7.166,
-      "year": 2020,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una joven que viaja a Detroit para una entrevista de trabajo alquila una casa para pasar la noche. Pero cuando llega a altas horas de la noche, descubre que la casa está doblemente reservada y que un hombre extraño ya se está quedando allí. En contra de su buen juicio, decide pasar la noche allí, pero pronto descubre que hay mucho más que temer que un invitado inesperado.",
-      "genres": [
-        "Terror",
-        "Misterio",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kSeU4uk19t82k6Cao7hc6ktDYhF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2gTrV1VoeYkVYzKBEYGHVhDN56B.png",
-      "runtime": "103 min",
-      "director": [
-        "Zach Cregger"
-      ],
-      "cast": [
-        "Georgina Campbell",
-        "Justin Long",
-        "Bill Skarsgård",
-        "Richard Brake",
-        "Matthew Patrick Davis",
-        "Jaymes Butler",
-        "Kurt Braunohler",
-        "Sophie Sörensen"
-      ],
-      "rank": 5,
-      "id": "tt15791034",
-      "name": "Barbarian",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1YyGqOsEkWjdkBMeUrxhtiLRvlD.jpg",
-      "rating": 6.888,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
-      "runtime": "135 min",
-      "director": [
-        "Nancy Meyers"
-      ],
-      "cast": [
-        "Cameron Diaz",
-        "Kate Winslet",
-        "Jude Law",
-        "Jack Black",
-        "Eli Wallach",
-        "Edward Burns",
-        "Rufus Sewell",
-        "Miffy Englefield"
-      ],
-      "rank": 6,
-      "id": "tt0457939",
-      "name": "The Holiday (Vacaciones)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.099,
-      "year": 2006,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En una residencia de ancianos, un hombre mayor lee a una mujer una historia de amor escrita en su viejo libro de notas. El libro cuenta la vida en los años 40 de Noah Calhoun y Allie Nelson, dos jóvenes adolescentes de Carolina del Norte que, a pesar de vivir en dos ambientes sociales muy diferentes, pasaron un verano idílico juntos y profundamente enamorados, antes de ser separados, primero por sus padres, y más tarde por la Segunda Guerra Mundial.",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/qom1SZSENdmHFNZBXbtJAU0WTlC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vl3LqBNVLVQgfsAZjmHTYx3c5dN.png",
-      "runtime": "124 min",
-      "director": [
-        "Nick Cassavetes"
-      ],
-      "cast": [
-        "Ryan Gosling",
-        "Rachel McAdams",
-        "Gena Rowlands",
-        "James Garner",
-        "Joan Allen",
-        "David Thornton",
-        "James Marsden",
-        "Kevin Connolly"
-      ],
-      "rank": 7,
-      "id": "tt0332280",
-      "name": "El diario de Noa",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gFCnDKfsZWzyv9sweizVC4EWn06.jpg",
-      "rating": 7.9,
-      "year": 2004,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xS0JpHjhYf2mxsWYvDKDYF8yw5M.png",
-      "runtime": "97 min",
-      "director": [
-        "Tasha Smith"
-      ],
-      "cast": [
-        "Taraji P. Henson",
-        "Joey Bada$$",
-        "Aunjanue Ellis-Taylor",
-        "Russell Hornsby",
-        "Tasha Smith",
-        "DeVon Franklin",
-        "Alexis Louder",
-        "Semaj Prather"
-      ],
-      "rank": 8,
-      "id": "tt38884617",
-      "name": "Dulce Destino",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
-      "rating": 7.909,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
+      "description": "Un marido intenta salvar su matrimonio con una celebración especial de cumpleaños para su esposa. Sin embargo, lo que comienza como una velada perfecta pronto se convierte en un caos cuando la llegada de una vidente rompe el ambiente festivo y los invitados se ven envueltos en sus mentiras más profundas en una casa que parece tener vida propia.",
       "genres": [
         "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sywwfvzUNcavsGyewi0vkbvLm8x.png",
-      "runtime": "103 min",
+      "background": "https://image.tmdb.org/t/p/w1280/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/70IquupKYZXThvWZfQlhgkrz5Lz.png",
+      "runtime": "86 min",
       "director": [
-        "Jake Szymanski"
+        "Álex de la Iglesia"
       ],
       "cast": [
-        "Cameron Diaz",
-        "Rhenzy Feliz",
-        "Danielle Brooks",
-        "Jessica Belkin",
-        "Ed O'Neill",
-        "John Higgins",
-        "Emma Pearson",
-        "Ben Schwartz"
+        "Adrián Suar",
+        "Griselda Siciliani",
+        "Benjamín Vicuña",
+        "Violeta Urtizberea",
+        "Mike Amigorena",
+        "Martín Garabal",
+        "Mónica Raiola",
+        "Diego Capusotto"
       ],
-      "rank": 9,
-      "id": "tt37593192",
-      "name": "Un mal día",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
-      "rating": 6.119,
+      "rank": 6,
+      "id": "tt39379537",
+      "name": "Felicidades",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8EuQa6PTrFB1zniPoWeftZTcJgO.jpg",
+      "rating": 6.8,
       "year": 2026,
       "days": null,
       "trend": {
@@ -345,7 +241,7 @@
         "Paul Dano",
         "Dylan Minnette"
       ],
-      "rank": 10,
+      "rank": 7,
       "id": "tt1392214",
       "name": "Prisioneros",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i6CcmOvJxBFH3mfhCHa3Njtelix.jpg",
@@ -356,8 +252,115 @@
         "dir": "same",
         "delta": null
       }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En 1999 un cataclismo ocurre en la Antártida llamado \"El Segundo Impacto\" como resultado de un incidente ocasionado por unos seres conocidos como \"Ángeles\". Gran parte de la Tierra quedó devastada por el fenómeno, aunque gradualmente se va recuperando. Años después, los \"Ángeles\" regresan y comienzan a atacar a la Tierra. La organización NERV revela su nuevo proyecto con miras a salvar el mundo: gigantes y bio-mecánicos robots conocidos como Evas que son unos de las pocas fuerzas sobre la Tierra capaces de enfrentar a los \"Ángeles\".",
+      "genres": [
+        "Animación",
+        "Ciencia ficción",
+        "Acción",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/c4L5nFbs72Cfe4Q4hF0T99USa1I.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/smuvbJaN31G60kbc7v5DpPlskqW.png",
+      "runtime": "97 min",
+      "director": [
+        "Masayuki",
+        "Kazuya Tsurumaki",
+        "Hideaki Anno"
+      ],
+      "cast": [
+        "緒方恵美",
+        "Megumi Hayashibara",
+        "Kotono Mitsuishi",
+        "Yuriko Yamaguchi",
+        "Akira Ishida",
+        "Fumihiko Tachiki",
+        "Motomu Kiyokawa",
+        "長沢美樹"
+      ],
+      "rank": 8,
+      "id": "tt0923811",
+      "name": "Evangelion: 1.0 You Are (Not) Alone",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wGYmvSZIj2ragDNSWhyunOXu2Oc.jpg",
+      "rating": 7.592,
+      "year": 2007,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un trabajador despedido y su esposa se cruzan con una documentalista y su pareja, y se enfrentan a sus deseos ocultos.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kPbyLj2OyjojqvR1jfK1VvXzabg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pnhZXqn9ZCB1J89pPqZBpeQVIa6.png",
+      "runtime": "165 min",
+      "director": [
+        "Lee Chang-dong"
+      ],
+      "cast": [
+        "전도연",
+        "설경구",
+        "조인성",
+        "Cho Yeo-jeong",
+        "조유리",
+        "최민",
+        "정섶",
+        "강창권"
+      ],
+      "rank": 9,
+      "id": "tt37803364",
+      "name": "Un amor posible",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
+      "rating": 7.258,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sywwfvzUNcavsGyewi0vkbvLm8x.png",
+      "runtime": "103 min",
+      "director": [
+        "Jake Szymanski"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Rhenzy Feliz",
+        "Danielle Brooks",
+        "Jessica Belkin",
+        "Ed O'Neill",
+        "John Higgins",
+        "Emma Pearson",
+        "Ben Schwartz"
+      ],
+      "rank": 10,
+      "id": "tt37593192",
+      "name": "Un mal día",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
+      "rating": 6.1,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-18T17:40:20.89Z"
+  "rankingUpdatedAt": "2026-12-19T17:41:59.504Z"
 }

@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "apple",
   "list": "movie",
-  "date": "202612182013",
+  "date": "202612191924",
   "entries": [
     {
       "artworkVersion": 4,
@@ -30,7 +30,7 @@
       "id": "tt32213169",
       "name": "El camino del pequeño guerrero",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
-      "rating": 7.784,
+      "rating": 7.819,
       "year": 2026,
       "days": null,
       "trend": {
@@ -76,35 +76,105 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Charlie Brown está deprimido porque piensa que la navidad carece de sentido, ve a Lucy y Snoopy obsesionados con regalos y decoraciones, Schroeder obsesionado con la obra de navidad, y todos los demás concentrados en las tarjetas y cartas a santa, todo esto lo hace cuestionarse el verdadero significado de la navidad. Charlie se disgusta por ver como la festividad se ha convertido en un comercialismo total. Cuando los chicos se comprometen a dar a Charlie la tarea de seleccionar un árbol de navidad para la obra, el escoge uno feo y solitario, pero Linus con un conmovedor discurso logra hacer que todos comprendan el verdadero significado de la navidad.",
+      "description": "Un hombre se embarca en una arriesgada expedición para, contra todo pronóstico, intentar cumplir el sueño de ser el primero en alcanzar la cima del Everest.",
       "genres": [
-        "Animación",
-        "Familia",
-        "Comedia",
-        "Película de TV"
+        "Drama",
+        "Historia",
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ucWnzjWWWd6CmRal8J3tWz6m1A7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qbyZ28xkHBltJns8pJ6Yd70EatL.png",
-      "runtime": "25 min",
+      "background": "https://image.tmdb.org/t/p/w1280/6GXqVvL20Y0MpyVP30WoI2NPK69.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oGcjxm8gwgOgRvZ5TAsrCiwdLoS.png",
+      "runtime": "126 min",
       "director": [
-        "Bill Melendez"
+        "Jennifer Peedom"
       ],
       "cast": [
-        "Peter Robbins",
-        "Christopher Shea",
-        "Tracy Stratford",
-        "Cathy Steinberg",
-        "Chris Doran",
-        "Sally Dryer",
-        "Ann Altieri",
-        "Geoffrey Ornstein"
+        "更登彭措",
+        "Tom Hiddleston",
+        "Willem Dafoe",
+        "Samdrup Dorje Lama",
+        "Bhuchung Kata",
+        "Johnny Flynn",
+        "Lhakpa Tsamchoe",
+        "Jampa Kalsang Tamang"
       ],
       "rank": 3,
-      "id": "tt0059026",
-      "name": "La Navidad de Charlie Brown",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MIBIU9T12Gwc9mfo71tlvB5V7w.jpg",
-      "rating": 7.696,
-      "year": 1965,
+      "id": "tt6262770",
+      "name": "Tenzing",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5i3qw2aDNQP6SWl2hNQaiIoUYHE.jpg",
+      "rating": 8.064,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El mítico piloto Sonny Hayes vuelve de su retiro, persuadido para liderar un equipo de Fórmula 1 en apuros y guiar a su joven promesa, en busca de una nueva oportunidad de éxito.",
+      "genres": [
+        "Acción",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rZWkXnIyTLzUJpHSUpOb7vgB0BL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xOB0YAN0Z50TMY5EydztrVZ5spR.png",
+      "runtime": "155 min",
+      "director": [
+        "Joseph Kosinski"
+      ],
+      "cast": [
+        "Brad Pitt",
+        "Damson Idris",
+        "Javier Bardem",
+        "Kerry Condon",
+        "Tobias Menzies",
+        "Kim Bodnia",
+        "Sarah Niles",
+        "Will Merrick"
+      ],
+      "rank": 4,
+      "id": "tt16311594",
+      "name": "F1 la película",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xq3AcnU8FF4GoBTMf2Y9pqBqdfu.jpg",
+      "rating": 7.83,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando el creador de una realidad virtual llamada OASIS muere, lanza un reto póstumo a todos sus usuarios para que busquen un huevo de pascua, que dará al que lo encuentre su fortuna y el control de su mundo.",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/q7fXcrDPJcf6t3rzutaNwTzuKP1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wdiisVU4A6qMsncRI64awp9TrwK.png",
+      "runtime": "140 min",
+      "director": [
+        "Steven Spielberg"
+      ],
+      "cast": [
+        "Tye Sheridan",
+        "Olivia Cooke",
+        "Ben Mendelsohn",
+        "Lena Waithe",
+        "T.J. Miller",
+        "Simon Pegg",
+        "Mark Rylance",
+        "Philip Zhao"
+      ],
+      "rank": 5,
+      "id": "tt1677720",
+      "name": "Ready Player One",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2iuVrtC5IpwLtSFSgkIIIKLs0Zq.jpg",
+      "rating": 7.581,
+      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -135,12 +205,46 @@
         "Wendy Crewson",
         "Louis Cancelmi"
       ],
-      "rank": 4,
+      "rank": 6,
       "id": "tt28014327",
       "name": "Mayday",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i3bkXZa5Ut1uuhKa0f0GmtXdLD3.jpg",
-      "rating": 7.751,
+      "rating": 7.748,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cada Nochebuena, el Fantasma de las Navidades Presentes elige un alma oscura para reformarla con una visita de los tres espíritus. Pero esta vez ha elegido al Scrooge equivocado. Clint Briggs le da la vuelta a las intenciones de su fantasmagórico invitado, hasta que Presente se empieza a replantear su propio pasado, presente y futuro.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fHDvGGPFry65ou79WLi6JsjCZrM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/61zZ9pmnnky7RtRR8lZzkJRYvTY.png",
+      "runtime": "127 min",
+      "director": [
+        "Sean Anders"
+      ],
+      "cast": [
+        "Will Ferrell",
+        "Ryan Reynolds",
+        "Octavia Spencer",
+        "Patrick Page",
+        "Sunita Mani",
+        "Loren G. Woods",
+        "Tracy Morgan",
+        "Joe Tippett"
+      ],
+      "rank": 7,
+      "id": "tt10999120",
+      "name": "El espíritu de la Navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v32IbOmBVViSq1dML1Tt8jV0uIY.jpg",
+      "rating": 6.823,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -170,11 +274,11 @@
         "Julie Walters",
         "Dominic Cooper"
       ],
-      "rank": 5,
+      "rank": 8,
       "id": "tt0795421",
       "name": "Mamma Mia! La película",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4QthG4HsSQ30Uit2CpOz6YRikX1.jpg",
-      "rating": 6.955,
+      "rating": 6.954,
       "year": 2008,
       "days": null,
       "trend": {
@@ -184,139 +288,35 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cada Nochebuena, el Fantasma de las Navidades Presentes elige un alma oscura para reformarla con una visita de los tres espíritus. Pero esta vez ha elegido al Scrooge equivocado. Clint Briggs le da la vuelta a las intenciones de su fantasmagórico invitado, hasta que Presente se empieza a replantear su propio pasado, presente y futuro.",
+      "description": "Charlie Brown está deprimido porque piensa que la navidad carece de sentido, ve a Lucy y Snoopy obsesionados con regalos y decoraciones, Schroeder obsesionado con la obra de navidad, y todos los demás concentrados en las tarjetas y cartas a santa, todo esto lo hace cuestionarse el verdadero significado de la navidad. Charlie se disgusta por ver como la festividad se ha convertido en un comercialismo total. Cuando los chicos se comprometen a dar a Charlie la tarea de seleccionar un árbol de navidad para la obra, el escoge uno feo y solitario, pero Linus con un conmovedor discurso logra hacer que todos comprendan el verdadero significado de la navidad.",
       "genres": [
-        "Comedia"
+        "Animación",
+        "Familia",
+        "Comedia",
+        "Película de TV"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/fHDvGGPFry65ou79WLi6JsjCZrM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/61zZ9pmnnky7RtRR8lZzkJRYvTY.png",
-      "runtime": "127 min",
+      "background": "https://image.tmdb.org/t/p/w1280/ucWnzjWWWd6CmRal8J3tWz6m1A7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qbyZ28xkHBltJns8pJ6Yd70EatL.png",
+      "runtime": "25 min",
       "director": [
-        "Sean Anders"
+        "Bill Melendez"
       ],
       "cast": [
-        "Will Ferrell",
-        "Ryan Reynolds",
-        "Octavia Spencer",
-        "Patrick Page",
-        "Sunita Mani",
-        "Loren G. Woods",
-        "Tracy Morgan",
-        "Joe Tippett"
-      ],
-      "rank": 6,
-      "id": "tt10999120",
-      "name": "El espíritu de la Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v32IbOmBVViSq1dML1Tt8jV0uIY.jpg",
-      "rating": 6.824,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El mítico piloto Sonny Hayes vuelve de su retiro, persuadido para liderar un equipo de Fórmula 1 en apuros y guiar a su joven promesa, en busca de una nueva oportunidad de éxito.",
-      "genres": [
-        "Acción",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rZWkXnIyTLzUJpHSUpOb7vgB0BL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xOB0YAN0Z50TMY5EydztrVZ5spR.png",
-      "runtime": "155 min",
-      "director": [
-        "Joseph Kosinski"
-      ],
-      "cast": [
-        "Brad Pitt",
-        "Damson Idris",
-        "Javier Bardem",
-        "Kerry Condon",
-        "Tobias Menzies",
-        "Kim Bodnia",
-        "Sarah Niles",
-        "Will Merrick"
-      ],
-      "rank": 7,
-      "id": "tt16311594",
-      "name": "F1 la película",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xq3AcnU8FF4GoBTMf2Y9pqBqdfu.jpg",
-      "rating": 7.831,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un hombre se embarca en una arriesgada expedición para, contra todo pronóstico, intentar cumplir el sueño de ser el primero en alcanzar la cima del Everest.",
-      "genres": [
-        "Drama",
-        "Historia",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6GXqVvL20Y0MpyVP30WoI2NPK69.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oGcjxm8gwgOgRvZ5TAsrCiwdLoS.png",
-      "runtime": "126 min",
-      "director": [
-        "Jennifer Peedom"
-      ],
-      "cast": [
-        "更登彭措",
-        "Tom Hiddleston",
-        "Willem Dafoe",
-        "Samdrup Dorje Lama",
-        "Bhuchung Kata",
-        "Johnny Flynn",
-        "Lhakpa Tsamchoe",
-        "Jampa Kalsang Tamang"
-      ],
-      "rank": 8,
-      "id": "tt6262770",
-      "name": "Tenzing",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5i3qw2aDNQP6SWl2hNQaiIoUYHE.jpg",
-      "rating": 8.059,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Miembros de la tribu Osage de los Estados Unidos, son asesinados bajo misteriosas circunstancias en la década de 1920 provocando una importante investigación por el FBI involucrando a J. Edgar Hoover.",
-      "genres": [
-        "Crimen",
-        "Historia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1X7vow16X7CnCoexXh4H4F2yDJv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wqFUSoev8k7XbfsG5eQq2YQwxxG.png",
-      "runtime": "206 min",
-      "director": [
-        "Martin Scorsese"
-      ],
-      "cast": [
-        "Leonardo DiCaprio",
-        "Robert De Niro",
-        "Lily Gladstone",
-        "Jesse Plemons",
-        "Tantoo Cardinal",
-        "John Lithgow",
-        "Brendan Fraser",
-        "Cara Jade Myers"
+        "Peter Robbins",
+        "Christopher Shea",
+        "Tracy Stratford",
+        "Cathy Steinberg",
+        "Chris Doran",
+        "Sally Dryer",
+        "Ann Altieri",
+        "Geoffrey Ornstein"
       ],
       "rank": 9,
-      "id": "tt5537002",
-      "name": "Los asesinos de la luna",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/731ydMfVJaIyR1bhFEeX7rubqGH.jpg",
-      "rating": 7.396,
-      "year": 2023,
+      "id": "tt0059026",
+      "name": "La Navidad de Charlie Brown",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MIBIU9T12Gwc9mfo71tlvB5V7w.jpg",
+      "rating": 7.696,
+      "year": 1965,
       "days": null,
       "trend": {
         "dir": "same",
@@ -325,34 +325,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Mandan a dos operativos de élite a vigilar lados opuestos de un misterioso abismo y allí intiman desde la distancia, pero deberán aunar fuerzas para sobrevivir al mal que esconde el abismo.",
+      "description": "Washington DC, año 2054. La policía utiliza tecnología psíquica para arrestar y enjuiciar a los asesinos antes de que cometan un crimen. El futuro se puede predecir y los culpables son detenidos por la unidad de élite Precrime antes de que puedan delinquir. Las pruebas se basan en los \"precogs\", tres seres psíquicos cuyas visiones sobre los asesinatos nunca han fallado.",
       "genres": [
-        "Romance",
         "Ciencia ficción",
+        "Acción",
         "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/9nhjGaFLKtddDPtPaX5EmKqsWdH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6m600JdCsS9MDvVtt3Thfe8OMvp.png",
-      "runtime": "127 min",
+      "background": "https://image.tmdb.org/t/p/w1280/LFC6sQlVqHRI9DlJDgV4MFmCni.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/24gxXtKdSUojcwFMpv5JOUh0PhN.png",
+      "runtime": "145 min",
       "director": [
-        "Scott Derrickson"
+        "Steven Spielberg"
       ],
       "cast": [
-        "Miles Teller",
-        "Anya Taylor-Joy",
-        "Sigourney Weaver",
-        "Ṣọpẹ́ Dìrísù",
-        "William Houston",
-        "Kobna Holdbrook-Smith",
-        "James Marlowe",
-        "Julianna Kurokawa"
+        "Tom Cruise",
+        "Colin Farrell",
+        "Samantha Morton",
+        "Max von Sydow",
+        "Lois Smith",
+        "Peter Stormare",
+        "Tim Blake Nelson",
+        "Steve Harris"
       ],
       "rank": 10,
-      "id": "tt13654226",
-      "name": "El abismo secreto",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bJToUFSmdyDR1qx2hmjXFJld5vK.jpg",
-      "rating": 7.702,
-      "year": 2025,
+      "id": "tt0181689",
+      "name": "Minority Report",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/q5qipy536mgsejg6AWPP9lmkGkG.jpg",
+      "rating": 7.363,
+      "year": 2002,
       "days": null,
       "trend": {
         "dir": "same",
@@ -361,5 +361,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-18T17:40:20.89Z"
+  "rankingUpdatedAt": "2026-12-19T17:41:59.504Z"
 }

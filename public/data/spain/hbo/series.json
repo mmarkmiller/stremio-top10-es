@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "hbo",
   "list": "series",
-  "date": "202612182013",
+  "date": "202612191924",
   "entries": [
     {
       "artworkVersion": 4,
@@ -25,8 +25,35 @@
       "id": "tt40225961",
       "name": "Infamia",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngq8DgkTahjjMM4UGbfmPIopjUX.jpg",
-      "rating": 8.1,
+      "rating": 7.875,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cormoran Strike es un veterano de guerra que se convierte en detective privado y trabaja en una pequeña oficina en la calle Denmark de Londres, a pesar de tener heridas psicológicas y físicas. La experiencia de Cormoran como investigador de la Sección de Investigación Especial es importante en la resolución de los casos que han eludido a la policía por algún tiempo. Contará con la ayuda de su asistente de confianza Robin Ellacott.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fWhFqdQ4dTrz0pZRRx7hbYFyj1y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
+      "director": [],
+      "cast": [
+        "Tom Burke",
+        "Holliday Grainger"
+      ],
+      "rank": 2,
+      "id": "tt4276618",
+      "name": "Cormoran Strike (C.B. Strike)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg",
+      "rating": 7.3,
+      "year": 2017,
       "days": null,
       "trend": {
         "dir": "same",
@@ -54,12 +81,43 @@
         "Pegah Ghafoori",
         "Simon Webster"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt9813792",
       "name": "From",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
       "rating": 8.5,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Leo, propietario de un bar en Canal Street, y su vecino Clive, electricista con hijos adolescentes, ven cómo sus vidas se desmoronan en su barrio de Mánchester, donde desacuerdos menores se tornan peligrosos.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mX5njTGmCl8QGgdoBWiSKmHEy23.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vr4Qfj87Tettu91HJDi2WJeGliU.png",
+      "director": [],
+      "cast": [
+        "Alan Cumming",
+        "David Morrissey",
+        "Elizabeth Berrington",
+        "Pooky Quesnel",
+        "Iz Hesketh",
+        "Paul Rhys",
+        "Jackson Connor",
+        "Joseph William Evans"
+      ],
+      "rank": 4,
+      "id": "tt35768911",
+      "name": "De puntillas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5glbR8QQUMMv3iAAtWvnhtc0yik.jpg",
+      "rating": 7.1,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -85,7 +143,7 @@
         "Kelley Curran",
         "Taissa Farmiga"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt4406178",
       "name": "La edad dorada",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
@@ -99,25 +157,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cormoran Strike es un veterano de guerra que se convierte en detective privado y trabaja en una pequeña oficina en la calle Denmark de Londres, a pesar de tener heridas psicológicas y físicas. La experiencia de Cormoran como investigador de la Sección de Investigación Especial es importante en la resolución de los casos que han eludido a la policía por algún tiempo. Contará con la ayuda de su asistente de confianza Robin Ellacott.",
+      "description": "Ambientada 10.000 años antes de los acontecimientos de la novela Dune de 1965, la serie sigue a las hermanas Valya y Tula Harkonnen en su lucha contra las fuerzas que amenazan el futuro de la humanidad y en la creación de la legendaria secta conocida como las Bene Gesserit.",
       "genres": [
-        "Crimen",
+        "Sci-Fi & Fantasy",
         "Drama",
-        "Misterio"
+        "Action & Adventure"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/fWhFqdQ4dTrz0pZRRx7hbYFyj1y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
+      "background": "https://image.tmdb.org/t/p/w1280/2mj9C1wiIDFaxQXAfKYDfXvbeAz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7caxaGZ9FbJZ7o4Co9UEHxwOqwM.png",
       "director": [],
       "cast": [
-        "Tom Burke",
-        "Holliday Grainger"
+        "Emily Watson",
+        "Olivia Williams",
+        "Travis Fimmel",
+        "Jodhi May",
+        "Sarah-Sofie Boussnina",
+        "Chloe Lea",
+        "Chris Mason",
+        "Mark Strong"
       ],
-      "rank": 4,
-      "id": "tt4276618",
-      "name": "Cormoran Strike (C.B. Strike)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg",
-      "rating": 7.3,
-      "year": 2017,
+      "rank": 6,
+      "id": "tt10466872",
+      "name": "Dune: La profecía",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg",
+      "rating": 7.2,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -126,27 +190,61 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Georgie y Mandy crían a su joven familia en Texas mientras enfrentan los desafíos de la edad adulta, la crianza de su hija y el matrimonio.",
+      "description": "En un futuro cercano en el que los criminales son capaces de hackear tu mente para cometer delitos, los únicos que pueden detenerlos son los Dream Raiders.",
       "genres": [
-        "Comedia"
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/mftiCiSsw4DFdlbfjN3cpkmMe0c.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yQDeAk4IHMB8ATwHHNDkdmfLL1A.png",
+      "background": "https://image.tmdb.org/t/p/w1280/jI4NS30mq7SweZ69D3inHWoDMsG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/f773q5YgFHRsdz883SGTf7uPtW5.png",
+      "director": [
+        "Simon Hung",
+        "Fu Dung"
+      ],
+      "cast": [
+        "王識賢",
+        "徐若瑄",
+        "王耀慶",
+        "楊一展",
+        "樊光耀",
+        "吳可熙",
+        "洪小鈴",
+        "吳子霏"
+      ],
+      "rank": 7,
+      "id": "tt9569556",
+      "name": "Dream Raider",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/20hpRpPCYoTOxOlMW0SaoDUvHzN.jpg",
+      "rating": 5.3,
+      "year": 2020,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Ambientada en Nueva York, sigue a tres vampiros que han sido compañeros de piso durante cientos y cientos de años, y cuenta sus experiencias en ese periodo.",
+      "genres": [
+        "Comedia",
+        "Sci-Fi & Fantasy"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/gIHRclgvuTYERfdbnSvnTNuoFho.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qybdVxUZoOW21AJloBOBvTQRNot.png",
       "director": [],
       "cast": [
-        "Montana Jordan",
-        "Emily Osment",
-        "Rachel Bay Jones",
-        "Will Sasso",
-        "Dougie Baldwin",
-        "Jessie Prez"
+        "Kayvan Novak",
+        "Matt Berry",
+        "Natasia Demetriou",
+        "Harvey Guillén",
+        "Mark Proksch"
       ],
-      "rank": 5,
-      "id": "tt31589662",
-      "name": "El primer matrimonio de Georgie y Mandy",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zsin2cqTLzXaiRtPaT3CSkCGXZy.jpg",
-      "rating": 8,
-      "year": 2024,
+      "rank": 8,
+      "id": "tt7908628",
+      "name": "Lo que hacemos en las sombras",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ofvntTi2bRoJgpfpRPwudG3NPzj.jpg",
+      "rating": 8.01,
+      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -171,69 +269,12 @@
         "Sarah Lemos",
         "Scott Di Lalla"
       ],
-      "rank": 6,
+      "rank": 9,
       "id": "tt18078792",
       "name": "Terror en el pueblo fantasma",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nE2XSq6uKwHcd8SmJUFTDguh8zQ.jpg",
       "rating": 7.9,
       "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Nathan Fielder regresa a la televisión en una nueva serie que explora hasta dónde llegará un hombre para reducir las incertidumbres de la vida cotidiana. Con un equipo de construcción, una legión de actores y recursos aparentemente ilimitados, Fielder permite que la gente común se prepare para los momentos más importantes de la vida \"ensayándolos\" en simulaciones cuidadosamente diseñadas por él mismo. Cuando un solo paso en falso podría destrozar todo tu mundo, ¿por qué dejar la vida al azar?",
-      "genres": [
-        "Comedia",
-        "Documental"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/z9AwN7KmtnbVOqxWSL5zyVHby14.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gk81m2K7oo7Owdc8upmYmT7rQCW.png",
-      "director": [],
-      "cast": [
-        "Nathan Fielder"
-      ],
-      "rank": 7,
-      "id": "tt10802170",
-      "name": "Los ensayos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/atOSF8y9MNn50gu3NYdTM8AumRJ.jpg",
-      "rating": 7.97,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cinco mujeres al límite pronto sacarán a la justiciera que llevan dentro, dispuestas a todo ante situaciones límite como extorsión, opresión, engaño, exclusión o manipulación en un único universo compartido, contemporáneo, articulado alrededor de cinco conflictos que se desarrollarán como un efecto mariposa, uno como consecuencia del otro.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ry8SRujfnDF21lpCx1Ap3Lrupuy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ykmJtWriULURXjB9wxD2nR3PVZ2.png",
-      "director": [],
-      "cast": [
-        "Claudia Salas",
-        "Ana Torrent",
-        "Maribel Verdú",
-        "Carmen Maura",
-        "María León",
-        "Cecilia Suárez",
-        "Ana Mena",
-        "Clara Sans"
-      ],
-      "rank": 8,
-      "id": "tt32327588",
-      "name": "Furia",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bT5Spwgz1bb6Ux4RSAPnfPcfWsm.jpg",
-      "rating": 6.6,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -263,7 +304,7 @@
         "Drew Cheek",
         "Olivia Williams"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt31842126",
       "name": "The Good Daughter",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
@@ -274,41 +315,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Basada en el libro 'Fuego y Sangre' de George R.R. Martin. La serie se centra en la casa Targaryen, trescientos años antes de los eventos vistos en 'Juego de Tronos'.",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama",
-        "Action & Adventure"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/etj8E2o0Bud0HkONVQPjyCkIvpv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rc7xLuJavZxGpkd5E38S1TRdEXM.png",
-      "director": [],
-      "cast": [
-        "Matt Smith",
-        "Emma D'Arcy",
-        "Olivia Cooke",
-        "James Norton",
-        "Steve Toussaint",
-        "Fabien Frankel",
-        "Matthew Needham",
-        "Sonoya Mizuno"
-      ],
-      "rank": 10,
-      "id": "tt11198330",
-      "name": "La casa del dragón",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8MaxftF69sEAAD5673vTjIl8yT3.jpg",
-      "rating": 8.4,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-18T17:40:20.89Z"
+  "rankingUpdatedAt": "2026-12-19T17:41:59.504Z"
 }
