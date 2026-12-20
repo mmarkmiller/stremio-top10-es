@@ -1,30 +1,142 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "rankings": [
     {
-      "country": "spain",
+      "country": "united-states",
+      "key": "apple",
+      "list": "movie",
+      "source": "justwatch",
+      "updatedAt": "2026-12-20T17:42:22.086Z"
+    },
+    {
+      "country": "united-states",
+      "key": "apple",
+      "list": "series",
+      "source": "justwatch",
+      "updatedAt": "2026-12-20T17:42:22.086Z"
+    },
+    {
+      "country": "united-states",
+      "key": "global",
+      "list": "movie",
+      "source": "justwatch",
+      "updatedAt": "2026-12-20T17:42:22.086Z"
+    },
+    {
+      "country": "united-states",
+      "key": "global",
+      "list": "series",
+      "source": "justwatch",
+      "updatedAt": "2026-12-20T17:42:22.086Z"
+    },
+    {
+      "country": "united-states",
+      "key": "prime",
+      "list": "movie",
+      "source": "justwatch",
+      "updatedAt": "2026-12-20T17:42:22.086Z"
+    },
+    {
+      "country": "united-states",
+      "key": "prime",
+      "list": "series",
+      "source": "justwatch",
+      "updatedAt": "2026-12-20T17:42:22.086Z"
+    },
+    {
+      "country": "united-states",
       "key": "hbo",
+      "list": "movie",
+      "source": "justwatch",
+      "updatedAt": "2026-12-20T17:42:22.086Z"
+    },
+    {
+      "country": "united-states",
+      "key": "hbo",
+      "list": "series",
+      "source": "justwatch",
+      "updatedAt": "2026-12-20T17:42:22.086Z"
+    },
+    {
+      "country": "united-states",
+      "key": "disney",
+      "list": "movie",
+      "source": "justwatch",
+      "updatedAt": "2026-12-20T17:42:22.086Z"
+    },
+    {
+      "country": "united-states",
+      "key": "disney",
+      "list": "series",
+      "source": "justwatch",
+      "updatedAt": "2026-12-20T17:42:22.086Z"
+    },
+    {
+      "country": "united-states",
+      "key": "netflix",
       "list": "movie",
       "source": "justwatch",
       "updatedAt": "2026-12-19T17:41:59.504Z"
     },
     {
-      "country": "spain",
-      "key": "hbo",
+      "country": "united-states",
+      "key": "netflix",
       "list": "series",
       "source": "justwatch",
       "updatedAt": "2026-12-19T17:41:59.504Z"
     },
     {
       "country": "spain",
-      "key": "disney",
+      "key": "apple",
       "list": "movie",
       "source": "justwatch",
       "updatedAt": "2026-12-19T17:41:59.504Z"
     },
     {
       "country": "spain",
-      "key": "disney",
+      "key": "apple",
+      "list": "series",
+      "source": "justwatch",
+      "updatedAt": "2026-12-19T17:41:59.504Z"
+    },
+    {
+      "country": "spain",
+      "key": "global",
+      "list": "movie",
+      "source": "justwatch",
+      "updatedAt": "2026-12-20T17:42:22.086Z"
+    },
+    {
+      "country": "spain",
+      "key": "global",
+      "list": "series",
+      "source": "justwatch",
+      "updatedAt": "2026-12-20T17:42:22.086Z"
+    },
+    {
+      "country": "spain",
+      "key": "prime",
+      "list": "movie",
+      "source": "justwatch",
+      "updatedAt": "2026-12-19T17:41:59.504Z"
+    },
+    {
+      "country": "spain",
+      "key": "prime",
+      "list": "series",
+      "source": "justwatch",
+      "updatedAt": "2026-12-19T17:41:59.504Z"
+    },
+    {
+      "country": "spain",
+      "key": "movistar",
+      "list": "movie",
+      "source": "justwatch",
+      "updatedAt": "2026-12-19T17:41:59.504Z"
+    },
+    {
+      "country": "spain",
+      "key": "movistar",
       "list": "series",
       "source": "justwatch",
       "updatedAt": "2026-12-19T17:41:59.504Z"
@@ -45,154 +157,42 @@
     },
     {
       "country": "spain",
-      "key": "netflix",
-      "list": "movie",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "spain",
-      "key": "netflix",
-      "list": "series",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "spain",
-      "key": "prime",
-      "list": "movie",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "spain",
-      "key": "prime",
-      "list": "series",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "spain",
-      "key": "global",
-      "list": "movie",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "spain",
-      "key": "global",
-      "list": "series",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "spain",
-      "key": "apple",
-      "list": "movie",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "spain",
-      "key": "apple",
-      "list": "series",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "spain",
-      "key": "movistar",
-      "list": "movie",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "spain",
-      "key": "movistar",
-      "list": "series",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "united-states",
       "key": "hbo",
       "list": "movie",
       "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
+      "updatedAt": "2026-12-20T17:42:22.086Z"
     },
     {
-      "country": "united-states",
+      "country": "spain",
       "key": "hbo",
       "list": "series",
       "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
+      "updatedAt": "2026-12-20T17:42:22.086Z"
     },
     {
-      "country": "united-states",
+      "country": "spain",
       "key": "disney",
       "list": "movie",
       "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
+      "updatedAt": "2026-12-20T17:42:22.086Z"
     },
     {
-      "country": "united-states",
+      "country": "spain",
       "key": "disney",
       "list": "series",
       "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
+      "updatedAt": "2026-12-20T17:42:22.086Z"
     },
     {
-      "country": "united-states",
+      "country": "spain",
       "key": "netflix",
       "list": "movie",
       "source": "justwatch",
       "updatedAt": "2026-12-19T17:41:59.504Z"
     },
     {
-      "country": "united-states",
+      "country": "spain",
       "key": "netflix",
-      "list": "series",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "united-states",
-      "key": "prime",
-      "list": "movie",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "united-states",
-      "key": "prime",
-      "list": "series",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "united-states",
-      "key": "global",
-      "list": "movie",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "united-states",
-      "key": "global",
-      "list": "series",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "united-states",
-      "key": "apple",
-      "list": "movie",
-      "source": "justwatch",
-      "updatedAt": "2026-12-19T17:41:59.504Z"
-    },
-    {
-      "country": "united-states",
-      "key": "apple",
       "list": "series",
       "source": "justwatch",
       "updatedAt": "2026-12-19T17:41:59.504Z"
@@ -245,12 +245,46 @@
     }
   ],
   "combos": {
-    "spain": {
+    "united-states": {
+      "apple": [
+        "movie",
+        "series"
+      ],
+      "global": [
+        "movie",
+        "series"
+      ],
+      "prime": [
+        "movie",
+        "series"
+      ],
       "hbo": [
         "movie",
         "series"
       ],
       "disney": [
+        "movie",
+        "series"
+      ],
+      "netflix": [
+        "movie",
+        "series"
+      ]
+    },
+    "spain": {
+      "apple": [
+        "movie",
+        "series"
+      ],
+      "global": [
+        "movie",
+        "series"
+      ],
+      "prime": [
+        "movie",
+        "series"
+      ],
+      "movistar": [
         "movie",
         "series"
       ],
@@ -258,28 +292,6 @@
         "movie",
         "series"
       ],
-      "netflix": [
-        "movie",
-        "series"
-      ],
-      "prime": [
-        "movie",
-        "series"
-      ],
-      "global": [
-        "movie",
-        "series"
-      ],
-      "apple": [
-        "movie",
-        "series"
-      ],
-      "movistar": [
-        "movie",
-        "series"
-      ]
-    },
-    "united-states": {
       "hbo": [
         "movie",
         "series"
@@ -289,18 +301,6 @@
         "series"
       ],
       "netflix": [
-        "movie",
-        "series"
-      ],
-      "prime": [
-        "movie",
-        "series"
-      ],
-      "global": [
-        "movie",
-        "series"
-      ],
-      "apple": [
         "movie",
         "series"
       ]

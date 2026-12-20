@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "prime",
   "list": "series",
-  "date": "202612191924",
+  "date": "202612201941",
   "entries": [
     {
       "artworkVersion": 4,
@@ -51,7 +51,7 @@
       "id": "tt18224594",
       "name": "Blade Runner 2099",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "rating": 6.48,
+      "rating": 6.5,
       "year": 2026,
       "days": null,
       "trend": {
@@ -91,6 +91,34 @@
     },
     {
       "artworkVersion": 4,
+      "description": "La repentina muerte de su marido pone patas arriba la vida de Leigh Shaw (Elizabeth Olsen). A medida que comienza a investigar sobre él, descubre que hay muchos aspectos aspectos que desconocía... y que no eran, para nada, como se había imaginado mientras aún vivía.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sM3ebgixucDwuFDd0edxyhiPy7V.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ozCtci2PcSZ1wwjbh3A7qoaZI2n.png",
+      "director": [],
+      "cast": [
+        "Elizabeth Olsen",
+        "Janet McTeer",
+        "Jovan Adepo",
+        "Mamoudou Athie",
+        "Kelly Marie Tran"
+      ],
+      "rank": 4,
+      "id": "tt8000638",
+      "name": "Sorry for Your Loss",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eUtM5shJF0CZn3MhEMmdSxyHJ0W.jpg",
+      "rating": 6.8,
+      "year": 2018,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "genres": [
         "Drama",
         "Crimen"
@@ -102,12 +130,44 @@
         "Sophie Turner",
         "Frank Dillane"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt23541316",
       "name": "Joan",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x0l9OYTcwO2BvCZcFWEnAA8YEZ1.jpg",
       "rating": 6.673,
       "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Siga la primera misión humana a Marte, explorando los desafíos de dar los primeros pasos hacia la colonización interplanetaria. La historia se centra no solo en los astronautas, sino también en sus familias y seres queridos, así como en el equipo de tierra en la Tierra.",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/397S7bKYAVECpj7LDDef4yTm5ag.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kOLYRuDHGwa62EAvO1urQozZRrS.png",
+      "director": [],
+      "cast": [
+        "Sean Penn",
+        "Natascha McElhone",
+        "עודד פהר",
+        "Anna Jacoby-Heron",
+        "Hannah Ware",
+        "LisaGay Hamilton",
+        "Keiko Agena",
+        "James Ransone"
+      ],
+      "rank": 6,
+      "id": "tt7412482",
+      "name": "The First",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nSnlOGjeDWWVbDMjQTdYCtavvBv.jpg",
+      "rating": 5.839,
+      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -134,7 +194,7 @@
         "Tyroe Muhafidin",
         "Daniel Weyman"
       ],
-      "rank": 5,
+      "rank": 7,
       "id": "tt7631058",
       "name": "El Señor de los Anillos: Los Anillos de Poder",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
@@ -148,72 +208,63 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
+      "genres": [
+        "Action & Adventure",
+        "Familia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5rNWC2tOqDsvwq6sNHaNmCo39Ly.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5ty90Joo554sp34iZgmR44Ec7zd.png",
+      "director": [],
+      "cast": [
+        "Shahar Isaac",
+        "Elizabeth Tabish",
+        "Paras Patel",
+        "Noah James",
+        "George H. Xanthis",
+        "Joey Vahedi",
+        "Giavani Cairo",
+        "Jonathan Roumie"
+      ],
+      "rank": 8,
+      "id": "tt5622316",
+      "name": "The Chosen (Los elegidos)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
+      "rating": 8.874,
+      "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Serie que sigue la vida de Billy McBride, quien antes fue un abogado poderoso ahora es un abogado acabado y arruinado, que pasa más tiempo en el bar que en el juzgado. Un abogado brillante pero caído en desgracia que busca redención.  A lo largo de cuatro temporadas, se enfrenta en los tribunales a poderosas corporaciones, carteles e industrias intocables. Con la ayuda de un equipo peculiar, arriesga su vida para desenmascarar conspiraciones mortales y desafiar a un sistema legal corrupto. Es la lucha de David contra Goliat.",
       "genres": [
         "Crimen",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/vsOydwg5IEpR91VTTwdlAVHung8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2Aate4roFhXo2SDNawDEFABOh5E.png",
+      "background": "https://image.tmdb.org/t/p/w1280/fG61FvQRP71W46y43gw8u7iD1Sp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zW52DvNsp2FOuPc0q3ZnKeiTNNG.png",
       "director": [],
       "cast": [
-        "Sam Neill",
-        "Evan James Williams"
-      ],
-      "rank": 6,
-      "id": "tt13589004",
-      "name": "The Twelve",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mmhTRyNiAVGoTY8PU7cPobSI3pN.jpg",
-      "rating": 7.125,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "genres": [
-        "Documental"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1z7kALQnTLL3NOaF7nSRzRxczrc.jpg",
-      "director": [
-        "Michael Cove"
-      ],
-      "cast": [],
-      "rank": 8,
-      "id": "tt9394532",
-      "name": "Impossible Peace",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jxySroxIfgF4kaEAlBPbQcrHJr1.jpg",
-      "rating": 7,
-      "year": 2018,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fRnDTecf5kPfdPXYvVw7zd9ZJUE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nTevaZDpqiV5PGjdD781MgmxVeA.png",
-      "director": [],
-      "cast": [
-        "Damian Hardung",
-        "Harriet Herbig-Matten",
-        "Sonja Weißer",
-        "Fedja van Huêt"
+        "Billy Bob Thornton",
+        "Nina Arianda",
+        "Tania Raymonde",
+        "Diana Hopper",
+        "Bruce Dern",
+        "Brandon Scott",
+        "Geoffrey Arend",
+        "Clara Wong"
       ],
       "rank": 9,
-      "id": "tt27792190",
-      "name": "Maxton Hall: Un mundo entre nosotros",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-      "rating": 8.267,
-      "year": 2024,
+      "id": "tt4687880",
+      "name": "Goliat",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jyVxrzsuMT1pzOWdpzhRffuko83.jpg",
+      "rating": 7.593,
+      "year": 2016,
       "days": null,
       "trend": {
         "dir": "same",
@@ -222,30 +273,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El comandante James Reece quiere venganza, mientras investiga las misteriosas fuerzas que hay tras la muerte de todo su pelotón. Ya lejos de la estructura jerárquica del ejército, Reece aplica las lecciones que aprendió durante casi dos décadas de guerra para cazar a los responsables.",
+      "description": "Saturday Night Live es un show televisivo nocturno estadounidense, emitido en vivo, que revolucionó la televisión en los años 70 con su combinación de sketches, comedia, variedad, actores, músicos, e invitados especiales. Ha sido una cantera generadora de talentos muy fuerte de varios guinistas, actores, escritores, productores y cantantes. Creado por Lorne Michaels y desarrollado por Dick Ebersol, el programa fue estrenado por la cadena de televisión NBC. Durante más de 30 años, el programa ha presentado personajes locos, situaciones humorísticamente extrañas, parodias de los presidentes y políticos de turno, sarcásticas burlas a celebridades contemporáneas de la música y del cine, y shows musicales en vivo. Su reparto se compone de miembros repertorios, también conocidos como The Not Ready for Prime-Time Players (el nombre del reparto original del programa, que viene a significar «La Compañía No Apta para las Horas de Máxima Audiencia»), y nuevos miembros quienes se conocen como The Featured Players («La Compañía Destacada»).",
       "genres": [
-        "Action & Adventure",
-        "Drama"
+        "Comedia",
+        "News"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/eqLwFXX0R7U0crdgQcj0Rxjb9uc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pRDKGS4LEQChq08GXneiJkuG2O5.png",
+      "background": "https://image.tmdb.org/t/p/w1280/yYaxXMbobcB7PIM6XljZZk2x4FQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4KQ5l62J6hgOXYGFd0hrWDh4TBb.png",
       "director": [],
       "cast": [
-        "Chris Pratt",
-        "Constance Wu",
-        "Tom Hopper",
-        "Dar Salim",
-        "Ольга Куриленко",
-        "Yul Vazquez",
-        "Costa Ronin",
-        "Jeremy Bobb"
+        "Michael Che",
+        "Mikey Day",
+        "Andrew Dismukes",
+        "Marcello Hernández",
+        "James Austin Johnson",
+        "Colin Jost",
+        "Ashley Padilla",
+        "Sarah Sherman"
       ],
       "rank": 10,
-      "id": "tt11743610",
-      "name": "LA LISTA FINAL",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mrdpavkKMA5tySLaYk1UplTvQQp.jpg",
-      "rating": 8,
-      "year": 2022,
+      "id": "tt0072562",
+      "name": "Saturday Night Live",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
+      "rating": 6.9,
+      "year": 1975,
       "days": null,
       "trend": {
         "dir": "same",
@@ -254,5 +305,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-19T17:41:59.504Z"
+  "rankingUpdatedAt": "2026-12-20T17:42:22.086Z"
 }
