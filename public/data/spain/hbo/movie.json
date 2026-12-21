@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "hbo",
   "list": "movie",
-  "date": "202612201941",
+  "date": "202612212246",
   "entries": [
     {
       "artworkVersion": 4,
@@ -113,41 +113,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Marta y Antonio son una pareja que se separa tras lo que parece una discusión trivial. Marta (Alba Rohrwacher) reacciona a la ruptura encerrándose en sí misma. El único síntoma que no puede ignorar es su repentina falta de apetito. Mientras, Antonio (Elio Germano), un chef al alza, no consigue olvidarla a pesar de haber sido él quien terminó la relación.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/AjnySWm7IlujGTwnjfOa9vwuki3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pYOpDRcl2RTlzsLZJ7UfUAmlea7.png",
-      "runtime": "120 min",
-      "director": [
-        "Isabel Coixet"
-      ],
-      "cast": [
-        "Alba Rohrwacher",
-        "Elio Germano",
-        "Francesco Carril",
-        "Silvia D'Amico",
-        "Sarita Choudhury",
-        "Pietro Sparvoli",
-        "Matteo Carlomagno",
-        "Giuseppe Pestillo"
-      ],
-      "rank": 4,
-      "id": "tt35705184",
-      "name": "Tres adioses",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ooJChz3CumTevKFMd6fTETcmIm.jpg",
-      "rating": 7.097,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Después de que un misterioso fenómeno cósmico arranque Oak Street de su entorno suburbano y transporte a sus habitantes a un lugar desconocido, la familia Platt pronto descubre que su propia supervivencia depende de que permanezcan unidos mientras se orientan en un entorno que ya no reconocen.",
       "genres": [
         "Ciencia ficción",
@@ -170,11 +135,11 @@
         "Hudson Meek",
         "Anne Gee Byrd"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-      "rating": 6.934,
+      "rating": 6.93,
       "year": 2026,
       "days": null,
       "trend": {
@@ -184,33 +149,141 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
+      "description": "Una pareja, en los días previos a su boda, se enfrenta a una crisis cuando unas inesperadas revelaciones desbaratan lo que uno de ellos creía saber sobre el otro.",
       "genres": [
-        "Aventura",
-        "Fantasía"
+        "Romance",
+        "Comedia",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/unFarpNzmr8gKlvki8t7ELat2rs.png",
-      "runtime": "152 min",
+      "background": "https://image.tmdb.org/t/p/w1280/rw1WmxUvmbwRsbAX12m6toIg04j.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3fiYjPPJFtfBSdrwg25Mr9MXWUT.png",
+      "runtime": "105 min",
       "director": [
-        "Chris Columbus"
+        "Kristoffer Borgli"
       ],
       "cast": [
-        "Daniel Radcliffe",
-        "Rupert Grint",
-        "Emma Watson",
-        "Richard Harris",
+        "Zendaya",
+        "Robert Pattinson",
+        "Alana Haim",
+        "Mamoudou Athie",
+        "Hailey Benton Gates",
+        "Sydney Lemmon",
+        "Hannah Gross",
+        "Anna Baryshnikov"
+      ],
+      "rank": 5,
+      "id": "tt33071426",
+      "name": "El drama",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zgfBYGYCNcOZ51JDbr6tm45H8y0.jpg",
+      "rating": 6.915,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una mujer acepta un trabajo como ama de llaves en un rascacielos de Nueva York, sin conocer el historial de desapariciones del edificio. Pronto se da cuenta de que la comunidad está rodeada de misterio.",
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Terror"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/qnTdOizsXBzYu3uIbfhHSfE29TE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wZRGb8m28Da6mNIK6iFN158jSv2.png",
+      "runtime": "94 min",
+      "director": [
+        "Кирилл Соколов"
+      ],
+      "cast": [
+        "Zazie Beetz",
+        "Patricia Arquette",
+        "Myha'la",
+        "Paterson Joseph",
         "Tom Felton",
-        "Alan Rickman",
-        "Robbie Coltrane",
-        "Maggie Smith"
+        "Heather Graham",
+        "Willie Ludik",
+        "David Viviers"
       ],
       "rank": 6,
-      "id": "tt0241527",
-      "name": "Harry Potter y la piedra filosofal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
-      "rating": 7.903,
-      "year": 2001,
+      "id": "tt31728330",
+      "name": "Te van a matar",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9dEn8a12dqkQw48zxQhPcpQ7D5W.jpg",
+      "rating": 6.862,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Marta y Antonio son una pareja que se separa tras lo que parece una discusión trivial. Marta (Alba Rohrwacher) reacciona a la ruptura encerrándose en sí misma. El único síntoma que no puede ignorar es su repentina falta de apetito. Mientras, Antonio (Elio Germano), un chef al alza, no consigue olvidarla a pesar de haber sido él quien terminó la relación.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/AjnySWm7IlujGTwnjfOa9vwuki3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pYOpDRcl2RTlzsLZJ7UfUAmlea7.png",
+      "runtime": "120 min",
+      "director": [
+        "Isabel Coixet"
+      ],
+      "cast": [
+        "Alba Rohrwacher",
+        "Elio Germano",
+        "Francesco Carril",
+        "Silvia D'Amico",
+        "Sarita Choudhury",
+        "Pietro Sparvoli",
+        "Matteo Carlomagno",
+        "Giuseppe Pestillo"
+      ],
+      "rank": 7,
+      "id": "tt35705184",
+      "name": "Tres adioses",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ooJChz3CumTevKFMd6fTETcmIm.jpg",
+      "rating": 7.097,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Katniss Everdeen se encuentra en el Distrito 13 después de destrozar los Juegos para siempre. Bajo el liderazgo de la comandante Coin y el consejo de sus amigos más leales, Katniss extiende sus alas mientras lucha por salvar a Peeta Mellark y a una nación alentada por su valentía...",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rYsdoUqkltpKZQWwCWXf55csXvL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mQEeg4ExFeg5SQYn8OjFDkgc4Pa.png",
+      "runtime": "123 min",
+      "director": [
+        "Francis Lawrence"
+      ],
+      "cast": [
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Liam Hemsworth",
+        "Woody Harrelson",
+        "Elizabeth Banks",
+        "Julianne Moore",
+        "Philip Seymour Hoffman",
+        "Jeffrey Wright"
+      ],
+      "rank": 8,
+      "id": "tt1951265",
+      "name": "Los Juegos del Hambre: Sinsajo - Parte 1",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wfLsciidZamFPeOb4FD8ywk1Q9c.jpg",
+      "rating": 6.817,
+      "year": 2014,
       "days": null,
       "trend": {
         "dir": "same",
@@ -241,11 +314,11 @@
         "Robert Bobroczkyi",
         "Ember Ambrose"
       ],
-      "rank": 7,
+      "rank": 9,
       "id": "tt26657236",
       "name": "Backrooms",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
-      "rating": 6.971,
+      "rating": 6.972,
       "year": 2026,
       "days": null,
       "trend": {
@@ -277,7 +350,7 @@
         "Christopher Lee",
         "Sean Bean"
       ],
-      "rank": 8,
+      "rank": 10,
       "id": "tt0120737",
       "name": "El señor de los anillos: La comunidad del anillo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
@@ -288,80 +361,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una pareja, en los días previos a su boda, se enfrenta a una crisis cuando unas inesperadas revelaciones desbaratan lo que uno de ellos creía saber sobre el otro.",
-      "genres": [
-        "Romance",
-        "Comedia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rw1WmxUvmbwRsbAX12m6toIg04j.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3fiYjPPJFtfBSdrwg25Mr9MXWUT.png",
-      "runtime": "105 min",
-      "director": [
-        "Kristoffer Borgli"
-      ],
-      "cast": [
-        "Zendaya",
-        "Robert Pattinson",
-        "Alana Haim",
-        "Mamoudou Athie",
-        "Hailey Benton Gates",
-        "Sydney Lemmon",
-        "Hannah Gross",
-        "Anna Baryshnikov"
-      ],
-      "rank": 9,
-      "id": "tt33071426",
-      "name": "El drama",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zgfBYGYCNcOZ51JDbr6tm45H8y0.jpg",
-      "rating": 6.915,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Las hermanas Owens deben enfrentarse a la oscura maldición que amenaza con desintegrar a su familia de una vez por todas.",
-      "genres": [
-        "Romance",
-        "Fantasía",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wE6syT1vv6W24iLGfhR4kQHnIDN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kC8JdhdFJaMmqqpTLfzWHaPECKj.png",
-      "runtime": "130 min",
-      "director": [
-        "Susanne Bier"
-      ],
-      "cast": [
-        "Sandra Bullock",
-        "Nicole Kidman",
-        "Dianne Wiest",
-        "Stockard Channing",
-        "Joey King",
-        "Lee Pace",
-        "Maisie Williams",
-        "Xolo Maridueña"
-      ],
-      "rank": 10,
-      "id": "tt32588798",
-      "name": "Prácticamente magia 2",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xCXznyg1BOAKISMuduRJLtcAgCR.jpg",
-      "rating": 7.106,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-20T17:42:22.086Z"
+  "rankingUpdatedAt": "2026-12-21T21:40:37.31Z"
 }

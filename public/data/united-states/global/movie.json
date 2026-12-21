@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "global",
   "list": "movie",
-  "date": "202612201941",
+  "date": "202612212246",
   "entries": [
     {
       "artworkVersion": 4,
@@ -67,7 +67,7 @@
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-      "rating": 6.686,
+      "rating": 6.7,
       "year": 2003,
       "days": null,
       "trend": {
@@ -77,35 +77,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
+      "description": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
       "genres": [
-        "Animación",
-        "Ciencia ficción",
-        "Crimen",
-        "Misterio"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
-      "runtime": "120 min",
+      "background": "https://image.tmdb.org/t/p/w1280/8TNf3mbv4Wv9t6KMkxLUkCrB6SJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kAvaJtVk4mQl1CpKLPaST4votUT.png",
+      "runtime": "97 min",
       "director": [
-        "Brad Bird"
+        "Jeremiah S. Chechik"
       ],
       "cast": [
-        "Sam Rockwell",
-        "Scarlett Johansson",
-        "Tom Waits",
-        "Bobby Cannavale",
-        "Alan Tudyk",
-        "Matt Berry",
-        "Michelle Rodríguez",
-        "Michael Chernus"
+        "Chevy Chase",
+        "Beverly D'Angelo",
+        "Juliette Lewis",
+        "Johnny Galecki",
+        "John Randolph",
+        "Diane Ladd",
+        "E.G. Marshall",
+        "Doris Roberts"
       ],
       "rank": 3,
-      "id": "tt18270542",
-      "name": "Ray Gunn",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/beGZqhL2Eb3lmAMLBGOmXPRuUnc.jpg",
-      "rating": 7.9,
-      "year": 2026,
+      "id": "tt0097958",
+      "name": "¡Socorro! Ya es Navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
+      "rating": 7.23,
+      "year": 1989,
       "days": null,
       "trend": {
         "dir": "same",
@@ -139,7 +136,7 @@
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.484,
+      "rating": 7.485,
       "year": 1990,
       "days": null,
       "trend": {
@@ -171,7 +168,7 @@
         "Clint Howard",
         "Josh Ryan Evans"
       ],
-      "rank": 6,
+      "rank": 5,
       "id": "tt0170016",
       "name": "El Grinch",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
@@ -185,102 +182,35 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
+      "description": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
       "genres": [
-        "Comedia"
+        "Animación",
+        "Ciencia ficción",
+        "Crimen",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/8TNf3mbv4Wv9t6KMkxLUkCrB6SJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kAvaJtVk4mQl1CpKLPaST4votUT.png",
-      "runtime": "97 min",
+      "background": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
+      "runtime": "120 min",
       "director": [
-        "Jeremiah S. Chechik"
+        "Brad Bird"
       ],
       "cast": [
-        "Chevy Chase",
-        "Beverly D'Angelo",
-        "Juliette Lewis",
-        "Johnny Galecki",
-        "John Randolph",
-        "Diane Ladd",
-        "E.G. Marshall",
-        "Doris Roberts"
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits",
+        "Bobby Cannavale",
+        "Alan Tudyk",
+        "Matt Berry",
+        "Michelle Rodríguez",
+        "Michael Chernus"
       ],
-      "rank": 7,
-      "id": "tt0097958",
-      "name": "¡Socorro! Ya es Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-      "rating": 7.23,
-      "year": 1989,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
-      "genres": [
-        "Acción",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
-      "runtime": "131 min",
-      "director": [
-        "John McTiernan"
-      ],
-      "cast": [
-        "Bruce Willis",
-        "Alan Rickman",
-        "Александр Годунов",
-        "Bonnie Bedelia",
-        "Reginald VelJohnson",
-        "Paul Gleason",
-        "De'voreaux White",
-        "William Atherton"
-      ],
-      "rank": 8,
-      "id": "tt0095016",
-      "name": "Jungla de cristal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-      "rating": 7.819,
-      "year": 1988,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q1wWpsQ8rSfwstJsAh5NoodtpLI.png",
-      "runtime": "135 min",
-      "director": [
-        "Nancy Meyers"
-      ],
-      "cast": [
-        "Cameron Diaz",
-        "Kate Winslet",
-        "Jude Law",
-        "Jack Black",
-        "Eli Wallach",
-        "Edward Burns",
-        "Rufus Sewell",
-        "Miffy Englefield"
-      ],
-      "rank": 9,
-      "id": "tt0457939",
-      "name": "The Holiday (Vacaciones)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.1,
-      "year": 2006,
+      "rank": 6,
+      "id": "tt18270542",
+      "name": "Ray Gunn",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/beGZqhL2Eb3lmAMLBGOmXPRuUnc.jpg",
+      "rating": 7.9,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -311,12 +241,85 @@
         "Frank Faylen",
         "Ward Bond"
       ],
-      "rank": 10,
+      "rank": 7,
       "id": "tt0038650",
       "name": "¡Qué bello es vivir!",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
-      "rating": 8.279,
+      "rating": 8.28,
       "year": 1946,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Considerado uno de los mejores especiales para televisión sobre navidad de la historia, esta película de animación en stop-motion narra la historia de Rudolph, un reno con la nariz roja, creado por Robert May. En 1998, se hizo un remake (en animación tradicional) dirigido por William R. Kowalchuk.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Aventura",
+        "Fantasía",
+        "Película de TV"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zd3p7GKopxH4rIjGoDQ1ugalUtx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bw7uBFF7rU9j9nbtyyLAqu41FSI.png",
+      "runtime": "51 min",
+      "director": [
+        "Larry Roemer"
+      ],
+      "cast": [
+        "Burl Ives",
+        "Billie Mae Richards",
+        "Larry D. Mann",
+        "Paul Soles",
+        "Stan Francis",
+        "Alfie Scopp",
+        "Janis Orenstein",
+        "Paul Kligman"
+      ],
+      "rank": 8,
+      "id": "tt0058536",
+      "name": "Rudolph, el reno de la nariz roja",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6s0erSUB8FFIB3V9qF1CbNisH4g.jpg",
+      "rating": 7.4,
+      "year": 1964,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
+      "runtime": "131 min",
+      "director": [
+        "John McTiernan"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Alan Rickman",
+        "Александр Годунов",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson",
+        "Paul Gleason",
+        "De'voreaux White",
+        "William Atherton"
+      ],
+      "rank": 10,
+      "id": "tt0095016",
+      "name": "Jungla de cristal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+      "rating": 7.82,
+      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -325,5 +328,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-20T17:42:22.086Z"
+  "rankingUpdatedAt": "2026-12-21T21:40:37.31Z"
 }

@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "series",
-  "date": "202612191924",
+  "date": "202612212246",
   "entries": [
     {
       "artworkVersion": 4,
@@ -56,39 +56,7 @@
       "id": "tt38483587",
       "name": "Génesis",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
-      "rating": 6.563,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El asesinato de su hija sume a Patsy y John Ramsey en el duelo y el escrutinio público. Mientras, los errores, las disputas y el acoso mediático lastran la investigación.",
-      "genres": [
-        "Drama",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/7nT7epZZjHwfy863HhVJH2c0IoI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tsEOVmkWkBs8tU6m6du9TcICaMd.png",
-      "director": [],
-      "cast": [
-        "Melissa McCarthy",
-        "Clive Owen",
-        "Emily Mitchell",
-        "Garrett Hedlund",
-        "Alison Pill",
-        "Shea Whigham",
-        "Owen Teague",
-        "Clifton Collins Jr."
-      ],
-      "rank": 3,
-      "id": "tt31614143",
-      "name": "El asesinato de JonBenét Ramsey",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bKS2r1QxG3X7rOK9btOEKQhKx8w.jpg",
-      "rating": 7.313,
+      "rating": 6.6,
       "year": 2026,
       "days": null,
       "trend": {
@@ -106,7 +74,7 @@
       "logo": "https://image.tmdb.org/t/p/w500/96clzkXNdugz3mkZ9qAZkW7dCMI.png",
       "director": [],
       "cast": [],
-      "rank": 4,
+      "rank": 3,
       "id": "tt43659288",
       "name": "Más allá de la sociedad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mI0LygMjn0ke4tZi3kpgJiqaxGW.jpg",
@@ -120,29 +88,61 @@
     },
     {
       "artworkVersion": 4,
-      "description": "María, una mujer andaluza dedicada a cuidar de su familia desde que murió su padre, decide sacrificarse por los suyos y acepta casarse con un terrateniente manchego que viene a su pueblo buscando esposa, a cambio de asegurarse el bienestar y el futuro de su madre y hermanos.",
+      "description": "Inspirado por las aventuras de Arsène Lupin, el ladrón de guante blanco Assane Diop se propone vengar la injusticia sufrida por su padre a manos de una familia rica.",
       "genres": [
-        "Drama"
+        "Crimen",
+        "Drama",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hw3B0x3oNybeaJKZoJdlgELQFsW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eCotkjUUBpwn52OhWB8Ztshyhrw.png",
+      "background": "https://image.tmdb.org/t/p/w1280/aY7zv2pfk9H0QxaaL3PBjvalbKQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o01qTKBWHyYmXDaszRoDoKyA4Is.png",
       "director": [],
       "cast": [
-        "Megan Montaner",
-        "Rodolfo Sancho",
-        "Silvia Abascal",
-        "Ginés García Millán",
-        "José Pastor",
-        "Itziar Miranda",
-        "Clara Garrido",
-        "Germán Alcarazu"
+        "Omar Sy",
+        "Ludivine Sagnier",
+        "Antoine Gouy",
+        "Soufiane Guerrab",
+        "Shirine Boutella",
+        "Théo Christine",
+        "Laïka Blanc-Francard"
+      ],
+      "rank": 4,
+      "id": "tt2531336",
+      "name": "Lupin",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg",
+      "rating": 7.68,
+      "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando asesinan a su amante, una espía que lleva una doble vida como la esposa de un político acude a un viejo amigo para descubrir la verdad y vengarse.",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Misterio",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/hP5pMJfxbY9p72LgEY6j9qGidtE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/72KLqnmblntpDJ0GvvNiIzFgTD2.png",
+      "director": [],
+      "cast": [
+        "Keira Knightley",
+        "Ben Whishaw",
+        "Sarah Lancashire",
+        "Andrew Buchan",
+        "Ella Lily Hyland"
       ],
       "rank": 5,
-      "id": "tt21994560",
-      "name": "Entre tierras",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9CoArNRTXUxiaGvR8CUX59jRB6k.jpg",
-      "rating": 7.2,
-      "year": 2023,
+      "id": "tt27995113",
+      "name": "Palomas negras",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
+      "rating": 7.073,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -184,38 +184,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando Eddie hereda la finca de su aristocrática familia, descubre que alberga una enorme plantación de marihuana... y que sus propietarios no piensan marcharse.",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4wqf7y9Q6Qfia3wJh83kEt0JRb0.png",
-      "director": [],
-      "cast": [
-        "Theo James",
-        "Kaya Scodelario",
-        "Daniel Ings",
-        "Joely Richardson",
-        "Vinnie Jones",
-        "Giancarlo Esposito",
-        "Benedetta Porcaroli"
-      ],
-      "rank": 7,
-      "id": "tt13210838",
-      "name": "The Gentlemen: La serie",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ia3jqovfKDRlIwbXjiWY6mKUA18.jpg",
-      "rating": 7.878,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
       "genres": [
         "Action & Adventure",
@@ -234,11 +202,11 @@
         "Tamara Smart",
         "Levi Chrisopulos"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt12324366",
       "name": "Percy Jackson y los dioses del Olimpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-      "rating": 7.288,
+      "rating": 7.289,
       "year": 2023,
       "days": null,
       "trend": {
@@ -248,30 +216,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Samantha y Jay se olvidan de la precaución cuando convierten su finca recién heredada en un alojamiento y desayuno. Llámalo planes extraviados. El lugar no solo se está desmoronando, sino que también está habitado por espíritus de residentes anteriores, a quienes solo Samantha puede ver y escuchar.",
+      "description": "El asesinato de su hija sume a Patsy y John Ramsey en el duelo y el escrutinio público. Mientras, los errores, las disputas y el acoso mediático lastran la investigación.",
       "genres": [
-        "Comedia",
-        "Sci-Fi & Fantasy"
+        "Drama",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/eUnYLiU9Nzy1116hiBRFvoy0ATf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9FpgF3S5QrbQWMGMHQZAVPVUC2I.png",
+      "background": "https://image.tmdb.org/t/p/w1280/7nT7epZZjHwfy863HhVJH2c0IoI.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tsEOVmkWkBs8tU6m6du9TcICaMd.png",
       "director": [],
       "cast": [
-        "Rose McIver",
-        "Utkarsh Ambudkar",
-        "Brandon Scott Jones",
-        "Danielle Pinnock",
-        "Richie Moriarty",
-        "Asher Grodman",
-        "Rebecca Wisocky",
-        "Sheila Carrasco"
+        "Melissa McCarthy",
+        "Clive Owen",
+        "Emily Mitchell",
+        "Garrett Hedlund",
+        "Alison Pill",
+        "Shea Whigham",
+        "Owen Teague",
+        "Clifton Collins Jr."
       ],
-      "rank": 9,
-      "id": "tt11379026",
-      "name": "Fantasmas (US)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kFiJUxYDuFzvnVoWuTcapGgSJ0y.jpg",
-      "rating": 8.119,
-      "year": 2021,
+      "rank": 8,
+      "id": "tt31614143",
+      "name": "El asesinato de JonBenét Ramsey",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bKS2r1QxG3X7rOK9btOEKQhKx8w.jpg",
+      "rating": 7.327,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -280,28 +248,62 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando asesinan a su amante, una espía que lleva una doble vida como la esposa de un político acude a un viejo amigo para descubrir la verdad y vengarse.",
+      "description": "En el tranquilo pueblo de Pazos, Aniceto y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo, lo que le lleva al hospital a luchar por su vida. Elías, un sargento de la Guardia Civil, está convencido de que Aniceto es el autor del crimen.",
       "genres": [
-        "Action & Adventure",
         "Drama",
-        "Misterio",
-        "Crimen"
+        "Crimen",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hP5pMJfxbY9p72LgEY6j9qGidtE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/72KLqnmblntpDJ0GvvNiIzFgTD2.png",
+      "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/93KTDcYWWcDmzayWig9qPKq5J9z.png",
       "director": [],
       "cast": [
-        "Keira Knightley",
-        "Ben Whishaw",
-        "Sarah Lancashire",
-        "Andrew Buchan",
-        "Ella Lily Hyland"
+        "Tristán Ulloa",
+        "Carlos Blanco",
+        "Fer Fraga",
+        "Miguel Borines",
+        "Marta Nieto",
+        "Verónica Sánchez",
+        "Fernando Guillén Cuervo",
+        "Nacho Fresneda"
+      ],
+      "rank": 9,
+      "id": "tt38707741",
+      "name": "El crimen de Pazos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nCUdwl7cOOC6sAFgQQghhAK3kSO.jpg",
+      "rating": 6.264,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando Eddie hereda la finca de su aristocrática familia, descubre que alberga una enorme plantación de marihuana... y que sus propietarios no piensan marcharse.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4wqf7y9Q6Qfia3wJh83kEt0JRb0.png",
+      "director": [],
+      "cast": [
+        "Theo James",
+        "Kaya Scodelario",
+        "Daniel Ings",
+        "Joely Richardson",
+        "Vinnie Jones",
+        "Giancarlo Esposito",
+        "Benedetta Porcaroli"
       ],
       "rank": 10,
-      "id": "tt27995113",
-      "name": "Palomas negras",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
-      "rating": 7.069,
+      "id": "tt13210838",
+      "name": "The Gentlemen: La serie",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ia3jqovfKDRlIwbXjiWY6mKUA18.jpg",
+      "rating": 7.878,
       "year": 2024,
       "days": null,
       "trend": {
@@ -311,5 +313,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-19T17:41:59.504Z"
+  "rankingUpdatedAt": "2026-12-21T21:40:37.31Z"
 }

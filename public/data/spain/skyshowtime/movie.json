@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "skyshowtime",
   "list": "movie",
-  "date": "202612191924",
+  "date": "202612212246",
   "entries": [
     {
       "artworkVersion": 4,
@@ -41,6 +41,41 @@
     },
     {
       "artworkVersion": 4,
+      "description": "El viaje de Michael Jackson más allá de la música, desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta convertirse en una visionaria estrella cuya ambición creativa despertó un incansable afán por consagrarse como el mayor icono de la industria del entretenimiento.",
+      "genres": [
+        "Música",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wJHlHY0t6iBq6JRyCZNCH7cKzl1.png",
+      "runtime": "128 min",
+      "director": [
+        "Antoine Fuqua"
+      ],
+      "cast": [
+        "Jaafar Jackson",
+        "Colman Domingo",
+        "Nia Long",
+        "Juliano Valdi",
+        "KeiLyn Durrel Jones",
+        "Miles Teller",
+        "Larenz Tate",
+        "Laura Harrier"
+      ],
+      "rank": 2,
+      "id": "tt11378946",
+      "name": "Michael",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uK36ujoDXOfNiJ5Yp3raVprB51.jpg",
+      "rating": 8.523,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Descubre la poderosa historia de amor que inspiró la creación de Hamlet, la intemporal obra maestra de Shakespeare.  La historia de Agnes, la esposa de William Shakespeare, en su lucha por superar la tragedia familiar que irrumpe en su vida. Una historia con el telón de fondo de la creación de una de las más conocidas e importantes obras de Shakespeare, 'Hamlet'.",
       "genres": [
         "Drama",
@@ -62,12 +97,48 @@
         "Olivia Lynes",
         "Justine Mitchell"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt14905854",
       "name": "Hamnet",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qXF968t2LfHZJ8Zrq2NgMGNomnE.jpg",
-      "rating": 7.7,
+      "rating": 7.732,
       "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Concierto de Billie Eilish dirigido por Billie Eilish y James Cameron. Capturado durante su gira mundial con todas las entradas agotadas, ofrece una innovadora experiencia de concierto en la gran pantalla de una de las artistas más celebradas y exitosas de su generación.",
+      "genres": [
+        "Música",
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/omssu8qHikO7im78hKAgy7I7M6F.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4yWYKEApZcLj1lxntXdTIpJ7H8Q.png",
+      "runtime": "114 min",
+      "director": [
+        "James Cameron",
+        "Billie Eilish"
+      ],
+      "cast": [
+        "Billie Eilish",
+        "FINNEAS",
+        "Andrew Marshall",
+        "Solomon Smith",
+        "Abraham Nouri",
+        "Tom Crouch",
+        "Jane Horner",
+        "Ava Horner"
+      ],
+      "rank": 4,
+      "id": "tt39018643",
+      "name": "Billie Eilish - Hit Me Hard and Soft: The Tour (en 3D)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8aCrzKY3cwkpS4T72BvcGyuaaX4.jpg",
+      "rating": 8.41,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -98,7 +169,7 @@
         "Clint Howard",
         "Josh Ryan Evans"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt0170016",
       "name": "El Grinch",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
@@ -112,177 +183,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras cuatro años de abandono del complejo turístico Jurassic World, la isla Nublar sólo está habitada por los dinosaurios supervivientes. Cuando el volcán inactivo de la isla comienza a cobrar vida, Owen y Claire montan una campaña para rescatar a los dinosaurios restantes en la isla.",
-      "genres": [
-        "Aventura",
-        "Ciencia ficción",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/3s9O5af2xWKWR5JzP2iJZpZeQQg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/p3p1L8acukXzeE1kEMNxG44WZHf.png",
-      "runtime": "128 min",
-      "director": [
-        "J. A. Bayona"
-      ],
-      "cast": [
-        "Chris Pratt",
-        "Bryce Dallas Howard",
-        "Rafe Spall",
-        "Justice Smith",
-        "Daniella Pineda",
-        "James Cromwell",
-        "Toby Jones",
-        "Ted Levine"
-      ],
-      "rank": 4,
-      "id": "tt4881806",
-      "name": "Jurassic World: El reino caído",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yHa2I7qxZvZUASLHrIR8vQLmZ4B.jpg",
-      "rating": 6.516,
-      "year": 2018,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cinco años después de los eventos de \"Dominion\", la ecología del planeta ha demostrado ser insoportable para los dinosaurios, donde los pocos que quedan viven aislados en las regiones ecuatoriales. Zora Bennett es contratada para dirigir a un equipo de especialistas cuyo objetivo es conseguir el material genético de las tres criaturas más grandes, las cuales tienen en su ADN la clave para fabricar un medicamento que aportará grandes beneficios a la humanidad. Pero la operación se cruzará con una familia cuyo barco volcó y todos acabarán en una isla prohibida ocupada por dinosaurios de numerosas especies, donde tendrán que hacer lo imposible para sobrevivir.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/peAzdLKtT6VDWIfPQO9LJD1NCG4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aSdhD1eDGbWN0sd6IedxFBEY4cc.png",
-      "runtime": "133 min",
-      "director": [
-        "Gareth Edwards"
-      ],
-      "cast": [
-        "Scarlett Johansson",
-        "Mahershala Ali",
-        "Jonathan Bailey",
-        "Rupert Friend",
-        "Manuel García-Rulfo",
-        "Luna Blaise",
-        "David Iacono",
-        "Audrina Miranda"
-      ],
-      "rank": 5,
-      "id": "tt31036941",
-      "name": "Jurassic World: El renacer",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2sbGd7kDhMicDkT097FR9a2JyGU.jpg",
-      "rating": 6.232,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El viaje de Michael Jackson más allá de la música, desde el descubrimiento de su extraordinario talento como líder de los Jackson Five hasta convertirse en una visionaria estrella cuya ambición creativa despertó un incansable afán por consagrarse como el mayor icono de la industria del entretenimiento.",
+      "description": "Rescata la figura del gran Elvis Presley, con imágenes de archivo y grabaciones nunca vistas del Rey del rock.",
       "genres": [
         "Música",
-        "Drama"
+        "Documental"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wJHlHY0t6iBq6JRyCZNCH7cKzl1.png",
-      "runtime": "128 min",
-      "director": [
-        "Antoine Fuqua"
-      ],
-      "cast": [
-        "Jaafar Jackson",
-        "Colman Domingo",
-        "Nia Long",
-        "Juliano Valdi",
-        "KeiLyn Durrel Jones",
-        "Miles Teller",
-        "Larenz Tate",
-        "Laura Harrier"
-      ],
-      "rank": 6,
-      "id": "tt11378946",
-      "name": "Michael",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uK36ujoDXOfNiJ5Yp3raVprB51.jpg",
-      "rating": 8.526,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ckzfDl27l5UThXy1GUO5G3PQmlq.png",
-      "runtime": "126 min",
-      "director": [
-        "Gus Van Sant"
-      ],
-      "cast": [
-        "Matt Damon",
-        "Robin Williams",
-        "Ben Affleck",
-        "Stellan Skarsgård",
-        "Minnie Driver",
-        "Casey Affleck",
-        "Cole Hauser",
-        "Vik Sahay"
-      ],
-      "rank": 7,
-      "id": "tt0119217",
-      "name": "El indomable Will Hunting",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
-      "rating": 8.171,
-      "year": 1997,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Secuela de 'Super Mario Bros: La película', basada en la saga 'Mario Galaxy'. Los hermanos Mario y Luigi y la princesa Peach emprenden una aventura hasta los confines del espacio y a través de la galaxia.",
-      "genres": [
-        "Familia",
-        "Comedia",
-        "Aventura",
-        "Fantasía",
-        "Animación"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Z2uDYXqJrlmePznQQJhL6d92Rq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6iBGJAaGKJ0xDhsnowxKDROLqyK.png",
+      "background": "https://image.tmdb.org/t/p/w1280/8x3xDTjVS2hlMmpZeMJEnqFbGDH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nNJe18Pv31q1M6gI6mtLU7CTWTr.png",
       "runtime": "98 min",
       "director": [
-        "Aaron Horvath",
-        "Michael Jelenic"
+        "Baz Luhrmann"
       ],
       "cast": [
-        "Chris Pratt",
-        "Charlie Day",
-        "Anya Taylor-Joy",
-        "Jack Black",
-        "Keegan-Michael Key",
-        "Benny Safdie",
-        "Donald Glover",
-        "Glen Powell"
+        "Elvis Presley",
+        "James Burton",
+        "John Wilkinson",
+        "Charlie Hodge",
+        "Jerry Scheff",
+        "Glen D. Hardin",
+        "Ronnie Tutt",
+        "Bono"
       ],
-      "rank": 8,
-      "id": "tt28650488",
-      "name": "Super Mario Galaxy la película",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg",
-      "rating": 8.143,
+      "rank": 6,
+      "id": "tt35003538",
+      "name": "EPiC: Elvis Presley in Concert",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/soWM6RbsfDcDVWLbTv1LOpml64M.jpg",
+      "rating": 8.152,
       "year": 2026,
       "days": null,
       "trend": {
@@ -292,35 +218,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En la escarpada isla de Mema, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se desmarca desafiando siglos de tradición cuando entabla amistad con Desdentao, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones y desafía los cimientos de la sociedad vikinga.",
+      "description": "La desbordante alegría de las fiestas de Nochebuena va a hacer que Frank Cross sufra unas visiones fantasmagóricas en esta divertida sátira de “Un Cuento de Navidad” de Charles Dickens. Cross, que ha hecho una carrera meteórica desde lo más recóndito del departamento de envíos de una cadena de TV hasta la presidencia, es tacaño, desagradable, ingrato, implacable y con un cruel sentido del humor, cualidades idóneas para un miserable de hoy en día. Antes de que la noche termine, será visitado por un desconcertante taxista neoyorquino del pasado, un hada del presente un tanto estrafalaria y, finalmente, un sádico, enorme y descabezado mensajero del futuro.",
       "genres": [
         "Fantasía",
-        "Familia",
-        "Acción",
-        "Aventura"
+        "Comedia",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/7HqLLVjdjhXS0Qoz1SgZofhkIpE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mgCsc0k8GvgRC97XITQ6GNPM2uB.png",
-      "runtime": "125 min",
+      "background": "https://image.tmdb.org/t/p/w1280/e1F28DgGBc7pRarStqqEAlPUXZG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dyHbJHoCbLiF7i26gaDH3kW5qMn.png",
+      "runtime": "101 min",
       "director": [
-        "Dean DeBlois"
+        "Richard Donner"
       ],
       "cast": [
-        "Mason Thames",
-        "Nico Parker",
-        "Gerard Butler",
-        "Nick Frost",
-        "Gabriel Howell",
-        "Julian Dennison",
-        "Bronwyn James",
-        "Harry Trevaldwyn"
+        "Bill Murray",
+        "Karen Allen",
+        "John Forsythe",
+        "John Glover",
+        "Bobcat Goldthwait",
+        "Robert Mitchum",
+        "David Johansen",
+        "Carol Kane"
       ],
-      "rank": 9,
-      "id": "tt26743210",
-      "name": "Cómo entrenar a tu dragón",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9Zr7ZyiMpgMhhxJQi1tQJp9LGho.jpg",
-      "rating": 7.913,
-      "year": 2025,
+      "rank": 7,
+      "id": "tt0096061",
+      "name": "Los fantasmas atacan al jefe",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vLMcnuYsNCWRlHARG8YNKhnNWJd.jpg",
+      "rating": 6.779,
+      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -329,35 +254,106 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Veintidós años después de lo ocurrido en Jurassic Park, la isla Nublar ha sido transformada en un parque temático, Jurassic Wold, con versiones «domesticadas» de algunos de los dinosaurios más conocidos. Cuando todo parece ir a la perfección y ser el negocio del siglo, un nuevo dinosaurio de especie todavía desconocida y que es mucho más inteligente de lo que se pensaba, comienza a causar estragos entre los visitantes del Parque.",
+      "description": "El veterano de la Guerra de Vietnam ahora cazador Llewellyn Moss descubre por casualidad una sangrienta escena en algún lugar de la frontera entre Texas y México, mientras estaba cazando algunos animales en el árido paisaje. Se trata de un negocio que se cerró mal entre contrabandistas de drogas y algunos hombres locales de la zona, provocando la muerte de varios de ellos. Además de los cuerpos y paquetes de heroína, Llewellyn descubre en una maleta algo más de dos millones de dólares. Cuando Llewellyn toma la maleta con el dinero, provoca una reacción en cadena de catastrófica violencia y una carrera sangrienta de los que quieren darle caza.",
       "genres": [
-        "Aventura",
-        "Ciencia ficción",
+        "Crimen",
         "Suspense",
-        "Acción"
+        "Western"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/dF6FjTZzRTENfB4R17HDN20jLT2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4IKkOzdAOz6LZWmPjEHlpufblYH.png",
-      "runtime": "124 min",
+      "background": "https://image.tmdb.org/t/p/w1280/kd9jFTTabg4xJpHDgxY0h8F9BzG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zlBQtRXKCGmyqcVMNFYLw1eLPfd.png",
+      "runtime": "122 min",
       "director": [
-        "Colin Trevorrow"
+        "Joel Coen",
+        "Ethan Coen"
       ],
       "cast": [
-        "Chris Pratt",
-        "Bryce Dallas Howard",
-        "Irrfan Khan",
-        "Vincent D'Onofrio",
-        "Ty Simpkins",
-        "Nick Robinson",
-        "Jake Johnson",
-        "Omar Sy"
+        "Javier Bardem",
+        "Tommy Lee Jones",
+        "Josh Brolin",
+        "Woody Harrelson",
+        "Kelly Macdonald",
+        "Garret Dillahunt",
+        "Tess Harper",
+        "Barry Corbin"
+      ],
+      "rank": 8,
+      "id": "tt0477348",
+      "name": "No es país para viejos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x9sQnOXhvec93L6cfWMGIx7BS4h.jpg",
+      "rating": 7.952,
+      "year": 2007,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Kaulder es un cazador de brujas que resulta inmortal tras recibir una maldición de la todopoderosa Reina Bruja. En el mundo actual sigue defendiendo a los humanos del mal que traen estos seres sobrenaturales. Belvial, un hechicero muy poderoso, es uno de sus mayores enemigos. Atormentado por la pérdida de su familia, Kaulder es además el último miembro de su casta de cazadores de brujas.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/g8DUZrgCfXRJ5CazfZ5X7qCWcvZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vzVwzsiAO6VYxE3j9TcZmeERgrr.png",
+      "runtime": "106 min",
+      "director": [
+        "Breck Eisner"
+      ],
+      "cast": [
+        "Vin Diesel",
+        "Rose Leslie",
+        "Elijah Wood",
+        "Ólafur Darri Ólafsson",
+        "Julie Engelbrecht",
+        "Michael Caine",
+        "Joseph Gilgun",
+        "Isaach de Bankolé"
+      ],
+      "rank": 9,
+      "id": "tt1618442",
+      "name": "El último cazador de brujas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7fwK5selQxZ7XVNBAPdewDjCfCp.jpg",
+      "rating": 6.032,
+      "year": 2015,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Don Vito Corleone, conocido dentro de los círculos del hampa como \"El Padrino\", es el patriarca de una de las cinco familias que ejercen el mando de la Cosa Nostra en Nueva York (Estados Unidos) durante la década de 1940. Don Corleone tiene cuatro hijos: una chica, Connie, y tres varones; Sonny, Michael y Fredo. Cuando Vito reclina intervenir en el negocio de estupefacientes, empieza una cruenta lucha de violentos episodios entre las distintas familias del crimen organizado.",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tmU7GeKVybMWFButWEGl2M4GeiP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lt5N7ZyGdBeEWGG7TKEFYvrBHvq.png",
+      "runtime": "175 min",
+      "director": [
+        "Francis Ford Coppola"
+      ],
+      "cast": [
+        "Marlon Brando",
+        "Al Pacino",
+        "James Caan",
+        "Robert Duvall",
+        "Richard S. Castellano",
+        "Diane Keaton",
+        "Talia Shire",
+        "Gianni Russo"
       ],
       "rank": 10,
-      "id": "tt0369610",
-      "name": "Jurassic World",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sOgfattHPWE5sWdVCGHQ08GEbaP.jpg",
-      "rating": 6.7,
-      "year": 2015,
+      "id": "tt0068646",
+      "name": "El padrino",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5HlLUsmsv60cZVTzVns9ICZD6zU.jpg",
+      "rating": 8.7,
+      "year": 1972,
       "days": null,
       "trend": {
         "dir": "same",
@@ -366,5 +362,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-19T17:41:59.504Z"
+  "rankingUpdatedAt": "2026-12-21T21:40:37.31Z"
 }

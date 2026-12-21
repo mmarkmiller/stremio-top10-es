@@ -2,8 +2,39 @@
   "country": "spain",
   "key": "hbo",
   "list": "series",
-  "date": "202612201941",
+  "date": "202612212246",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/srKD87uP0PHHYngJAQQl47WP5HC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2TBuHaVDNk3NieIrBbeskgeUurx.png",
+      "director": [],
+      "cast": [
+        "Carrie Coon",
+        "Morgan Spector",
+        "Louisa Jacobson",
+        "Denée Benton",
+        "Ben Ahlers",
+        "Ashlie Atkinson",
+        "Kelley Curran",
+        "Taissa Farmiga"
+      ],
+      "rank": 1,
+      "id": "tt4406178",
+      "name": "La edad dorada",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
+      "rating": 7.726,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Emma Cruz, una abogada tenaz, se hace cargo de un caso sin resolver sobre la desaparición de dos niñas en su ciudad natal hace veinte años. Atormentada por la trágica muerte de su hermana cuando eran niñas —de la que se culpa a sí misma—, se obsesiona con resolver el caso como una forma de superar su trauma. Pero los responsables de la desaparición de las niñas no se detendrán ante nada para mantener el pasado enterrado y evitar que la verdad salga a la luz.",
@@ -21,42 +52,11 @@
         "Ane Gabarain",
         "Eva Llorach"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt40225961",
       "name": "Infamia",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngq8DgkTahjjMM4UGbfmPIopjUX.jpg",
       "rating": 7.765,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Leo, propietario de un bar en Canal Street, y su vecino Clive, electricista con hijos adolescentes, ven cómo sus vidas se desmoronan en su barrio de Mánchester, donde desacuerdos menores se tornan peligrosos.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/mX5njTGmCl8QGgdoBWiSKmHEy23.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vr4Qfj87Tettu91HJDi2WJeGliU.png",
-      "director": [],
-      "cast": [
-        "Alan Cumming",
-        "David Morrissey",
-        "Elizabeth Berrington",
-        "Pooky Quesnel",
-        "Iz Hesketh",
-        "Paul Rhys",
-        "Jackson Connor",
-        "Joseph William Evans"
-      ],
-      "rank": 2,
-      "id": "tt35768911",
-      "name": "De puntillas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5glbR8QQUMMv3iAAtWvnhtc0yik.jpg",
-      "rating": 7.079,
       "year": 2026,
       "days": null,
       "trend": {
@@ -89,7 +89,7 @@
       "id": "tt9813792",
       "name": "From",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "rating": 8.483,
+      "rating": 8.482,
       "year": 2022,
       "days": null,
       "trend": {
@@ -99,144 +99,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?",
+      "description": "Leo, propietario de un bar en Canal Street, y su vecino Clive, electricista con hijos adolescentes, ven cómo sus vidas se desmoronan en su barrio de Mánchester, donde desacuerdos menores se tornan peligrosos.",
       "genres": [
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/srKD87uP0PHHYngJAQQl47WP5HC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2TBuHaVDNk3NieIrBbeskgeUurx.png",
+      "background": "https://image.tmdb.org/t/p/w1280/mX5njTGmCl8QGgdoBWiSKmHEy23.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vr4Qfj87Tettu91HJDi2WJeGliU.png",
       "director": [],
       "cast": [
-        "Carrie Coon",
-        "Morgan Spector",
-        "Louisa Jacobson",
-        "Denée Benton",
-        "Ben Ahlers",
-        "Ashlie Atkinson",
-        "Kelley Curran",
-        "Taissa Farmiga"
+        "Alan Cumming",
+        "David Morrissey",
+        "Elizabeth Berrington",
+        "Pooky Quesnel",
+        "Iz Hesketh",
+        "Paul Rhys",
+        "Jackson Connor",
+        "Joseph William Evans"
       ],
       "rank": 4,
-      "id": "tt4406178",
-      "name": "La edad dorada",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
-      "rating": 7.726,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Ruben se presenta en la boda de su hermano, que está separado, y actúa como catalizador para el renacimiento de los últimos 40 años de su relación.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ycvotLM16w7XWjpbBtbbo3zV38S.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kCn25N8mYOajoEF1VzqoYyYs8n4.png",
-      "director": [],
-      "cast": [
-        "Richard Gadd",
-        "Jamie Bell",
-        "Neve McIntosh"
-      ],
-      "rank": 5,
-      "id": "tt32767294",
-      "name": "Half Man",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jmh7wwer118rkQkOvdZrYc31sPP.jpg",
-      "rating": 7.962,
+      "id": "tt35768911",
+      "name": "De puntillas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5glbR8QQUMMv3iAAtWvnhtc0yik.jpg",
+      "rating": 7.109,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tres personas de mediana edad se enredan en un triángulo amoroso que conduce a la muerte prematura de una de ellas.",
-      "genres": [
-        "Drama",
-        "Comedia",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8mO4cYZI1X8sanR4u6f07FiQ8dC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tjnwKNS1pq3LPRlQDAR9nicuHTk.png",
-      "director": [],
-      "cast": [
-        "David Harbour",
-        "Jason Bateman",
-        "Linda Cardellini",
-        "Richard Jenkins",
-        "Joy Sunday",
-        "Arlan Ruf"
-      ],
-      "rank": 6,
-      "id": "tt34385331",
-      "name": "DTF St. Louis",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg",
-      "rating": 7.021,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En el barrio barcelonés del Raval, un restaurante centenario, Can Moscas, está a punto de caer a manos de un fondo de inversión.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wddfitFEskYIdbtN3bPss2ZFd2C.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pUXIPaHyGSwbcIfIqWsDsm8NYPb.png",
-      "director": [],
-      "cast": [
-        "Enric Auquer",
-        "Maria Rodríguez Soto",
-        "Quim Àvila Conde",
-        "Sergi López",
-        "Francesc Orella",
-        "Lluïsa Castell",
-        "Alba Guilera",
-        "Noor Ul Huda"
-      ],
-      "rank": 7,
-      "id": "tt35509002",
-      "name": "Ravalear",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xjsyBzXvR4b53yCodADzcLLAprs.jpg",
-      "rating": 8.591,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cormoran Strike es un veterano de guerra que se convierte en detective privado y trabaja en una pequeña oficina en la calle Denmark de Londres, a pesar de tener heridas psicológicas y físicas. La experiencia de Cormoran como investigador de la Sección de Investigación Especial es importante en la resolución de los casos que han eludido a la policía por algún tiempo. Contará con la ayuda de su asistente de confianza Robin Ellacott.",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fWhFqdQ4dTrz0pZRRx7hbYFyj1y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
-      "director": [],
-      "cast": [
-        "Tom Burke",
-        "Holliday Grainger"
-      ],
-      "rank": 8,
-      "id": "tt4276618",
-      "name": "Cormoran Strike (C.B. Strike)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg",
-      "rating": 7.3,
-      "year": 2017,
       "days": null,
       "trend": {
         "dir": "same",
@@ -266,11 +151,11 @@
         "Drew Cheek",
         "Olivia Williams"
       ],
-      "rank": 9,
+      "rank": 5,
       "id": "tt31842126",
       "name": "The Good Daughter",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
-      "rating": 7.58,
+      "rating": 7.6,
       "year": 2026,
       "days": null,
       "trend": {
@@ -280,31 +165,152 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Narra la historia de la familia Lyon a lo largo de quince años clave de la sociedad británica, repletos de convulsos cambios políticos, económicos y tecnológicos.",
+      "description": "Cormoran Strike es un veterano de guerra que se convierte en detective privado y trabaja en una pequeña oficina en la calle Denmark de Londres, a pesar de tener heridas psicológicas y físicas. La experiencia de Cormoran como investigador de la Sección de Investigación Especial es importante en la resolución de los casos que han eludido a la policía por algún tiempo. Contará con la ayuda de su asistente de confianza Robin Ellacott.",
       "genres": [
+        "Crimen",
         "Drama",
-        "War & Politics",
-        "Sci-Fi & Fantasy"
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/95DOsfIpXweztOlzGBU1bnePCIS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gFb6hGajDj4Qv7GIiidRTxgIFIk.png",
+      "background": "https://image.tmdb.org/t/p/w1280/fWhFqdQ4dTrz0pZRRx7hbYFyj1y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
       "director": [],
       "cast": [
-        "Emma Thompson",
-        "Anne Reid",
-        "Rory Kinnear",
-        "Jessica Hynes",
-        "Russell Tovey",
-        "Ruth Madeley",
-        "T'Nia Miller",
-        "Lydia West"
+        "Tom Burke",
+        "Holliday Grainger"
+      ],
+      "rank": 6,
+      "id": "tt4276618",
+      "name": "Cormoran Strike (C.B. Strike)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg",
+      "rating": 7.3,
+      "year": 2017,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tres personas de mediana edad se enredan en un triángulo amoroso que conduce a la muerte prematura de una de ellas.",
+      "genres": [
+        "Drama",
+        "Comedia",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8mO4cYZI1X8sanR4u6f07FiQ8dC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tjnwKNS1pq3LPRlQDAR9nicuHTk.png",
+      "director": [],
+      "cast": [
+        "David Harbour",
+        "Jason Bateman",
+        "Linda Cardellini",
+        "Richard Jenkins",
+        "Joy Sunday",
+        "Arlan Ruf"
+      ],
+      "rank": 7,
+      "id": "tt34385331",
+      "name": "DTF St. Louis",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg",
+      "rating": 7,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cinco mujeres al límite pronto sacarán a la justiciera que llevan dentro, dispuestas a todo ante situaciones límite como extorsión, opresión, engaño, exclusión o manipulación en un único universo compartido, contemporáneo, articulado alrededor de cinco conflictos que se desarrollarán como un efecto mariposa, uno como consecuencia del otro.",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ry8SRujfnDF21lpCx1Ap3Lrupuy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ykmJtWriULURXjB9wxD2nR3PVZ2.png",
+      "director": [],
+      "cast": [
+        "Claudia Salas",
+        "Ana Torrent",
+        "Maribel Verdú",
+        "Carmen Maura",
+        "María León",
+        "Cecilia Suárez",
+        "Ana Mena",
+        "Clara Sans"
+      ],
+      "rank": 8,
+      "id": "tt32327588",
+      "name": "Furia",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bT5Spwgz1bb6Ux4RSAPnfPcfWsm.jpg",
+      "rating": 6.6,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Ambientada 10.000 años antes de los acontecimientos de la novela Dune de 1965, la serie sigue a las hermanas Valya y Tula Harkonnen en su lucha contra las fuerzas que amenazan el futuro de la humanidad y en la creación de la legendaria secta conocida como las Bene Gesserit.",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Action & Adventure"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/2mj9C1wiIDFaxQXAfKYDfXvbeAz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7caxaGZ9FbJZ7o4Co9UEHxwOqwM.png",
+      "director": [],
+      "cast": [
+        "Emily Watson",
+        "Olivia Williams",
+        "Travis Fimmel",
+        "Jodhi May",
+        "Sarah-Sofie Boussnina",
+        "Chloe Lea",
+        "Chris Mason",
+        "Mark Strong"
+      ],
+      "rank": 9,
+      "id": "tt10466872",
+      "name": "Dune: La profecía",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg",
+      "rating": 7.224,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En el barrio barcelonés del Raval, un restaurante centenario, Can Moscas, está a punto de caer a manos de un fondo de inversión.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wddfitFEskYIdbtN3bPss2ZFd2C.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pUXIPaHyGSwbcIfIqWsDsm8NYPb.png",
+      "director": [],
+      "cast": [
+        "Enric Auquer",
+        "Maria Rodríguez Soto",
+        "Quim Àvila Conde",
+        "Sergi López",
+        "Francesc Orella",
+        "Lluïsa Castell",
+        "Alba Guilera",
+        "Noor Ul Huda"
       ],
       "rank": 10,
-      "id": "tt8694364",
-      "name": "Years and Years",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ofTCqVKLqyt1dPIs1ghnOkOQTxT.jpg",
-      "rating": 7.522,
-      "year": 2019,
+      "id": "tt35509002",
+      "name": "Ravalear",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xjsyBzXvR4b53yCodADzcLLAprs.jpg",
+      "rating": 8.591,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -313,5 +319,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-20T17:42:22.086Z"
+  "rankingUpdatedAt": "2026-12-21T21:40:37.31Z"
 }

@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "prime",
   "list": "series",
-  "date": "202612201941",
+  "date": "202612212246",
   "entries": [
     {
       "artworkVersion": 4,
@@ -119,55 +119,30 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Saturday Night Live es un show televisivo nocturno estadounidense, emitido en vivo, que revolucionó la televisión en los años 70 con su combinación de sketches, comedia, variedad, actores, músicos, e invitados especiales. Ha sido una cantera generadora de talentos muy fuerte de varios guinistas, actores, escritores, productores y cantantes. Creado por Lorne Michaels y desarrollado por Dick Ebersol, el programa fue estrenado por la cadena de televisión NBC. Durante más de 30 años, el programa ha presentado personajes locos, situaciones humorísticamente extrañas, parodias de los presidentes y políticos de turno, sarcásticas burlas a celebridades contemporáneas de la música y del cine, y shows musicales en vivo. Su reparto se compone de miembros repertorios, también conocidos como The Not Ready for Prime-Time Players (el nombre del reparto original del programa, que viene a significar «La Compañía No Apta para las Horas de Máxima Audiencia»), y nuevos miembros quienes se conocen como The Featured Players («La Compañía Destacada»).",
       "genres": [
-        "Drama",
-        "Crimen"
+        "Comedia",
+        "News"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/pvMdabTLJXvcjToTiVDp5kT81lH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/AohnOYfL24Sc9DiLI21fVqFrI72.png",
+      "background": "https://image.tmdb.org/t/p/w1280/yYaxXMbobcB7PIM6XljZZk2x4FQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4KQ5l62J6hgOXYGFd0hrWDh4TBb.png",
       "director": [],
       "cast": [
-        "Sophie Turner",
-        "Frank Dillane"
+        "Michael Che",
+        "Mikey Day",
+        "Andrew Dismukes",
+        "Marcello Hernández",
+        "James Austin Johnson",
+        "Colin Jost",
+        "Ashley Padilla",
+        "Sarah Sherman"
       ],
       "rank": 5,
-      "id": "tt23541316",
-      "name": "Joan",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x0l9OYTcwO2BvCZcFWEnAA8YEZ1.jpg",
-      "rating": 6.673,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Siga la primera misión humana a Marte, explorando los desafíos de dar los primeros pasos hacia la colonización interplanetaria. La historia se centra no solo en los astronautas, sino también en sus familias y seres queridos, así como en el equipo de tierra en la Tierra.",
-      "genres": [
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/397S7bKYAVECpj7LDDef4yTm5ag.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kOLYRuDHGwa62EAvO1urQozZRrS.png",
-      "director": [],
-      "cast": [
-        "Sean Penn",
-        "Natascha McElhone",
-        "עודד פהר",
-        "Anna Jacoby-Heron",
-        "Hannah Ware",
-        "LisaGay Hamilton",
-        "Keiko Agena",
-        "James Ransone"
-      ],
-      "rank": 6,
-      "id": "tt7412482",
-      "name": "The First",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nSnlOGjeDWWVbDMjQTdYCtavvBv.jpg",
-      "rating": 5.839,
-      "year": 2018,
+      "id": "tt0072562",
+      "name": "Saturday Night Live",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
+      "rating": 6.9,
+      "year": 1975,
       "days": null,
       "trend": {
         "dir": "same",
@@ -194,12 +169,37 @@
         "Tyroe Muhafidin",
         "Daniel Weyman"
       ],
-      "rank": 7,
+      "rank": 6,
       "id": "tt7631058",
       "name": "El Señor de los Anillos: Los Anillos de Poder",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-      "rating": 7.222,
+      "rating": 7.221,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/pvMdabTLJXvcjToTiVDp5kT81lH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/AohnOYfL24Sc9DiLI21fVqFrI72.png",
+      "director": [],
+      "cast": [
+        "Sophie Turner",
+        "Frank Dillane"
+      ],
+      "rank": 7,
+      "id": "tt23541316",
+      "name": "Joan",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x0l9OYTcwO2BvCZcFWEnAA8YEZ1.jpg",
+      "rating": 6.673,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -231,8 +231,38 @@
       "id": "tt5622316",
       "name": "The Chosen (Los elegidos)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
-      "rating": 8.874,
+      "rating": 8.9,
       "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando el exagente de la Policía Militar Jack Reacher es detenido por un asesinato que no ha cometido, se ve envuelto en una mortífera conspiración llena de policías corruptos, empresarios dudosos y políticos intrigantes. Armado solo con su ingenio, debe averiguar qué pasa en Margrave, Georgia. La primera temporada de Reacher se basa en Zona peligrosa, el superventas internacional de Lee Child.",
+      "genres": [
+        "Action & Adventure",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wrhLyiY7ksW0fQCqNpa52qiOAH8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2YkCVT6opPxKh2ogEqxVrCiFgsr.png",
+      "director": [],
+      "cast": [
+        "Alan Ritchson",
+        "Agnez Mo",
+        "Sydelle Noel",
+        "Anggun",
+        "Christopher Rodriguez Marquette",
+        "Kevin Corrigan"
+      ],
+      "rank": 9,
+      "id": "tt9288030",
+      "name": "Reacher",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6iuVqg86hJPwTWAO1TDWKLxjgn4.jpg",
+      "rating": 8.124,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -259,7 +289,7 @@
         "Geoffrey Arend",
         "Clara Wong"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt4687880",
       "name": "Goliat",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jyVxrzsuMT1pzOWdpzhRffuko83.jpg",
@@ -270,40 +300,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Saturday Night Live es un show televisivo nocturno estadounidense, emitido en vivo, que revolucionó la televisión en los años 70 con su combinación de sketches, comedia, variedad, actores, músicos, e invitados especiales. Ha sido una cantera generadora de talentos muy fuerte de varios guinistas, actores, escritores, productores y cantantes. Creado por Lorne Michaels y desarrollado por Dick Ebersol, el programa fue estrenado por la cadena de televisión NBC. Durante más de 30 años, el programa ha presentado personajes locos, situaciones humorísticamente extrañas, parodias de los presidentes y políticos de turno, sarcásticas burlas a celebridades contemporáneas de la música y del cine, y shows musicales en vivo. Su reparto se compone de miembros repertorios, también conocidos como The Not Ready for Prime-Time Players (el nombre del reparto original del programa, que viene a significar «La Compañía No Apta para las Horas de Máxima Audiencia»), y nuevos miembros quienes se conocen como The Featured Players («La Compañía Destacada»).",
-      "genres": [
-        "Comedia",
-        "News"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yYaxXMbobcB7PIM6XljZZk2x4FQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4KQ5l62J6hgOXYGFd0hrWDh4TBb.png",
-      "director": [],
-      "cast": [
-        "Michael Che",
-        "Mikey Day",
-        "Andrew Dismukes",
-        "Marcello Hernández",
-        "James Austin Johnson",
-        "Colin Jost",
-        "Ashley Padilla",
-        "Sarah Sherman"
-      ],
-      "rank": 10,
-      "id": "tt0072562",
-      "name": "Saturday Night Live",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
-      "rating": 6.9,
-      "year": 1975,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-20T17:42:22.086Z"
+  "rankingUpdatedAt": "2026-12-21T21:40:37.31Z"
 }
