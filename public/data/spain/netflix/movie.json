@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "movie",
-  "date": "202612212246",
+  "date": "202612222109",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,7 @@
       "id": "tt38973703",
       "name": "En nombre de otro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "rating": 7.9,
+      "rating": 7.879,
       "year": 2026,
       "days": null,
       "trend": {
@@ -84,7 +84,7 @@
         "Crimen",
         "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
       "runtime": "120 min",
       "director": [
@@ -103,8 +103,8 @@
       "rank": 3,
       "id": "tt18270542",
       "name": "Ray Gunn",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/beGZqhL2Eb3lmAMLBGOmXPRuUnc.jpg",
-      "rating": 7.9,
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+      "rating": 7.883,
       "year": 2026,
       "days": null,
       "trend": {
@@ -183,6 +183,106 @@
     },
     {
       "artworkVersion": 4,
+      "description": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sywwfvzUNcavsGyewi0vkbvLm8x.png",
+      "runtime": "103 min",
+      "director": [
+        "Jake Szymanski"
+      ],
+      "cast": [
+        "Cameron Diaz",
+        "Rhenzy Feliz",
+        "Danielle Brooks",
+        "Jessica Belkin",
+        "Ed O'Neill",
+        "John Higgins",
+        "Emma Pearson",
+        "Ben Schwartz"
+      ],
+      "rank": 6,
+      "id": "tt37593192",
+      "name": "Un mal día",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
+      "rating": 6.192,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En una atmósfera de cine negro y con imágenes en blanco y negro, dentro de una estación de tren cerrada, Lynch interpreta a un detective de homicidios que entrevista a un mono atormentado sospechoso de asesinato,  tal vez por amor apasionado a una gallina.",
+      "genres": [
+        "Comedia",
+        "Misterio",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/2M2I1vkStZMRoAyVnV4HmF23qLQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5SmzOkynHz2znK88YqGULKVCykv.png",
+      "runtime": "17 min",
+      "director": [
+        "David Lynch"
+      ],
+      "cast": [
+        "Jack Cruz",
+        "David Lynch",
+        "Emily Stofle",
+        "Toototabon"
+      ],
+      "rank": 7,
+      "id": "tt11644096",
+      "name": "WHAT DID JACK DO?",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/68FofMgclH1qCNXoL6foBqPfNFD.jpg",
+      "rating": 6.282,
+      "year": 2017,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xS0JpHjhYf2mxsWYvDKDYF8yw5M.png",
+      "runtime": "97 min",
+      "director": [
+        "Tasha Smith"
+      ],
+      "cast": [
+        "Taraji P. Henson",
+        "Joey Bada$$",
+        "Aunjanue Ellis-Taylor",
+        "Russell Hornsby",
+        "Tasha Smith",
+        "DeVon Franklin",
+        "Alexis Louder",
+        "Semaj Prather"
+      ],
+      "rank": 8,
+      "id": "tt38884617",
+      "name": "Dulce Destino",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
+      "rating": 7.864,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
       "genres": [
         "Drama",
@@ -205,11 +305,11 @@
         "Paul Dano",
         "Dylan Minnette"
       ],
-      "rank": 6,
+      "rank": 9,
       "id": "tt1392214",
       "name": "Prisioneros",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i6CcmOvJxBFH3mfhCHa3Njtelix.jpg",
-      "rating": 8.103,
+      "rating": 8.102,
       "year": 2013,
       "days": null,
       "trend": {
@@ -219,104 +319,25 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El agente Ethan Hunt continúa su misión de impedir que Gabriel controle el tecnológicamente omnipotente programa de IA conocido como La Entidad.",
+      "description": "Esta vez Orlando von Einsiedel pone la cámara sobre su familia. Después de que su hermano, diagnosticado con esquizofrenia y sufriendo depresión, se quitara la vida con 22 años, Orlando y sus hermanos enterraron el trauma. Una década después deciden hacer senderismo visitando los paisajes preferidos de Evelyn para reflexionar sobre la vida y la muerte.",
       "genres": [
-        "Acción",
-        "Suspense",
-        "Aventura"
+        "Documental"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xPNDRM50a58uvv1il2GVZrtWjkZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q7R1iTKFhYAevIj2ODUTPsFg4G8.png",
-      "runtime": "169 min",
+      "background": "https://image.tmdb.org/t/p/w1280/kQYYK1PaXQUOiOMKVHB0PMSuc9J.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9t2SmcXiruEggz4JNSjjlFucjtU.png",
+      "runtime": "95 min",
       "director": [
-        "Christopher McQuarrie"
+        "Orlando von Einsiedel"
       ],
       "cast": [
-        "Tom Cruise",
-        "Hayley Atwell",
-        "Ving Rhames",
-        "Simon Pegg",
-        "Esai Morales",
-        "Pom Klementieff",
-        "Henry Czerny",
-        "Holt McCallany"
-      ],
-      "rank": 7,
-      "id": "tt9603208",
-      "name": "Misión: Imposible - Sentencia final",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mKK7cVNg4mQmKl0Qry9fvr5AqP7.jpg",
-      "rating": 7.164,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un ex revolucionario, tras años apartado de la lucha, se ve obligado a volver a la acción para enfrentar a viejos enemigos en un ambiente cargado de tensión política, racismo y violencia militar... Adaptación modernizada de la novela 'Vineland', de Thomas Pynchon (1990), sobre los movimientos radicales de los años sesenta.",
-      "genres": [
-        "Suspense",
-        "Crimen",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/zpEWFNqoN8Qg1SzMMHmaGyOBTdW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qHtncEb6Zv9TXr40D2nn4xoy3ZI.png",
-      "runtime": "162 min",
-      "director": [
-        "Paul Thomas Anderson"
-      ],
-      "cast": [
-        "Leonardo DiCaprio",
-        "Sean Penn",
-        "Chase Infiniti",
-        "Benicio del Toro",
-        "Regina Hall",
-        "Teyana Taylor",
-        "Wood Harris",
-        "Tony Goldwyn"
-      ],
-      "rank": 8,
-      "id": "tt30144839",
-      "name": "Una batalla tras otra",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iZ1499F6hYxDxiqioy8oSUaxipG.jpg",
-      "rating": 7.343,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En esta comedia con Cameron Diaz, Joy, una madre soltera, lidia con uno de los peores y más locos días de su vida e intenta cumplir una pequeña promesa que le hizo a su hija.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sywwfvzUNcavsGyewi0vkbvLm8x.png",
-      "runtime": "103 min",
-      "director": [
-        "Jake Szymanski"
-      ],
-      "cast": [
-        "Cameron Diaz",
-        "Rhenzy Feliz",
-        "Danielle Brooks",
-        "Jessica Belkin",
-        "Ed O'Neill",
-        "John Higgins",
-        "Emma Pearson",
-        "Ben Schwartz"
+        "Orlando von Einsiedel"
       ],
       "rank": 10,
-      "id": "tt37593192",
-      "name": "Un mal día",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oOlxYEivMYwaTHVXF4hX1tkq3Vq.jpg",
-      "rating": 6.202,
-      "year": 2026,
+      "id": "tt8793990",
+      "name": "Evelyn",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ld7SRksFhlIEsM10xO4Q1oEnXEE.jpg",
+      "rating": 7.2,
+      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -325,5 +346,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-21T21:40:37.31Z"
+  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
 }

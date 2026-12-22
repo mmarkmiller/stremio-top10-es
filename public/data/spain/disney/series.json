@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "disney",
   "list": "series",
-  "date": "202612212246",
+  "date": "202612222109",
   "entries": [
     {
       "artworkVersion": 4,
@@ -27,40 +27,8 @@
       "id": "tt0922037",
       "name": "La que se avecina",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jTIK9JdLffUbRirQ6O29J4aAdOI.jpg",
-      "rating": 8.083,
+      "rating": 8.1,
       "year": 2007,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La adolescencia es la época de las primeras veces: las primeras borracheras, las primeras fiestas petting, el primer te quiero… Y el primer duelo. El nuevo curso del Zurbarán arranca marcado por la pérdida de una alumna, lo que lleva a la cooperativa de padres que ahora dirige el centro a tomar una decisión: crear un grupo de apoyo para los estudiantes. Así, ocho adolescentes muy diferentes acaban compartiendo un espacio en el que chocarán de lleno, pero donde también terminarán conociéndose a sí mismos y compartiendo sus ganas de vivir. Y de enamorarse.",
-      "genres": [
-        "Drama",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/z503WtGa6OtcXDdS2hl6Y1CtDWy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sGPMxtVkPE1P2sbrS5fRsigtNhO.png",
-      "director": [],
-      "cast": [
-        "Rocío Velayos",
-        "María Bernardeau",
-        "Biel Antón",
-        "Kiko Bena",
-        "Miguel Fernández",
-        "Itziar Miranda",
-        "Silma López",
-        "Esther Mejorada"
-      ],
-      "rank": 2,
-      "id": "tt32485172",
-      "name": "Física o química: La nueva generación",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kgn9UvDKpBNiVUDlksX4tk5rvXX.jpg",
-      "rating": 7.4,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -83,43 +51,12 @@
         "Martin Short",
         "Selena Gómez"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt11691774",
       "name": "Solo asesinatos en el edificio",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fOEiX00L6uw4GSYKD0JrxRr7Zrc.jpg",
-      "rating": 8.4,
+      "rating": 8.386,
       "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El inspector Leo Caldas y su nuevo ayudante Estévez se encargan de la investigación de la desaparición de Mónica Andrade, hija de un prestigioso cirujano de Vigo.",
-      "genres": [
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fbujjLUgnRRolcWeLS0o9T56SO2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/t1WxcLsslm0aw6PRD366Vn6JMTF.png",
-      "director": [],
-      "cast": [
-        "Javier Gutiérrez",
-        "Hovik Keuchkerian",
-        "María Pujalte",
-        "Antonio Mourelos",
-        "Alejandra Onieva",
-        "Miryam Gallego",
-        "Denís Gómez",
-        "Alejandro Jato"
-      ],
-      "rank": 4,
-      "id": "tt39000685",
-      "name": "Caldas: El último barco",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vwLbBGwSaSOCBrQPJesd4gocn3i.jpg",
-      "rating": 7.1,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -146,12 +83,164 @@
         "Orla Brady",
         "Henry Lewis"
       ],
-      "rank": 5,
+      "rank": 3,
       "id": "tt23112594",
       "name": "VisionQuest",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
-      "rating": 8.116,
+      "rating": 8.115,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La adolescencia es la época de las primeras veces: las primeras borracheras, las primeras fiestas petting, el primer te quiero… Y el primer duelo. El nuevo curso del Zurbarán arranca marcado por la pérdida de una alumna, lo que lleva a la cooperativa de padres que ahora dirige el centro a tomar una decisión: crear un grupo de apoyo para los estudiantes. Así, ocho adolescentes muy diferentes acaban compartiendo un espacio en el que chocarán de lleno, pero donde también terminarán conociéndose a sí mismos y compartiendo sus ganas de vivir. Y de enamorarse.",
+      "genres": [
+        "Drama",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/z503WtGa6OtcXDdS2hl6Y1CtDWy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sGPMxtVkPE1P2sbrS5fRsigtNhO.png",
+      "director": [],
+      "cast": [
+        "Rocío Velayos",
+        "María Bernardeau",
+        "Biel Antón",
+        "Kiko Bena",
+        "Miguel Fernández",
+        "Itziar Miranda",
+        "Silma López",
+        "Esther Mejorada"
+      ],
+      "rank": 4,
+      "id": "tt32485172",
+      "name": "Física o química: La nueva generación",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kgn9UvDKpBNiVUDlksX4tk5rvXX.jpg",
+      "rating": 7.4,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El inspector Leo Caldas y su nuevo ayudante Estévez se encargan de la investigación de la desaparición de Mónica Andrade, hija de un prestigioso cirujano de Vigo.",
+      "genres": [
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fbujjLUgnRRolcWeLS0o9T56SO2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/t1WxcLsslm0aw6PRD366Vn6JMTF.png",
+      "director": [],
+      "cast": [
+        "Javier Gutiérrez",
+        "Hovik Keuchkerian",
+        "María Pujalte",
+        "Antonio Mourelos",
+        "Alejandra Onieva",
+        "Miryam Gallego",
+        "Denís Gómez",
+        "Alejandro Jato"
+      ],
+      "rank": 5,
+      "id": "tt39000685",
+      "name": "Caldas: El último barco",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vwLbBGwSaSOCBrQPJesd4gocn3i.jpg",
+      "rating": 7.1,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Dinero. Amor. Tragedia. Engaño. De la mano de la productora ejecutiva Elizabeth Meriwether, \"The Dropout: Auge y caída de Elizabeth Holmes\" es la historia de Elizabeth Holmes y Theranos, una increíble historia de ambición y fama que salió tremendamente mal. ¿Cómo la mujer multimillonaria más joven del mundo lo perdió todo en un abrir y cerrar de ojos?",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/969nC6k30OnMLCWyaa0d2FO0uTc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8k8UY9XK4tts5VfijEsf7uVrNvu.png",
+      "director": [],
+      "cast": [
+        "Amanda Seyfried",
+        "Naveen Andrews"
+      ],
+      "rank": 6,
+      "id": "tt10166622",
+      "name": "The Dropout: Auge y caída de Elizabeth Holmes",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qh325jz8pfSMbW88lzeg1Ikb7JK.jpg",
+      "rating": 7.394,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Se centra en las vidas y las carreras de los que reciben las llamadas de emergencia: policías, paramédicos, bomberos, gente que arriesga su vida para salvar a otros.",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Action & Adventure"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/d8dunoo0lp2bw0R2Uea5yXy1URs.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/roX3IG6dRnodf7mkdT2JWKrtW8H.png",
+      "director": [],
+      "cast": [
+        "Angela Bassett",
+        "Jennifer Love Hewitt",
+        "Oliver Stark",
+        "Aisha Hinds",
+        "Kenneth Choi",
+        "Ryan Guzman",
+        "Corinne Massiah",
+        "Gavin McHugh"
+      ],
+      "rank": 7,
+      "id": "tt7235466",
+      "name": "9-1-1",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/n3IbaTXhPsnP68I5wsoKe7vchgS.jpg",
+      "rating": 8.218,
+      "year": 2018,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hospital Grace de Seattle, el programa de prácticas más duro de la Facultad de Medicina de Harvard. Y ella lo va a comprobar. Pero no estará sola. Un elenco de compañeros de promoción tendrán que superar la misma prueba. Ahora están en el mundo real, son doctores del hospital. Y en un mundo donde la experiencia en el trabajo puede ser un factor de vida o muerte, todos ellos tendrán que lidiar con los altibajos de sus vidas personales.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nmg2lY4QuyXQrAnrC2lRblK5rT6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/diEU9IVkTyPrSUQdBDZcpEWu3gi.png",
+      "director": [],
+      "cast": [
+        "Ellen Pompeo",
+        "Chandra Wilson",
+        "James Pickens Jr.",
+        "Caterina Scorsone",
+        "Camilla Luddington",
+        "Jason George",
+        "Chris Carmack",
+        "Anthony Hill"
+      ],
+      "rank": 8,
+      "id": "tt0413573",
+      "name": "Anatomía de Grey",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qn9yYUX73MqHRoivOiq1sAhcdbG.jpg",
+      "rating": 8.196,
+      "year": 2005,
       "days": null,
       "trend": {
         "dir": "same",
@@ -174,11 +263,11 @@
         "Scoot McNairy",
         "Quincy Tyler Bernstine"
       ],
-      "rank": 6,
+      "rank": 9,
       "id": "tt36303968",
       "name": "Furious",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xnxxrEKtBaIcI1ewq50pLkOMU6u.jpg",
-      "rating": 7.508,
+      "rating": 7.516,
       "year": 2026,
       "days": null,
       "trend": {
@@ -188,118 +277,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Drama",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/nI8uQAU8KFXYIIRz6jdL0pmC3eL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/j3mAw57sf2zI0RzBdcm2M9CEF1e.png",
-      "director": [],
-      "cast": [
-        "Walker Scobell",
-        "Leah Sava Jeffries",
-        "Aryan Simhadri",
-        "Charlie Bushnell",
-        "Tamara Smart",
-        "Levi Chrisopulos"
-      ],
-      "rank": 7,
-      "id": "tt12324366",
-      "name": "Percy Jackson y los dioses del Olimpo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-      "rating": 7.289,
-      "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Dinero. Amor. Tragedia. Engaño. De la mano de la productora ejecutiva Elizabeth Meriwether, \"The Dropout: Auge y caída de Elizabeth Holmes\" es la historia de Elizabeth Holmes y Theranos, una increíble historia de ambición y fama que salió tremendamente mal. ¿Cómo la mujer multimillonaria más joven del mundo lo perdió todo en un abrir y cerrar de ojos?",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/969nC6k30OnMLCWyaa0d2FO0uTc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8k8UY9XK4tts5VfijEsf7uVrNvu.png",
-      "director": [],
-      "cast": [
-        "Amanda Seyfried",
-        "Naveen Andrews"
-      ],
-      "rank": 8,
-      "id": "tt10166622",
-      "name": "The Dropout: Auge y caída de Elizabeth Holmes",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qh325jz8pfSMbW88lzeg1Ikb7JK.jpg",
-      "rating": 7.393,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Loki es llevado ante la misteriosa organización llamada AVT (Autoridad de Variación Temporal) después de los acontecimientos  ocurridos en  \"Avengers: Endgame (2019)\" y  se le da a elegir  enfrentarse a ser borrado de la existencia debido a que es una \"variante de tiempo\" o ayudar a arreglar la línea de tiempo y detener una amenaza mayor.",
+      "description": "Sigue a los heroicos socorristas, así como a su saga familiar de poder y glamour, en una de las ciudades más diversas y dinámicas de Estados Unidos: Nashville, Tennessee.",
       "genres": [
         "Drama",
-        "Sci-Fi & Fantasy"
+        "Action & Adventure"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/Afp8OhiO0Ajb3NPoCBvfu2pqaeO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6yb7XUr6l7ctCwf8OJ9NN5brQ53.png",
+      "background": "https://image.tmdb.org/t/p/w1280/fL9BDIr8TdONqRxgRRV69nSUOLn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/afEZuBUbQS1ujZl1q43mR2xGn42.png",
       "director": [],
       "cast": [
-        "Tom Hiddleston",
-        "Sophia Di Martino",
-        "Wunmi Mosaku",
-        "Eugene Cordero",
-        "Ke Huy Quan",
-        "Owen Wilson"
-      ],
-      "rank": 9,
-      "id": "tt9140554",
-      "name": "Loki",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mLNTzVTF6lREjMWYaCVrhdvnF3C.jpg",
-      "rating": 8.184,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece.",
-      "genres": [
-        "Action & Adventure",
-        "Comedia",
-        "Animación"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4Mt7WHox67uJ1yErwTBFcV8KWgG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9gpPRqhgPzxdhvgixODD8ox2JkS.png",
-      "director": [],
-      "cast": [
-        "Mayumi Tanaka",
-        "Kazuya Nakai",
-        "Akemi Okamura",
-        "Kappei Yamaguchi",
-        "Hiroaki Hirata",
-        "Ikue Otani",
-        "Yuriko Yamaguchi",
-        "Kazuki Yao"
+        "Chris O'Donnell",
+        "Jessica Capshaw",
+        "Kimberly Williams-Paisley",
+        "LeAnn Rimes",
+        "Michael Provost",
+        "Juani Feliz",
+        "Hailey Kilgore",
+        "Hunter McVey"
       ],
       "rank": 10,
-      "id": "tt0388629",
-      "name": "One Piece",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/revXibqFO4JrwmLe34MKth1GVrd.jpg",
-      "rating": 8.754,
-      "year": 1999,
+      "id": "tt33550053",
+      "name": "9-1-1: Nashville",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/63JFLM8L8H1Jlp62kZGPvSKc50j.jpg",
+      "rating": 7.9,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -308,5 +309,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-21T21:40:37.31Z"
+  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
 }

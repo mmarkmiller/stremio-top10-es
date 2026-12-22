@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "global",
   "list": "movie",
-  "date": "202612212246",
+  "date": "202612222109",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,7 @@
       "id": "tt38973703",
       "name": "En nombre de otro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "rating": 7.9,
+      "rating": 7.879,
       "year": 2026,
       "days": null,
       "trend": {
@@ -84,7 +84,7 @@
         "Crimen",
         "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
       "runtime": "120 min",
       "director": [
@@ -103,8 +103,8 @@
       "rank": 3,
       "id": "tt18270542",
       "name": "Ray Gunn",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/beGZqhL2Eb3lmAMLBGOmXPRuUnc.jpg",
-      "rating": 7.9,
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+      "rating": 7.883,
       "year": 2026,
       "days": null,
       "trend": {
@@ -149,6 +149,42 @@
     },
     {
       "artworkVersion": 4,
+      "description": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
+      "genres": [
+        "Drama",
+        "Familia",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ceuo16lDGl8uugle3qfVuVNYgvf.png",
+      "runtime": "129 min",
+      "director": [
+        "Frank Capra"
+      ],
+      "cast": [
+        "James Stewart",
+        "Donna Reed",
+        "Lionel Barrymore",
+        "Thomas Mitchell",
+        "Henry Travers",
+        "Beulah Bondi",
+        "Frank Faylen",
+        "Ward Bond"
+      ],
+      "rank": 5,
+      "id": "tt0038650",
+      "name": "¡Qué bello es vivir!",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
+      "rating": 8.3,
+      "year": 1946,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
       "genres": [
         "Drama"
@@ -169,11 +205,42 @@
         "Raúl Prieto",
         "Pablo Gómez-Pando"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt33451014",
       "name": "El ser querido",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-      "rating": 7.1,
+      "rating": 7.094,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Rodada por la noche en los tejados de Tel Aviv, el documental revela con todo detalle los mecanismos que hay detrás del asesinato en masa y deliberado de civiles palestinos en Gaza por parte de las tropas de Israel. Naza es la palabra utilizada por el ejército israelí para denominar a las víctimas civiles como 'daños colaterales'.",
+      "genres": [
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zHX6bjRHLksTdNlEODj1pyISJQD.png",
+      "runtime": "77 min",
+      "director": [
+        "Yuval Abraham",
+        "רחל שור"
+      ],
+      "cast": [
+        "Yuval Abraham",
+        "Benjamín Netanyahu",
+        "Isaac Herzog",
+        "Yoav Galant"
+      ],
+      "rank": 7,
+      "id": "tt44766123",
+      "name": "NAZA",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/urM4MnCGIsCxowqDnwExSUtVKAg.jpg",
+      "rating": 8.032,
       "year": 2026,
       "days": null,
       "trend": {
@@ -203,119 +270,12 @@
         "정섶",
         "강창권"
       ],
-      "rank": 6,
+      "rank": 8,
       "id": "tt37803364",
       "name": "Un amor posible",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
       "rating": 7.3,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En un mundo postapocalíptico, un virus aniquila a prácticamente toda la humanidad. Los supervivientes se enfrentan a unos carroñeros errantes llamados \"Segadores\". El protagonista, Hig, un piloto, sobrevivió a la gripe pero perdió a su mujer.",
-      "genres": [
-        "Acción",
-        "Suspense",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yhCHnkidQdR3lksbdyFxduRXFPK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oixOdxzI5u9qIeCr9TF2LyCCEZV.png",
-      "runtime": "119 min",
-      "director": [
-        "Ridley Scott"
-      ],
-      "cast": [
-        "Jacob Elordi",
-        "Josh Brolin",
-        "Margaret Qualley",
-        "Guy Pearce",
-        "Benedict Wong",
-        "Allison Janney",
-        "Ewen Bremner",
-        "Sam Spruell"
-      ],
-      "rank": 7,
-      "id": "tt21285562",
-      "name": "La constelación del perro",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
-      "rating": 7.108,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
-      "runtime": "156 min",
-      "director": [
-        "Phil Lord",
-        "Christopher Miller"
-      ],
-      "cast": [
-        "Ryan Gosling",
-        "Sandra Hüller",
-        "James Ortiz",
-        "Lionel Boyce",
-        "Milana Vayntrub",
-        "Ken Leung",
-        "Priya Kansara",
-        "Mia Soteriou"
-      ],
-      "rank": 8,
-      "id": "tt12042730",
-      "name": "Proyecto Salvación",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.598,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un nuevo portero entabla un extraño vínculo con la hija menor de los Davenport, una conocida familia británica encabezada por Lord y Lady Davenport. Mientras tanto, la familia intenta hacer frente al desastre provocado por la boda de su hija mayor con su primo, un mujeriego empedernido.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jlqan4iTqliIjIRivtqDDRJh2H5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6lbfxAQaI4XkjYaFzGMQDiB0uTm.png",
-      "runtime": "97 min",
-      "director": [
-        "Jim O'Hanlon"
-      ],
-      "cast": [
-        "Damian Lewis",
-        "Katherine Waterston",
-        "Thomasin McKenzie",
-        "Ben Radcliffe",
-        "Tom Felton",
-        "Emma Laird",
-        "Tom Goodman-Hill",
-        "Ramon Tikaram"
-      ],
-      "rank": 9,
-      "id": "tt29008225",
-      "name": "Un muerto a la hora del té",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3NO6IIAJ6RZ450CKpobAbvYag9T.jpg",
-      "rating": 6.581,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -345,7 +305,7 @@
         "Angela Goethals",
         "Devin Ratray"
       ],
-      "rank": 10,
+      "rank": 9,
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
@@ -356,8 +316,33 @@
         "dir": "same",
         "delta": null
       }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ljO2FYMtNgOzgCW5kSriLgbQaPU.jpg",
+      "runtime": "85 min",
+      "director": [
+        "Robert Darwell"
+      ],
+      "cast": [
+        "Dick Van Dyke"
+      ],
+      "rank": 10,
+      "id": "tt18225078",
+      "name": "The 90s Club",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2O9vSsjtyt7cpC4BUpXDYxyPxTM.jpg",
+      "rating": 10,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-21T21:40:37.31Z"
+  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
 }

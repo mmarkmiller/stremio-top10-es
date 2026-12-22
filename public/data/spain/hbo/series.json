@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "hbo",
   "list": "series",
-  "date": "202612212246",
+  "date": "202612222109",
   "entries": [
     {
       "artworkVersion": 4,
@@ -27,7 +27,7 @@
       "id": "tt4406178",
       "name": "La edad dorada",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
-      "rating": 7.726,
+      "rating": 7.724,
       "year": 2022,
       "days": null,
       "trend": {
@@ -89,7 +89,7 @@
       "id": "tt9813792",
       "name": "From",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "rating": 8.482,
+      "rating": 8.5,
       "year": 2022,
       "days": null,
       "trend": {
@@ -120,7 +120,7 @@
       "id": "tt35768911",
       "name": "De puntillas",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5glbR8QQUMMv3iAAtWvnhtc0yik.jpg",
-      "rating": 7.109,
+      "rating": 7.1,
       "year": 2026,
       "days": null,
       "trend": {
@@ -130,33 +130,60 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Las hermanas Quinn, Samantha y Charlotte (Meghann Fahy y Rose Byrne), llevan veintiocho años intentando recomponer sus vidas que quedaron destrozadas tras una noche de violencia.",
+      "description": "South Park es una serie de televisión estadounidense de animación, creada por Trey Parker y Matt Stone para el canal Comedy Central. Está dirigida al público adulto y se caracteriza por satirizar con humor negro la sociedad, actualidad y cultura estadounidense a través de las historias y situaciones surrealistas que les suceden a sus protagonistas, cuatro niños (Stan, Kyle, Cartman y Kenny) residentes en un pueblo ficticio de Colorado que se llama South Park.",
       "genres": [
-        "Drama",
-        "Crimen",
-        "Misterio"
+        "Comedia",
+        "Animación"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/nDU6mUk4wVU1EkDkDvcLvT2UWdy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ghwfKIgkBKTUBlFHzEtm04LVQgz.png",
-      "director": [
-        "Steph Green"
-      ],
+      "background": "https://image.tmdb.org/t/p/w1280/41neXsH222hV2zrsTyw8h7javon.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bvxWAJR8Tc3UTMO2h0kP5uRFwDq.png",
+      "director": [],
       "cast": [
-        "Rose Byrne",
-        "Meghann Fahy",
-        "Brendan Gleeson",
-        "Harper Steele",
-        "Michael Dorman",
-        "Audrey Grace Marshall",
-        "Drew Cheek",
-        "Olivia Williams"
+        "Trey Parker",
+        "Matt Stone",
+        "Mona Marshall",
+        "Jennifer Howell"
       ],
       "rank": 5,
-      "id": "tt31842126",
-      "name": "The Good Daughter",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
-      "rating": 7.6,
-      "year": 2026,
+      "id": "tt0121955",
+      "name": "South Park",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+      "rating": 8.332,
+      "year": 1997,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En un futuro cercano en el que los criminales son capaces de hackear tu mente para cometer delitos, los únicos que pueden detenerlos son los Dream Raiders.",
+      "genres": [
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jI4NS30mq7SweZ69D3inHWoDMsG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/f773q5YgFHRsdz883SGTf7uPtW5.png",
+      "director": [
+        "Simon Hung",
+        "Fu Dung"
+      ],
+      "cast": [
+        "王識賢",
+        "徐若瑄",
+        "王耀慶",
+        "楊一展",
+        "樊光耀",
+        "吳可熙",
+        "洪小鈴",
+        "吳子霏"
+      ],
+      "rank": 6,
+      "id": "tt9569556",
+      "name": "Dream Raider",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/20hpRpPCYoTOxOlMW0SaoDUvHzN.jpg",
+      "rating": 5.3,
+      "year": 2020,
       "days": null,
       "trend": {
         "dir": "same",
@@ -178,75 +205,12 @@
         "Tom Burke",
         "Holliday Grainger"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt4276618",
       "name": "Cormoran Strike (C.B. Strike)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg",
       "rating": 7.3,
       "year": 2017,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Tres personas de mediana edad se enredan en un triángulo amoroso que conduce a la muerte prematura de una de ellas.",
-      "genres": [
-        "Drama",
-        "Comedia",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8mO4cYZI1X8sanR4u6f07FiQ8dC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tjnwKNS1pq3LPRlQDAR9nicuHTk.png",
-      "director": [],
-      "cast": [
-        "David Harbour",
-        "Jason Bateman",
-        "Linda Cardellini",
-        "Richard Jenkins",
-        "Joy Sunday",
-        "Arlan Ruf"
-      ],
-      "rank": 7,
-      "id": "tt34385331",
-      "name": "DTF St. Louis",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg",
-      "rating": 7,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cinco mujeres al límite pronto sacarán a la justiciera que llevan dentro, dispuestas a todo ante situaciones límite como extorsión, opresión, engaño, exclusión o manipulación en un único universo compartido, contemporáneo, articulado alrededor de cinco conflictos que se desarrollarán como un efecto mariposa, uno como consecuencia del otro.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ry8SRujfnDF21lpCx1Ap3Lrupuy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ykmJtWriULURXjB9wxD2nR3PVZ2.png",
-      "director": [],
-      "cast": [
-        "Claudia Salas",
-        "Ana Torrent",
-        "Maribel Verdú",
-        "Carmen Maura",
-        "María León",
-        "Cecilia Suárez",
-        "Ana Mena",
-        "Clara Sans"
-      ],
-      "rank": 8,
-      "id": "tt32327588",
-      "name": "Furia",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bT5Spwgz1bb6Ux4RSAPnfPcfWsm.jpg",
-      "rating": 6.6,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -274,11 +238,11 @@
         "Chris Mason",
         "Mark Strong"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt10466872",
       "name": "Dune: La profecía",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg",
-      "rating": 7.224,
+      "rating": 7.22,
       "year": 2024,
       "days": null,
       "trend": {
@@ -288,29 +252,63 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En el barrio barcelonés del Raval, un restaurante centenario, Can Moscas, está a punto de caer a manos de un fondo de inversión.",
+      "description": "Basada en el libro 'Fuego y Sangre' de George R.R. Martin. La serie se centra en la casa Targaryen, trescientos años antes de los eventos vistos en 'Juego de Tronos'.",
       "genres": [
-        "Drama"
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Action & Adventure"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/wddfitFEskYIdbtN3bPss2ZFd2C.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pUXIPaHyGSwbcIfIqWsDsm8NYPb.png",
+      "background": "https://image.tmdb.org/t/p/w1280/etj8E2o0Bud0HkONVQPjyCkIvpv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rc7xLuJavZxGpkd5E38S1TRdEXM.png",
       "director": [],
       "cast": [
-        "Enric Auquer",
-        "Maria Rodríguez Soto",
-        "Quim Àvila Conde",
-        "Sergi López",
-        "Francesc Orella",
-        "Lluïsa Castell",
-        "Alba Guilera",
-        "Noor Ul Huda"
+        "Matt Smith",
+        "Emma D'Arcy",
+        "Olivia Cooke",
+        "James Norton",
+        "Steve Toussaint",
+        "Fabien Frankel",
+        "Matthew Needham",
+        "Sonoya Mizuno"
+      ],
+      "rank": 9,
+      "id": "tt11198330",
+      "name": "La casa del dragón",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8MaxftF69sEAAD5673vTjIl8yT3.jpg",
+      "rating": 8.368,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "The Wire (Bajo escucha) es una aclamada serie de televisión creada por David Simon que retrata de forma realista y cruda el narcotráfico, la policía y la sociedad de la ciudad de Baltimore.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oggnxmvofLtGQvXsO9bAFyCj3p6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/msw3zs6tZpARYKRbbNdL4gO8LRV.png",
+      "director": [],
+      "cast": [
+        "Dominic West",
+        "Lance Reddick",
+        "Sonja Sohn",
+        "Wendell Pierce",
+        "Michael Kenneth Williams",
+        "Deirdre Lovejoy",
+        "Andre Royo",
+        "John Doman"
       ],
       "rank": 10,
-      "id": "tt35509002",
-      "name": "Ravalear",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xjsyBzXvR4b53yCodADzcLLAprs.jpg",
-      "rating": 8.591,
-      "year": 2026,
+      "id": "tt0306414",
+      "name": "Bajo escucha",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v5m7os416ER2a9dTE0M017KqRmZ.jpg",
+      "rating": 8.647,
+      "year": 2002,
       "days": null,
       "trend": {
         "dir": "same",
@@ -319,5 +317,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-21T21:40:37.31Z"
+  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
 }

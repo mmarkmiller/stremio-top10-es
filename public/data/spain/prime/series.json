@@ -2,8 +2,39 @@
   "country": "spain",
   "key": "prime",
   "list": "series",
-  "date": "202612212246",
+  "date": "202612222109",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Esta ficción en clave de humor afronta las aventuras y conflictos cotidianos de los vecinos de un edificio de nueva construcción en las periferias de una gran ciudad. Mirador de Montepinar es un inmueble que consta de un total de diez viviendas y de cuatro locales. Sus residentes y empleados conforman un singular y heterogéneo grupo.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/6hGjXUpDLAtkMYrqL3Ai1pZmj1c.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jCZfk4d0eYcQV4Yn53gM9tr1e7m.png",
+      "director": [],
+      "cast": [
+        "María Adánez",
+        "Carlos Areces",
+        "Ana Arias",
+        "Pablo Chiapella",
+        "Mamen García",
+        "Félix Gómez",
+        "Macarena Gómez",
+        "Nacho Guerreros"
+      ],
+      "rank": 1,
+      "id": "tt0922037",
+      "name": "La que se avecina",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jTIK9JdLffUbRirQ6O29J4aAdOI.jpg",
+      "rating": 8.1,
+      "year": 2007,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
@@ -24,11 +55,11 @@
         "Tyroe Muhafidin",
         "Daniel Weyman"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt7631058",
       "name": "El Señor de los Anillos: Los Anillos de Poder",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-      "rating": 7.221,
+      "rating": 7.219,
       "year": 2022,
       "days": null,
       "trend": {
@@ -52,43 +83,12 @@
         "Dimitri Abold",
         "Lewis Gribben"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt18224594",
       "name": "Blade Runner 2099",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
       "rating": 6.5,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Esta ficción en clave de humor afronta las aventuras y conflictos cotidianos de los vecinos de un edificio de nueva construcción en las periferias de una gran ciudad. Mirador de Montepinar es un inmueble que consta de un total de diez viviendas y de cuatro locales. Sus residentes y empleados conforman un singular y heterogéneo grupo.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6hGjXUpDLAtkMYrqL3Ai1pZmj1c.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/jCZfk4d0eYcQV4Yn53gM9tr1e7m.png",
-      "director": [],
-      "cast": [
-        "María Adánez",
-        "Carlos Areces",
-        "Ana Arias",
-        "Pablo Chiapella",
-        "Mamen García",
-        "Félix Gómez",
-        "Macarena Gómez",
-        "Nacho Guerreros"
-      ],
-      "rank": 3,
-      "id": "tt0922037",
-      "name": "La que se avecina",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jTIK9JdLffUbRirQ6O29J4aAdOI.jpg",
-      "rating": 8.083,
-      "year": 2007,
       "days": null,
       "trend": {
         "dir": "same",
@@ -130,6 +130,36 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Secuela de la saga de películas \"Posesión infernal\". Ash ha pasado los últimos treinta años evitando madurar y luchando contra los horrores surgidos del Necronomicón. Sigue siendo el mismo malhablado sabelotodo de siempre pero de repente se encuentra con que debe volver a coger su motosierra para luchar contra una plaga de Deadites que amenaza con destruir toda la humanidad mientras intenta reconciliarse con su pasado.",
+      "genres": [
+        "Comedia",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/qZUwyKMOYOaLmNvrnIP9tfdUsRM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/m4tQQL0Y9DwLQIsfHke5GLJ4uaU.png",
+      "director": [],
+      "cast": [
+        "Bruce Campbell",
+        "Ray Santiago",
+        "Dana DeLorenzo",
+        "Lucy Lawless",
+        "Arielle O'Neill"
+      ],
+      "rank": 5,
+      "id": "tt4189022",
+      "name": "Ash vs Evil Dead",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pwBRar4aR3vULlChmkjPW2AHY19.jpg",
+      "rating": 7.762,
+      "year": 2015,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Un grupo de cómicos compite por ser el último en reírse durante seis horas. El que permanezca serio más tiempo será el ganador y podrá donar 100.000 euros a una organización benéfica de su elección.",
       "genres": [
         "Reality",
@@ -139,12 +169,39 @@
       "logo": "https://image.tmdb.org/t/p/w500/fmWskeI1CYEup2IFqx6tN6gnQtN.png",
       "director": [],
       "cast": [],
-      "rank": 5,
+      "rank": 6,
       "id": "tt13189134",
       "name": "LOL: Si te ríes, pierdes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/tXRPYVRM7fzO6ggUXUWVgxIXhmU.jpg",
       "rating": 6.4,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fRnDTecf5kPfdPXYvVw7zd9ZJUE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nTevaZDpqiV5PGjdD781MgmxVeA.png",
+      "director": [],
+      "cast": [
+        "Damian Hardung",
+        "Harriet Herbig-Matten",
+        "Sonja Weißer",
+        "Fedja van Huêt"
+      ],
+      "rank": 7,
+      "id": "tt27792190",
+      "name": "Maxton Hall: Un mundo entre nosotros",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
+      "rating": 8.3,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -172,7 +229,7 @@
         "Yui Ishikawa",
         "Yoshimasa Hosoya"
       ],
-      "rank": 6,
+      "rank": 8,
       "id": "tt2560140",
       "name": "Ataque a los Titanes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yFPQ4JhhirnCVe2UIKGMYX7TOGZ.jpg",
@@ -186,25 +243,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
+      "description": "George muere aplastada por el retrete de una estación espacial que se le cae encima accidentalmente. Pero su historia no ha hecho más que empezar: después de su terrible muerte, es recogida por un par de aparecidos que le informan de que, a partir de ese momento, va a participar con ellos en la misión de recolectar almas. Tan irónica como cuando estaba viva, pronto descubrirá que en el Más Allá hay unas reglas que dictan el comportamiento de vivos y muertos y tendrá que enfrentarse a situaciones como la de tener que volver a su odiado trabajo, ya que los muertos también tienen que ganarse la vida.",
       "genres": [
-        "Drama"
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/fRnDTecf5kPfdPXYvVw7zd9ZJUE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nTevaZDpqiV5PGjdD781MgmxVeA.png",
+      "background": "https://image.tmdb.org/t/p/w1280/zRICZei2q0OrJhwGwEdcIx63tXS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ypHxThLhrpXFtR3gderefgDB1vJ.png",
       "director": [],
       "cast": [
-        "Damian Hardung",
-        "Harriet Herbig-Matten",
-        "Sonja Weißer",
-        "Fedja van Huêt"
+        "Ellen Muth",
+        "Mandy Patinkin",
+        "Callum Blue",
+        "Jasmine Guy",
+        "Cynthia Stevenson",
+        "Laura Harris"
       ],
-      "rank": 7,
-      "id": "tt27792190",
-      "name": "Maxton Hall: Un mundo entre nosotros",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-      "rating": 8.269,
-      "year": 2024,
+      "rank": 9,
+      "id": "tt0348913",
+      "name": "Tan muertos como yo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eEKfBQ4oZssQWrWVhP5RTl4DJie.jpg",
+      "rating": 7.6,
+      "year": 2003,
       "days": null,
       "trend": {
         "dir": "same",
@@ -226,81 +287,12 @@
         "Samuel West",
         "Anna Madeley"
       ],
-      "rank": 8,
+      "rank": 10,
       "id": "tt10590066",
       "name": "Todas las criaturas grandes y pequeñas",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4OiygU4o0PAbUfVJlkj6qzsBN4L.jpg",
-      "rating": 8.1,
+      "rating": 8.128,
       "year": 2020,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "\"Mouse\" es un drama sobre psicópatas, una historia de suspenso que se centrará en la pregunta clave: ¿Qué pasaría si pudiéramos resolver los problemas pensando como psicópatas?",
-      "genres": [
-        "Crimen",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4Fj8sRNtqcMPR2H2zpXQ1rHrlGz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vV5DlRybmNJrfmyymkv6yaAD3og.png",
-      "director": [
-        "강철우",
-        "Choi Joon-bae"
-      ],
-      "cast": [
-        "이승기",
-        "이희준",
-        "박주현",
-        "권화운",
-        "경수진",
-        "우지현",
-        "조재윤",
-        "김영재"
-      ],
-      "rank": 9,
-      "id": "tt13634792",
-      "name": "Mouse",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/Agwx9Ob4vhgZwTSiDg9HQurfhtn.jpg",
-      "rating": 8.3,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En 1258, ante la inminente derrota tras casi 30 años de guerra contra los mongoles, el emperador de Goryeo ordena recuperar la Joya Sagrada de Avalokitesvara. Una unidad de élite parte en busca de esta última esperanza, atravesando tierras desoladas mientras elude a las fuerzas mongolas. Al llegar al continente, se encuentran un Goryeo devastado y pronto los persigue la unidad mongola más letal.",
-      "genres": [
-        "Drama",
-        "Action & Adventure"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/18jssjUnqEb91SBuQmFZcAGj9kF.png",
-      "director": [
-        "정대윤"
-      ],
-      "cast": [
-        "Ahn Bo-hyun",
-        "Lee Sung-min",
-        "Claudia Kim",
-        "Ha Yoon-kyung",
-        "Yoon Kyun-sang",
-        "Bae Jung-nam",
-        "손우현",
-        "강말금"
-      ],
-      "rank": 10,
-      "id": "tt41939482",
-      "name": "Joya sagrada",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
-      "rating": 6.5,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -309,5 +301,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-21T21:40:37.31Z"
+  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
 }
