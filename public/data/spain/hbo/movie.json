@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "hbo",
   "list": "movie",
-  "date": "202612222109",
+  "date": "202612232057",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,7 +31,7 @@
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.789,
+      "rating": 7.8,
       "year": 2021,
       "days": null,
       "trend": {
@@ -66,8 +66,77 @@
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "rating": 8.1,
+      "rating": 8.144,
       "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Justin Kemp, un hombre de familia, mientras forma parte de un jurado en un juicio por asesinato, se encuentra luchando con un serio dilema moral... uno que podría utilizar para influir en el veredicto del jurado y potencialmente condenar (o liberar) al asesino acusado.",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wHXyGLjYPm4bHNKFQPCfYWiTeSH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vx0FLGf3CByoGbXNj4ES9xLF1ZN.png",
+      "runtime": "117 min",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "cast": [
+        "Nicholas Hoult",
+        "Toni Collette",
+        "J.K. Simmons",
+        "Chris Messina",
+        "Gabriel Basso",
+        "Zoey Deutch",
+        "Cedric Yarbrough",
+        "Leslie Bibb"
+      ],
+      "rank": 3,
+      "id": "tt27403986",
+      "name": "Jurado Nº 2",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8GxazBs1iKffJHAdeyhD9jS1aOz.jpg",
+      "rating": 6.901,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Frankie Dunn, después de haber entrenado y representado a los mejores púgiles, regenta un gimnasio con la ayuda de Scrap, un ex-boxeador que, además, es su único amigo. Frankie es un hombre solitario y adusto que se refugia desde hace años en la religión buscando una redención que no llega. Un día, entra en su gimnasio Maggie Fitzgerald, una voluntariosa chica que quiere boxear y que está dispuesta a luchar denodadamente para conseguirlo. Pero lo que más desea y necesita es que alguien crea en ella. Frankie la rechaza alegando que es demasiado mayor y que, además, él no entrena a chicas. Pero Maggie no se rinde y se machaca cada día en el gimnasio, con el único apoyo de Scrap. Finalmente, convencido de la inquebrantable determinación de Maggie, Frankie decide entrenarla.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oGMomeS7bE43eN8SGJUaKvQnmud.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tgKVn4ZCbHWc00BzShr9HsfTdGp.png",
+      "runtime": "132 min",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "cast": [
+        "Clint Eastwood",
+        "Hilary Swank",
+        "Morgan Freeman",
+        "Jay Baruchel",
+        "Mike Colter",
+        "Lucia Rijker",
+        "Brían F. O'Byrne",
+        "Anthony Mackie"
+      ],
+      "rank": 4,
+      "id": "tt0405159",
+      "name": "Million Dollar Baby",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3mNb5EaO5HfgrxZGx917c8kNp6E.jpg",
+      "rating": 7.955,
+      "year": 2004,
       "days": null,
       "trend": {
         "dir": "same",
@@ -99,7 +168,7 @@
         "Stanley Tucci",
         "Donald Sutherland"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt1392170",
       "name": "Los Juegos del Hambre",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nmwpp0ykPbddqGW8WmOdBEYFImC.jpg",
@@ -135,47 +204,11 @@
         "Hudson Meek",
         "Anne Gee Byrd"
       ],
-      "rank": 4,
+      "rank": 6,
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-      "rating": 6.925,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una pareja, en los días previos a su boda, se enfrenta a una crisis cuando unas inesperadas revelaciones desbaratan lo que uno de ellos creía saber sobre el otro.",
-      "genres": [
-        "Romance",
-        "Comedia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rw1WmxUvmbwRsbAX12m6toIg04j.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3fiYjPPJFtfBSdrwg25Mr9MXWUT.png",
-      "runtime": "105 min",
-      "director": [
-        "Kristoffer Borgli"
-      ],
-      "cast": [
-        "Zendaya",
-        "Robert Pattinson",
-        "Alana Haim",
-        "Mamoudou Athie",
-        "Hailey Benton Gates",
-        "Sydney Lemmon",
-        "Hannah Gross",
-        "Anna Baryshnikov"
-      ],
-      "rank": 5,
-      "id": "tt33071426",
-      "name": "El drama",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zgfBYGYCNcOZ51JDbr6tm45H8y0.jpg",
-      "rating": 6.918,
+      "rating": 6.924,
       "year": 2026,
       "days": null,
       "trend": {
@@ -206,11 +239,11 @@
         "Robbie Coltrane",
         "Maggie Smith"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt0241527",
       "name": "Harry Potter y la piedra filosofal",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
-      "rating": 7.9,
+      "rating": 7.903,
       "year": 2001,
       "days": null,
       "trend": {
@@ -220,34 +253,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Katniss Everdeen se encuentra en el Distrito 13 después de destrozar los Juegos para siempre. Bajo el liderazgo de la comandante Coin y el consejo de sus amigos más leales, Katniss extiende sus alas mientras lucha por salvar a Peeta Mellark y a una nación alentada por su valentía...",
+      "description": "Una pareja, en los días previos a su boda, se enfrenta a una crisis cuando unas inesperadas revelaciones desbaratan lo que uno de ellos creía saber sobre el otro.",
       "genres": [
-        "Ciencia ficción",
-        "Aventura",
-        "Suspense"
+        "Romance",
+        "Comedia",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rYsdoUqkltpKZQWwCWXf55csXvL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mQEeg4ExFeg5SQYn8OjFDkgc4Pa.png",
-      "runtime": "123 min",
+      "background": "https://image.tmdb.org/t/p/w1280/rw1WmxUvmbwRsbAX12m6toIg04j.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3fiYjPPJFtfBSdrwg25Mr9MXWUT.png",
+      "runtime": "105 min",
       "director": [
-        "Francis Lawrence"
+        "Kristoffer Borgli"
       ],
       "cast": [
-        "Jennifer Lawrence",
-        "Josh Hutcherson",
-        "Liam Hemsworth",
-        "Woody Harrelson",
-        "Elizabeth Banks",
-        "Julianne Moore",
-        "Philip Seymour Hoffman",
-        "Jeffrey Wright"
+        "Zendaya",
+        "Robert Pattinson",
+        "Alana Haim",
+        "Mamoudou Athie",
+        "Hailey Benton Gates",
+        "Sydney Lemmon",
+        "Hannah Gross",
+        "Anna Baryshnikov"
       ],
-      "rank": 7,
-      "id": "tt1951265",
-      "name": "Los Juegos del Hambre: Sinsajo - Parte 1",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wfLsciidZamFPeOb4FD8ywk1Q9c.jpg",
-      "rating": 6.816,
-      "year": 2014,
+      "rank": 8,
+      "id": "tt33071426",
+      "name": "El drama",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zgfBYGYCNcOZ51JDbr6tm45H8y0.jpg",
+      "rating": 6.921,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -278,46 +311,12 @@
         "Robert Bobroczkyi",
         "Ember Ambrose"
       ],
-      "rank": 8,
+      "rank": 9,
       "id": "tt26657236",
       "name": "Backrooms",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
-      "rating": 7,
+      "rating": 6.971,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Hirayama parece totalmente satisfecho con su sencilla vida de limpiador de retretes en Tokio. Fuera de su estructurada rutina diaria, disfruta de su pasión por la música y los libros. Le encantan los árboles y les hace fotos. Una serie de encuentros inesperados revelan poco a poco más de su pasado.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hjWxngV6tidwDkfJDEgMjHD2KEz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gFDe4ZbHecsA0HALXUDtQ6jHYwX.png",
-      "runtime": "124 min",
-      "director": [
-        "Wim Wenders"
-      ],
-      "cast": [
-        "役所広司",
-        "柄本時生",
-        "Arisa Nakano",
-        "山田 葵",
-        "麻生祐未",
-        "石川さゆり",
-        "Tomokazu Miura",
-        "田中泯"
-      ],
-      "rank": 9,
-      "id": "tt27503384",
-      "name": "Días perfectos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/efnvsuEdkdwiWR7WyQ2QgcGt8mM.jpg",
-      "rating": 7.833,
-      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -361,5 +360,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
+  "rankingUpdatedAt": "2026-12-23T17:41:53.385Z"
 }

@@ -2,8 +2,42 @@
   "country": "united-states",
   "key": "hbo",
   "list": "movie",
-  "date": "202612222109",
+  "date": "202612232057",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8TNf3mbv4Wv9t6KMkxLUkCrB6SJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kAvaJtVk4mQl1CpKLPaST4votUT.png",
+      "runtime": "97 min",
+      "director": [
+        "Jeremiah S. Chechik"
+      ],
+      "cast": [
+        "Chevy Chase",
+        "Beverly D'Angelo",
+        "Juliette Lewis",
+        "Johnny Galecki",
+        "John Randolph",
+        "Diane Ladd",
+        "E.G. Marshall",
+        "Doris Roberts"
+      ],
+      "rank": 1,
+      "id": "tt0097958",
+      "name": "¡Socorro! Ya es Navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
+      "rating": 7.229,
+      "year": 1989,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Una Nochebuena, en un orfanato, un bebé gatea dentro del saco de regalos de Santa Claus y acaba en el taller de éste en el Polo Norte. Aunque allí es adoptado y educado como un elfo, al crecer, se hace tres veces más grande que los habitantes de la región. Parece claro que nunca encajará en el mundo de los elfos; lo que necesita es encontrar a su verdadera familia. Con esta intención viaja a Nueva York, donde descubrirá que la vida no consiste sólo en patinar y comer dulces; así que vuelve a sentirse otra vez fuera lugar. Consigue, no obstante, encontrar a su padre, Walter, un editor de libros infantiles adicto al trabajo y al dinero que figura en la lista negra de Santa Claus. Buddy también encuentra a una nueva madre y descubre que su hermanastro de diez años no cree en los elfos ni en Santa Claus ni en las Navidades. En realidad todo el mundo parece haber olvidado el verdadero significado de la Navidad.",
@@ -28,11 +62,11 @@
         "Daniel Tay",
         "Faizon Love"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-      "rating": 6.689,
+      "rating": 6.7,
       "year": 2003,
       "days": null,
       "trend": {
@@ -63,11 +97,11 @@
         "Josh Brolin",
         "Javier Bardem"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.789,
+      "rating": 7.8,
       "year": 2021,
       "days": null,
       "trend": {
@@ -77,67 +111,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
+      "description": "Harry Callahan es un duro policía que se ha criado en la calle. Sus compañeros le llaman Harry el Sucio por sus particulares métodos de lucha contra el crimen y porque siempre se encarga de los trabajos más desagradables. En San Francisco, un francotirador ha matado ya a dos personas. Harry será el encargado de resolver el caso.",
       "genres": [
-        "Comedia"
+        "Acción",
+        "Crimen",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/8TNf3mbv4Wv9t6KMkxLUkCrB6SJ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kAvaJtVk4mQl1CpKLPaST4votUT.png",
-      "runtime": "97 min",
+      "background": "https://image.tmdb.org/t/p/w1280/3m9hY5uixci0XpUawRG0mGEUe4r.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ccokfOKNoV52AqcO9QMkDJjWKWi.png",
+      "runtime": "102 min",
       "director": [
-        "Jeremiah S. Chechik"
+        "Don Siegel"
       ],
       "cast": [
-        "Chevy Chase",
-        "Beverly D'Angelo",
-        "Juliette Lewis",
-        "Johnny Galecki",
-        "John Randolph",
-        "Diane Ladd",
-        "E.G. Marshall",
-        "Doris Roberts"
-      ],
-      "rank": 3,
-      "id": "tt0097958",
-      "name": "¡Socorro! Ya es Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-      "rating": 7.231,
-      "year": 1989,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
-      "runtime": "167 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Rebecca Ferguson",
-        "Javier Bardem",
-        "Josh Brolin",
-        "Austin Butler",
-        "Florence Pugh",
-        "Dave Bautista"
+        "Clint Eastwood",
+        "Harry Guardino",
+        "Reni Santoni",
+        "John Vernon",
+        "Andrew Robinson",
+        "John Larch",
+        "John Mitchum",
+        "Mae Mercer"
       ],
       "rank": 4,
-      "id": "tt15239678",
-      "name": "Dune: Parte dos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "rating": 8.1,
-      "year": 2024,
+      "id": "tt0066999",
+      "name": "Harry el sucio",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gJ3VDY75PGksnba8aTOueb5Gtm4.jpg",
+      "rating": 7.451,
+      "year": 1971,
       "days": null,
       "trend": {
         "dir": "same",
@@ -171,148 +172,8 @@
       "id": "tt0085334",
       "name": "Historias de Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6zQwRUJcDvLiLIrUjdTtt1WZUkJ.jpg",
-      "rating": 7.235,
+      "rating": 7.234,
       "year": 1983,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bs32Ds4L8VADGjBVasSK1ASU7OW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gwtto1OP07OQz265gNPJfLGmn1N.png",
-      "runtime": "107 min",
-      "director": [
-        "Olivia Wilde"
-      ],
-      "cast": [
-        "Olivia Wilde",
-        "Seth Rogen",
-        "Penélope Cruz",
-        "Edward Norton"
-      ],
-      "rank": 6,
-      "id": "tt14173636",
-      "name": "La invitación",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vh2ADkA9jem0CJgH7dQjirEiLHK.jpg",
-      "rating": 7.176,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Luther Krank y su mujer deciden no celebrar la Navidad. Nada de arbolitos. ¿Lograrán manejar las reacciones que su decisión provoca en familiares y vecinos?",
-      "genres": [
-        "Comedia",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/dyqKGWnIYTUdBH3HnDt4mAtH91l.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vUXSPPYeRSFgcFjBCJiCgGS77Ks.png",
-      "runtime": "99 min",
-      "director": [
-        "Joe Roth"
-      ],
-      "cast": [
-        "Tim Allen",
-        "Jamie Lee Curtis",
-        "Dan Aykroyd",
-        "M. Emmet Walsh",
-        "Elizabeth Franz",
-        "Erik Per Sullivan",
-        "Cheech Marin",
-        "Jake Busey"
-      ],
-      "rank": 7,
-      "id": "tt0388419",
-      "name": "Una Navidad de locos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xwcvnwlVWuGefRCH7EMmciMfAjW.jpg",
-      "rating": 6.178,
-      "year": 2004,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Rand es un viajante que un día regala a su hijo Billy una tierna y extraña criatura, un mogwai. El inocente regalo, sin embargo, será el origen de toda una ola de gamberradas y fechorías en un pequeño pueblo de Estados Unidos. Todo empieza cuando son infringidas, una tras otra, las tres reglas básicas que deben seguirse para cuidar a un mogwai: no darle de comer después de medianoche, no mojarlo y evitar que le dé la luz del Sol.",
-      "genres": [
-        "Fantasía",
-        "Terror",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pC4yMTDailjuGZO6JOqG5Ot0G63.png",
-      "runtime": "106 min",
-      "director": [
-        "Joe Dante"
-      ],
-      "cast": [
-        "Zach Galligan",
-        "Phoebe Cates",
-        "Hoyt Axton",
-        "Frances Lee McCain",
-        "Corey Feldman",
-        "Keye Luke",
-        "John Louie",
-        "Dick Miller"
-      ],
-      "rank": 8,
-      "id": "tt0087363",
-      "name": "Gremlins",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/73Lf0JYHyWyZQGu04wvzzM3hh0l.jpg",
-      "rating": 7.151,
-      "year": 1984,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
-      "genres": [
-        "Aventura",
-        "Animación",
-        "Familia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vQuIi5iOCN3V6yg7nbP5HUiVnpK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vElEYlOkh84RVLh1ak73IURAb2J.png",
-      "runtime": "100 min",
-      "director": [
-        "Robert Zemeckis"
-      ],
-      "cast": [
-        "Tom Hanks",
-        "Leslie Zemeckis",
-        "Eddie Deezen",
-        "Nona Gaye",
-        "Peter Scolari",
-        "Michael Jeter",
-        "Josh Hutcherson",
-        "Daryl Sabara"
-      ],
-      "rank": 9,
-      "id": "tt0338348",
-      "name": "Polar Express",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
-      "rating": 6.7,
-      "year": 2004,
       "days": null,
       "trend": {
         "dir": "same",
@@ -343,7 +204,7 @@
         "Alex Pereira",
         "Drew Starkey"
       ],
-      "rank": 10,
+      "rank": 6,
       "id": "tt32268691",
       "name": "Aniquilación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bKq74yT1Gca4JCd7E6IAHPLWBg0.jpg",
@@ -354,8 +215,145 @@
         "dir": "same",
         "delta": null
       }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Justin Kemp, un hombre de familia, mientras forma parte de un jurado en un juicio por asesinato, se encuentra luchando con un serio dilema moral... uno que podría utilizar para influir en el veredicto del jurado y potencialmente condenar (o liberar) al asesino acusado.",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wHXyGLjYPm4bHNKFQPCfYWiTeSH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vx0FLGf3CByoGbXNj4ES9xLF1ZN.png",
+      "runtime": "117 min",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "cast": [
+        "Nicholas Hoult",
+        "Toni Collette",
+        "J.K. Simmons",
+        "Chris Messina",
+        "Gabriel Basso",
+        "Zoey Deutch",
+        "Cedric Yarbrough",
+        "Leslie Bibb"
+      ],
+      "rank": 7,
+      "id": "tt27403986",
+      "name": "Jurado Nº 2",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8GxazBs1iKffJHAdeyhD9jS1aOz.jpg",
+      "rating": 6.901,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
+      "runtime": "167 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem",
+        "Josh Brolin",
+        "Austin Butler",
+        "Florence Pugh",
+        "Dave Bautista"
+      ],
+      "rank": 8,
+      "id": "tt15239678",
+      "name": "Dune: Parte dos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+      "rating": 8.144,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Luther Krank y su mujer deciden no celebrar la Navidad. Nada de arbolitos. ¿Lograrán manejar las reacciones que su decisión provoca en familiares y vecinos?",
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dyqKGWnIYTUdBH3HnDt4mAtH91l.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vUXSPPYeRSFgcFjBCJiCgGS77Ks.png",
+      "runtime": "99 min",
+      "director": [
+        "Joe Roth"
+      ],
+      "cast": [
+        "Tim Allen",
+        "Jamie Lee Curtis",
+        "Dan Aykroyd",
+        "M. Emmet Walsh",
+        "Elizabeth Franz",
+        "Erik Per Sullivan",
+        "Cheech Marin",
+        "Jake Busey"
+      ],
+      "rank": 9,
+      "id": "tt0388419",
+      "name": "Una Navidad de locos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xwcvnwlVWuGefRCH7EMmciMfAjW.jpg",
+      "rating": 6.2,
+      "year": 2004,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/bs32Ds4L8VADGjBVasSK1ASU7OW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gwtto1OP07OQz265gNPJfLGmn1N.png",
+      "runtime": "107 min",
+      "director": [
+        "Olivia Wilde"
+      ],
+      "cast": [
+        "Olivia Wilde",
+        "Seth Rogen",
+        "Penélope Cruz",
+        "Edward Norton"
+      ],
+      "rank": 10,
+      "id": "tt14173636",
+      "name": "La invitación",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vh2ADkA9jem0CJgH7dQjirEiLHK.jpg",
+      "rating": 7.177,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
+  "rankingUpdatedAt": "2026-12-23T17:41:53.385Z"
 }

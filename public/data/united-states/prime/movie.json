@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "prime",
   "list": "movie",
-  "date": "202612222109",
+  "date": "202612232057",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,8 +32,43 @@
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-      "rating": 6.689,
+      "rating": 6.7,
       "year": 2003,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
+      "runtime": "131 min",
+      "director": [
+        "John McTiernan"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Alan Rickman",
+        "Александр Годунов",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson",
+        "Paul Gleason",
+        "De'voreaux White",
+        "William Atherton"
+      ],
+      "rank": 2,
+      "id": "tt0095016",
+      "name": "Jungla de cristal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+      "rating": 7.821,
+      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -64,47 +99,12 @@
         "Frank Faylen",
         "Ward Bond"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt0038650",
       "name": "¡Qué bello es vivir!",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
-      "rating": 8.3,
+      "rating": 8.279,
       "year": 1946,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
-      "genres": [
-        "Acción",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
-      "runtime": "131 min",
-      "director": [
-        "John McTiernan"
-      ],
-      "cast": [
-        "Bruce Willis",
-        "Alan Rickman",
-        "Александр Годунов",
-        "Bonnie Bedelia",
-        "Reginald VelJohnson",
-        "Paul Gleason",
-        "De'voreaux White",
-        "William Atherton"
-      ],
-      "rank": 3,
-      "id": "tt0095016",
-      "name": "Jungla de cristal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-      "rating": 7.82,
-      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -139,8 +139,43 @@
       "id": "tt0047673",
       "name": "Navidades blancas",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3RzpPE6lhiyEF0HdEkx1QOjGWOA.jpg",
-      "rating": 7.185,
+      "rating": 7.18,
       "year": 1954,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Lowen Ashleigh es contratada como escritora fantasma por Jeremy Crawford para escribir las novelas de su esposa Verity, autora de bestsellers, impedida tras un accidente. Lowen descubre las inquietantes verdades de Verity mientras reside en casa de los Crawford para trabajar.",
+      "genres": [
+        "Misterio",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9qxyrJfjk577ym5WD6HCDmunoyO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fG2vYehyvAyka220NGDUGeuabru.png",
+      "runtime": "117 min",
+      "director": [
+        "Michael Showalter"
+      ],
+      "cast": [
+        "Dakota Johnson",
+        "Anne Hathaway",
+        "Josh Hartnett",
+        "Ismael Cruz Cordova",
+        "Brady Wagner",
+        "K.K. Moggie",
+        "Iryna Dvorovenko",
+        "Michael Abbott Jr."
+      ],
+      "rank": 5,
+      "id": "tt32261958",
+      "name": "Verity. La sombra de un engaño",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5j1YUuamobLACkzlkzvWfNuzFNg.jpg",
+      "rating": 7,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -171,83 +206,12 @@
         "David Johansen",
         "Carol Kane"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt0096061",
       "name": "Los fantasmas atacan al jefe",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vLMcnuYsNCWRlHARG8YNKhnNWJd.jpg",
-      "rating": 6.8,
+      "rating": 6.784,
       "year": 1988,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
-      "runtime": "156 min",
-      "director": [
-        "Phil Lord",
-        "Christopher Miller"
-      ],
-      "cast": [
-        "Ryan Gosling",
-        "Sandra Hüller",
-        "James Ortiz",
-        "Lionel Boyce",
-        "Milana Vayntrub",
-        "Ken Leung",
-        "Priya Kansara",
-        "Mia Soteriou"
-      ],
-      "rank": 6,
-      "id": "tt12042730",
-      "name": "Proyecto Salvación",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.599,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Después de presenciar un brutal accidente nocturno en la carretera, una joven pareja comprende que algo los ha seguido. Una presencia demoníaca, conocida como El Pasajero Nocturno, se ha unido a ellos y no se detendrá hasta reclamarlos a ambos, convirtiendo su viaje en una auténtica pesadilla.",
-      "genres": [
-        "Terror"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/iyW6c3kvzFo37Gi0BJgr5EBh8a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yu3ncHjEmocAfzebOowFRxg7H8P.png",
-      "runtime": "94 min",
-      "director": [
-        "André Øvredal"
-      ],
-      "cast": [
-        "Lou Llobell",
-        "Jacob Scipio",
-        "Joseph Lopez",
-        "Melissa Leo",
-        "Miles Fowler",
-        "Alan Trong",
-        "Devielle Johnson",
-        "James William Clark"
-      ],
-      "rank": 7,
-      "id": "tt33763941",
-      "name": "El pasajero nocturno",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iX8D97TG8gVvHZ8S4clcdpCX7Uv.jpg",
-      "rating": 7.198,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -278,7 +242,7 @@
         "Craig T. Nelson",
         "Tyrone Giordano"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt0356680",
       "name": "La joya de la familia",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/enm5B21tEHkuISdLNSK6cKHJUpB.jpg",
@@ -314,7 +278,7 @@
         "Bernie Mac",
         "Ajay Naidu"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt0307987",
       "name": "Bad Santa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uHGy4A2z24rSmuBBKGKVrXq2hWU.jpg",
@@ -328,31 +292,69 @@
     },
     {
       "artworkVersion": 4,
+      "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
       "genres": [
-        "Drama",
-        "Romance"
+        "Ciencia ficción",
+        "Aventura",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/pxUKcVqingenVyNcHu0XwxnmYYF.jpg",
-      "runtime": "106 min",
+      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
+      "runtime": "156 min",
       "director": [
-        "Jaron Lockridge"
+        "Phil Lord",
+        "Christopher Miller"
       ],
       "cast": [
-        "Ketrick \"Jazz\" Copeland",
-        "Shi Smith",
-        "Jeremy Shaw",
-        "Jalen Moffitt",
-        "Timberly Hope",
-        "Jeff Haltom",
-        "Tymika Chambliss",
-        "Steve Haltom"
+        "Ryan Gosling",
+        "Sandra Hüller",
+        "James Ortiz",
+        "Lionel Boyce",
+        "Milana Vayntrub",
+        "Ken Leung",
+        "Priya Kansara",
+        "Mia Soteriou"
+      ],
+      "rank": 9,
+      "id": "tt12042730",
+      "name": "Proyecto Salvación",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+      "rating": 8.599,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Después de presenciar un brutal accidente nocturno en la carretera, una joven pareja comprende que algo los ha seguido. Una presencia demoníaca, conocida como El Pasajero Nocturno, se ha unido a ellos y no se detendrá hasta reclamarlos a ambos, convirtiendo su viaje en una auténtica pesadilla.",
+      "genres": [
+        "Terror"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/iyW6c3kvzFo37Gi0BJgr5EBh8a.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yu3ncHjEmocAfzebOowFRxg7H8P.png",
+      "runtime": "94 min",
+      "director": [
+        "André Øvredal"
+      ],
+      "cast": [
+        "Lou Llobell",
+        "Jacob Scipio",
+        "Joseph Lopez",
+        "Melissa Leo",
+        "Miles Fowler",
+        "Alan Trong",
+        "Devielle Johnson",
+        "James William Clark"
       ],
       "rank": 10,
-      "id": "tt27553457",
-      "name": "Betray",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ujzvLe6qDo5byYotIGLhJhrS05O.jpg",
-      "rating": 4.8,
-      "year": 2023,
+      "id": "tt33763941",
+      "name": "El pasajero nocturno",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iX8D97TG8gVvHZ8S4clcdpCX7Uv.jpg",
+      "rating": 7.2,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -361,5 +363,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
+  "rankingUpdatedAt": "2026-12-23T17:41:53.385Z"
 }

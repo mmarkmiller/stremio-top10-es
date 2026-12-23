@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "disney",
   "list": "movie",
-  "date": "202612222109",
+  "date": "202612232057",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,7 +31,7 @@
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.485,
+      "rating": 7.5,
       "year": 1990,
       "days": null,
       "trend": {
@@ -69,7 +69,7 @@
       "id": "tt0104940",
       "name": "Los Teleñecos en Cuento de Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uhkXuYx2V8epfkoS9CzoPsFNAH.jpg",
-      "rating": 7.5,
+      "rating": 7.475,
       "year": 1992,
       "days": null,
       "trend": {
@@ -106,7 +106,7 @@
       "id": "tt0111070",
       "name": "¡Vaya Santa Claus!",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MeuzcdtXtZtrggxq53ew5p1Ekb.jpg",
-      "rating": 6.543,
+      "rating": 6.544,
       "year": 1994,
       "days": null,
       "trend": {
@@ -178,7 +178,7 @@
       "id": "tt0116705",
       "name": "Un padre en apuros",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg",
-      "rating": 6.092,
+      "rating": 6.093,
       "year": 1996,
       "days": null,
       "trend": {
@@ -286,44 +286,8 @@
       "id": "tt2283362",
       "name": "Jumanji: Bienvenidos a la jungla",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1uQaSgtHyTN3r2fecL0mSs6geQO.jpg",
-      "rating": 6.824,
+      "rating": 6.8,
       "year": 2017,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando Jack Skellington, el Señor de Halloween, descubre la Navidad, se queda fascinado y decide mejorarla. Sin embargo, su visión de la festividad es totalmente contraria al espíritu navideño. Sus planes incluyen el secuestro de Santa Claus y la introducción de cambios bastante macabros. Sólo su novia Sally es consciente del error que está cometiendo.",
-      "genres": [
-        "Fantasía",
-        "Animación",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xWT5F1DNxciNLEMXRl49iq8zvN7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3wkTp790LofLcOfHBzjFxscsy50.png",
-      "runtime": "75 min",
-      "director": [
-        "Henry Selick"
-      ],
-      "cast": [
-        "Danny Elfman",
-        "Chris Sarandon",
-        "Catherine O'Hara",
-        "William Hickey",
-        "Glenn Shadix",
-        "Paul Reubens",
-        "Ken Page",
-        "Edward Ivory"
-      ],
-      "rank": 9,
-      "id": "tt0107688",
-      "name": "Pesadilla antes de Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pqFPpQ77VZ0moRgRRsxx7p39CS3.jpg",
-      "rating": 7.859,
-      "year": 1993,
       "days": null,
       "trend": {
         "dir": "same",
@@ -354,12 +318,49 @@
         "Simon Jones",
         "William Windom"
       ],
-      "rank": 10,
+      "rank": 9,
       "id": "tt0110527",
       "name": "Milagro en la ciudad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/heYt5iHBemRHzeNCjGBy5u1YMlr.jpg",
-      "rating": 6.8,
+      "rating": 6.778,
       "year": 1994,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Ebenezer Scrooge es un personaje malhumorado y gruñón que trata con desprecio y malos modales a su fiel empleado Bob Cratchit y a su alegre sobrino. Pero, cuando el espíritu de las Navidades pasadas, presentes y futuras lo arrastra a un viaje durante el cual descubre verdades que siempre se ha negado a ver, el corazón del viejo avaro se ilumina y se da cuenta de que debe actuar inmediatamente para contrarrestar tantos años de egoísmo y rencor. Adaptación del clásico de Charles Dickens.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Fantasía",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/Awx3ld6kRqq0iMKPPCUTt1RidCn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/l9q4JqnCOUiO4EEvB1kgf5Oi0QD.png",
+      "runtime": "95 min",
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "cast": [
+        "Jim Carrey",
+        "Gary Oldman",
+        "Colin Firth",
+        "Robin Wright",
+        "Cary Elwes",
+        "Bob Hoskins",
+        "Daryl Sabara",
+        "Steve Valentine"
+      ],
+      "rank": 10,
+      "id": "tt1067106",
+      "name": "Cuento de Navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/meN97hs1BtmChq16NFhWxOI8och.jpg",
+      "rating": 6.915,
+      "year": 2009,
       "days": null,
       "trend": {
         "dir": "same",
@@ -368,5 +369,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
+  "rankingUpdatedAt": "2026-12-23T17:41:53.385Z"
 }

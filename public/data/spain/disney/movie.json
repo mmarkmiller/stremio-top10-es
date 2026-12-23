@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "disney",
   "list": "movie",
-  "date": "202612222109",
+  "date": "202612232057",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,7 +31,7 @@
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.485,
+      "rating": 7.5,
       "year": 1990,
       "days": null,
       "trend": {
@@ -67,8 +67,76 @@
       "id": "tt21285562",
       "name": "La constelación del perro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
-      "rating": 7.103,
+      "rating": 7.105,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sxQvnQCwcU6RIMkSGOPLWe3HH4g.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gQqR0YdH4o398dABzeXgMYQ1n0v.png",
+      "runtime": "88 min",
+      "director": [
+        "Togan Gökbakar"
+      ],
+      "cast": [
+        "Şahan Gökbakar",
+        "Nurullah Çelebi",
+        "İrfan Kangı",
+        "Kerem Poyraz Kayaalp",
+        "Eray Türk",
+        "Bülent Özgen",
+        "Fatma Tezcan",
+        "Sonat Tokuç"
+      ],
+      "rank": 3,
+      "id": "tt49892305",
+      "name": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "rating": 5.1,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
+      "runtime": "131 min",
+      "director": [
+        "John McTiernan"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Alan Rickman",
+        "Александр Годунов",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson",
+        "Paul Gleason",
+        "De'voreaux White",
+        "William Atherton"
+      ],
+      "rank": 4,
+      "id": "tt0095016",
+      "name": "Jungla de cristal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+      "rating": 7.821,
+      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -99,83 +167,12 @@
         "Nick Jonas",
         "Alex Wolff"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt2283362",
       "name": "Jumanji: Bienvenidos a la jungla",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1uQaSgtHyTN3r2fecL0mSs6geQO.jpg",
-      "rating": 6.824,
+      "rating": 6.8,
       "year": 2017,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En esta ocasión, los 'jugadores' vuelven al juego, pero sus personajes se han intercambiado entre sí, lo que ofrece un curioso plantel: los mismos héroes con distinta apariencia. Pero, ¿dónde está el resto de la gente? Los participantes sólo tienen una opción: jugar una vez más a esta peligrosa partida para descubrir qué es realmente lo que está sucediendo.",
-      "genres": [
-        "Aventura",
-        "Comedia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oLma4sWjqlXVr0E3jpaXQCytuG9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lTHsrIstYLh6Lf6Nxg92lwpURAb.png",
-      "runtime": "125 min",
-      "director": [
-        "Jake Kasdan"
-      ],
-      "cast": [
-        "Dwayne Johnson",
-        "Kevin Hart",
-        "Jack Black",
-        "Karen Gillan",
-        "Awkwafina",
-        "Nick Jonas",
-        "Alex Wolff",
-        "Morgan Turner"
-      ],
-      "rank": 4,
-      "id": "tt7975244",
-      "name": "Jumanji: Siguiente nivel",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/a8R5yw0vShsgHSjeikVcPdkaWAW.jpg",
-      "rating": 6.86,
-      "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
-      "genres": [
-        "Acción",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
-      "runtime": "131 min",
-      "director": [
-        "John McTiernan"
-      ],
-      "cast": [
-        "Bruce Willis",
-        "Alan Rickman",
-        "Александр Годунов",
-        "Bonnie Bedelia",
-        "Reginald VelJohnson",
-        "Paul Gleason",
-        "De'voreaux White",
-        "William Atherton"
-      ],
-      "rank": 5,
-      "id": "tt0095016",
-      "name": "Jungla de cristal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-      "rating": 7.82,
-      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -220,34 +217,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando una poderosa amenaza pone en peligro la seguridad del planeta, Nick Fury, director de SHIELD, decide reunir a los superhéroes más extraordinarios para formar un equipo capaz de salvar a la humanidad. El Capitán América, Iron Man, Thor, Hulk, Ojo de Halcón y la Viuda Negra deberán dejar a un lado sus diferencias y aprender a trabajar juntos para enfrentarse a un enemigo cuya fuerza supera todo lo conocido. Sin embargo, unir a personalidades tan distintas no será tarea fácil. Entre conflictos, desafíos y grandes batallas, los héroes descubrirán que solo unidos podrán evitar el caos y proteger el futuro de la Tierra.",
+      "description": "Los Carter, una familia de clase media, ven truncadas sus vacaciones cuando su caravana sufre un extraño accidente en el desierto de Nuevo México. Aislados del mundo, pronto se darán cuenta de que no están solos. En las colinas habita una estirpe de sanguinarios mutantes, fruto de las continuas pruebas nucleares del ejército, y que no dudarán en aniquilar a los Carter de las formas más espeluznantes.",
       "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
+        "Terror",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dtUA9kpuW8Rlh1pKelD3rHQtNzh.png",
-      "runtime": "143 min",
+      "background": "https://image.tmdb.org/t/p/w1280/i9ypo2EPubwkD5XLiAHqPG7OMHg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qkq55iXeXz5YyPtQ8CxO5eBLSjT.png",
+      "runtime": "108 min",
       "director": [
-        "Joss Whedon"
+        "Alexandre Aja"
       ],
       "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Mark Ruffalo",
-        "Chris Hemsworth",
-        "Scarlett Johansson",
-        "Jeremy Renner",
-        "Tom Hiddleston",
-        "Clark Gregg"
+        "Maxime Giffard",
+        "Michael Bailey Smith",
+        "Tom Bower",
+        "Ted Levine",
+        "Kathleen Quinlan",
+        "Dan Byrd",
+        "Emilie de Ravin",
+        "Aaron Stanford"
       ],
       "rank": 7,
-      "id": "tt0848228",
-      "name": "Los Vengadores",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/a9mXeN9mSn5v4BFY7M01sQfeuDL.jpg",
-      "rating": 8.089,
-      "year": 2012,
+      "id": "tt0454841",
+      "name": "Las colinas tienen ojos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qiPSDMZZrgG4axJYzI9l74DtEbB.jpg",
+      "rating": 6.493,
+      "year": 2006,
       "days": null,
       "trend": {
         "dir": "same",
@@ -256,34 +252,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
+      "description": "Howard Langston es un atareado hombre de negocios que llega tarde a la clase de karate de su hijo Jamie. Para que le perdone le promete que le regalará lo que le pida por navidad: Jamie le pide un muñeco Turboman. El problema es que el juguete es el más popular y está agotado en todas las jugueterías. Con sólo unas pocas horas para Navidad, Howie inicia una cómica odisea por toda la ciudad a la caza y captura del preciado objeto.",
       "genres": [
+        "Familia",
         "Aventura",
-        "Fantasía",
-        "Acción"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ua5EHfleb44L5hfHPs2BPqRAove.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/n8cEyo80daKMgkz89vfYo9PCJcs.png",
-      "runtime": "179 min",
+      "background": "https://image.tmdb.org/t/p/w1280/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/amy7uA0VHDbEBjOVenycepqEvW0.png",
+      "runtime": "89 min",
       "director": [
-        "Peter Jackson"
+        "Brian Levant"
       ],
       "cast": [
-        "Elijah Wood",
-        "Ian McKellen",
-        "Viggo Mortensen",
-        "Sean Astin",
-        "Ian Holm",
-        "Liv Tyler",
-        "Christopher Lee",
-        "Sean Bean"
+        "Arnold Schwarzenegger",
+        "Sinbad",
+        "Phil Hartman",
+        "Jake Lloyd",
+        "Rita Wilson",
+        "Robert Conrad",
+        "Martin Mull",
+        "Jim Belushi"
       ],
       "rank": 8,
-      "id": "tt0120737",
-      "name": "El señor de los anillos: La comunidad del anillo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
-      "rating": 8.454,
-      "year": 2001,
+      "id": "tt0116705",
+      "name": "Un padre en apuros",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg",
+      "rating": 6.093,
+      "year": 1996,
       "days": null,
       "trend": {
         "dir": "same",
@@ -328,33 +324,35 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Una joven política idealista hace malabarismos con sus problemas familiares y su estresante vida laboral mientras se prepara para ocupar nada menos que el puesto de gobernadora de su estado, ocupando el puesto de su mentor.",
+      "description": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
       "genres": [
-        "Comedia",
-        "Drama"
+        "Aventura",
+        "Animación",
+        "Familia",
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/nKwZoaflB5VQNn0StOBAHDxU8YR.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/27XJfNIZST0N9iXuOgLZyT6PTZK.png",
-      "runtime": "115 min",
+      "background": "https://image.tmdb.org/t/p/w1280/vQuIi5iOCN3V6yg7nbP5HUiVnpK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vElEYlOkh84RVLh1ak73IURAb2J.png",
+      "runtime": "100 min",
       "director": [
-        "James L. Brooks"
+        "Robert Zemeckis"
       ],
       "cast": [
-        "Emma Mackey",
-        "Jamie Lee Curtis",
-        "Jack Lowden",
-        "Kumail Nanjiani",
-        "Spike Fearn",
-        "Julie Kavner",
-        "Rebecca Hall",
-        "Ayo Edebiri"
+        "Tom Hanks",
+        "Leslie Zemeckis",
+        "Eddie Deezen",
+        "Nona Gaye",
+        "Peter Scolari",
+        "Michael Jeter",
+        "Josh Hutcherson",
+        "Daryl Sabara"
       ],
       "rank": 10,
-      "id": "tt30096221",
-      "name": "Ella McCay",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7dkh168bJBPAl3tjcnhDHXowyWt.jpg",
-      "rating": 5.481,
-      "year": 2025,
+      "id": "tt0338348",
+      "name": "Polar Express",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+      "rating": 6.7,
+      "year": 2004,
       "days": null,
       "trend": {
         "dir": "same",
@@ -363,5 +361,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
+  "rankingUpdatedAt": "2026-12-23T17:41:53.385Z"
 }

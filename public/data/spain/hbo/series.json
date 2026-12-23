@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "hbo",
   "list": "series",
-  "date": "202612222109",
+  "date": "202612232057",
   "entries": [
     {
       "artworkVersion": 4,
@@ -27,8 +27,39 @@
       "id": "tt4406178",
       "name": "La edad dorada",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
-      "rating": 7.724,
+      "rating": 7.725,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Leo, propietario de un bar en Canal Street, y su vecino Clive, electricista con hijos adolescentes, ven cómo sus vidas se desmoronan en su barrio de Mánchester, donde desacuerdos menores se tornan peligrosos.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mX5njTGmCl8QGgdoBWiSKmHEy23.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vr4Qfj87Tettu91HJDi2WJeGliU.png",
+      "director": [],
+      "cast": [
+        "Alan Cumming",
+        "David Morrissey",
+        "Elizabeth Berrington",
+        "Pooky Quesnel",
+        "Iz Hesketh",
+        "Paul Rhys",
+        "Jackson Connor",
+        "Joseph William Evans"
+      ],
+      "rank": 2,
+      "id": "tt35768911",
+      "name": "De puntillas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5glbR8QQUMMv3iAAtWvnhtc0yik.jpg",
+      "rating": 7.1,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -52,12 +83,40 @@
         "Ane Gabarain",
         "Eva Llorach"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt40225961",
       "name": "Infamia",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngq8DgkTahjjMM4UGbfmPIopjUX.jpg",
       "rating": 7.765,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "South Park es una serie de televisión estadounidense de animación, creada por Trey Parker y Matt Stone para el canal Comedy Central. Está dirigida al público adulto y se caracteriza por satirizar con humor negro la sociedad, actualidad y cultura estadounidense a través de las historias y situaciones surrealistas que les suceden a sus protagonistas, cuatro niños (Stan, Kyle, Cartman y Kenny) residentes en un pueblo ficticio de Colorado que se llama South Park.",
+      "genres": [
+        "Comedia",
+        "Animación"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/41neXsH222hV2zrsTyw8h7javon.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bvxWAJR8Tc3UTMO2h0kP5uRFwDq.png",
+      "director": [],
+      "cast": [
+        "Trey Parker",
+        "Matt Stone",
+        "Mona Marshall",
+        "Jennifer Howell"
+      ],
+      "rank": 4,
+      "id": "tt0121955",
+      "name": "South Park",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+      "rating": 8.332,
+      "year": 1997,
       "days": null,
       "trend": {
         "dir": "same",
@@ -85,11 +144,11 @@
         "Pegah Ghafoori",
         "Simon Webster"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt9813792",
       "name": "From",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "rating": 8.5,
+      "rating": 8.482,
       "year": 2022,
       "days": null,
       "trend": {
@@ -99,28 +158,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Leo, propietario de un bar en Canal Street, y su vecino Clive, electricista con hijos adolescentes, ven cómo sus vidas se desmoronan en su barrio de Mánchester, donde desacuerdos menores se tornan peligrosos.",
+      "description": "En el barrio barcelonés del Raval, un restaurante centenario, Can Moscas, está a punto de caer a manos de un fondo de inversión.",
       "genres": [
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/mX5njTGmCl8QGgdoBWiSKmHEy23.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vr4Qfj87Tettu91HJDi2WJeGliU.png",
+      "background": "https://image.tmdb.org/t/p/w1280/wddfitFEskYIdbtN3bPss2ZFd2C.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pUXIPaHyGSwbcIfIqWsDsm8NYPb.png",
       "director": [],
       "cast": [
-        "Alan Cumming",
-        "David Morrissey",
-        "Elizabeth Berrington",
-        "Pooky Quesnel",
-        "Iz Hesketh",
-        "Paul Rhys",
-        "Jackson Connor",
-        "Joseph William Evans"
+        "Enric Auquer",
+        "Maria Rodríguez Soto",
+        "Quim Àvila Conde",
+        "Sergi López",
+        "Francesc Orella",
+        "Lluïsa Castell",
+        "Alba Guilera",
+        "Noor Ul Huda"
       ],
-      "rank": 4,
-      "id": "tt35768911",
-      "name": "De puntillas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5glbR8QQUMMv3iAAtWvnhtc0yik.jpg",
-      "rating": 7.1,
+      "rank": 6,
+      "id": "tt35509002",
+      "name": "Ravalear",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xjsyBzXvR4b53yCodADzcLLAprs.jpg",
+      "rating": 8.591,
       "year": 2026,
       "days": null,
       "trend": {
@@ -130,26 +189,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "South Park es una serie de televisión estadounidense de animación, creada por Trey Parker y Matt Stone para el canal Comedy Central. Está dirigida al público adulto y se caracteriza por satirizar con humor negro la sociedad, actualidad y cultura estadounidense a través de las historias y situaciones surrealistas que les suceden a sus protagonistas, cuatro niños (Stan, Kyle, Cartman y Kenny) residentes en un pueblo ficticio de Colorado que se llama South Park.",
+      "description": "Tres personas de mediana edad se enredan en un triángulo amoroso que conduce a la muerte prematura de una de ellas.",
       "genres": [
+        "Drama",
         "Comedia",
-        "Animación"
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/41neXsH222hV2zrsTyw8h7javon.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bvxWAJR8Tc3UTMO2h0kP5uRFwDq.png",
+      "background": "https://image.tmdb.org/t/p/w1280/8mO4cYZI1X8sanR4u6f07FiQ8dC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tjnwKNS1pq3LPRlQDAR9nicuHTk.png",
       "director": [],
       "cast": [
-        "Trey Parker",
-        "Matt Stone",
-        "Mona Marshall",
-        "Jennifer Howell"
+        "David Harbour",
+        "Jason Bateman",
+        "Linda Cardellini",
+        "Richard Jenkins",
+        "Joy Sunday",
+        "Arlan Ruf"
       ],
-      "rank": 5,
-      "id": "tt0121955",
-      "name": "South Park",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
-      "rating": 8.332,
-      "year": 1997,
+      "rank": 7,
+      "id": "tt34385331",
+      "name": "DTF St. Louis",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg",
+      "rating": 7,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -178,12 +240,47 @@
         "洪小鈴",
         "吳子霏"
       ],
-      "rank": 6,
+      "rank": 8,
       "id": "tt9569556",
       "name": "Dream Raider",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/20hpRpPCYoTOxOlMW0SaoDUvHzN.jpg",
       "rating": 5.3,
       "year": 2020,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Las hermanas Quinn, Samantha y Charlotte (Meghann Fahy y Rose Byrne), llevan veintiocho años intentando recomponer sus vidas que quedaron destrozadas tras una noche de violencia.",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nDU6mUk4wVU1EkDkDvcLvT2UWdy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ghwfKIgkBKTUBlFHzEtm04LVQgz.png",
+      "director": [
+        "Steph Green"
+      ],
+      "cast": [
+        "Rose Byrne",
+        "Meghann Fahy",
+        "Brendan Gleeson",
+        "Harper Steele",
+        "Michael Dorman",
+        "Audrey Grace Marshall",
+        "Drew Cheek",
+        "Olivia Williams"
+      ],
+      "rank": 9,
+      "id": "tt31842126",
+      "name": "The Good Daughter",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
+      "rating": 7.465,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -205,110 +302,12 @@
         "Tom Burke",
         "Holliday Grainger"
       ],
-      "rank": 7,
+      "rank": 10,
       "id": "tt4276618",
       "name": "Cormoran Strike (C.B. Strike)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg",
-      "rating": 7.3,
+      "rating": 7.277,
       "year": 2017,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Ambientada 10.000 años antes de los acontecimientos de la novela Dune de 1965, la serie sigue a las hermanas Valya y Tula Harkonnen en su lucha contra las fuerzas que amenazan el futuro de la humanidad y en la creación de la legendaria secta conocida como las Bene Gesserit.",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama",
-        "Action & Adventure"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/2mj9C1wiIDFaxQXAfKYDfXvbeAz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7caxaGZ9FbJZ7o4Co9UEHxwOqwM.png",
-      "director": [],
-      "cast": [
-        "Emily Watson",
-        "Olivia Williams",
-        "Travis Fimmel",
-        "Jodhi May",
-        "Sarah-Sofie Boussnina",
-        "Chloe Lea",
-        "Chris Mason",
-        "Mark Strong"
-      ],
-      "rank": 8,
-      "id": "tt10466872",
-      "name": "Dune: La profecía",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg",
-      "rating": 7.22,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Basada en el libro 'Fuego y Sangre' de George R.R. Martin. La serie se centra en la casa Targaryen, trescientos años antes de los eventos vistos en 'Juego de Tronos'.",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama",
-        "Action & Adventure"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/etj8E2o0Bud0HkONVQPjyCkIvpv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rc7xLuJavZxGpkd5E38S1TRdEXM.png",
-      "director": [],
-      "cast": [
-        "Matt Smith",
-        "Emma D'Arcy",
-        "Olivia Cooke",
-        "James Norton",
-        "Steve Toussaint",
-        "Fabien Frankel",
-        "Matthew Needham",
-        "Sonoya Mizuno"
-      ],
-      "rank": 9,
-      "id": "tt11198330",
-      "name": "La casa del dragón",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8MaxftF69sEAAD5673vTjIl8yT3.jpg",
-      "rating": 8.368,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "The Wire (Bajo escucha) es una aclamada serie de televisión creada por David Simon que retrata de forma realista y cruda el narcotráfico, la policía y la sociedad de la ciudad de Baltimore.",
-      "genres": [
-        "Crimen",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oggnxmvofLtGQvXsO9bAFyCj3p6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/msw3zs6tZpARYKRbbNdL4gO8LRV.png",
-      "director": [],
-      "cast": [
-        "Dominic West",
-        "Lance Reddick",
-        "Sonja Sohn",
-        "Wendell Pierce",
-        "Michael Kenneth Williams",
-        "Deirdre Lovejoy",
-        "Andre Royo",
-        "John Doman"
-      ],
-      "rank": 10,
-      "id": "tt0306414",
-      "name": "Bajo escucha",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v5m7os416ER2a9dTE0M017KqRmZ.jpg",
-      "rating": 8.647,
-      "year": 2002,
       "days": null,
       "trend": {
         "dir": "same",
@@ -317,5 +316,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
+  "rankingUpdatedAt": "2026-12-23T17:41:53.385Z"
 }

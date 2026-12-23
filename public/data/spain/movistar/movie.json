@@ -2,36 +2,36 @@
   "country": "spain",
   "key": "movistar",
   "list": "movie",
-  "date": "202612222109",
+  "date": "202612232057",
   "entries": [
     {
       "artworkVersion": 4,
-      "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
+      "description": "William Munny es un pistolero retirado, viudo y padre de familia, que tiene dificultades económicas para sacar adelante a su hijos. Su única salida es hacer un último trabajo. En compañía de un viejo colega y de un joven inexperto, Munny tendrá que matar a dos hombres que cortaron la cara a una prostituta.",
       "genres": [
-        "Drama"
+        "Western"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/pXtbTukWUFdkQmYydHihDceDFcU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fhi5Qtgnuw8Y5F6AbROyJCDZ735.png",
-      "runtime": "136 min",
+      "background": "https://image.tmdb.org/t/p/w1280/rvRGFevvZK48onX0PYI1eQLbuJd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/68SVakAGEqw6B5MBf7tcI4r6d23.png",
+      "runtime": "131 min",
       "director": [
-        "Rodrigo Sorogoyen"
+        "Clint Eastwood"
       ],
       "cast": [
-        "Javier Bardem",
-        "Victoria Luengo",
-        "Melina Matthews",
-        "Malena Villa",
-        "Mourad Ouani",
-        "Pepa Gracia",
-        "Raúl Prieto",
-        "Pablo Gómez-Pando"
+        "Clint Eastwood",
+        "Gene Hackman",
+        "Morgan Freeman",
+        "Jaimz Woolvett",
+        "Richard Harris",
+        "Saul Rubinek",
+        "Frances Fisher",
+        "Anna Thomson"
       ],
       "rank": 1,
-      "id": "tt33451014",
-      "name": "El ser querido",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-      "rating": 7.094,
-      "year": 2026,
+      "id": "tt0105695",
+      "name": "Sin perdón",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bhcVwMko4DbSELZapIQv4mmdPKY.jpg",
+      "rating": 7.916,
+      "year": 1992,
       "days": null,
       "trend": {
         "dir": "same",
@@ -40,34 +40,207 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En Brasil, en 1977, Marcelo, un especialista en tecnología que huye de un pasado misterioso, regresa a Recife en busca de paz, pero se da cuenta de que la ciudad está lejos del refugio que busca.",
+      "description": "La apacible pero anodina vida de Francesca Johnson, un ama de casa que vive en una granja con su familia, se ve alterada con la llegada de Robert Kincaid, un veterano fotógrafo de la revista National Geographic, que visita el condado de Madison para fotografiar sus viejos puentes. Cuando Francesca invita a Robert a cenar, un amor verdadero y una pasión desconocida nacerá entre ellos.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4TnGcUsyd6ixuLWHaaEG5BGkAIp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bexDCBOW8PiN5StVw0M2MWas0BZ.png",
+      "runtime": "135 min",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "cast": [
+        "Meryl Streep",
+        "Clint Eastwood",
+        "Annie Corley",
+        "Victor Slezak",
+        "Jim Haynie",
+        "Sarah Zahn",
+        "Christopher Kroon",
+        "Phyllis Lyons"
+      ],
+      "rank": 2,
+      "id": "tt0112579",
+      "name": "Los puentes de Madison",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xjGrjvD94HvANtEurCXDxGkc0Gj.jpg",
+      "rating": 7.7,
+      "year": 1995,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Walt Kowalski, un veterano de la guerra de Corea, es un obrero jubilado del sector del automóvil. Su máxima pasión es cuidar de su más preciado tesoro: un coche Gran Torino de 1972. Es un hombre inflexible y con una voluntad de hierro, al que le cuesta trabajo asimilar los cambios que se producen a su alrededor. Sin embargo, las circustancias harán que se vea obligado a replantearse sus ideas.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ArqV9diuIfxOBrWepxGv16zJfBC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nk86Gr1SwoyKwBMNzR5sG5OGHGF.png",
+      "runtime": "112 min",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "cast": [
+        "Clint Eastwood",
+        "Christopher Carley",
+        "Bee Vang",
+        "Ahney Her",
+        "Brian Haley",
+        "Geraldine Hughes",
+        "Dreama Walker",
+        "Brian Howe"
+      ],
+      "rank": 3,
+      "id": "tt1205489",
+      "name": "Gran Torino",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7w54KRHdRokgXqxL59GKVau8e6l.jpg",
+      "rating": 7.986,
+      "year": 2008,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El sargento Tom Highway, conocido como `Gunny´, es un perdedor en el plano personal, aficionado al alcohol, que sacrificó a su mujer, a su familia, a sus amigos y su reputación, por llegar a lo más alto en la carrera militar. Veterano de guerra en Vietnam y Corea, vuelve a los Estados Unidos para llevar a cabo su última misión: instruir a un grupo de novatos para convertirlos en auténticos marines.",
+      "genres": [
+        "Bélica",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sU8BrL7SVAzeKXpMNL6spYNrJ9s.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2umpoFwk5svwZJJ2px4GMfsAEAl.png",
+      "runtime": "130 min",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "cast": [
+        "Clint Eastwood",
+        "Marsha Mason",
+        "Everett McGill",
+        "Moses Gunn",
+        "Mario Van Peebles",
+        "Eileen Heckart",
+        "Bo Svenson",
+        "Boyd Gaines"
+      ],
+      "rank": 4,
+      "id": "tt0091187",
+      "name": "El sargento de hierro",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kqahkdYsUJyp2XAw20qupebw5tS.jpg",
+      "rating": 6.9,
+      "year": 1986,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando Jimmy Markum, Dave Boyle y Sean Devine eran unos niños que crecían juntos en un peligroso barrio obrero de Boston, pasaban los días jugando al hockey en la calle. Pero, un día, a Dave le ocurrió algo que marcó para siempre su vida y las de sus amigos. Veinticinco años más tarde, otra tragedia los vuelve a unir: el asesinato de Katie, la hija de 19 años de Jimmy. A Sean, que es policía, le asignan el caso; pero también tiene que estar muy pendiente de Jimmy porque, en su desesperación, está intentando tomarse la justicia por su mano.",
       "genres": [
         "Suspense",
         "Drama",
+        "Misterio",
         "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/nnx7q1ucLOfFrpAYvGmSEtbWf3L.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pPJQsYWHEZDySvXOZeMVwJxtkUR.png",
-      "runtime": "161 min",
+      "background": "https://image.tmdb.org/t/p/w1280/gLIf2TtQGhIPgpXBQ7yHN3nsduS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rWJBDdgznSBPFdje5IQ8eiaesoP.png",
+      "runtime": "137 min",
       "director": [
-        "Kleber Mendonça Filho"
+        "Clint Eastwood"
       ],
       "cast": [
-        "Wagner Moura",
-        "Alice Carvalho",
-        "Gabriel Leone",
-        "Isabél Zuaa",
-        "Maria Fernanda Cândido",
-        "Udo Kier",
-        "Robson Andrade",
-        "Rubens Santos"
+        "Sean Penn",
+        "Tim Robbins",
+        "Kevin Bacon",
+        "Laurence Fishburne",
+        "Marcia Gay Harden",
+        "Laura Linney",
+        "Kevin Chapman",
+        "Tom Guiry"
       ],
-      "rank": 2,
-      "id": "tt27847051",
-      "name": "El agente secreto",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fB0uqqzq6mSuAZQBvDDpx9JfA6v.jpg",
-      "rating": 7.122,
+      "rank": 5,
+      "id": "tt0327056",
+      "name": "Mystic River",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/b6j7T4uBjXdG8FBMuDFsHttgIK2.jpg",
+      "rating": 7.742,
+      "year": 2003,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una exploración íntima y conmovedora de la familia, los recuerdos y el poder reconciliador del arte.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mDIMSMXFkOXUyQ2lnmeBu6kDUCH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6bcV5mfIfwU3vhKftAmNCahvH1h.png",
+      "runtime": "133 min",
+      "director": [
+        "Joachim Trier"
+      ],
+      "cast": [
+        "Renate Reinsve",
+        "Stellan Skarsgård",
+        "Inga Ibsdotter Lilleaas",
+        "Elle Fanning",
+        "Anders Danielsen Lie",
+        "Jesper Christensen",
+        "Lena Endre",
+        "Cory Michael Smith"
+      ],
+      "rank": 6,
+      "id": "tt27714581",
+      "name": "Valor sentimental",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/s4a3hpTmws0mNLEn0BNBRiX5q3g.jpg",
+      "rating": 7.5,
       "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras la muerte de Juárez, en México dominan la injusticia y el terror. Joe, un pistolero vagabundo, llega al pueblo fronterizo de San Miguel, donde dos familias se disputan el control del territorio, y entra al servicio del clan Rojo. Una noche, Joe es testigo del intercambio de oro por armas entre mexicanos y soldados de la Unión...",
+      "genres": [
+        "Western"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9gMkOYzk7P9QXwndhLRAC8cMZcJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dkg4P8OTyZzNOTCF0H6bHuz1hj9.png",
+      "runtime": "99 min",
+      "director": [
+        "Sergio Leone"
+      ],
+      "cast": [
+        "Clint Eastwood",
+        "Marianne Koch",
+        "Gian Maria Volonté",
+        "Wolfgang Lukschy",
+        "Sieghardt Rupp",
+        "Joseph Egger",
+        "Antonio Prieto",
+        "José Calvo"
+      ],
+      "rank": 7,
+      "id": "tt0058461",
+      "name": "Por un puñado de dólares",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/la1A6gknPnZd0bZgL6C7poN11v.jpg",
+      "rating": 7.818,
+      "year": 1964,
       "days": null,
       "trend": {
         "dir": "same",
@@ -98,7 +271,7 @@
         "Bill Nighy",
         "Laura Linney"
       ],
-      "rank": 3,
+      "rank": 8,
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
@@ -112,66 +285,32 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un nuevo portero entabla un extraño vínculo con la hija menor de los Davenport, una conocida familia británica encabezada por Lord y Lady Davenport. Mientras tanto, la familia intenta hacer frente al desastre provocado por la boda de su hija mayor con su primo, un mujeriego empedernido.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jlqan4iTqliIjIRivtqDDRJh2H5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6lbfxAQaI4XkjYaFzGMQDiB0uTm.png",
-      "runtime": "97 min",
-      "director": [
-        "Jim O'Hanlon"
-      ],
-      "cast": [
-        "Damian Lewis",
-        "Katherine Waterston",
-        "Thomasin McKenzie",
-        "Ben Radcliffe",
-        "Tom Felton",
-        "Emma Laird",
-        "Tom Goodman-Hill",
-        "Ramon Tikaram"
-      ],
-      "rank": 4,
-      "id": "tt29008225",
-      "name": "Un muerto a la hora del té",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3NO6IIAJ6RZ450CKpobAbvYag9T.jpg",
-      "rating": 6.582,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una exploración íntima y conmovedora de la familia, los recuerdos y el poder reconciliador del arte.",
+      "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
       "genres": [
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/mDIMSMXFkOXUyQ2lnmeBu6kDUCH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6bcV5mfIfwU3vhKftAmNCahvH1h.png",
-      "runtime": "133 min",
+      "background": "https://image.tmdb.org/t/p/w1280/pXtbTukWUFdkQmYydHihDceDFcU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fhi5Qtgnuw8Y5F6AbROyJCDZ735.png",
+      "runtime": "136 min",
       "director": [
-        "Joachim Trier"
+        "Rodrigo Sorogoyen"
       ],
       "cast": [
-        "Renate Reinsve",
-        "Stellan Skarsgård",
-        "Inga Ibsdotter Lilleaas",
-        "Elle Fanning",
-        "Anders Danielsen Lie",
-        "Jesper Christensen",
-        "Lena Endre",
-        "Cory Michael Smith"
+        "Javier Bardem",
+        "Victoria Luengo",
+        "Melina Matthews",
+        "Malena Villa",
+        "Mourad Ouani",
+        "Pepa Gracia",
+        "Raúl Prieto",
+        "Pablo Gómez-Pando"
       ],
-      "rank": 5,
-      "id": "tt27714581",
-      "name": "Valor sentimental",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/s4a3hpTmws0mNLEn0BNBRiX5q3g.jpg",
-      "rating": 7.486,
-      "year": 2025,
+      "rank": 9,
+      "id": "tt33451014",
+      "name": "El ser querido",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
+      "rating": 7.081,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -200,7 +339,7 @@
         "Nacho Sánchez",
         "Pablo Gómez-Pando"
       ],
-      "rank": 6,
+      "rank": 10,
       "id": "tt37676226",
       "name": "La luz",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qLulDwGQElRTqCEzyhpOTlnBVpr.jpg",
@@ -211,152 +350,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8GnWDLn2AhnmkQ7hlQ9NJUYobSS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1oxJNGQCEA1vw0nO0xWsqFU56nn.png",
-      "runtime": "157 min",
-      "director": [
-        "Francis Lawrence"
-      ],
-      "cast": [
-        "Tom Blyth",
-        "Rachel Zegler",
-        "Peter Dinklage",
-        "Jason Schwartzman",
-        "Hunter Schafer",
-        "Josh Rivera",
-        "Viola Davis",
-        "Fionnula Flanagan"
-      ],
-      "rank": 7,
-      "id": "tt10545296",
-      "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.936,
-      "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Rainy, hija del experto en artes marciales Wang Wei, es secuestrada por una red de tráfico de menores. En un frenético intento de recuperarla, el padre se lanza a la guerra, enfrentándose a numerosos obstáculos mientras lucha contra criminales y policías corruptos. En el camino conoce a Navin, un periodista en busca de su esposa desaparecida. Ambos despliegan sus habilidades de combate mientras aprenden las virtudes de la confianza mutua.",
-      "genres": [
-        "Acción",
-        "Crimen",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/msFWTNrFwfjsHKnMxDUexR9uofh.png",
-      "runtime": "113 min",
-      "director": [
-        "谷垣健治"
-      ],
-      "cast": [
-        "谢苗",
-        "Joe Taslim",
-        "Yang Enyou",
-        "Yayan Ruhian",
-        "ฉันทธนิสา ตัง",
-        "Brian Le",
-        "岩永ジョーイ",
-        "สหจักร บุญธนกิจ"
-      ],
-      "rank": 8,
-      "id": "tt33311069",
-      "name": "The Furious",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zP19YO60jwEsfKd5Qf1UvA5uJu8.jpg",
-      "rating": 8.173,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuatro estudiantes de secundaria se quedan atrapados en la selva dentro de un videojuego, donde viven una aventura convertidos en avatares adultos arquetípicos.",
-      "genres": [
-        "Aventura",
-        "Comedia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rz3TAyd5kmiJmozp3GUbYeB5Kep.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gCkQdggOXou5EbmQWIWsYLqOsw0.png",
-      "runtime": "119 min",
-      "director": [
-        "Jake Kasdan"
-      ],
-      "cast": [
-        "Dwayne Johnson",
-        "Kevin Hart",
-        "Jack Black",
-        "Karen Gillan",
-        "Rhys Darby",
-        "Bobby Cannavale",
-        "Nick Jonas",
-        "Alex Wolff"
-      ],
-      "rank": 9,
-      "id": "tt2283362",
-      "name": "Jumanji: Bienvenidos a la jungla",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1uQaSgtHyTN3r2fecL0mSs6geQO.jpg",
-      "rating": 6.824,
-      "year": 2017,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En esta ocasión, los 'jugadores' vuelven al juego, pero sus personajes se han intercambiado entre sí, lo que ofrece un curioso plantel: los mismos héroes con distinta apariencia. Pero, ¿dónde está el resto de la gente? Los participantes sólo tienen una opción: jugar una vez más a esta peligrosa partida para descubrir qué es realmente lo que está sucediendo.",
-      "genres": [
-        "Aventura",
-        "Comedia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oLma4sWjqlXVr0E3jpaXQCytuG9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lTHsrIstYLh6Lf6Nxg92lwpURAb.png",
-      "runtime": "125 min",
-      "director": [
-        "Jake Kasdan"
-      ],
-      "cast": [
-        "Dwayne Johnson",
-        "Kevin Hart",
-        "Jack Black",
-        "Karen Gillan",
-        "Awkwafina",
-        "Nick Jonas",
-        "Alex Wolff",
-        "Morgan Turner"
-      ],
-      "rank": 10,
-      "id": "tt7975244",
-      "name": "Jumanji: Siguiente nivel",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/a8R5yw0vShsgHSjeikVcPdkaWAW.jpg",
-      "rating": 6.86,
-      "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
+  "rankingUpdatedAt": "2026-12-23T17:41:53.385Z"
 }

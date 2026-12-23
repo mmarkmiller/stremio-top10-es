@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "hbo",
   "list": "series",
-  "date": "202612222109",
+  "date": "202612232057",
   "entries": [
     {
       "artworkVersion": 4,
@@ -27,7 +27,7 @@
       "id": "tt4406178",
       "name": "La edad dorada",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
-      "rating": 7.724,
+      "rating": 7.725,
       "year": 2022,
       "days": null,
       "trend": {
@@ -56,7 +56,7 @@
       "id": "tt33270224",
       "name": "Cupertino",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/70AhJpOqU2oKyQF2paJA764CSje.jpg",
-      "rating": 5.767,
+      "rating": 5.8,
       "year": 2026,
       "days": null,
       "trend": {
@@ -83,7 +83,7 @@
       "id": "tt4276618",
       "name": "Cormoran Strike (C.B. Strike)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg",
-      "rating": 7.3,
+      "rating": 7.277,
       "year": 2017,
       "days": null,
       "trend": {
@@ -114,7 +114,7 @@
       "id": "tt31938062",
       "name": "The Pitt",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-      "rating": 8.704,
+      "rating": 8.7,
       "year": 2025,
       "days": null,
       "trend": {
@@ -152,6 +152,36 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Un grupo de profesores llenos de vocación, con una directora sorda, en su día a día mientras intentan apañárselas con el sistema de educación pública de Filadelfia. Pese a todos los obstáculos que se les ponen por delante, no tiran la toalla a la hora de intentar que sus alumnos logren el éxito en la vida. Aunque a estos increíbles esclavos del sistema público les paguen poco y algunas cosas les vengan grandes, adoran su trabajo, por mucho que la predisposición del distrito escolar por mejorar la educación de los niños brille por su ausencia.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/72NiRKJ1Xz5awTdV9MgS1jifJLn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nbi2NBv6vFNrO0mHn9k9m7pbKkl.png",
+      "director": [],
+      "cast": [
+        "Quinta Brunson",
+        "Tyler James Williams",
+        "Sheryl Lee Ralph",
+        "Lisa Ann Walter",
+        "Chris Perfetti",
+        "Janelle James",
+        "William Stanford Davis"
+      ],
+      "rank": 6,
+      "id": "tt14218830",
+      "name": "Colegio Abbott",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Wzg87NuYttqYqZKLbQMtQXKy6o.jpg",
+      "rating": 7.538,
+      "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "El drama trata de una de las agencias de publicidad más prestigiosas de Nueva York a principios de los años sesenta, y se enfoca en el misterioso pero talentoso Donald Draper.",
       "genres": [
         "Drama"
@@ -169,102 +199,12 @@
         "Rich Sommer",
         "Kiernan Shipka"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt0804503",
       "name": "Mad Men",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
-      "rating": 8.124,
+      "rating": 8.1,
       "year": 2007,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un grupo de profesores llenos de vocación, con una directora sorda, en su día a día mientras intentan apañárselas con el sistema de educación pública de Filadelfia. Pese a todos los obstáculos que se les ponen por delante, no tiran la toalla a la hora de intentar que sus alumnos logren el éxito en la vida. Aunque a estos increíbles esclavos del sistema público les paguen poco y algunas cosas les vengan grandes, adoran su trabajo, por mucho que la predisposición del distrito escolar por mejorar la educación de los niños brille por su ausencia.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/72NiRKJ1Xz5awTdV9MgS1jifJLn.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nbi2NBv6vFNrO0mHn9k9m7pbKkl.png",
-      "director": [],
-      "cast": [
-        "Quinta Brunson",
-        "Tyler James Williams",
-        "Sheryl Lee Ralph",
-        "Lisa Ann Walter",
-        "Chris Perfetti",
-        "Janelle James",
-        "William Stanford Davis"
-      ],
-      "rank": 7,
-      "id": "tt14218830",
-      "name": "Colegio Abbott",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Wzg87NuYttqYqZKLbQMtQXKy6o.jpg",
-      "rating": 7.538,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Las aventuras de seis jóvenes neoyorquinos unidos por una divertida amistad. Entre el amor, el trabajo y la familia, comparten sus alegrías y preocupaciones en el Central Perk, su café favorito.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yk1Xj2CdDYtRZfFIDWSvWIXU7WS.png",
-      "director": [],
-      "cast": [
-        "Jennifer Aniston",
-        "Courteney Cox",
-        "Lisa Kudrow",
-        "Matt LeBlanc",
-        "Matthew Perry",
-        "David Schwimmer"
-      ],
-      "rank": 8,
-      "id": "tt0108778",
-      "name": "Friends",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
-      "rating": 8.4,
-      "year": 1994,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El presidente demócrata Josiah Bartlet lidera una de las naciones más poderosas del mundo con la devoción y la convicción de creer fervientemente en que lo que hace es lo mejor para su país. La serie se desarrolla, fundamentalmente, en los pasillos, despachos y salas de la Casa Blanca, mostrándonos los entresijos del febril trabajo que allí tiene lugar y los problemas diarios a los que se han de enfrentar. Es en esta atmósfera de conflicto donde el equipo de la Casa Blanca va a tener que esforzarse hasta límites insospechados para seguir defendiendo su credibilidad de cara a las reelecciones y a los Estados Unidos de amenazas externas.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/o6ixncGLOtRPz78vEIy9p1cOn9J.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/43zQoHS1Ku4qIonyIlglCXnFaGB.png",
-      "director": [],
-      "cast": [
-        "Martin Sheen",
-        "Allison Janney",
-        "John Spencer",
-        "Bradley Whitford",
-        "Joshua Malina",
-        "Alan Alda",
-        "Jimmy Smits",
-        "Kristin Chenoweth"
-      ],
-      "rank": 9,
-      "id": "tt0200276",
-      "name": "El ala oeste de la Casa Blanca",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/l9Nu2p9kg9xdEqxvrMpv483EFoH.jpg",
-      "rating": 8.256,
-      "year": 1999,
       "days": null,
       "trend": {
         "dir": "same",
@@ -285,15 +225,77 @@
       "cast": [
         "Kyle Chandler",
         "Aaron Pierre",
-        "Kelly Macdonald",
-        "Poorna Jagannathan"
+        "Kelly Macdonald"
       ],
-      "rank": 10,
+      "rank": 8,
       "id": "tt26545992",
       "name": "Linternas",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/20ZcwtRQ4zMczKg3eBcIpC3FAuW.jpg",
-      "rating": 8.123,
+      "rating": 8.114,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Schitt's Creek es una comedia creada por el actor y comico Eugene Levy (American Pie Doce fuera de casa) que sigue los avatares de los Rose Una familia de ricos que pierde todo su dinero después de que su gerente de negocios sea condenado por fraude y ellos despojados de sus posesiones para pagar las deudas Lo único que les ha dejado el gobierno es una localidad llamada Schitt's Creek que el padre de familia Johnny Rose compro como una broma para su hijo No les queda otra que alojarse alli para empezar de cero rodeados de lo que consideran gente maleducada grosera y analfabeta presionados por un alcalde de lo mas extravagante Mientras intentan adaptarse a un entorno hostil y desconocido pronto se dan cuenta de que los verdaderos bichos raros del pueblo podrían ser ellos.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ftNmVV8LuNVmtB8mzoUTucozVKE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1VUHjXi1kaw58X2e53lWqSltjQ6.png",
+      "director": [],
+      "cast": [
+        "Eugene Levy",
+        "Catherine O'Hara",
+        "Dan Levy",
+        "Annie Murphy",
+        "Emily Hampshire",
+        "Chris Elliott",
+        "Jennifer Robertson",
+        "Noah Reid"
+      ],
+      "rank": 9,
+      "id": "tt3526078",
+      "name": "Schitt's Creek",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iRfSzrPS5VYWQv7KVSEg2BZZL6C.jpg",
+      "rating": 7.799,
+      "year": 2015,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "The Wire (Bajo escucha) es una aclamada serie de televisión creada por David Simon que retrata de forma realista y cruda el narcotráfico, la policía y la sociedad de la ciudad de Baltimore.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oggnxmvofLtGQvXsO9bAFyCj3p6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/msw3zs6tZpARYKRbbNdL4gO8LRV.png",
+      "director": [],
+      "cast": [
+        "Dominic West",
+        "Lance Reddick",
+        "Sonja Sohn",
+        "Wendell Pierce",
+        "Michael Kenneth Williams",
+        "Deirdre Lovejoy",
+        "Andre Royo",
+        "John Doman"
+      ],
+      "rank": 10,
+      "id": "tt0306414",
+      "name": "Bajo escucha",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v5m7os416ER2a9dTE0M017KqRmZ.jpg",
+      "rating": 8.647,
+      "year": 2002,
       "days": null,
       "trend": {
         "dir": "same",
@@ -302,5 +304,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
+  "rankingUpdatedAt": "2026-12-23T17:41:53.385Z"
 }

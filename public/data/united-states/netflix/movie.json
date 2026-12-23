@@ -2,11 +2,11 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202612222109",
+  "date": "202612232057",
   "entries": [
     {
       "artworkVersion": 4,
-      "description": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
+      "description": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova.",
       "genres": [
         "Animación",
         "Ciencia ficción",
@@ -33,7 +33,7 @@
       "id": "tt18270542",
       "name": "Ray Gunn",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-      "rating": 7.883,
+      "rating": 7.864,
       "year": 2026,
       "days": null,
       "trend": {
@@ -178,7 +178,42 @@
       "id": "tt35511966",
       "name": "La bola negra",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
-      "rating": 7.7,
+      "rating": 7.757,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
+      "runtime": "109 min",
+      "director": [
+        "Curry Barker"
+      ],
+      "cast": [
+        "Michael Johnston",
+        "Inde Navarrette",
+        "Cooper Tomlinson",
+        "Megan Lawless",
+        "Andy Richter",
+        "Haley Fitzgerald",
+        "Darin Toonder",
+        "Anthony Pavone"
+      ],
+      "rank": 6,
+      "id": "tt37287335",
+      "name": "Obsession",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
+      "rating": 8.136,
       "year": 2026,
       "days": null,
       "trend": {
@@ -210,113 +245,12 @@
         "F. Murray Abraham",
         "Paul Shenar"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt0086250",
       "name": "El precio del poder",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iDABT5GD9OQmFiXM3wR0DJIxtkY.jpg",
       "rating": 8.153,
       "year": 1983,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
-      "genres": [
-        "Terror",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
-      "runtime": "109 min",
-      "director": [
-        "Curry Barker"
-      ],
-      "cast": [
-        "Michael Johnston",
-        "Inde Navarrette",
-        "Cooper Tomlinson",
-        "Megan Lawless",
-        "Andy Richter",
-        "Haley Fitzgerald",
-        "Darin Toonder",
-        "Anthony Pavone"
-      ],
-      "rank": 7,
-      "id": "tt37287335",
-      "name": "Obsession",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
-      "rating": 8.137,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En una atmósfera de cine negro y con imágenes en blanco y negro, dentro de una estación de tren cerrada, Lynch interpreta a un detective de homicidios que entrevista a un mono atormentado sospechoso de asesinato,  tal vez por amor apasionado a una gallina.",
-      "genres": [
-        "Comedia",
-        "Misterio",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/2M2I1vkStZMRoAyVnV4HmF23qLQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5SmzOkynHz2znK88YqGULKVCykv.png",
-      "runtime": "17 min",
-      "director": [
-        "David Lynch"
-      ],
-      "cast": [
-        "Jack Cruz",
-        "David Lynch",
-        "Emily Stofle",
-        "Toototabon"
-      ],
-      "rank": 8,
-      "id": "tt11644096",
-      "name": "WHAT DID JACK DO?",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/68FofMgclH1qCNXoL6foBqPfNFD.jpg",
-      "rating": 6.282,
-      "year": 2017,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un trabajador despedido y su esposa se cruzan con una documentalista y su pareja, y se enfrentan a sus deseos ocultos.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kPbyLj2OyjojqvR1jfK1VvXzabg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pnhZXqn9ZCB1J89pPqZBpeQVIa6.png",
-      "runtime": "165 min",
-      "director": [
-        "Lee Chang-dong"
-      ],
-      "cast": [
-        "전도연",
-        "설경구",
-        "조인성",
-        "Cho Yeo-jeong",
-        "조유리",
-        "최민",
-        "정섶",
-        "강창권"
-      ],
-      "rank": 9,
-      "id": "tt37803364",
-      "name": "Un amor posible",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
-      "rating": 7.3,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -346,7 +280,7 @@
         "Seamus Davey-Fitzpatrick",
         "Conrad Pla"
       ],
-      "rank": 10,
+      "rank": 8,
       "id": "tt1596345",
       "name": "El caso Fischer",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6InsdoWwQ6bEnxyGfMToCzOM1JD.jpg",
@@ -357,8 +291,80 @@
         "dir": "same",
         "delta": null
       }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un cartero egoísta y un juguetero huraño forjan una amistad muy especial, que sembrará la alegría en un pueblo frío y oscuro.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mlxKite1x1PgmIhJgAxNS9eHmH8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7fqtf9iQCrmF05Nsk2qjZsgxOpu.png",
+      "runtime": "97 min",
+      "director": [
+        "Sergio Pablos"
+      ],
+      "cast": [
+        "Jason Schwartzman",
+        "J.K. Simmons",
+        "Rashida Jones",
+        "Joan Cusack",
+        "Norm Macdonald",
+        "Will Sasso",
+        "Sergio Pablos",
+        "Mila Brener"
+      ],
+      "rank": 9,
+      "id": "tt4729430",
+      "name": "Klaus",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aLniylyJlbXEdxvaGSuQkRACWUx.jpg",
+      "rating": 8.21,
+      "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Los niños Herdman son sin lugar a dudas los peores niños de la historia del mundo. Mienten, roban, engañan, intimidan y, en general, aterrorizan a su pequeña comunidad. Pero esta Navidad, se harán cargo del desfile de su iglesia local y, sin saberlo, podrían enseñarle a un pequeño pueblo sorprendido el verdadero significado de la Navidad..",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/w6nMvaWa3DcPTCNAb7SVNpBlvWh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/b63h59Vs1grkiDDPV3CpFTuQUWx.png",
+      "runtime": "99 min",
+      "director": [
+        "Dallas Jenkins"
+      ],
+      "cast": [
+        "Judy Greer",
+        "Pete Holmes",
+        "Molly Belle Wright",
+        "Beatrice Schneider",
+        "Sebastian Billingsley-Rodriguez",
+        "Matthew Lamb",
+        "Essek Moore",
+        "Kirk B.R. Woller"
+      ],
+      "rank": 10,
+      "id": "tt2347285",
+      "name": "La peor obra de navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6BA46l5rL8BDench96aN0VfjqTe.jpg",
+      "rating": 6.852,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-22T17:40:29.248Z"
+  "rankingUpdatedAt": "2026-12-23T17:41:53.385Z"
 }
