@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "disney",
   "list": "movie",
-  "date": "202612232057",
+  "date": "202612242055",
   "entries": [
     {
       "artworkVersion": 4,
@@ -41,6 +41,41 @@
     },
     {
       "artworkVersion": 4,
+      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
+      "runtime": "131 min",
+      "director": [
+        "John McTiernan"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Alan Rickman",
+        "Александр Годунов",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson",
+        "Paul Gleason",
+        "De'voreaux White",
+        "William Atherton"
+      ],
+      "rank": 2,
+      "id": "tt0095016",
+      "name": "Jungla de cristal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+      "rating": 7.82,
+      "year": 1988,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "En un mundo postapocalíptico, un virus aniquila a prácticamente toda la humanidad. Los supervivientes se enfrentan a unos carroñeros errantes llamados \"Segadores\". El protagonista, Hig, un piloto, sobrevivió a la gripe pero perdió a su mujer.",
       "genres": [
         "Acción",
@@ -63,11 +98,11 @@
         "Ewen Bremner",
         "Sam Spruell"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt21285562",
       "name": "La constelación del perro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
-      "rating": 7.105,
+      "rating": 7.099,
       "year": 2026,
       "days": null,
       "trend": {
@@ -77,66 +112,35 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
       "genres": [
-        "Comedia"
+        "Aventura",
+        "Animación",
+        "Familia",
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/sxQvnQCwcU6RIMkSGOPLWe3HH4g.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gQqR0YdH4o398dABzeXgMYQ1n0v.png",
-      "runtime": "88 min",
+      "background": "https://image.tmdb.org/t/p/w1280/vQuIi5iOCN3V6yg7nbP5HUiVnpK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vElEYlOkh84RVLh1ak73IURAb2J.png",
+      "runtime": "100 min",
       "director": [
-        "Togan Gökbakar"
+        "Robert Zemeckis"
       ],
       "cast": [
-        "Şahan Gökbakar",
-        "Nurullah Çelebi",
-        "İrfan Kangı",
-        "Kerem Poyraz Kayaalp",
-        "Eray Türk",
-        "Bülent Özgen",
-        "Fatma Tezcan",
-        "Sonat Tokuç"
-      ],
-      "rank": 3,
-      "id": "tt49892305",
-      "name": "Recep İvedik 8 - Bölüm 1: Veresiye",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
-      "rating": 5.1,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
-      "genres": [
-        "Acción",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
-      "runtime": "131 min",
-      "director": [
-        "John McTiernan"
-      ],
-      "cast": [
-        "Bruce Willis",
-        "Alan Rickman",
-        "Александр Годунов",
-        "Bonnie Bedelia",
-        "Reginald VelJohnson",
-        "Paul Gleason",
-        "De'voreaux White",
-        "William Atherton"
+        "Tom Hanks",
+        "Leslie Zemeckis",
+        "Eddie Deezen",
+        "Nona Gaye",
+        "Peter Scolari",
+        "Michael Jeter",
+        "Josh Hutcherson",
+        "Daryl Sabara"
       ],
       "rank": 4,
-      "id": "tt0095016",
-      "name": "Jungla de cristal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-      "rating": 7.821,
-      "year": 1988,
+      "id": "tt0338348",
+      "name": "Polar Express",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
+      "rating": 6.731,
+      "year": 2004,
       "days": null,
       "trend": {
         "dir": "same",
@@ -171,8 +175,43 @@
       "id": "tt2283362",
       "name": "Jumanji: Bienvenidos a la jungla",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1uQaSgtHyTN3r2fecL0mSs6geQO.jpg",
-      "rating": 6.8,
+      "rating": 6.824,
       "year": 2017,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Los Carter, una familia de clase media, ven truncadas sus vacaciones cuando su caravana sufre un extraño accidente en el desierto de Nuevo México. Aislados del mundo, pronto se darán cuenta de que no están solos. En las colinas habita una estirpe de sanguinarios mutantes, fruto de las continuas pruebas nucleares del ejército, y que no dudarán en aniquilar a los Carter de las formas más espeluznantes.",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/i9ypo2EPubwkD5XLiAHqPG7OMHg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qkq55iXeXz5YyPtQ8CxO5eBLSjT.png",
+      "runtime": "108 min",
+      "director": [
+        "Alexandre Aja"
+      ],
+      "cast": [
+        "Maxime Giffard",
+        "Michael Bailey Smith",
+        "Tom Bower",
+        "Ted Levine",
+        "Kathleen Quinlan",
+        "Dan Byrd",
+        "Emilie de Ravin",
+        "Aaron Stanford"
+      ],
+      "rank": 6,
+      "id": "tt0454841",
+      "name": "Las colinas tienen ojos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qiPSDMZZrgG4axJYzI9l74DtEbB.jpg",
+      "rating": 6.492,
+      "year": 2006,
       "days": null,
       "trend": {
         "dir": "same",
@@ -203,7 +242,7 @@
         "Clint Howard",
         "Josh Ryan Evans"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt0170016",
       "name": "El Grinch",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
@@ -217,105 +256,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Los Carter, una familia de clase media, ven truncadas sus vacaciones cuando su caravana sufre un extraño accidente en el desierto de Nuevo México. Aislados del mundo, pronto se darán cuenta de que no están solos. En las colinas habita una estirpe de sanguinarios mutantes, fruto de las continuas pruebas nucleares del ejército, y que no dudarán en aniquilar a los Carter de las formas más espeluznantes.",
-      "genres": [
-        "Terror",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/i9ypo2EPubwkD5XLiAHqPG7OMHg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qkq55iXeXz5YyPtQ8CxO5eBLSjT.png",
-      "runtime": "108 min",
-      "director": [
-        "Alexandre Aja"
-      ],
-      "cast": [
-        "Maxime Giffard",
-        "Michael Bailey Smith",
-        "Tom Bower",
-        "Ted Levine",
-        "Kathleen Quinlan",
-        "Dan Byrd",
-        "Emilie de Ravin",
-        "Aaron Stanford"
-      ],
-      "rank": 7,
-      "id": "tt0454841",
-      "name": "Las colinas tienen ojos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qiPSDMZZrgG4axJYzI9l74DtEbB.jpg",
-      "rating": 6.493,
-      "year": 2006,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Howard Langston es un atareado hombre de negocios que llega tarde a la clase de karate de su hijo Jamie. Para que le perdone le promete que le regalará lo que le pida por navidad: Jamie le pide un muñeco Turboman. El problema es que el juguete es el más popular y está agotado en todas las jugueterías. Con sólo unas pocas horas para Navidad, Howie inicia una cómica odisea por toda la ciudad a la caza y captura del preciado objeto.",
-      "genres": [
-        "Familia",
-        "Aventura",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/amy7uA0VHDbEBjOVenycepqEvW0.png",
-      "runtime": "89 min",
-      "director": [
-        "Brian Levant"
-      ],
-      "cast": [
-        "Arnold Schwarzenegger",
-        "Sinbad",
-        "Phil Hartman",
-        "Jake Lloyd",
-        "Rita Wilson",
-        "Robert Conrad",
-        "Martin Mull",
-        "Jim Belushi"
-      ],
-      "rank": 8,
-      "id": "tt0116705",
-      "name": "Un padre en apuros",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg",
-      "rating": 6.093,
-      "year": 1996,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando el joven Alan Parrish descubre un misterioso juego de mesa, no se da cuenta de sus inimaginables poderes hasta que, por arte de magia, es transportado ante los ojos de su amiga Sarah a las salvajes junglas de Jumanji. Al cabo de 26 años, es liberado del juego por dos niños que no sospechan nada. Alan se reencuentra con Sarah y, junto a Judy y Peter, intentan burlar las poderosas fuerzas del juego antes de que sea demasiado tarde.",
+      "description": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
       "genres": [
         "Aventura",
         "Fantasía",
-        "Familia"
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/qSxeCfWUUyht9hZgaaYmtPtTkw2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fLql26sxSt0lwVdKUujzPWBL3H6.png",
-      "runtime": "104 min",
+      "background": "https://image.tmdb.org/t/p/w1280/ua5EHfleb44L5hfHPs2BPqRAove.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n8cEyo80daKMgkz89vfYo9PCJcs.png",
+      "runtime": "179 min",
       "director": [
-        "Joe Johnston"
+        "Peter Jackson"
       ],
       "cast": [
-        "Robin Williams",
-        "Kirsten Dunst",
-        "David Alan Grier",
-        "Adam Hann-Byrd",
-        "Bonnie Hunt",
-        "Jonathan Hyde",
-        "Bebe Neuwirth",
-        "Bradley Pierce"
+        "Elijah Wood",
+        "Ian McKellen",
+        "Viggo Mortensen",
+        "Sean Astin",
+        "Ian Holm",
+        "Liv Tyler",
+        "Christopher Lee",
+        "Sean Bean"
       ],
-      "rank": 9,
-      "id": "tt0113497",
-      "name": "Jumanji",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m67M2wXLKblJLuJlvF7qaGrGfCa.jpg",
-      "rating": 7.25,
-      "year": 1995,
+      "rank": 8,
+      "id": "tt0120737",
+      "name": "El señor de los anillos: La comunidad del anillo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
+      "rating": 8.454,
+      "year": 2001,
       "days": null,
       "trend": {
         "dir": "same",
@@ -324,35 +292,65 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Esta es la historia de un jovencito en la víspera de Navidad quien aborda un poderoso y mágico tren que se dirige al hogar de Papá Noel, en el Polo Norte. Lo que se desarrolla es una aventura que sigue al dubitativo niño, quien toma un tren extraordinario al Polo Norte; durante este viaje, se embarca en una experiencia de autodescubrimiento que le muestra que las maravillas de la vida nunca se desvanecen para quienes creen.",
       "genres": [
-        "Aventura",
-        "Animación",
-        "Familia",
-        "Fantasía"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/vQuIi5iOCN3V6yg7nbP5HUiVnpK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vElEYlOkh84RVLh1ak73IURAb2J.png",
-      "runtime": "100 min",
+      "background": "https://image.tmdb.org/t/p/w1280/sxQvnQCwcU6RIMkSGOPLWe3HH4g.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gQqR0YdH4o398dABzeXgMYQ1n0v.png",
+      "runtime": "88 min",
       "director": [
-        "Robert Zemeckis"
+        "Togan Gökbakar"
       ],
       "cast": [
-        "Tom Hanks",
-        "Leslie Zemeckis",
-        "Eddie Deezen",
-        "Nona Gaye",
-        "Peter Scolari",
-        "Michael Jeter",
-        "Josh Hutcherson",
-        "Daryl Sabara"
+        "Şahan Gökbakar",
+        "Nurullah Çelebi",
+        "İrfan Kangı",
+        "Kerem Poyraz Kayaalp",
+        "Eray Türk",
+        "Bülent Özgen",
+        "Fatma Tezcan",
+        "Sonat Tokuç"
+      ],
+      "rank": 9,
+      "id": "tt49892305",
+      "name": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+      "rating": 5.2,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Katia y Maurice Krafft amaban dos cosas: el uno al otro y los volcanes. Durante dos décadas, esta atrevida pareja de vulcanólogos franceses se dejó seducir por la emoción y el peligro de este elemental triángulo amoroso. Recorrieron el planeta, persiguiendo las erupciones y sus consecuencias, documentando sus descubrimientos en impresionantes fotografías y películas para compartirlos con un público cada vez más curioso a través de intervenciones en los medios de comunicación y giras de conferencias.",
+      "genres": [
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3oRwn7WIMt4Vtw65mnydDQHthwQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/e1OMhqZfPr08Sm7IGqkF4SSWTQH.png",
+      "runtime": "93 min",
+      "director": [
+        "Sara Dosa"
+      ],
+      "cast": [
+        "Alka Balbir",
+        "Guillaume Tremblay",
+        "Miranda July",
+        "Katia Krafft",
+        "Maurice Krafft",
+        "Harry Glicken",
+        "Roland Haas",
+        "Jacques Durieux"
       ],
       "rank": 10,
-      "id": "tt0338348",
-      "name": "Polar Express",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
-      "rating": 6.7,
-      "year": 2004,
+      "id": "tt16227014",
+      "name": "Fire of Love",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hcy9zV7JOD97tG1rdrliJbaR4rk.jpg",
+      "rating": 7.6,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -361,5 +359,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-23T17:41:53.385Z"
+  "rankingUpdatedAt": "2026-12-24T17:40:05.953Z"
 }

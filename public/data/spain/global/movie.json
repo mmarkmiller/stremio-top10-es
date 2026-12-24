@@ -2,8 +2,44 @@
   "country": "spain",
   "key": "global",
   "list": "movie",
-  "date": "202612232057",
+  "date": "202612242055",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+      "genres": [
+        "Suspense",
+        "Comedia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3rKThgvkbv2Ki8aq5mljRVS9njL.png",
+      "runtime": "141 min",
+      "director": [
+        "David Fincher"
+      ],
+      "cast": [
+        "Brad Pitt",
+        "Elizabeth Debicki",
+        "Scott Caan",
+        "Yahya Abdul-Mateen II",
+        "Carla Gugino",
+        "Peter Weller",
+        "Matt Groove",
+        "JB Tadena"
+      ],
+      "rank": 1,
+      "id": "tt36408401",
+      "name": "Las nuevas desventuras de Cliff Booth",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/f126CpntAx0nRH2E27nIE3ocZJe.jpg",
+      "rating": 7.459,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "William Munny es un pistolero retirado, viudo y padre de familia, que tiene dificultades económicas para sacar adelante a su hijos. Su única salida es hacer un último trabajo. En compañía de un viejo colega y de un joven inexperto, Munny tendrá que matar a dos hombres que cortaron la cara a una prostituta.",
@@ -26,11 +62,11 @@
         "Frances Fisher",
         "Anna Thomson"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt0105695",
       "name": "Sin perdón",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bhcVwMko4DbSELZapIQv4mmdPKY.jpg",
-      "rating": 7.916,
+      "rating": 7.9,
       "year": 1992,
       "days": null,
       "trend": {
@@ -61,84 +97,12 @@
         "Christopher Kroon",
         "Phyllis Lyons"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt0112579",
       "name": "Los puentes de Madison",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xjGrjvD94HvANtEurCXDxGkc0Gj.jpg",
       "rating": 7.7,
       "year": 1995,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
-      "genres": [
-        "Misterio",
-        "Suspense",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9TzYoWg1zQ3LgUQdlB04mN1ufpc.png",
-      "runtime": "126 min",
-      "director": [
-        "Oriol Paulo"
-      ],
-      "cast": [
-        "Eduard Fernández",
-        "Mario Casas",
-        "Blanca Suárez",
-        "Nicolás Francella",
-        "Alexandra Jiménez",
-        "Blanca Parés",
-        "Javier Beltrán",
-        "Ana Wagener"
-      ],
-      "rank": 3,
-      "id": "tt38973703",
-      "name": "En nombre de otro",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "rating": 7.859,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un detective y su familia comienzan a experimentar en su propia casa sucesos paranormales, mientras trata de averiguar el paradero de un niño de 10 años que ha desaparecido en la pequeña población en la que reside.",
-      "genres": [
-        "Terror",
-        "Suspense",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oIJenVsuK42zgfJd8E1hZqId3s5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vdd14JgLwdnUnB1ItvD2sBLGvfy.png",
-      "runtime": "95 min",
-      "director": [
-        "Adam Randall"
-      ],
-      "cast": [
-        "Helen Hunt",
-        "Jon Tenney",
-        "Owen Teague",
-        "Judah Lewis",
-        "Libe Barer",
-        "Gregory Alan Williams",
-        "Erika Alexander",
-        "Sam Trammell"
-      ],
-      "rank": 4,
-      "id": "tt6079516",
-      "name": "Te veo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gs91aIwM7dB152Wbg84LVrpFM2T.jpg",
-      "rating": 6.969,
-      "year": 2019,
       "days": null,
       "trend": {
         "dir": "same",
@@ -167,12 +131,115 @@
         "Enzo Petito",
         "Claudio Scarchilli"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt0060196",
       "name": "El bueno, el feo y el malo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/71HKV5F9bfm05ZZnjGmRuFpUVCo.jpg",
-      "rating": 8.469,
+      "rating": 8.47,
       "year": 1966,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Walt Kowalski, un veterano de la guerra de Corea, es un obrero jubilado del sector del automóvil. Su máxima pasión es cuidar de su más preciado tesoro: un coche Gran Torino de 1972. Es un hombre inflexible y con una voluntad de hierro, al que le cuesta trabajo asimilar los cambios que se producen a su alrededor. Sin embargo, las circustancias harán que se vea obligado a replantearse sus ideas.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ArqV9diuIfxOBrWepxGv16zJfBC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nk86Gr1SwoyKwBMNzR5sG5OGHGF.png",
+      "runtime": "112 min",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "cast": [
+        "Clint Eastwood",
+        "Christopher Carley",
+        "Bee Vang",
+        "Ahney Her",
+        "Brian Haley",
+        "Geraldine Hughes",
+        "Dreama Walker",
+        "Brian Howe"
+      ],
+      "rank": 5,
+      "id": "tt1205489",
+      "name": "Gran Torino",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7w54KRHdRokgXqxL59GKVau8e6l.jpg",
+      "rating": 7.986,
+      "year": 2008,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El sargento Tom Highway, conocido como `Gunny´, es un perdedor en el plano personal, aficionado al alcohol, que sacrificó a su mujer, a su familia, a sus amigos y su reputación, por llegar a lo más alto en la carrera militar. Veterano de guerra en Vietnam y Corea, vuelve a los Estados Unidos para llevar a cabo su última misión: instruir a un grupo de novatos para convertirlos en auténticos marines.",
+      "genres": [
+        "Bélica",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sU8BrL7SVAzeKXpMNL6spYNrJ9s.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2umpoFwk5svwZJJ2px4GMfsAEAl.png",
+      "runtime": "130 min",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "cast": [
+        "Clint Eastwood",
+        "Marsha Mason",
+        "Everett McGill",
+        "Moses Gunn",
+        "Mario Van Peebles",
+        "Eileen Heckart",
+        "Bo Svenson",
+        "Boyd Gaines"
+      ],
+      "rank": 6,
+      "id": "tt0091187",
+      "name": "El sargento de hierro",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kqahkdYsUJyp2XAw20qupebw5tS.jpg",
+      "rating": 6.9,
+      "year": 1986,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Frankie Dunn, después de haber entrenado y representado a los mejores púgiles, regenta un gimnasio con la ayuda de Scrap, un ex-boxeador que, además, es su único amigo. Frankie es un hombre solitario y adusto que se refugia desde hace años en la religión buscando una redención que no llega. Un día, entra en su gimnasio Maggie Fitzgerald, una voluntariosa chica que quiere boxear y que está dispuesta a luchar denodadamente para conseguirlo. Pero lo que más desea y necesita es que alguien crea en ella. Frankie la rechaza alegando que es demasiado mayor y que, además, él no entrena a chicas. Pero Maggie no se rinde y se machaca cada día en el gimnasio, con el único apoyo de Scrap. Finalmente, convencido de la inquebrantable determinación de Maggie, Frankie decide entrenarla.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oGMomeS7bE43eN8SGJUaKvQnmud.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tgKVn4ZCbHWc00BzShr9HsfTdGp.png",
+      "runtime": "132 min",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "cast": [
+        "Clint Eastwood",
+        "Hilary Swank",
+        "Morgan Freeman",
+        "Jay Baruchel",
+        "Mike Colter",
+        "Lucia Rijker",
+        "Brían F. O'Byrne",
+        "Anthony Mackie"
+      ],
+      "rank": 7,
+      "id": "tt0405159",
+      "name": "Million Dollar Baby",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3mNb5EaO5HfgrxZGx917c8kNp6E.jpg",
+      "rating": 7.955,
+      "year": 2004,
       "days": null,
       "trend": {
         "dir": "same",
@@ -202,47 +269,12 @@
         "Josh Brolin",
         "Javier Bardem"
       ],
-      "rank": 6,
+      "rank": 8,
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
       "rating": 7.8,
       "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fRTIOPWDHS2fgfcYJTsQlHsO1Z3.png",
-      "runtime": "167 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Rebecca Ferguson",
-        "Javier Bardem",
-        "Josh Brolin",
-        "Austin Butler",
-        "Florence Pugh",
-        "Dave Bautista"
-      ],
-      "rank": 7,
-      "id": "tt15239678",
-      "name": "Dune: Parte dos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
-      "rating": 8.144,
-      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -272,7 +304,7 @@
         "Cedric Yarbrough",
         "Leslie Bibb"
       ],
-      "rank": 8,
+      "rank": 9,
       "id": "tt27403986",
       "name": "Jurado Nº 2",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8GxazBs1iKffJHAdeyhD9jS1aOz.jpg",
@@ -286,66 +318,35 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Walt Kowalski, un veterano de la guerra de Corea, es un obrero jubilado del sector del automóvil. Su máxima pasión es cuidar de su más preciado tesoro: un coche Gran Torino de 1972. Es un hombre inflexible y con una voluntad de hierro, al que le cuesta trabajo asimilar los cambios que se producen a su alrededor. Sin embargo, las circustancias harán que se vea obligado a replantearse sus ideas.",
+      "description": "Cuando Jimmy Markum, Dave Boyle y Sean Devine eran unos niños que crecían juntos en un peligroso barrio obrero de Boston, pasaban los días jugando al hockey en la calle. Pero, un día, a Dave le ocurrió algo que marcó para siempre su vida y las de sus amigos. Veinticinco años más tarde, otra tragedia los vuelve a unir: el asesinato de Katie, la hija de 19 años de Jimmy. A Sean, que es policía, le asignan el caso; pero también tiene que estar muy pendiente de Jimmy porque, en su desesperación, está intentando tomarse la justicia por su mano.",
       "genres": [
-        "Drama"
+        "Suspense",
+        "Drama",
+        "Misterio",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ArqV9diuIfxOBrWepxGv16zJfBC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nk86Gr1SwoyKwBMNzR5sG5OGHGF.png",
-      "runtime": "112 min",
+      "background": "https://image.tmdb.org/t/p/w1280/gLIf2TtQGhIPgpXBQ7yHN3nsduS.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rWJBDdgznSBPFdje5IQ8eiaesoP.png",
+      "runtime": "137 min",
       "director": [
         "Clint Eastwood"
       ],
       "cast": [
-        "Clint Eastwood",
-        "Christopher Carley",
-        "Bee Vang",
-        "Ahney Her",
-        "Brian Haley",
-        "Geraldine Hughes",
-        "Dreama Walker",
-        "Brian Howe"
-      ],
-      "rank": 9,
-      "id": "tt1205489",
-      "name": "Gran Torino",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7w54KRHdRokgXqxL59GKVau8e6l.jpg",
-      "rating": 7.986,
-      "year": 2008,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Frankie Dunn, después de haber entrenado y representado a los mejores púgiles, regenta un gimnasio con la ayuda de Scrap, un ex-boxeador que, además, es su único amigo. Frankie es un hombre solitario y adusto que se refugia desde hace años en la religión buscando una redención que no llega. Un día, entra en su gimnasio Maggie Fitzgerald, una voluntariosa chica que quiere boxear y que está dispuesta a luchar denodadamente para conseguirlo. Pero lo que más desea y necesita es que alguien crea en ella. Frankie la rechaza alegando que es demasiado mayor y que, además, él no entrena a chicas. Pero Maggie no se rinde y se machaca cada día en el gimnasio, con el único apoyo de Scrap. Finalmente, convencido de la inquebrantable determinación de Maggie, Frankie decide entrenarla.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oGMomeS7bE43eN8SGJUaKvQnmud.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tgKVn4ZCbHWc00BzShr9HsfTdGp.png",
-      "runtime": "132 min",
-      "director": [
-        "Clint Eastwood"
-      ],
-      "cast": [
-        "Clint Eastwood",
-        "Hilary Swank",
-        "Morgan Freeman",
-        "Jay Baruchel",
-        "Mike Colter",
-        "Lucia Rijker",
-        "Brían F. O'Byrne",
-        "Anthony Mackie"
+        "Sean Penn",
+        "Tim Robbins",
+        "Kevin Bacon",
+        "Laurence Fishburne",
+        "Marcia Gay Harden",
+        "Laura Linney",
+        "Kevin Chapman",
+        "Tom Guiry"
       ],
       "rank": 10,
-      "id": "tt0405159",
-      "name": "Million Dollar Baby",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3mNb5EaO5HfgrxZGx917c8kNp6E.jpg",
-      "rating": 7.955,
-      "year": 2004,
+      "id": "tt0327056",
+      "name": "Mystic River",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/b6j7T4uBjXdG8FBMuDFsHttgIK2.jpg",
+      "rating": 7.742,
+      "year": 2003,
       "days": null,
       "trend": {
         "dir": "same",
@@ -354,5 +355,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-23T17:41:53.385Z"
+  "rankingUpdatedAt": "2026-12-24T17:40:05.953Z"
 }
