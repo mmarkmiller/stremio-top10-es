@@ -2,15 +2,15 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202612242055",
+  "date": "202612252058",
   "entries": [
     {
       "artworkVersion": 4,
       "description": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
       "genres": [
-        "Suspense",
         "Comedia",
-        "Drama"
+        "Drama",
+        "Crimen"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/3rKThgvkbv2Ki8aq5mljRVS9njL.png",
@@ -32,7 +32,7 @@
       "id": "tt36408401",
       "name": "Las nuevas desventuras de Cliff Booth",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/f126CpntAx0nRH2E27nIE3ocZJe.jpg",
-      "rating": 7.459,
+      "rating": 7.378,
       "year": 2026,
       "days": null,
       "trend": {
@@ -106,8 +106,43 @@
       "id": "tt2709692",
       "name": "El Grinch",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o3b6DOiePNlNOiqLCzCvqvDvHpL.jpg",
-      "rating": 6.869,
+      "rating": 6.868,
       "year": 2018,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando un equipo de mercenarios irrumpe en Nochebuena dentro de un complejo familiar adinerado y toma como rehenes a todos los que están dentro, no estaban preparados para un defensor sorpresa: Santa Claus (David Harbour) está en el edificio y a punto de demostrar por qué este Santa Claus, no es ningún santo.",
+      "genres": [
+        "Acción",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sBOenwOZGRN5nZZGw4TxwtnfrEf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fuJyE2qVxL5ihvAt5WNH5FolGQm.png",
+      "runtime": "112 min",
+      "director": [
+        "Tommy Wirkola"
+      ],
+      "cast": [
+        "David Harbour",
+        "John Leguizamo",
+        "Beverly D'Angelo",
+        "Alex Hassell",
+        "Alexis Louder",
+        "Edi Patterson",
+        "Cam Gigandet",
+        "Leah Brady"
+      ],
+      "rank": 4,
+      "id": "tt12003946",
+      "name": "Noche de paz",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
+      "rating": 7.172,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -139,117 +174,11 @@
         "Michelle Rodríguez",
         "Michael Chernus"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt18270542",
       "name": "Ray Gunn",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-      "rating": 7.859,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando un equipo de mercenarios irrumpe en Nochebuena dentro de un complejo familiar adinerado y toma como rehenes a todos los que están dentro, no estaban preparados para un defensor sorpresa: Santa Claus (David Harbour) está en el edificio y a punto de demostrar por qué este Santa Claus, no es ningún santo.",
-      "genres": [
-        "Acción",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sBOenwOZGRN5nZZGw4TxwtnfrEf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fuJyE2qVxL5ihvAt5WNH5FolGQm.png",
-      "runtime": "112 min",
-      "director": [
-        "Tommy Wirkola"
-      ],
-      "cast": [
-        "David Harbour",
-        "John Leguizamo",
-        "Beverly D'Angelo",
-        "Alex Hassell",
-        "Alexis Louder",
-        "Edi Patterson",
-        "Cam Gigandet",
-        "Leah Brady"
-      ],
-      "rank": 5,
-      "id": "tt12003946",
-      "name": "Noche de paz",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/piA9ny345UyIMGp0lKYtPJ3RKCa.jpg",
-      "rating": 7.173,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yB2hTgz9CTVYjlMWPSl3LPx5nWj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iGI91eIha7BV5qeHI3hIqY2bcIh.png",
-      "runtime": "162 min",
-      "director": [
-        "Quentin Tarantino"
-      ],
-      "cast": [
-        "Leonardo DiCaprio",
-        "Brad Pitt",
-        "Margot Robbie",
-        "Emile Hirsch",
-        "Margaret Qualley",
-        "Timothy Olyphant",
-        "Julia Butters",
-        "Austin Butler"
-      ],
-      "rank": 6,
-      "id": "tt7131622",
-      "name": "Érase una vez en… Hollywood",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
-      "rating": 7.418,
-      "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
-      "genres": [
-        "Terror",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
-      "runtime": "109 min",
-      "director": [
-        "Curry Barker"
-      ],
-      "cast": [
-        "Michael Johnston",
-        "Inde Navarrette",
-        "Cooper Tomlinson",
-        "Megan Lawless",
-        "Andy Richter",
-        "Haley Fitzgerald",
-        "Darin Toonder",
-        "Anthony Pavone"
-      ],
-      "rank": 7,
-      "id": "tt37287335",
-      "name": "Obsession",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
-      "rating": 8.1,
+      "rating": 7.873,
       "year": 2026,
       "days": null,
       "trend": {
@@ -281,12 +210,119 @@
         "Sergio Pablos",
         "Mila Brener"
       ],
-      "rank": 8,
+      "rank": 6,
       "id": "tt4729430",
       "name": "Klaus",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aLniylyJlbXEdxvaGSuQkRACWUx.jpg",
       "rating": 8.207,
       "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Los niños Herdman son sin lugar a dudas los peores niños de la historia del mundo. Mienten, roban, engañan, intimidan y, en general, aterrorizan a su pequeña comunidad. Pero esta Navidad, se harán cargo del desfile de su iglesia local y, sin saberlo, podrían enseñarle a un pequeño pueblo sorprendido el verdadero significado de la Navidad..",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/w6nMvaWa3DcPTCNAb7SVNpBlvWh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/b63h59Vs1grkiDDPV3CpFTuQUWx.png",
+      "runtime": "99 min",
+      "director": [
+        "Dallas Jenkins"
+      ],
+      "cast": [
+        "Judy Greer",
+        "Pete Holmes",
+        "Molly Belle Wright",
+        "Beatrice Schneider",
+        "Sebastian Billingsley-Rodriguez",
+        "Matthew Lamb",
+        "Essek Moore",
+        "Kirk B.R. Woller"
+      ],
+      "rank": 7,
+      "id": "tt2347285",
+      "name": "La peor obra de navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6BA46l5rL8BDench96aN0VfjqTe.jpg",
+      "rating": 6.853,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Los Angeles, 1969. La estrella de televisión Rick Dalton, un actor en horas bajas especializado en westerns, y el doble de acción Cliff Booth, su mejor amigo, tratan de sobrevivir a una industria cinematográfica en constante cambio. Dalton es vecino de la joven y prometedora actriz y modelo Sharon Tate, que acaba de casarse con el prestigioso director polaco Roman Polanski…",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/yB2hTgz9CTVYjlMWPSl3LPx5nWj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iGI91eIha7BV5qeHI3hIqY2bcIh.png",
+      "runtime": "162 min",
+      "director": [
+        "Quentin Tarantino"
+      ],
+      "cast": [
+        "Leonardo DiCaprio",
+        "Brad Pitt",
+        "Margot Robbie",
+        "Emile Hirsch",
+        "Margaret Qualley",
+        "Timothy Olyphant",
+        "Julia Butters",
+        "Austin Butler"
+      ],
+      "rank": 8,
+      "id": "tt7131622",
+      "name": "Érase una vez en… Hollywood",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
+      "rating": 7.419,
+      "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
+      "runtime": "109 min",
+      "director": [
+        "Curry Barker"
+      ],
+      "cast": [
+        "Michael Johnston",
+        "Inde Navarrette",
+        "Cooper Tomlinson",
+        "Megan Lawless",
+        "Andy Richter",
+        "Haley Fitzgerald",
+        "Darin Toonder",
+        "Anthony Pavone"
+      ],
+      "rank": 9,
+      "id": "tt37287335",
+      "name": "Obsession",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
+      "rating": 8.133,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -317,7 +353,7 @@
         "Glenn Close",
         "Julio Torres"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt35511966",
       "name": "La bola negra",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
@@ -328,43 +364,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En 1972, en plena Guerra Fría, el campeonato mundial de ajedrez cobró proporciones mediáticas y tintes políticos sin precedentes. El enfrentamiento en Reikjavik entre el mítico jugador norteamericano Bobby Fischer y el campeón soviético Boris Spassky fue más allá de la pura competición, calificándose como la \"Partida del Siglo\". El enfrentamiento entre ambos convierte el tablero de ajedrez en tablero geopolítico.",
-      "genres": [
-        "Suspense",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xJkWzH5PE94KevRysjIEF14s0Ws.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/a9o5tswJmzgu6fwCsK5t3svRAb5.png",
-      "runtime": "114 min",
-      "director": [
-        "Edward Zwick"
-      ],
-      "cast": [
-        "Tobey Maguire",
-        "Peter Sarsgaard",
-        "Liev Schreiber",
-        "Michael Stuhlbarg",
-        "Lily Rabe",
-        "Sophie Nélisse",
-        "Seamus Davey-Fitzpatrick",
-        "Conrad Pla"
-      ],
-      "rank": 10,
-      "id": "tt1596345",
-      "name": "El caso Fischer",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6InsdoWwQ6bEnxyGfMToCzOM1JD.jpg",
-      "rating": 6.757,
-      "year": 2015,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-24T17:40:05.953Z"
+  "rankingUpdatedAt": "2026-12-25T17:41:09.262Z"
 }

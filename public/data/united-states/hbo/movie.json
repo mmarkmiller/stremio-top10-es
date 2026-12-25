@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "hbo",
   "list": "movie",
-  "date": "202612242055",
+  "date": "202612252058",
   "entries": [
     {
       "artworkVersion": 4,
@@ -30,8 +30,43 @@
       "id": "tt0097958",
       "name": "¡Socorro! Ya es Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg",
-      "rating": 7.228,
+      "rating": 7.225,
       "year": 1989,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes iguales, una tierna historia con mensaje que encandila tanto a los adultos como a los más jóvenes.",
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mScVEkY9eJyBOf81JEHPbWXJEyq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yjSKLm1V4EX1IVkXlAqUCGrJA6p.png",
+      "runtime": "94 min",
+      "director": [
+        "Bob Clark"
+      ],
+      "cast": [
+        "Melinda Dillon",
+        "Darren McGavin",
+        "Peter Billingsley",
+        "Jean Shepherd",
+        "Ian Petrella",
+        "Scott Schwartz",
+        "R.D. Robb",
+        "Tedde Moore"
+      ],
+      "rank": 2,
+      "id": "tt0085334",
+      "name": "Historias de Navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6zQwRUJcDvLiLIrUjdTtt1WZUkJ.jpg",
+      "rating": 7.232,
+      "year": 1983,
       "days": null,
       "trend": {
         "dir": "same",
@@ -62,153 +97,12 @@
         "Daniel Tay",
         "Faizon Love"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
       "rating": 6.693,
       "year": 2003,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Harry Callahan es un duro policía que se ha criado en la calle. Sus compañeros le llaman Harry el Sucio por sus particulares métodos de lucha contra el crimen y porque siempre se encarga de los trabajos más desagradables. En San Francisco, un francotirador ha matado ya a dos personas. Harry será el encargado de resolver el caso.",
-      "genres": [
-        "Acción",
-        "Crimen",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/3m9hY5uixci0XpUawRG0mGEUe4r.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ccokfOKNoV52AqcO9QMkDJjWKWi.png",
-      "runtime": "102 min",
-      "director": [
-        "Don Siegel"
-      ],
-      "cast": [
-        "Clint Eastwood",
-        "Harry Guardino",
-        "Reni Santoni",
-        "John Vernon",
-        "Andrew Robinson",
-        "John Larch",
-        "John Mitchum",
-        "Mae Mercer"
-      ],
-      "rank": 3,
-      "id": "tt0066999",
-      "name": "Harry el sucio",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gJ3VDY75PGksnba8aTOueb5Gtm4.jpg",
-      "rating": 7.5,
-      "year": 1971,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes iguales, una tierna historia con mensaje que encandila tanto a los adultos como a los más jóvenes.",
-      "genres": [
-        "Comedia",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/mScVEkY9eJyBOf81JEHPbWXJEyq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yjSKLm1V4EX1IVkXlAqUCGrJA6p.png",
-      "runtime": "94 min",
-      "director": [
-        "Bob Clark"
-      ],
-      "cast": [
-        "Melinda Dillon",
-        "Darren McGavin",
-        "Peter Billingsley",
-        "Jean Shepherd",
-        "Ian Petrella",
-        "Scott Schwartz",
-        "R.D. Robb",
-        "Tedde Moore"
-      ],
-      "rank": 4,
-      "id": "tt0085334",
-      "name": "Historias de Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6zQwRUJcDvLiLIrUjdTtt1WZUkJ.jpg",
-      "rating": 7.2,
-      "year": 1983,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Justin Kemp, un hombre de familia, mientras forma parte de un jurado en un juicio por asesinato, se encuentra luchando con un serio dilema moral... uno que podría utilizar para influir en el veredicto del jurado y potencialmente condenar (o liberar) al asesino acusado.",
-      "genres": [
-        "Drama",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wHXyGLjYPm4bHNKFQPCfYWiTeSH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vx0FLGf3CByoGbXNj4ES9xLF1ZN.png",
-      "runtime": "117 min",
-      "director": [
-        "Clint Eastwood"
-      ],
-      "cast": [
-        "Nicholas Hoult",
-        "Toni Collette",
-        "J.K. Simmons",
-        "Chris Messina",
-        "Gabriel Basso",
-        "Zoey Deutch",
-        "Cedric Yarbrough",
-        "Leslie Bibb"
-      ],
-      "rank": 5,
-      "id": "tt27403986",
-      "name": "Jurado Nº 2",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8GxazBs1iKffJHAdeyhD9jS1aOz.jpg",
-      "rating": 6.901,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
-      "runtime": "155 min",
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Rebecca Ferguson",
-        "Oscar Isaac",
-        "Jason Momoa",
-        "Stellan Skarsgård",
-        "Stephen McKinley Henderson",
-        "Josh Brolin",
-        "Javier Bardem"
-      ],
-      "rank": 6,
-      "id": "tt1160419",
-      "name": "Dune",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.8,
-      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -240,46 +134,11 @@
         "Josh Hutcherson",
         "Daryl Sabara"
       ],
-      "rank": 7,
+      "rank": 4,
       "id": "tt0338348",
       "name": "Polar Express",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg",
       "rating": 6.731,
-      "year": 2004,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Luther Krank y su mujer deciden no celebrar la Navidad. Nada de arbolitos. ¿Lograrán manejar las reacciones que su decisión provoca en familiares y vecinos?",
-      "genres": [
-        "Comedia",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/dyqKGWnIYTUdBH3HnDt4mAtH91l.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vUXSPPYeRSFgcFjBCJiCgGS77Ks.png",
-      "runtime": "99 min",
-      "director": [
-        "Joe Roth"
-      ],
-      "cast": [
-        "Tim Allen",
-        "Jamie Lee Curtis",
-        "Dan Aykroyd",
-        "M. Emmet Walsh",
-        "Elizabeth Franz",
-        "Erik Per Sullivan",
-        "Cheech Marin",
-        "Jake Busey"
-      ],
-      "rank": 8,
-      "id": "tt0388419",
-      "name": "Una Navidad de locos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xwcvnwlVWuGefRCH7EMmciMfAjW.jpg",
-      "rating": 6.18,
       "year": 2004,
       "days": null,
       "trend": {
@@ -311,12 +170,47 @@
         "John Louie",
         "Dick Miller"
       ],
-      "rank": 9,
+      "rank": 5,
       "id": "tt0087363",
       "name": "Gremlins",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/73Lf0JYHyWyZQGu04wvzzM3hh0l.jpg",
-      "rating": 7.152,
+      "rating": 7.151,
       "year": 1984,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Luther Krank y su mujer deciden no celebrar la Navidad. Nada de arbolitos. ¿Lograrán manejar las reacciones que su decisión provoca en familiares y vecinos?",
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dyqKGWnIYTUdBH3HnDt4mAtH91l.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vUXSPPYeRSFgcFjBCJiCgGS77Ks.png",
+      "runtime": "99 min",
+      "director": [
+        "Joe Roth"
+      ],
+      "cast": [
+        "Tim Allen",
+        "Jamie Lee Curtis",
+        "Dan Aykroyd",
+        "M. Emmet Walsh",
+        "Elizabeth Franz",
+        "Erik Per Sullivan",
+        "Cheech Marin",
+        "Jake Busey"
+      ],
+      "rank": 6,
+      "id": "tt0388419",
+      "name": "Una Navidad de locos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xwcvnwlVWuGefRCH7EMmciMfAjW.jpg",
+      "rating": 6.185,
+      "year": 2004,
       "days": null,
       "trend": {
         "dir": "same",
@@ -347,12 +241,118 @@
         "Kristin Chenoweth",
         "Jon Favreau"
       ],
-      "rank": 10,
+      "rank": 7,
       "id": "tt0369436",
       "name": "Como en casa en ningún sitio",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4ZxcajNypqeZuHXE9NOA7zuSBF.jpg",
-      "rating": 5.804,
+      "rating": 5.808,
       "year": 2008,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
+      "runtime": "155 min",
+      "director": [
+        "Denis Villeneuve"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Rebecca Ferguson",
+        "Oscar Isaac",
+        "Jason Momoa",
+        "Stellan Skarsgård",
+        "Stephen McKinley Henderson",
+        "Josh Brolin",
+        "Javier Bardem"
+      ],
+      "rank": 8,
+      "id": "tt1160419",
+      "name": "Dune",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+      "rating": 7.788,
+      "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Harry Callahan es un duro policía que se ha criado en la calle. Sus compañeros le llaman Harry el Sucio por sus particulares métodos de lucha contra el crimen y porque siempre se encarga de los trabajos más desagradables. En San Francisco, un francotirador ha matado ya a dos personas. Harry será el encargado de resolver el caso.",
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/3m9hY5uixci0XpUawRG0mGEUe4r.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ccokfOKNoV52AqcO9QMkDJjWKWi.png",
+      "runtime": "102 min",
+      "director": [
+        "Don Siegel"
+      ],
+      "cast": [
+        "Clint Eastwood",
+        "Harry Guardino",
+        "Reni Santoni",
+        "John Vernon",
+        "Andrew Robinson",
+        "John Larch",
+        "John Mitchum",
+        "Mae Mercer"
+      ],
+      "rank": 9,
+      "id": "tt0066999",
+      "name": "Harry el sucio",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gJ3VDY75PGksnba8aTOueb5Gtm4.jpg",
+      "rating": 7.453,
+      "year": 1971,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
+      "genres": [
+        "Aventura",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/unFarpNzmr8gKlvki8t7ELat2rs.png",
+      "runtime": "152 min",
+      "director": [
+        "Chris Columbus"
+      ],
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson",
+        "Richard Harris",
+        "Tom Felton",
+        "Alan Rickman",
+        "Robbie Coltrane",
+        "Maggie Smith"
+      ],
+      "rank": 10,
+      "id": "tt0241527",
+      "name": "Harry Potter y la piedra filosofal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
+      "rating": 7.902,
+      "year": 2001,
       "days": null,
       "trend": {
         "dir": "same",
@@ -361,5 +361,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-24T17:40:05.953Z"
+  "rankingUpdatedAt": "2026-12-25T17:41:09.262Z"
 }

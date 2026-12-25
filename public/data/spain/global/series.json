@@ -2,19 +2,34 @@
   "country": "spain",
   "key": "global",
   "list": "series",
-  "date": "202612242055",
+  "date": "202612252058",
   "entries": [
     {
       "artworkVersion": 4,
-      "genres": [],
+      "description": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sYRC6gXSNHBeTkda5xTKHXBAVfp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/53BfGNGHZvihu87hNOK8z6WiZ1N.png",
       "director": [],
-      "cast": [],
+      "cast": [
+        "Dominic McLaughlin",
+        "Arabella Stanton",
+        "Alastair Stout",
+        "Paapa Essiedu",
+        "Nick Frost",
+        "John Lithgow",
+        "Janet McTeer",
+        "Daniel Rigby"
+      ],
       "rank": 1,
-      "id": "tmdb:214179",
-      "name": "U.S. Navy SEALs",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2gFudkKXifsJr65gL46MZ5M6rML.jpg",
-      "rating": null,
-      "year": 1996,
+      "id": "tt13918446",
+      "name": "Harry Potter",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lD5kxwP2FjtHxYnEAGkVbCaUFkd.jpg",
+      "rating": 7.1,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -23,31 +38,15 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dKJeL6j6DQJWNFs08mK92V0IPGs.png",
+      "genres": [],
       "director": [],
-      "cast": [
-        "Stephen Graham",
-        "Liev Schreiber",
-        "Zazie Beetz",
-        "Chrissy Metz",
-        "Gary Carr",
-        "Rory Culkin",
-        "Poorna Jagannathan",
-        "Landon Valentin"
-      ],
+      "cast": [],
       "rank": 2,
-      "id": "tt26598805",
-      "name": "Nocturno",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
-      "rating": 7.548,
-      "year": 2026,
+      "id": "tmdb:214179",
+      "name": "U.S. Navy SEALs",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2gFudkKXifsJr65gL46MZ5M6rML.jpg",
+      "rating": null,
+      "year": 1996,
       "days": null,
       "trend": {
         "dir": "same",
@@ -78,8 +77,41 @@
       "id": "tt31510819",
       "name": "Tierra de mafiosos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eTPbSopejE9fQeloyJiBTOSFKKh.jpg",
-      "rating": 8.675,
+      "rating": 8.676,
       "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dKJeL6j6DQJWNFs08mK92V0IPGs.png",
+      "director": [],
+      "cast": [
+        "Stephen Graham",
+        "Liev Schreiber",
+        "Zazie Beetz",
+        "Chrissy Metz",
+        "Gary Carr",
+        "Rory Culkin",
+        "Poorna Jagannathan",
+        "Landon Valentin"
+      ],
+      "rank": 4,
+      "id": "tt26598805",
+      "name": "Nocturno",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
+      "rating": 7.5,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -106,12 +138,75 @@
         "Louisa Krause",
         "Nnamdi Asomugha"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
-      "rating": 8,
+      "rating": 8.025,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/iW74tZ8y2qobdpt4J9UQ71sw8q7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/i4aN1Gwc30OUkP7aDbSmXDAUED0.png",
+      "director": [],
+      "cast": [
+        "Lily Collins",
+        "Philippine Leroy-Beaulieu",
+        "Ashley Park",
+        "Lucas Bravo",
+        "Samuel Arnold",
+        "Bruno Gouery"
+      ],
+      "rank": 6,
+      "id": "tt8962124",
+      "name": "Emily en París",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
+      "rating": 7.5,
+      "year": 2020,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gv8VlHHtL4roLpU0MZOv9Evlvdf.png",
+      "director": [],
+      "cast": [
+        "Sylvester Stallone",
+        "Martin Starr",
+        "Jay Will",
+        "Vincent Piazza",
+        "Annabella Sciorra",
+        "Chris Caldovino",
+        "McKenna Quigley Harrington",
+        "Frank Grillo"
+      ],
+      "rank": 7,
+      "id": "tt16358384",
+      "name": "Tulsa King",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
+      "rating": 8.316,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -136,97 +231,11 @@
         "Miki Esparbé",
         "Joan Solé Martí"
       ],
-      "rank": 5,
+      "rank": 8,
       "id": "tt37522545",
       "name": "Matar a un oso",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bRtvuNPAfmDeIVSEvbL6vCqwvCp.jpg",
       "rating": 6,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xrnSOdILRxW10kORaO0ynlEV4mm.png",
-      "director": [],
-      "cast": [
-        "Michelle Yeoh",
-        "Hunter Schafer",
-        "Dimitri Abold",
-        "Lewis Gribben"
-      ],
-      "rank": 6,
-      "id": "tt18224594",
-      "name": "Blade Runner 2099",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "rating": 6.53,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fRnDTecf5kPfdPXYvVw7zd9ZJUE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nTevaZDpqiV5PGjdD781MgmxVeA.png",
-      "director": [],
-      "cast": [
-        "Damian Hardung",
-        "Harriet Herbig-Matten",
-        "Sonja Weißer",
-        "Fedja van Huêt"
-      ],
-      "rank": 7,
-      "id": "tt27792190",
-      "name": "Maxton Hall: Un mundo entre nosotros",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-      "rating": 8.278,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El inspector Leo Caldas y su nuevo ayudante Estévez se encargan de la investigación de la desaparición de Mónica Andrade, hija de un prestigioso cirujano de Vigo.",
-      "genres": [
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fbujjLUgnRRolcWeLS0o9T56SO2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/t1WxcLsslm0aw6PRD366Vn6JMTF.png",
-      "director": [],
-      "cast": [
-        "Javier Gutiérrez",
-        "Hovik Keuchkerian",
-        "María Pujalte",
-        "Antonio Mourelos",
-        "Alejandra Onieva",
-        "Miryam Gallego",
-        "Denís Gómez",
-        "Alejandro Jato"
-      ],
-      "rank": 8,
-      "id": "tt39000685",
-      "name": "Caldas: El último barco",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vwLbBGwSaSOCBrQPJesd4gocn3i.jpg",
-      "rating": 7.1,
       "year": 2026,
       "days": null,
       "trend": {
@@ -269,31 +278,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
+      "description": "Leo, propietario de un bar en Canal Street, y su vecino Clive, electricista con hijos adolescentes, ven cómo sus vidas se desmoronan en su barrio de Mánchester, donde desacuerdos menores se tornan peligrosos.",
       "genres": [
-        "Crimen",
-        "Drama",
-        "Comedia"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gv8VlHHtL4roLpU0MZOv9Evlvdf.png",
+      "background": "https://image.tmdb.org/t/p/w1280/mX5njTGmCl8QGgdoBWiSKmHEy23.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vr4Qfj87Tettu91HJDi2WJeGliU.png",
       "director": [],
       "cast": [
-        "Sylvester Stallone",
-        "Martin Starr",
-        "Jay Will",
-        "Vincent Piazza",
-        "Annabella Sciorra",
-        "Chris Caldovino",
-        "McKenna Quigley Harrington",
-        "Frank Grillo"
+        "Alan Cumming",
+        "David Morrissey",
+        "Elizabeth Berrington",
+        "Pooky Quesnel",
+        "Iz Hesketh",
+        "Paul Rhys",
+        "Jackson Connor",
+        "Joseph William Evans"
       ],
       "rank": 10,
-      "id": "tt16358384",
-      "name": "Tulsa King",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
-      "rating": 8.317,
-      "year": 2022,
+      "id": "tt35768911",
+      "name": "De puntillas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5glbR8QQUMMv3iAAtWvnhtc0yik.jpg",
+      "rating": 7.123,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -302,5 +309,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-24T17:40:05.953Z"
+  "rankingUpdatedAt": "2026-12-25T17:41:09.262Z"
 }

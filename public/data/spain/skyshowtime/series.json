@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "skyshowtime",
   "list": "series",
-  "date": "202612242055",
+  "date": "202612252058",
   "entries": [
     {
       "artworkVersion": 4,
@@ -28,7 +28,7 @@
       "id": "tt31510819",
       "name": "Tierra de mafiosos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eTPbSopejE9fQeloyJiBTOSFKKh.jpg",
-      "rating": 8.675,
+      "rating": 8.676,
       "year": 2025,
       "days": null,
       "trend": {
@@ -61,7 +61,7 @@
       "id": "tt16358384",
       "name": "Tulsa King",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
-      "rating": 8.317,
+      "rating": 8.316,
       "year": 2022,
       "days": null,
       "trend": {
@@ -71,30 +71,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?",
+      "description": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
       "genres": [
-        "Comedia",
-        "Drama"
+        "Crimen",
+        "Drama",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rT4wofiMisPvUq411oKw0PUp0iN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vss1gwHi0HuBHuA0yPyjqtFvSZy.png",
+      "background": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dncNg4ZWGOB9QEZql5ew7DfctGf.png",
       "director": [],
       "cast": [
-        "Ella Purnell",
-        "Jon Pointing",
-        "Calam Lynch",
-        "Jeremy Swift",
-        "Leah Harvey",
-        "Tamsin Greig",
-        "Rish Shah",
-        "Taj Atwal"
+        "Samuel L. Jackson",
+        "Asa Germann",
+        "Kai Caster",
+        "Savanna Gann",
+        "Lilah Pate"
       ],
       "rank": 3,
-      "id": "tt11218290",
-      "name": "Sweetpea",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
-      "rating": 7.466,
-      "year": 2024,
+      "id": "tt37196475",
+      "name": "Frisco King",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "rating": 8.673,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -126,7 +124,7 @@
       "id": "tt33043892",
       "name": "Dexter: Resurrección",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "rating": 8.6,
+      "rating": 8.562,
       "year": 2025,
       "days": null,
       "trend": {
@@ -136,28 +134,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
+      "description": "Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?",
       "genres": [
-        "Crimen",
-        "Drama",
-        "Comedia"
+        "Comedia",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dncNg4ZWGOB9QEZql5ew7DfctGf.png",
+      "background": "https://image.tmdb.org/t/p/w1280/rT4wofiMisPvUq411oKw0PUp0iN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vss1gwHi0HuBHuA0yPyjqtFvSZy.png",
       "director": [],
       "cast": [
-        "Samuel L. Jackson",
-        "Asa Germann",
-        "Kai Caster",
-        "Savanna Gann",
-        "Lilah Pate"
+        "Ella Purnell",
+        "Jon Pointing",
+        "Calam Lynch",
+        "Jeremy Swift",
+        "Leah Harvey",
+        "Tamsin Greig",
+        "Rish Shah",
+        "Taj Atwal"
       ],
       "rank": 5,
-      "id": "tt37196475",
-      "name": "Frisco King",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "rating": 8.6,
-      "year": 2026,
+      "id": "tt11218290",
+      "name": "Sweetpea",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
+      "rating": 7.5,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -166,30 +166,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cruz Manuelos, una joven infante de marina ruda pero apasionada, es reclutada para unirse al Equipo Lioness Engagement de la CIA para ayudar a acabar con una organización terrorista desde adentro. Joe, el jefe de estación del programa Lioness, tiene la tarea de capacitar, administrar y liderar a sus agentes encubiertos.",
+      "description": "John Dutton es el propietario del rancho más grande de Estados Unidos. Él y sus hijos entablarán una lucha sin cuartel contra una reserva india y contra el Gobierno federal de Estados Unidos que intenta expandir el parque nacional contiguo a la propiedad de los Dutton.",
       "genres": [
-        "Drama",
-        "War & Politics"
+        "Western",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/sa9vB0xb3OMU6iSMkig8RBbdESq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xCXmYvX8UwggLh0h3I1A1fbHBxI.png",
+      "background": "https://image.tmdb.org/t/p/w1280/ynSOcgDLZfdLCZfRSYZGiTgYJVo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2u5Brr9g3YhUQp9X3pvzv927H33.png",
       "director": [],
       "cast": [
-        "Zoe Saldaña",
-        "Laysla De Oliveira",
-        "Dave Annable",
-        "Jill Wagner",
-        "LaMonica Garrett",
-        "James Jordan",
-        "Génesis Rodríguez",
-        "Michael Kelly"
+        "Luke Grimes",
+        "Kelly Reilly",
+        "Wes Bentley",
+        "Cole Hauser",
+        "Kelsey Asbille",
+        "Brecken Merrill",
+        "Ryan Bingham",
+        "Finn Little"
       ],
       "rank": 6,
-      "id": "tt13111078",
-      "name": "Operaciones Especiales: Lioness",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d0r0rxI9UjMVvD5Krc5oET2O0gU.jpg",
-      "rating": 8.3,
-      "year": 2023,
+      "id": "tt4236770",
+      "name": "Yellowstone",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
+      "rating": 8.286,
+      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -229,6 +229,71 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Cuando el jefe de una organización criminal, Finn Wallace es asesinado, el repentino vacío de poder que crea su muerte amenaza la frágil paz entre la intrincada red de pandillas que operan en las calles de la ciudad. Ahora le corresponde al afligido, volátil e impulsivo Sean Wallace restablecer el control y encontrar a los responsables de matar a su padre.",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dcj9fyx9wMU7HazAAxSAZ65s3Nj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/m6bPFRegqJhO0MNvQUHvYWffLGt.png",
+      "director": [],
+      "cast": [
+        "Ṣọpẹ́ Dìrísù",
+        "Michelle Fairley",
+        "Orli Shuka",
+        "Lucian Msamati",
+        "Jasmine Armando",
+        "نرگس رشیدی",
+        "Brian Vernel",
+        "Pippa Bennett-Warner"
+      ],
+      "rank": 8,
+      "id": "tt7661390",
+      "name": "Gangs of London",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mFTVdpzjwhp6A5hRJPhmK1KQI52.jpg",
+      "rating": 7.804,
+      "year": 2020,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Sigue a una nueva generación de la familia Dutton a principios del siglo XX cuando las pandemias, la sequía histórica, el fin de la Prohibición y la Gran Depresión plagan el oeste montañoso y los Dutton que lo llaman hogar.",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9I6LgZ5110ycg4pyobJxGTFWFCF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2hlc1DvGiDx8L0tmkSepEn5tpzb.png",
+      "director": [],
+      "cast": [
+        "Helen Mirren",
+        "Harrison Ford",
+        "Brandon Sklenar",
+        "Julia Schlaepfer",
+        "Jerome Flynn",
+        "Darren Mann",
+        "Isabel May",
+        "Brian Geraghty"
+      ],
+      "rank": 9,
+      "id": "tt18335752",
+      "name": "1923",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aE7pMhO58iCn9CdU1VYcyTfKr1o.jpg",
+      "rating": 8.287,
+      "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "El Chacal (Eddie Redmayne), un escurridizo y solitario asesino sin rival, se gana la vida trabajando para el mejor postor. Sin embargo, tras su último asesinato, su camino se cruza con el de una tenaz agente de inteligencia británica (Lashana Lynch), que empieza a seguirle la pista en una emocionante persecución a través de Europa, dejando un rastro de destrucción a su paso.",
       "genres": [
         "Drama",
@@ -247,77 +312,12 @@
         "Adoney Díaz Barajas",
         "Rajko Radovic"
       ],
-      "rank": 8,
+      "rank": 10,
       "id": "tt24053860",
       "name": "Chacal",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/69LMkzR76BHqjQ43LW0KJo1g8RB.jpg",
-      "rating": 8.2,
+      "rating": 8.226,
       "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Kayce Dutton, un ex SEAL de la Marina, deja el rancho Yellowstone para unirse a los U.S. Marshals. Utiliza sus habilidades como vaquero y militar para luchar contra el crimen en Montana mientras lidia con los lazos familiares y el desgaste mental de las fuerzas del orden.",
-      "genres": [
-        "Drama",
-        "Crimen",
-        "Action & Adventure"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qN9ZKCJpLPDNyk65QCes5oY46FL.png",
-      "director": [],
-      "cast": [
-        "Luke Grimes",
-        "Logan Marshall-Green",
-        "Arielle Kebbel",
-        "Ash Santos",
-        "Tatanka Means",
-        "Brecken Merrill",
-        "Mo Brings Plenty",
-        "Gil Birmingham"
-      ],
-      "rank": 9,
-      "id": "tt36849871",
-      "name": "Marshals: Una historia de Yellowstone",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eYY0w7tyAQrwoAT6fpw8gIxeWhv.jpg",
-      "rating": 7.964,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "John Dutton es el propietario del rancho más grande de Estados Unidos. Él y sus hijos entablarán una lucha sin cuartel contra una reserva india y contra el Gobierno federal de Estados Unidos que intenta expandir el parque nacional contiguo a la propiedad de los Dutton.",
-      "genres": [
-        "Western",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ynSOcgDLZfdLCZfRSYZGiTgYJVo.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2u5Brr9g3YhUQp9X3pvzv927H33.png",
-      "director": [],
-      "cast": [
-        "Luke Grimes",
-        "Kelly Reilly",
-        "Wes Bentley",
-        "Cole Hauser",
-        "Kelsey Asbille",
-        "Brecken Merrill",
-        "Ryan Bingham",
-        "Finn Little"
-      ],
-      "rank": 10,
-      "id": "tt4236770",
-      "name": "Yellowstone",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
-      "rating": 8.285,
-      "year": 2018,
       "days": null,
       "trend": {
         "dir": "same",
@@ -326,5 +326,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-24T17:40:05.953Z"
+  "rankingUpdatedAt": "2026-12-25T17:41:09.262Z"
 }

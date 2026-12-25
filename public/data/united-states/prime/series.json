@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "prime",
   "list": "series",
-  "date": "202612242055",
+  "date": "202612252058",
   "entries": [
     {
       "artworkVersion": 4,
@@ -51,7 +51,7 @@
       "id": "tt18224594",
       "name": "Blade Runner 2099",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "rating": 6.53,
+      "rating": 6.559,
       "year": 2026,
       "days": null,
       "trend": {
@@ -81,64 +81,8 @@
       "id": "tt6151526",
       "name": "Legítima defensa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
-      "rating": 7.8,
+      "rating": 7.75,
       "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Navidad 1954. La adinerada filántropa Rachel Argyll es asesinada en su casa familiar Sunny Point. Su hijo adoptivo Jack Argyll es arrestado acusado de ser el asesino. Él insiste en su inocencia.",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pbiH13zw34FPkZm396zFliiqiBU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1NTXdKuaNBM9ETTzlBM9WRBr2Lc.png",
-      "director": [],
-      "cast": [
-        "Bill Nighy",
-        "Anthony Boyle",
-        "Anna Chancellor",
-        "Morven Christie",
-        "Crystal Clarke",
-        "Christian Cooke",
-        "Alice Eve",
-        "Matthew Goode"
-      ],
-      "rank": 4,
-      "id": "tt6118426",
-      "name": "Agatha Christie: Inocencia trágica",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3ttdA28ZLPGEtfA98Up3skq1UrN.jpg",
-      "rating": 6.9,
-      "year": 2018,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La investigación y el misterio del crimen real se unen a un inquietante drama de terror.",
-      "genres": [
-        "Documental",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fKsLfu2WY0wx49fnS3PrqTVumNi.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zygPRZjTiq6Go2VZT5WRVDnPH1a.png",
-      "director": [],
-      "cast": [],
-      "rank": 5,
-      "id": "tt33343774",
-      "name": "Muerte en el bosque",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5W5irin7GwjeyzP5eP3ictEcYnU.jpg",
-      "rating": 7.273,
-      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -158,11 +102,67 @@
         "Sophie Turner",
         "Frank Dillane"
       ],
-      "rank": 6,
+      "rank": 4,
       "id": "tt23541316",
       "name": "Joan",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x0l9OYTcwO2BvCZcFWEnAA8YEZ1.jpg",
       "rating": 6.673,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
+      "genres": [
+        "Action & Adventure",
+        "Familia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5rNWC2tOqDsvwq6sNHaNmCo39Ly.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5ty90Joo554sp34iZgmR44Ec7zd.png",
+      "director": [],
+      "cast": [
+        "Shahar Isaac",
+        "Elizabeth Tabish",
+        "Paras Patel",
+        "Noah James",
+        "George H. Xanthis",
+        "Joey Vahedi",
+        "Giavani Cairo",
+        "Jonathan Roumie"
+      ],
+      "rank": 5,
+      "id": "tt5622316",
+      "name": "The Chosen (Los elegidos)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
+      "rating": 8.875,
+      "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La investigación y el misterio del crimen real se unen a un inquietante drama de terror.",
+      "genres": [
+        "Documental",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fKsLfu2WY0wx49fnS3PrqTVumNi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zygPRZjTiq6Go2VZT5WRVDnPH1a.png",
+      "director": [],
+      "cast": [],
+      "rank": 6,
+      "id": "tt33343774",
+      "name": "Muerte en el bosque",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5W5irin7GwjeyzP5eP3ictEcYnU.jpg",
+      "rating": 7.273,
       "year": 2024,
       "days": null,
       "trend": {
@@ -204,6 +204,39 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Cerca del Atolón Bikini, a algunas leguas bajo el mar, en una ciudad submarina llamada Fondo de Bikini, vive Bob Esponja. No tiene un modo lógico de actuar en la vida, todo lo hace de una manera poco convencional. Sus buenas intenciones y sus ansias de hacer el bien suelen crear bastantes problemas. Bob Esponja ha sido producida en los estudios de Burbank, en California. Fue creado por Steve Hillenburg, el guionista de la serie de culto \"La vida moderna de Rocko\".",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/maFEWU41jdUOzDfRVkojq7fluIm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7zrQswRgooCDn5pHR9pIcIcrg2Z.png",
+      "director": [],
+      "cast": [
+        "Tom Kenny",
+        "Bill Fagerbakke",
+        "Rodger Bumpass",
+        "Clancy Brown",
+        "Carolyn Lawrence",
+        "Mary Jo Catlett",
+        "Mr. Lawrence",
+        "Jill Talley"
+      ],
+      "rank": 8,
+      "id": "tt0206512",
+      "name": "Bob Esponja",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7nCFpzcQ6pQttxCdvcKfjHkY9bE.jpg",
+      "rating": 7.7,
+      "year": 1999,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Serie que sigue la vida de Billy McBride, quien antes fue un abogado poderoso ahora es un abogado acabado y arruinado, que pasa más tiempo en el bar que en el juzgado. Un abogado brillante pero caído en desgracia que busca redención.  A lo largo de cuatro temporadas, se enfrenta en los tribunales a poderosas corporaciones, carteles e industrias intocables. Con la ayuda de un equipo peculiar, arriesga su vida para desenmascarar conspiraciones mortales y desafiar a un sistema legal corrupto. Es la lucha de David contra Goliat.",
       "genres": [
         "Crimen",
@@ -222,43 +255,12 @@
         "Geoffrey Arend",
         "Clara Wong"
       ],
-      "rank": 8,
+      "rank": 9,
       "id": "tt4687880",
       "name": "Goliat",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jyVxrzsuMT1pzOWdpzhRffuko83.jpg",
-      "rating": 7.597,
+      "rating": 7.6,
       "year": 2016,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!",
-      "genres": [
-        "Reality"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xyg5Hv0H9B35jMIq3qk8RMx0q31.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4RmqA4r5EFzcBu6HdQb9HkgU0v6.png",
-      "director": [],
-      "cast": [
-        "Jimmy Donaldson",
-        "Chandler Hallow",
-        "Karl Jacobs",
-        "Nolan Hansen",
-        "Tareq Salameh",
-        "Mack Hopkins",
-        "Sean Klitzner",
-        "Jeffrey Randall Allen"
-      ],
-      "rank": 9,
-      "id": "tt31812476",
-      "name": "Beast Games",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1t8GJTiZXYUXfEvLlHRXrCUuuUc.jpg",
-      "rating": 7.261,
-      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -267,5 +269,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-24T17:40:05.953Z"
+  "rankingUpdatedAt": "2026-12-25T17:41:09.262Z"
 }
