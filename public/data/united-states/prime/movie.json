@@ -2,8 +2,43 @@
   "country": "united-states",
   "key": "prime",
   "list": "movie",
-  "date": "202612252058",
+  "date": "202612261947",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
+      "runtime": "131 min",
+      "director": [
+        "John McTiernan"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Alan Rickman",
+        "Александр Годунов",
+        "Bonnie Bedelia",
+        "Reginald VelJohnson",
+        "Paul Gleason",
+        "De'voreaux White",
+        "William Atherton"
+      ],
+      "rank": 1,
+      "id": "tt0095016",
+      "name": "Jungla de cristal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
+      "rating": 7.821,
+      "year": 1988,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
@@ -28,47 +63,12 @@
         "Frank Faylen",
         "Ward Bond"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt0038650",
       "name": "¡Qué bello es vivir!",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
       "rating": 8.3,
       "year": 1946,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "John McClane, un duro policía neoyorquino, acude a Los Angeles para pasar unos días de vacaciones con sus hijos y su esposa Holly. En el transcurso de la fiesta navideña que la empresa de Holly da en el moderno edificio Nakatoni, éste es asaltado por un supuesto grupo terrorista liderado por un megalómano llamado Hans Gruber.",
-      "genres": [
-        "Acción",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oIwfoUFfWfESn0Y8u8jv9lc8li1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
-      "runtime": "131 min",
-      "director": [
-        "John McTiernan"
-      ],
-      "cast": [
-        "Bruce Willis",
-        "Alan Rickman",
-        "Александр Годунов",
-        "Bonnie Bedelia",
-        "Reginald VelJohnson",
-        "Paul Gleason",
-        "De'voreaux White",
-        "William Atherton"
-      ],
-      "rank": 2,
-      "id": "tt0095016",
-      "name": "Jungla de cristal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m54tK4wKjc1w2dp7QInG0munGao.jpg",
-      "rating": 7.821,
-      "year": 1988,
       "days": null,
       "trend": {
         "dir": "same",
@@ -103,7 +103,7 @@
       "id": "tt0319343",
       "name": "Elf",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iJrvkckDP7MKfimogB6lNUfQRx.jpg",
-      "rating": 6.693,
+      "rating": 6.695,
       "year": 2003,
       "days": null,
       "trend": {
@@ -139,7 +139,7 @@
       "id": "tt0047673",
       "name": "Navidades blancas",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3RzpPE6lhiyEF0HdEkx1QOjGWOA.jpg",
-      "rating": 7.178,
+      "rating": 7.2,
       "year": 1954,
       "days": null,
       "trend": {
@@ -174,7 +174,7 @@
       "rank": 5,
       "id": "tt0096061",
       "name": "Los fantasmas atacan al jefe",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vLMcnuYsNCWRlHARG8YNKhnNWJd.jpg",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/imUdf26emrefm78nvVUs6FizUi3.jpg",
       "rating": 6.782,
       "year": 1988,
       "days": null,
@@ -185,106 +185,72 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Willie, un amargado y solitario alcohólico, trabaja cada temporada de Navidad en los centros comerciales disfrazado de Papá Noel junto su compañero Marcus, que hace de duende. Cada vispera de Navidad, desconectan la alarma de seguridad después de que el centro comercial cierra, y revientan la caja fuerte. En su nuevo destino se encontrarán con un jefe de seguridad que sospecha de ellos, y con un niño muy peculiar, en cuya casa Willie se hospedará.",
+      "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
       "genres": [
-        "Drama",
-        "Comedia",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8UOJBcEHZgOK8BeyEfKnp5Vs0Dy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/cyBCXlKsE7CmhEJK2FCffyVQdvw.png",
-      "runtime": "93 min",
-      "director": [
-        "Terry Zwigoff"
-      ],
-      "cast": [
-        "Billy Bob Thornton",
-        "Tony Cox",
-        "Lauren Graham",
-        "Brett Kelly",
-        "Lauren Tom",
-        "John Ritter",
-        "Bernie Mac",
-        "Ajay Naidu"
-      ],
-      "rank": 6,
-      "id": "tt0307987",
-      "name": "Bad Santa",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uHGy4A2z24rSmuBBKGKVrXq2hWU.jpg",
-      "rating": 6.574,
-      "year": 2003,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Durante un desfile navideño organizado por las grandes almacenes Macy de Nueva York, el hombre que encarna a Santa Claus ha de ser sustituido porque se encuentra indispuesto. Un anciano llamado Kris Kringle es contratado para el trabajo, pero todo se complica cuando asegura que es el auténtico Santa Claus.",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xGoSJGwTK9KfVwN04F5021cPgXg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oNDI9uy7pn3raPqldPWvGu9D4FX.png",
-      "runtime": "96 min",
-      "director": [
-        "George Seaton"
-      ],
-      "cast": [
-        "Maureen O'Hara",
-        "John Payne",
-        "Edmund Gwenn",
-        "Gene Lockhart",
-        "Natalie Wood",
-        "Porter Hall",
-        "William Frawley",
-        "Jerome Cowan"
-      ],
-      "rank": 7,
-      "id": "tt0039628",
-      "name": "De ilusión también se vive",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kV6xtZpp69JKy5RvFKEX0uGbP3B.jpg",
-      "rating": 7.367,
-      "year": 1947,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Howard Langston es un atareado hombre de negocios que llega tarde a la clase de karate de su hijo Jamie. Para que le perdone le promete que le regalará lo que le pida por navidad: Jamie le pide un muñeco Turboman. El problema es que el juguete es el más popular y está agotado en todas las jugueterías. Con sólo unas pocas horas para Navidad, Howie inicia una cómica odisea por toda la ciudad a la caza y captura del preciado objeto.",
-      "genres": [
-        "Familia",
+        "Ciencia ficción",
         "Aventura",
         "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/amy7uA0VHDbEBjOVenycepqEvW0.png",
-      "runtime": "89 min",
+      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
+      "runtime": "156 min",
       "director": [
-        "Brian Levant"
+        "Phil Lord",
+        "Christopher Miller"
       ],
       "cast": [
-        "Arnold Schwarzenegger",
-        "Sinbad",
-        "Phil Hartman",
-        "Jake Lloyd",
-        "Rita Wilson",
-        "Robert Conrad",
-        "Martin Mull",
-        "Jim Belushi"
+        "Ryan Gosling",
+        "Sandra Hüller",
+        "James Ortiz",
+        "Lionel Boyce",
+        "Milana Vayntrub",
+        "Ken Leung",
+        "Priya Kansara",
+        "Mia Soteriou"
       ],
-      "rank": 8,
-      "id": "tt0116705",
-      "name": "Un padre en apuros",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg",
-      "rating": 6.1,
-      "year": 1996,
+      "rank": 6,
+      "id": "tt12042730",
+      "name": "Proyecto Salvación",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+      "rating": 8.596,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
+      "genres": [
+        "Familia",
+        "Comedia",
+        "Acción",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qFpfbl1zKyZswhlHvHcwZWjSpz6.png",
+      "runtime": "114 min",
+      "director": [
+        "Adam Shankman"
+      ],
+      "cast": [
+        "Alan Ritchson",
+        "Arnold Schwarzenegger",
+        "Awkwafina",
+        "Michael Cyril Creighton",
+        "Liza Koshy",
+        "Kyle Mooney",
+        "Berkeley James",
+        "Jesmille Darbouze"
+      ],
+      "rank": 7,
+      "id": "tt16995302",
+      "name": "En busca del saco mágico",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gjJ4WgETNSJeYJgbDR8sozxoEFC.jpg",
+      "rating": 6.485,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -315,11 +281,11 @@
         "Craig T. Nelson",
         "Tyrone Giordano"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt0356680",
       "name": "La joya de la familia",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/enm5B21tEHkuISdLNSK6cKHJUpB.jpg",
-      "rating": 6.294,
+      "rating": 6.297,
       "year": 2005,
       "days": null,
       "trend": {
@@ -329,34 +295,69 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El espíritu de la Navidad simboliza la unión familiar y en la generosidad, pero cuando Max ve que su familia se resquebraja pierde la fe en estos valores. Esto despertará la ira del Krampus, un ser mitológico que acecha al niño y a sus parientes para atormentarles las fiestas y hacerles vivir un infierno. Para enfrentarse al Krampus y salvar la vida, Max y los suyos tendrán que dejar a un lado sus diferencias y unir sus fuerzas contra el monstruo.",
+      "description": "Lowen Ashleigh es contratada como escritora fantasma por Jeremy Crawford para escribir las novelas de su esposa Verity, autora de bestsellers, impedida tras un accidente. Lowen descubre las inquietantes verdades de Verity mientras reside en casa de los Crawford para trabajar.",
       "genres": [
-        "Terror",
-        "Comedia",
-        "Fantasía"
+        "Misterio",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/vpip36rKLNonjYAZkJSPxM5RCn8.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7EAmDlsXwganMhHrmLwAAMTpuMJ.png",
-      "runtime": "98 min",
+      "background": "https://image.tmdb.org/t/p/w1280/9qxyrJfjk577ym5WD6HCDmunoyO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fG2vYehyvAyka220NGDUGeuabru.png",
+      "runtime": "117 min",
       "director": [
-        "Michael Dougherty"
+        "Michael Showalter"
       ],
       "cast": [
-        "Adam Scott",
-        "Toni Collette",
-        "David Koechner",
-        "Allison Tolman",
-        "Conchata Ferrell",
-        "Emjay Anthony",
-        "Stefania LaVie Owen",
-        "Krista Stadler"
+        "Dakota Johnson",
+        "Anne Hathaway",
+        "Josh Hartnett",
+        "Ismael Cruz Cordova",
+        "Brady Wagner",
+        "K.K. Moggie",
+        "Iryna Dvorovenko",
+        "Michael Abbott Jr."
+      ],
+      "rank": 9,
+      "id": "tt32261958",
+      "name": "Verity. La sombra de un engaño",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5j1YUuamobLACkzlkzvWfNuzFNg.jpg",
+      "rating": 6.93,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Howard Langston es un atareado hombre de negocios que llega tarde a la clase de karate de su hijo Jamie. Para que le perdone le promete que le regalará lo que le pida por navidad: Jamie le pide un muñeco Turboman. El problema es que el juguete es el más popular y está agotado en todas las jugueterías. Con sólo unas pocas horas para Navidad, Howie inicia una cómica odisea por toda la ciudad a la caza y captura del preciado objeto.",
+      "genres": [
+        "Familia",
+        "Aventura",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/amy7uA0VHDbEBjOVenycepqEvW0.png",
+      "runtime": "89 min",
+      "director": [
+        "Brian Levant"
+      ],
+      "cast": [
+        "Arnold Schwarzenegger",
+        "Sinbad",
+        "Phil Hartman",
+        "Jake Lloyd",
+        "Rita Wilson",
+        "Robert Conrad",
+        "Martin Mull",
+        "Jim Belushi"
       ],
       "rank": 10,
-      "id": "tt3850590",
-      "name": "Krampus: Maldita Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ylhJfwokavPDC0BPVe5IcM9WdSZ.jpg",
-      "rating": 6.213,
-      "year": 2015,
+      "id": "tt0116705",
+      "name": "Un padre en apuros",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg",
+      "rating": 6.099,
+      "year": 1996,
       "days": null,
       "trend": {
         "dir": "same",
@@ -365,5 +366,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-25T17:41:09.262Z"
+  "rankingUpdatedAt": "2026-12-26T17:43:27.789Z"
 }

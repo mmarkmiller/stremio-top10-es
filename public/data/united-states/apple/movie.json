@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "apple",
   "list": "movie",
-  "date": "202612252058",
+  "date": "202612261947",
   "entries": [
     {
       "artworkVersion": 4,
@@ -33,7 +33,7 @@
       "id": "tt0059026",
       "name": "La Navidad de Charlie Brown",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MIBIU9T12Gwc9mfo71tlvB5V7w.jpg",
-      "rating": 7.694,
+      "rating": 7.7,
       "year": 1965,
       "days": null,
       "trend": {
@@ -67,7 +67,7 @@
       "id": "tt10999120",
       "name": "El espíritu de la Navidad",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v32IbOmBVViSq1dML1Tt8jV0uIY.jpg",
-      "rating": 6.831,
+      "rating": 6.835,
       "year": 2022,
       "days": null,
       "trend": {
@@ -113,6 +113,42 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Cuando un piloto de la Marina estadounidense en misión ultrasecreta durante la Guerra Fría queda atrapado tras las líneas enemigas, su única oportunidad de sobrevivir es aliarse con un excéntrico exagente del KGB.",
+      "genres": [
+        "Acción",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pGv2k86yKzO4viRfKvRlYbbedQ2.png",
+      "runtime": "111 min",
+      "director": [
+        "Jonathan Goldstein",
+        "John Francis Daley"
+      ],
+      "cast": [
+        "Ryan Reynolds",
+        "Kenneth Branagh",
+        "Marcin Dorociński",
+        "Maria Bakalova",
+        "David Morse",
+        "Clark Johnson",
+        "Wendy Crewson",
+        "Louis Cancelmi"
+      ],
+      "rank": 5,
+      "id": "tt28014327",
+      "name": "Mayday",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i3bkXZa5Ut1uuhKa0f0GmtXdLD3.jpg",
+      "rating": 7.733,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Fotógrafo por el día y superagente británico por la noche, Austin Powers es el espía más irreverente de los años 60. ¿Podrá detener al megalómano Doctor Villano antes de que se congele a sí mismo para revivir en los 90? Con la ayuda de su atractiva compinche Vanessa Kensington, se supone que sí.",
       "genres": [
         "Comedia",
@@ -134,11 +170,116 @@
         "Fabiana Udenio",
         "Mindy Sterling"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt0118655",
       "name": "Austin Powers. Misterioso agente internacional",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6vUjqYh8hDh7pVIcdQySw3SN3SH.jpg",
       "rating": 6.613,
+      "year": 1997,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Verano de 1954. Los agentes judiciales Teddy Daniels y Chuck Aule son destinados a una remota isla del puerto de Boston para investigar la desaparición de una peligrosa asesina recluida en el hospital psiquiátrico Ashecliffe, un centro penitenciario para criminales perturbados dirigido por el siniestro doctor John Cawley. Pronto descubrirán que el centro guarda muchos secretos, y que la isla esconde algo más peligroso que los pacientes.",
+      "genres": [
+        "Suspense",
+        "Misterio",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8xt8AMb1OKC63AdhNSaYBWxB4Iq.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hRtb8ju7S4xNP3s6RtDqyR1wn8j.png",
+      "runtime": "138 min",
+      "director": [
+        "Martin Scorsese"
+      ],
+      "cast": [
+        "Leonardo DiCaprio",
+        "Mark Ruffalo",
+        "Ben Kingsley",
+        "Max von Sydow",
+        "Michelle Williams",
+        "Emily Mortimer",
+        "Patricia Clarkson",
+        "Jackie Earle Haley"
+      ],
+      "rank": 7,
+      "id": "tt1130884",
+      "name": "Shutter Island",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/56utveUWJwmG12YU7c2zKw6pbRZ.jpg",
+      "rating": 8.194,
+      "year": 2010,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El teniente Daniel Kaffee es un joven y prometedor abogado de la Marina que tiene una excelente reputación. Sus superiores le confían la defensa de dos marines acusados de asesinato. A primera vista, el caso no parece complicado. Pero cuando tenga que vérselas con el Coronel Nathan R. Jessup, comandante en jefe de la base de Guantánamo, saldrán a la luz nuevas pistas que harán que el caso adquiera dimensiones insospechadas.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/H40nWdJngUc6gtytMAbElm9HOu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/imKjIkNeCNGRgeS5Z0tZ3ORMtsE.png",
+      "runtime": "138 min",
+      "director": [
+        "Rob Reiner"
+      ],
+      "cast": [
+        "Tom Cruise",
+        "Jack Nicholson",
+        "Demi Moore",
+        "Kevin Bacon",
+        "Kevin Pollak",
+        "James Marshall",
+        "J.T. Walsh",
+        "Kiefer Sutherland"
+      ],
+      "rank": 8,
+      "id": "tt0104257",
+      "name": "Algunos hombres buenos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fPDeGYYHN3Un7xK3qrpXMSOp1t8.jpg",
+      "rating": 7.565,
+      "year": 1992,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Jack, un joven artista de origen humilde, y Rose, una muchacha de clase alta atrapada en un compromiso que no desea, se conocen durante la travesía inaugural del Titanic, el transatlántico más lujoso de su época. A pesar de las diferencias sociales que los separan, entre ambos surge una intensa historia de amor que cambiará sus vidas para siempre. Sin embargo, su felicidad se verá truncada cuando el barco choque contra un iceberg y comience a hundirse en las gélidas aguas del Atlántico. En medio del caos y la desesperación, Jack y Rose deberán luchar por sobrevivir mientras descubren el verdadero significado del amor, el sacrificio y la esperanza.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rzdPqYx7Um4FUZeD8wpXqjAUcEm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ce9WIzV5NkPWUxA4ZCQ3HWEhAEv.png",
+      "runtime": "194 min",
+      "director": [
+        "James Cameron"
+      ],
+      "cast": [
+        "Leonardo DiCaprio",
+        "Kate Winslet",
+        "Billy Zane",
+        "Kathy Bates",
+        "Frances Fisher",
+        "Gloria Stuart",
+        "Bill Paxton",
+        "Bernard Hill"
+      ],
+      "rank": 9,
+      "id": "tt0120338",
+      "name": "Titanic",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rBTJZrf5UWaxzg5YJd2eqpeaSvm.jpg",
+      "rating": 7.901,
       "year": 1997,
       "days": null,
       "trend": {
@@ -170,150 +311,12 @@
         "Lhakpa Tsamchoe",
         "Jampa Kalsang Tamang"
       ],
-      "rank": 6,
+      "rank": 10,
       "id": "tt6262770",
       "name": "Tenzing",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5i3qw2aDNQP6SWl2hNQaiIoUYHE.jpg",
-      "rating": 8.068,
+      "rating": 8.1,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El teniente Daniel Kaffee es un joven y prometedor abogado de la Marina que tiene una excelente reputación. Sus superiores le confían la defensa de dos marines acusados de asesinato. A primera vista, el caso no parece complicado. Pero cuando tenga que vérselas con el Coronel Nathan R. Jessup, comandante en jefe de la base de Guantánamo, saldrán a la luz nuevas pistas que harán que el caso adquiera dimensiones insospechadas.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/H40nWdJngUc6gtytMAbElm9HOu.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/imKjIkNeCNGRgeS5Z0tZ3ORMtsE.png",
-      "runtime": "138 min",
-      "director": [
-        "Rob Reiner"
-      ],
-      "cast": [
-        "Tom Cruise",
-        "Jack Nicholson",
-        "Demi Moore",
-        "Kevin Bacon",
-        "Kevin Pollak",
-        "James Marshall",
-        "J.T. Walsh",
-        "Kiefer Sutherland"
-      ],
-      "rank": 7,
-      "id": "tt0104257",
-      "name": "Algunos hombres buenos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fPDeGYYHN3Un7xK3qrpXMSOp1t8.jpg",
-      "rating": 7.566,
-      "year": 1992,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En una residencia de ancianos, un hombre mayor lee a una mujer una historia de amor escrita en su viejo libro de notas. El libro cuenta la vida en los años 40 de Noah Calhoun y Allie Nelson, dos jóvenes adolescentes de Carolina del Norte que, a pesar de vivir en dos ambientes sociales muy diferentes, pasaron un verano idílico juntos y profundamente enamorados, antes de ser separados, primero por sus padres, y más tarde por la Segunda Guerra Mundial.",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/qom1SZSENdmHFNZBXbtJAU0WTlC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vl3LqBNVLVQgfsAZjmHTYx3c5dN.png",
-      "runtime": "124 min",
-      "director": [
-        "Nick Cassavetes"
-      ],
-      "cast": [
-        "Ryan Gosling",
-        "Rachel McAdams",
-        "Gena Rowlands",
-        "James Garner",
-        "Joan Allen",
-        "David Thornton",
-        "James Marsden",
-        "Kevin Connolly"
-      ],
-      "rank": 8,
-      "id": "tt0332280",
-      "name": "El diario de Noa",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gFCnDKfsZWzyv9sweizVC4EWn06.jpg",
-      "rating": 7.885,
-      "year": 2004,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Jake es un SEAL de la Marina herido que se convierte en el mentor de su tímido sobrino Marc. Utilizando los principios de su formación militar, Jake enseña a Marc a ser un pequeño guerrero cuando empieza el instituto.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/1JL6mDxYRauwv81bLupSZczC39M.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yunrtP5iXD3PAHbkusldyu28Sjq.png",
-      "runtime": "107 min",
-      "director": [
-        "McG"
-      ],
-      "cast": [
-        "Chris Pratt",
-        "Jude Hill",
-        "Linda Cardellini",
-        "Ava Torres",
-        "Levi McConaughey",
-        "Darien Sills-Evans",
-        "Carl McDowell",
-        "Parker Young"
-      ],
-      "rank": 9,
-      "id": "tt32213169",
-      "name": "El camino del pequeño guerrero",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
-      "rating": 7.824,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Jack, un joven artista de origen humilde, y Rose, una muchacha de clase alta atrapada en un compromiso que no desea, se conocen durante la travesía inaugural del Titanic, el transatlántico más lujoso de su época. A pesar de las diferencias sociales que los separan, entre ambos surge una intensa historia de amor que cambiará sus vidas para siempre. Sin embargo, su felicidad se verá truncada cuando el barco choque contra un iceberg y comience a hundirse en las gélidas aguas del Atlántico. En medio del caos y la desesperación, Jack y Rose deberán luchar por sobrevivir mientras descubren el verdadero significado del amor, el sacrificio y la esperanza.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rzdPqYx7Um4FUZeD8wpXqjAUcEm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ce9WIzV5NkPWUxA4ZCQ3HWEhAEv.png",
-      "runtime": "194 min",
-      "director": [
-        "James Cameron"
-      ],
-      "cast": [
-        "Leonardo DiCaprio",
-        "Kate Winslet",
-        "Billy Zane",
-        "Kathy Bates",
-        "Frances Fisher",
-        "Gloria Stuart",
-        "Bill Paxton",
-        "Bernard Hill"
-      ],
-      "rank": 10,
-      "id": "tt0120338",
-      "name": "Titanic",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rBTJZrf5UWaxzg5YJd2eqpeaSvm.jpg",
-      "rating": 7.9,
-      "year": 1997,
       "days": null,
       "trend": {
         "dir": "same",
@@ -322,5 +325,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-25T17:41:09.262Z"
+  "rankingUpdatedAt": "2026-12-26T17:43:27.789Z"
 }
