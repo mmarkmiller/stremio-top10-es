@@ -2,14 +2,13 @@
   "country": "spain",
   "key": "global",
   "list": "movie",
-  "date": "202612261947",
+  "date": "202612272015",
   "entries": [
     {
       "artworkVersion": 4,
       "description": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
       "genres": [
         "Comedia",
-        "Drama",
         "Crimen"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
@@ -32,7 +31,7 @@
       "id": "tt36408401",
       "name": "Las nuevas desventuras de Cliff Booth",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/f126CpntAx0nRH2E27nIE3ocZJe.jpg",
-      "rating": 7.402,
+      "rating": 7.3,
       "year": 2026,
       "days": null,
       "trend": {
@@ -68,7 +67,77 @@
       "id": "tt38973703",
       "name": "En nombre de otro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-      "rating": 7.798,
+      "rating": 7.792,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "William Munny es un pistolero retirado, viudo y padre de familia, que tiene dificultades económicas para sacar adelante a su hijos. Su única salida es hacer un último trabajo. En compañía de un viejo colega y de un joven inexperto, Munny tendrá que matar a dos hombres que cortaron la cara a una prostituta.",
+      "genres": [
+        "Western"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rvRGFevvZK48onX0PYI1eQLbuJd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/68SVakAGEqw6B5MBf7tcI4r6d23.png",
+      "runtime": "131 min",
+      "director": [
+        "Clint Eastwood"
+      ],
+      "cast": [
+        "Clint Eastwood",
+        "Gene Hackman",
+        "Morgan Freeman",
+        "Jaimz Woolvett",
+        "Richard Harris",
+        "Saul Rubinek",
+        "Frances Fisher",
+        "Anna Thomson"
+      ],
+      "rank": 3,
+      "id": "tt0105695",
+      "name": "Sin perdón",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bhcVwMko4DbSELZapIQv4mmdPKY.jpg",
+      "rating": 7.915,
+      "year": 1992,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un equipo encubierto de agentes de élite viven en la sombra, tan cómodos manejando el poder y la influencia como armas automáticas y explosivos de gran potencia. Cuando un déspota roba una fortuna de mil millones de dólares, son enviados a recuperarla en lo que para cualquier otro sería una misión suicida. Lo que comienza como un atraco imposible empeora aún más y se convierte en una guerra total de estrategia, engaño y supervivencia.",
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oBft4BZeoDQzTT9ZGijClr76qvK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1z8Oxuowt9ntx5D1clLEsx76JFj.png",
+      "runtime": "97 min",
+      "director": [
+        "Guy Ritchie"
+      ],
+      "cast": [
+        "Henry Cavill",
+        "Jake Gyllenhaal",
+        "Eiza González",
+        "Carlos Bardem",
+        "Michael Vu",
+        "Fisher Stevens",
+        "Rosamund Pike",
+        "Mohammed Al Turki"
+      ],
+      "rank": 4,
+      "id": "tt27681354",
+      "name": "En la zona gris",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i8jvejucyFK1afDFJj6O9iJVbaX.jpg",
+      "rating": 7.461,
       "year": 2026,
       "days": null,
       "trend": {
@@ -99,82 +168,12 @@
         "Josh Brolin",
         "Javier Bardem"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
       "rating": 7.788,
       "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "William Munny es un pistolero retirado, viudo y padre de familia, que tiene dificultades económicas para sacar adelante a su hijos. Su única salida es hacer un último trabajo. En compañía de un viejo colega y de un joven inexperto, Munny tendrá que matar a dos hombres que cortaron la cara a una prostituta.",
-      "genres": [
-        "Western"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rvRGFevvZK48onX0PYI1eQLbuJd.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/68SVakAGEqw6B5MBf7tcI4r6d23.png",
-      "runtime": "131 min",
-      "director": [
-        "Clint Eastwood"
-      ],
-      "cast": [
-        "Clint Eastwood",
-        "Gene Hackman",
-        "Morgan Freeman",
-        "Jaimz Woolvett",
-        "Richard Harris",
-        "Saul Rubinek",
-        "Frances Fisher",
-        "Anna Thomson"
-      ],
-      "rank": 4,
-      "id": "tt0105695",
-      "name": "Sin perdón",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bhcVwMko4DbSELZapIQv4mmdPKY.jpg",
-      "rating": 7.916,
-      "year": 1992,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
-      "genres": [
-        "Comedia",
-        "Romance",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2VEffqCtADKcNFoYZp1kiJJmS8Y.png",
-      "runtime": "135 min",
-      "director": [
-        "Richard Curtis"
-      ],
-      "cast": [
-        "Hugh Grant",
-        "Alan Rickman",
-        "Emma Thompson",
-        "Liam Neeson",
-        "Martine McCutcheon",
-        "Colin Firth",
-        "Bill Nighy",
-        "Laura Linney"
-      ],
-      "rank": 5,
-      "id": "tt0314331",
-      "name": "Love Actually",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.099,
-      "year": 2003,
       "days": null,
       "trend": {
         "dir": "same",
@@ -208,8 +207,80 @@
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5rQu142ojSvZ2T14xrFZyhxjP8.jpg",
-      "rating": 8.145,
+      "rating": 8.147,
       "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En la retrofuturista ciudad de Metropia, el detective privado Raymond Gunn se ve envuelto en un caso de alienígenas, asesinatos y una estrella del pop llamada Venus Nova.",
+      "genres": [
+        "Animación",
+        "Ciencia ficción",
+        "Crimen",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
+      "runtime": "120 min",
+      "director": [
+        "Brad Bird"
+      ],
+      "cast": [
+        "Sam Rockwell",
+        "Scarlett Johansson",
+        "Tom Waits",
+        "Bobby Cannavale",
+        "Alan Tudyk",
+        "Matt Berry",
+        "Michelle Rodríguez",
+        "Michael Chernus"
+      ],
+      "rank": 7,
+      "id": "tt18270542",
+      "name": "Ray Gunn",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
+      "rating": 7.89,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Lowen Ashleigh es contratada como escritora fantasma por Jeremy Crawford para escribir las novelas de su esposa Verity, autora de bestsellers, impedida tras un accidente. Lowen descubre las inquietantes verdades de Verity mientras reside en casa de los Crawford para trabajar.",
+      "genres": [
+        "Misterio",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9qxyrJfjk577ym5WD6HCDmunoyO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fG2vYehyvAyka220NGDUGeuabru.png",
+      "runtime": "117 min",
+      "director": [
+        "Michael Showalter"
+      ],
+      "cast": [
+        "Anne Hathaway",
+        "Dakota Johnson",
+        "Josh Hartnett",
+        "Ismael Cruz Cordova",
+        "Brady Wagner",
+        "K.K. Moggie",
+        "Iryna Dvorovenko",
+        "Michael Abbott Jr."
+      ],
+      "rank": 8,
+      "id": "tt32261958",
+      "name": "Verity. La sombra de un engaño",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5j1YUuamobLACkzlkzvWfNuzFNg.jpg",
+      "rating": 6.919,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -239,82 +310,12 @@
         "Angela Goethals",
         "Devin Ratray"
       ],
-      "rank": 7,
+      "rank": 9,
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
-      "rating": 7.489,
+      "rating": 7.491,
       "year": 1990,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
-      "genres": [
-        "Drama",
-        "Familia",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ceuo16lDGl8uugle3qfVuVNYgvf.png",
-      "runtime": "129 min",
-      "director": [
-        "Frank Capra"
-      ],
-      "cast": [
-        "James Stewart",
-        "Donna Reed",
-        "Lionel Barrymore",
-        "Thomas Mitchell",
-        "Henry Travers",
-        "Beulah Bondi",
-        "Frank Faylen",
-        "Ward Bond"
-      ],
-      "rank": 8,
-      "id": "tt0038650",
-      "name": "¡Qué bello es vivir!",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
-      "rating": 8.3,
-      "year": 1946,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Durante la Guerra de Secesión, tres cazadores de recompensas se lanzan a la búsqueda de un tesoro que ninguno de los tres truhanes puede localizar sin la ayuda de los otros dos. Tuco sabe que el tesoro se encuentra en un cementerio, mientras que Joe conoce el nombre inscrito en la tumba que lo esconde. Mientras tanto, Sentenza no duda en matar a mujeres y niños para conseguir su meta. De esta forma, los tres hombres colaboran en apariencia, pero al final intentarán eliminarse mutuamente.",
-      "genres": [
-        "Western"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/e0brYd78ykMjc6r2i0R46cEuPSW.png",
-      "runtime": "161 min",
-      "director": [
-        "Sergio Leone"
-      ],
-      "cast": [
-        "Clint Eastwood",
-        "Eli Wallach",
-        "Lee Van Cleef",
-        "Aldo Giuffrè",
-        "Luigi Pistilli",
-        "Rada Rassimov",
-        "Enzo Petito",
-        "Claudio Scarchilli"
-      ],
-      "rank": 9,
-      "id": "tt0060196",
-      "name": "El bueno, el feo y el malo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/71HKV5F9bfm05ZZnjGmRuFpUVCo.jpg",
-      "rating": 8.47,
-      "year": 1966,
       "days": null,
       "trend": {
         "dir": "same",
@@ -348,7 +349,7 @@
       "id": "tt0241527",
       "name": "Harry Potter y la piedra filosofal",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
-      "rating": 7.903,
+      "rating": 7.902,
       "year": 2001,
       "days": null,
       "trend": {
@@ -358,5 +359,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-26T17:43:27.789Z"
+  "rankingUpdatedAt": "2026-12-27T17:41:04.975Z"
 }
