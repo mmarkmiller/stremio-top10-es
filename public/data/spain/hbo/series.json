@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "hbo",
   "list": "series",
-  "date": "202612290020",
+  "date": "202612292214",
   "entries": [
     {
       "artworkVersion": 4,
@@ -38,6 +38,35 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Emma Cruz, una abogada tenaz, se hace cargo de un caso sin resolver sobre la desaparición de dos niñas en su ciudad natal hace veinte años. Atormentada por la trágica muerte de su hermana cuando eran niñas —de la que se culpa a sí misma—, se obsesiona con resolver el caso como una forma de superar su trauma. Pero los responsables de la desaparición de las niñas no se detendrán ante nada para mantener el pasado enterrado y evitar que la verdad salga a la luz.",
+      "genres": [
+        "Misterio",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/j1eW6rSf2rpa9FqU6sg3YuUuoqE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ewzO1LD45KJM6nkPUM28YOlLeuL.png",
+      "director": [],
+      "cast": [
+        "Susana Abaitua",
+        "Jorge Bosch",
+        "Jon Olivares",
+        "Ane Gabarain",
+        "Eva Llorach"
+      ],
+      "rank": 2,
+      "id": "tt40225961",
+      "name": "Infamia",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngq8DgkTahjjMM4UGbfmPIopjUX.jpg",
+      "rating": 7.765,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Leo, propietario de un bar en Canal Street, y su vecino Clive, electricista con hijos adolescentes, ven cómo sus vidas se desmoronan en su barrio de Mánchester, donde desacuerdos menores se tornan peligrosos.",
       "genres": [
         "Drama"
@@ -55,45 +84,12 @@
         "Jackson Connor",
         "Joseph William Evans"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt35768911",
       "name": "De puntillas",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5glbR8QQUMMv3iAAtWvnhtc0yik.jpg",
       "rating": 7.106,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
-      "genres": [
-        "Misterio",
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/q3UGWifvIpdey1T2efX4dSmbZpU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mvqhRHAzZKCVr24OIfK5LHJDSwU.png",
-      "director": [],
-      "cast": [
-        "Harold Perrineau",
-        "Catalina Sandino Moreno",
-        "Ricky He",
-        "David Alpay",
-        "Chloe Van Landschoot",
-        "Hannah Cheramy",
-        "Pegah Ghafoori",
-        "Simon Webster"
-      ],
-      "rank": 3,
-      "id": "tt9813792",
-      "name": "From",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "rating": 8.48,
-      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -133,27 +129,31 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Emma Cruz, una abogada tenaz, se hace cargo de un caso sin resolver sobre la desaparición de dos niñas en su ciudad natal hace veinte años. Atormentada por la trágica muerte de su hermana cuando eran niñas —de la que se culpa a sí misma—, se obsesiona con resolver el caso como una forma de superar su trauma. Pero los responsables de la desaparición de las niñas no se detendrán ante nada para mantener el pasado enterrado y evitar que la verdad salga a la luz.",
+      "description": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
       "genres": [
         "Misterio",
-        "Drama"
+        "Drama",
+        "Sci-Fi & Fantasy"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/j1eW6rSf2rpa9FqU6sg3YuUuoqE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ewzO1LD45KJM6nkPUM28YOlLeuL.png",
+      "background": "https://image.tmdb.org/t/p/w1280/q3UGWifvIpdey1T2efX4dSmbZpU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mvqhRHAzZKCVr24OIfK5LHJDSwU.png",
       "director": [],
       "cast": [
-        "Susana Abaitua",
-        "Jorge Bosch",
-        "Jon Olivares",
-        "Ane Gabarain",
-        "Eva Llorach"
+        "Harold Perrineau",
+        "Catalina Sandino Moreno",
+        "Ricky He",
+        "David Alpay",
+        "Chloe Van Landschoot",
+        "Hannah Cheramy",
+        "Pegah Ghafoori",
+        "Simon Webster"
       ],
       "rank": 5,
-      "id": "tt40225961",
-      "name": "Infamia",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ngq8DgkTahjjMM4UGbfmPIopjUX.jpg",
-      "rating": 7.765,
-      "year": 2026,
+      "id": "tt9813792",
+      "name": "From",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
+      "rating": 8.48,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -179,7 +179,7 @@
         "Joy Sunday",
         "Arlan Ruf"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt34385331",
       "name": "DTF St. Louis",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg",
@@ -204,7 +204,7 @@
       "cast": [
         "Nathan Fielder"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt10802170",
       "name": "Los ensayos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/atOSF8y9MNn50gu3NYdTM8AumRJ.jpg",
@@ -231,7 +231,7 @@
         "Tom Burke",
         "Holliday Grainger"
       ],
-      "rank": 8,
+      "rank": 9,
       "id": "tt4276618",
       "name": "Cormoran Strike (C.B. Strike)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg",
@@ -245,64 +245,29 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Ambientada 10.000 años antes de los acontecimientos de la novela Dune de 1965, la serie sigue a las hermanas Valya y Tula Harkonnen en su lucha contra las fuerzas que amenazan el futuro de la humanidad y en la creación de la legendaria secta conocida como las Bene Gesserit.",
+      "description": "El mentalista es una serie policiaca americana sobre Patrick Jane, ex médium, que trabaja de asesor para la Oficina de Investigación de California (California Bureau of Investigation), usando su altamente desarrollada capacidad de observación, que anteriormente usaba para \"leer\" mentes.",
       "genres": [
-        "Sci-Fi & Fantasy",
+        "Crimen",
         "Drama",
-        "Action & Adventure"
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/2mj9C1wiIDFaxQXAfKYDfXvbeAz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7caxaGZ9FbJZ7o4Co9UEHxwOqwM.png",
+      "background": "https://image.tmdb.org/t/p/w1280/q3pCsNvJ7CmdJUz2sJEEUY3pOPC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/f4LBhra2bVZQlb9rg6qlgp4WqAu.png",
       "director": [],
       "cast": [
-        "Emily Watson",
-        "Olivia Williams",
-        "Travis Fimmel",
-        "Jodhi May",
-        "Sarah-Sofie Boussnina",
-        "Chloe Lea",
-        "Chris Mason",
-        "Mark Strong"
-      ],
-      "rank": 9,
-      "id": "tt10466872",
-      "name": "Dune: La profecía",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kwWQHEBTL2TrUFcINqgLjSJdqIQ.jpg",
-      "rating": 7.219,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El detective Ralph Anderson, está a punto de comenzar un nuevo caso: el cuerpo mutilado de un niño de 11 años ha sido encontrado en los bosques de Georgia y hay que aclarar lo sucedido. Ralph todavía está recuperándose de la muerte de su propio hijo, por lo que abordará el caso de forma poco convencional, contando para ello con la ayuda de una investigadora privada con misteriosas habilidades.",
-      "genres": [
-        "Drama",
-        "Misterio",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/lmlsqpAfDZnZumcFhbsTrOy9uNZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xWhZrNVda6sTzBpFVv9ZqIXfkn3.png",
-      "director": [],
-      "cast": [
-        "Ben Mendelsohn",
-        "Bill Camp",
-        "Jeremy Bobb",
-        "Julianne Nicholson",
-        "Marc Menchaca",
-        "Mare Winningham",
-        "Paddy Considine",
-        "Cynthia Erivo"
+        "Simon Baker",
+        "Robin Tunney",
+        "Tim Kang",
+        "Rockmond Dunbar",
+        "Joe Adler",
+        "Josie Loren"
       ],
       "rank": 10,
-      "id": "tt8550800",
-      "name": "El visitante",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/foegemcN2ZS7dQI30NIfWpRl2Ls.jpg",
-      "rating": 7.358,
-      "year": 2020,
+      "id": "tt1196946",
+      "name": "El mentalista",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k0kMdO52LpC5JWgd0uWEH7gqcCe.jpg",
+      "rating": 8.424,
+      "year": 2008,
       "days": null,
       "trend": {
         "dir": "same",
@@ -311,5 +276,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-28T21:41:05.476Z"
+  "rankingUpdatedAt": "2026-12-29T17:42:13.284Z"
 }

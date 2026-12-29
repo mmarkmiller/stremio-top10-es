@@ -2,37 +2,72 @@
   "country": "spain",
   "key": "prime",
   "list": "movie",
-  "date": "202612290020",
+  "date": "202612292214",
   "entries": [
     {
       "artworkVersion": 4,
-      "description": "Un equipo encubierto de agentes de élite viven en la sombra, tan cómodos manejando el poder y la influencia como armas automáticas y explosivos de gran potencia. Cuando un déspota roba una fortuna de mil millones de dólares, son enviados a recuperarla en lo que para cualquier otro sería una misión suicida. Lo que comienza como un atraco imposible empeora aún más y se convierte en una guerra total de estrategia, engaño y supervivencia.",
+      "description": "En 2006, Chris Hansen, presentador de *To Catch a Predator*, se propone hacer historia en la televisión.",
       "genres": [
-        "Acción",
-        "Crimen",
-        "Suspense"
+        "Suspense",
+        "Drama",
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/oBft4BZeoDQzTT9ZGijClr76qvK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1z8Oxuowt9ntx5D1clLEsx76JFj.png",
-      "runtime": "97 min",
+      "background": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4cE5EHq7ifeBmsINDtvdwCKecNv.png",
+      "runtime": "110 min",
       "director": [
-        "Guy Ritchie"
+        "Lance Oppenheim"
       ],
       "cast": [
-        "Henry Cavill",
-        "Jake Gyllenhaal",
-        "Eiza González",
-        "Carlos Bardem",
-        "Michael Vu",
-        "Fisher Stevens",
-        "Rosamund Pike",
-        "Mohammed Al Turki"
+        "Robert Pattinson",
+        "Merritt Wever",
+        "Skyler Gisondo",
+        "Matthew Maher",
+        "Phoebe Bridgers",
+        "Victor Brunette",
+        "Bokeem Woodbine",
+        "Michael Chachere"
       ],
       "rank": 1,
-      "id": "tt27681354",
-      "name": "En la zona gris",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i8jvejucyFK1afDFJj6O9iJVbaX.jpg",
-      "rating": 7.5,
+      "id": "tt34206385",
+      "name": "Primetime",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "rating": 6.643,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Lowen Ashleigh es contratada como escritora fantasma por Jeremy Crawford para escribir las novelas de su esposa Verity, autora de bestsellers, impedida tras un accidente. Lowen descubre las inquietantes verdades de Verity mientras reside en casa de los Crawford para trabajar.",
+      "genres": [
+        "Misterio",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/9qxyrJfjk577ym5WD6HCDmunoyO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fG2vYehyvAyka220NGDUGeuabru.png",
+      "runtime": "117 min",
+      "director": [
+        "Michael Showalter"
+      ],
+      "cast": [
+        "Dakota Johnson",
+        "Anne Hathaway",
+        "Josh Hartnett",
+        "Ismael Cruz Cordova",
+        "Brady Wagner",
+        "K.K. Moggie",
+        "Iryna Dvorovenko",
+        "Michael Abbott Jr."
+      ],
+      "rank": 2,
+      "id": "tt32261958",
+      "name": "Verity. La sombra de un engaño",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5j1YUuamobLACkzlkzvWfNuzFNg.jpg",
+      "rating": 6.908,
       "year": 2026,
       "days": null,
       "trend": {
@@ -63,12 +98,48 @@
         "Josh Brolin",
         "Javier Bardem"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
       "rating": 7.8,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un equipo encubierto de agentes de élite viven en la sombra, tan cómodos manejando el poder y la influencia como armas automáticas y explosivos de gran potencia. Cuando un déspota roba una fortuna de mil millones de dólares, son enviados a recuperarla en lo que para cualquier otro sería una misión suicida. Lo que comienza como un atraco imposible empeora aún más y se convierte en una guerra total de estrategia, engaño y supervivencia.",
+      "genres": [
+        "Acción",
+        "Crimen",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/oBft4BZeoDQzTT9ZGijClr76qvK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1z8Oxuowt9ntx5D1clLEsx76JFj.png",
+      "runtime": "97 min",
+      "director": [
+        "Guy Ritchie"
+      ],
+      "cast": [
+        "Henry Cavill",
+        "Jake Gyllenhaal",
+        "Eiza González",
+        "Carlos Bardem",
+        "Michael Vu",
+        "Fisher Stevens",
+        "Rosamund Pike",
+        "Mohammed Al Turki"
+      ],
+      "rank": 4,
+      "id": "tt27681354",
+      "name": "En la zona gris",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i8jvejucyFK1afDFJj6O9iJVbaX.jpg",
+      "rating": 7.5,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -98,47 +169,12 @@
         "Florence Pugh",
         "Dave Bautista"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5rQu142ojSvZ2T14xrFZyhxjP8.jpg",
       "rating": 8.146,
       "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Lowen Ashleigh es contratada como escritora fantasma por Jeremy Crawford para escribir las novelas de su esposa Verity, autora de bestsellers, impedida tras un accidente. Lowen descubre las inquietantes verdades de Verity mientras reside en casa de los Crawford para trabajar.",
-      "genres": [
-        "Misterio",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/9qxyrJfjk577ym5WD6HCDmunoyO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fG2vYehyvAyka220NGDUGeuabru.png",
-      "runtime": "117 min",
-      "director": [
-        "Michael Showalter"
-      ],
-      "cast": [
-        "Dakota Johnson",
-        "Anne Hathaway",
-        "Josh Hartnett",
-        "Ismael Cruz Cordova",
-        "Brady Wagner",
-        "K.K. Moggie",
-        "Iryna Dvorovenko",
-        "Michael Abbott Jr."
-      ],
-      "rank": 4,
-      "id": "tt32261958",
-      "name": "Verity. La sombra de un engaño",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5j1YUuamobLACkzlkzvWfNuzFNg.jpg",
-      "rating": 6.908,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -170,7 +206,7 @@
         "Priya Kansara",
         "Mia Soteriou"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt12042730",
       "name": "Proyecto Salvación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
@@ -205,7 +241,7 @@
         "Nathan Fillion",
         "Mpho Koaho"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt6533240",
       "name": "El juego del asesino",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4J5KBjOrWbpIzOkShZ8cK08W1YL.jpg",
@@ -240,7 +276,7 @@
         "Robbie Coltrane",
         "Maggie Smith"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt0241527",
       "name": "Harry Potter y la piedra filosofal",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
@@ -274,7 +310,7 @@
         "Dreama Walker",
         "Brian Howe"
       ],
-      "rank": 8,
+      "rank": 9,
       "id": "tt1205489",
       "name": "Gran Torino",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7w54KRHdRokgXqxL59GKVau8e6l.jpg",
@@ -310,7 +346,7 @@
         "Bill Nighy",
         "Laura Linney"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt0314331",
       "name": "Love Actually",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
@@ -321,44 +357,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En 2006, Chris Hansen, presentador de *To Catch a Predator*, se propone hacer historia en la televisión.",
-      "genres": [
-        "Suspense",
-        "Drama",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4cE5EHq7ifeBmsINDtvdwCKecNv.png",
-      "runtime": "110 min",
-      "director": [
-        "Lance Oppenheim"
-      ],
-      "cast": [
-        "Robert Pattinson",
-        "Merritt Wever",
-        "Skyler Gisondo",
-        "Matthew Maher",
-        "Phoebe Bridgers",
-        "Victor Brunette",
-        "Bokeem Woodbine",
-        "Michael Chachere"
-      ],
-      "rank": 10,
-      "id": "tt34206385",
-      "name": "Primetime",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-      "rating": 6.643,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-28T21:41:05.476Z"
+  "rankingUpdatedAt": "2026-12-29T17:42:13.284Z"
 }

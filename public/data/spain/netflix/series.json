@@ -2,8 +2,38 @@
   "country": "spain",
   "key": "netflix",
   "list": "series",
-  "date": "202612290020",
+  "date": "202612292214",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/iW74tZ8y2qobdpt4J9UQ71sw8q7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/i4aN1Gwc30OUkP7aDbSmXDAUED0.png",
+      "director": [],
+      "cast": [
+        "Lily Collins",
+        "Philippine Leroy-Beaulieu",
+        "Ashley Park",
+        "Lucas Bravo",
+        "Samuel Arnold",
+        "Bruno Gouery"
+      ],
+      "rank": 1,
+      "id": "tt8962124",
+      "name": "Emily en París",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
+      "rating": 7.52,
+      "year": 2020,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
@@ -24,42 +54,12 @@
         "Louisa Krause",
         "Nnamdi Asomugha"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
       "rating": 8.1,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/iW74tZ8y2qobdpt4J9UQ71sw8q7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/i4aN1Gwc30OUkP7aDbSmXDAUED0.png",
-      "director": [],
-      "cast": [
-        "Lily Collins",
-        "Philippine Leroy-Beaulieu",
-        "Ashley Park",
-        "Lucas Bravo",
-        "Samuel Arnold",
-        "Bruno Gouery"
-      ],
-      "rank": 2,
-      "id": "tt8962124",
-      "name": "Emily en París",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
-      "rating": 7.52,
-      "year": 2020,
       "days": null,
       "trend": {
         "dir": "same",
@@ -98,97 +98,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
-      "director": [],
-      "cast": [
-        "Ivan Massagué",
-        "Mónica López",
-        "Miquel Fernández",
-        "Carlos Cuevas",
-        "Joana Vilapuig"
-      ],
-      "rank": 4,
-      "id": "tt38483587",
-      "name": "Génesis",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
-      "rating": 6.85,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "María, una mujer andaluza dedicada a cuidar de su familia desde que murió su padre, decide sacrificarse por los suyos y acepta casarse con un terrateniente manchego que viene a su pueblo buscando esposa, a cambio de asegurarse el bienestar y el futuro de su madre y hermanos.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hw3B0x3oNybeaJKZoJdlgELQFsW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6WkjhmwGt4eXaaq5fCtYpxbtaHo.png",
-      "director": [],
-      "cast": [
-        "Megan Montaner",
-        "Rodolfo Sancho",
-        "Silvia Abascal",
-        "Ginés García Millán",
-        "José Pastor",
-        "Itziar Miranda",
-        "Clara Garrido",
-        "Germán Alcarazu"
-      ],
-      "rank": 5,
-      "id": "tt21994560",
-      "name": "Entre tierras",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9CoArNRTXUxiaGvR8CUX59jRB6k.jpg",
-      "rating": 7.3,
-      "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Samantha y Jay se olvidan de la precaución cuando convierten su finca recién heredada en un alojamiento y desayuno. Llámalo planes extraviados. El lugar no solo se está desmoronando, sino que también está habitado por espíritus de residentes anteriores, a quienes solo Samantha puede ver y escuchar.",
-      "genres": [
-        "Comedia",
-        "Sci-Fi & Fantasy"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eUnYLiU9Nzy1116hiBRFvoy0ATf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9FpgF3S5QrbQWMGMHQZAVPVUC2I.png",
-      "director": [],
-      "cast": [
-        "Rose McIver",
-        "Utkarsh Ambudkar",
-        "Brandon Scott Jones",
-        "Danielle Pinnock",
-        "Richie Moriarty",
-        "Asher Grodman",
-        "Rebecca Wisocky",
-        "Sheila Carrasco"
-      ],
-      "rank": 6,
-      "id": "tt11379026",
-      "name": "Fantasmas (US)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kFiJUxYDuFzvnVoWuTcapGgSJ0y.jpg",
-      "rating": 8.121,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Cuando Eddie hereda la finca de su aristocrática familia, descubre que alberga una enorme plantación de marihuana... y que sus propietarios no piensan marcharse.",
       "genres": [
         "Comedia",
@@ -207,7 +116,7 @@
         "Giancarlo Esposito",
         "Benedetta Porcaroli"
       ],
-      "rank": 7,
+      "rank": 4,
       "id": "tt13210838",
       "name": "The Gentlemen: La serie",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ia3jqovfKDRlIwbXjiWY6mKUA18.jpg",
@@ -221,30 +130,23 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Inspirado por las aventuras de Arsène Lupin, el ladrón de guante blanco Assane Diop se propone vengar la injusticia sufrida por su padre a manos de una familia rica.",
+      "description": "Madeline Matlock se reincorpora a un prestigioso bufete de abogados, donde utiliza sus astutas tácticas para ganar casos y sacar a la luz irregularidades.",
       "genres": [
-        "Crimen",
         "Drama",
-        "Misterio"
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/aY7zv2pfk9H0QxaaL3PBjvalbKQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/o01qTKBWHyYmXDaszRoDoKyA4Is.png",
+      "background": "https://image.tmdb.org/t/p/w1280/amYND1mIdCYEGVqKEH764W4HBtb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/c4xPGV0Q69BLgTHQLYrk5BWD2f1.png",
       "director": [],
       "cast": [
-        "Omar Sy",
-        "Ludivine Sagnier",
-        "Antoine Gouy",
-        "Soufiane Guerrab",
-        "Shirine Boutella",
-        "Théo Christine",
-        "Laïka Blanc-Francard"
+        "Kathy Bates"
       ],
-      "rank": 8,
-      "id": "tt2531336",
-      "name": "Lupin",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg",
-      "rating": 7.68,
-      "year": 2021,
+      "rank": 5,
+      "id": "tt26591147",
+      "name": "Matlock",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nW0CEfL1u6JwTQ2wyEZbgMiClZl.jpg",
+      "rating": 6.8,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -266,7 +168,7 @@
         "Mike Faist",
         "Joseph Zada"
       ],
-      "rank": 9,
+      "rank": 6,
       "id": "tt21097264",
       "name": "Al este del Edén",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pPVwSNnIHiSmNzGUHMPGLRqMxW0.jpg",
@@ -280,23 +182,110 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Madeline Matlock se reincorpora a un prestigioso bufete de abogados, donde utiliza sus astutas tácticas para ganar casos y sacar a la luz irregularidades.",
+      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
       "genres": [
-        "Drama",
-        "Crimen"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/amYND1mIdCYEGVqKEH764W4HBtb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/c4xPGV0Q69BLgTHQLYrk5BWD2f1.png",
+      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
       "director": [],
       "cast": [
-        "Kathy Bates"
+        "Ivan Massagué",
+        "Mónica López",
+        "Miquel Fernández",
+        "Carlos Cuevas",
+        "Joana Vilapuig"
       ],
-      "rank": 10,
-      "id": "tt26591147",
-      "name": "Matlock",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nW0CEfL1u6JwTQ2wyEZbgMiClZl.jpg",
-      "rating": 6.8,
+      "rank": 7,
+      "id": "tt38483587",
+      "name": "Génesis",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
+      "rating": 6.85,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando asesinan a su amante, una espía que lleva una doble vida como la esposa de un político acude a un viejo amigo para descubrir la verdad y vengarse.",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Misterio",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/hP5pMJfxbY9p72LgEY6j9qGidtE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/72KLqnmblntpDJ0GvvNiIzFgTD2.png",
+      "director": [],
+      "cast": [
+        "Keira Knightley",
+        "Ben Whishaw",
+        "Sarah Lancashire",
+        "Andrew Buchan",
+        "Ella Lily Hyland"
+      ],
+      "rank": 8,
+      "id": "tt27995113",
+      "name": "Palomas negras",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
+      "rating": 7.076,
       "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En el tranquilo pueblo de Pazos, Aniceto y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo, lo que le lleva al hospital a luchar por su vida. Elías, un sargento de la Guardia Civil, está convencido de que Aniceto es el autor del crimen.",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/93KTDcYWWcDmzayWig9qPKq5J9z.png",
+      "director": [],
+      "cast": [
+        "Tristán Ulloa",
+        "Carlos Blanco",
+        "Fer Fraga",
+        "Miguel Borines",
+        "Marta Nieto",
+        "Verónica Sánchez",
+        "Fernando Guillén Cuervo",
+        "Nacho Fresneda"
+      ],
+      "rank": 9,
+      "id": "tt38707741",
+      "name": "El crimen de Pazos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nCUdwl7cOOC6sAFgQQghhAK3kSO.jpg",
+      "rating": 6.3,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "genres": [
+        "Reality"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/w48SR0nyXZRPFSETXdYKPMuuW9W.jpg",
+      "director": [],
+      "cast": [],
+      "rank": 10,
+      "id": "tt38201907",
+      "name": "Six Kings Slam",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fv4ukkn6AxNfceNSoKexBw4b6xc.jpg",
+      "rating": 10,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -305,5 +294,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-28T21:41:05.476Z"
+  "rankingUpdatedAt": "2026-12-29T17:42:13.284Z"
 }
