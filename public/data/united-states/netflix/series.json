@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "netflix",
   "list": "series",
-  "date": "202612272015",
+  "date": "202612290020",
   "entries": [
     {
       "artworkVersion": 4,
@@ -29,7 +29,7 @@
       "id": "tt9813792",
       "name": "From",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "rating": 8.482,
+      "rating": 8.48,
       "year": 2022,
       "days": null,
       "trend": {
@@ -61,8 +61,68 @@
       "id": "tt11041332",
       "name": "Yellowjackets",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
-      "rating": 7.43,
+      "rating": 7.425,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/iW74tZ8y2qobdpt4J9UQ71sw8q7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/i4aN1Gwc30OUkP7aDbSmXDAUED0.png",
+      "director": [],
+      "cast": [
+        "Lily Collins",
+        "Philippine Leroy-Beaulieu",
+        "Ashley Park",
+        "Lucas Bravo",
+        "Samuel Arnold",
+        "Bruno Gouery"
+      ],
+      "rank": 3,
+      "id": "tt8962124",
+      "name": "Emily en París",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
+      "rating": 7.52,
+      "year": 2020,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo.",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/A5ec4TdP6rQlhp8nj6SZo7AtidT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/k5Z7K2XCSWDtcbHQauomI5rdWK8.png",
+      "director": [],
+      "cast": [
+        "Carla Sehn",
+        "Kardo Razzazi",
+        "Charlie Gustafsson",
+        "Francisco Sobrado",
+        "Maxida Märak"
+      ],
+      "rank": 4,
+      "id": "tt23664162",
+      "name": "Los crímenes de Åre",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
+      "rating": 6.7,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -90,74 +150,12 @@
         "Adi Roy",
         "Iyla Sundarsingh McKaig"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt36634761",
       "name": "Tierra desacostumbrada",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sw7bJWEkiq6WhjZcqTe7xZ5hRNp.jpg",
       "rating": 6.6,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/iW74tZ8y2qobdpt4J9UQ71sw8q7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/i4aN1Gwc30OUkP7aDbSmXDAUED0.png",
-      "director": [],
-      "cast": [
-        "Lily Collins",
-        "Philippine Leroy-Beaulieu",
-        "Ashley Park",
-        "Lucas Bravo",
-        "Samuel Arnold",
-        "Bruno Gouery"
-      ],
-      "rank": 4,
-      "id": "tt8962124",
-      "name": "Emily en París",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
-      "rating": 7.516,
-      "year": 2020,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Drama",
-        "Familia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/nI8uQAU8KFXYIIRz6jdL0pmC3eL.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/j3mAw57sf2zI0RzBdcm2M9CEF1e.png",
-      "director": [],
-      "cast": [
-        "Walker Scobell",
-        "Leah Sava Jeffries",
-        "Aryan Simhadri",
-        "Charlie Bushnell",
-        "Tamara Smart",
-        "Levi Chrisopulos"
-      ],
-      "rank": 5,
-      "id": "tt12324366",
-      "name": "Percy Jackson y los dioses del Olimpo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-      "rating": 7.3,
-      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -188,7 +186,7 @@
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
-      "rating": 8.062,
+      "rating": 8.1,
       "year": 2026,
       "days": null,
       "trend": {
@@ -198,90 +196,25 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cuando asesinan a su amante, una espía que lleva una doble vida como la esposa de un político acude a un viejo amigo para descubrir la verdad y vengarse.",
+      "description": "A comienzos del siglo XX, una mujer de espíritu independiente separa a dos hermanos y desencadena una historia que marcará a dos generaciones.",
       "genres": [
-        "Action & Adventure",
-        "Drama",
-        "Misterio",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hP5pMJfxbY9p72LgEY6j9qGidtE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/72KLqnmblntpDJ0GvvNiIzFgTD2.png",
-      "director": [],
-      "cast": [
-        "Keira Knightley",
-        "Ben Whishaw",
-        "Sarah Lancashire",
-        "Andrew Buchan",
-        "Ella Lily Hyland"
-      ],
-      "rank": 7,
-      "id": "tt27995113",
-      "name": "Palomas negras",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
-      "rating": 7.083,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Serie que sigue la vida de Billy McBride, quien antes fue un abogado poderoso ahora es un abogado acabado y arruinado, que pasa más tiempo en el bar que en el juzgado. Un abogado brillante pero caído en desgracia que busca redención.  A lo largo de cuatro temporadas, se enfrenta en los tribunales a poderosas corporaciones, carteles e industrias intocables. Con la ayuda de un equipo peculiar, arriesga su vida para desenmascarar conspiraciones mortales y desafiar a un sistema legal corrupto. Es la lucha de David contra Goliat.",
-      "genres": [
-        "Crimen",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/fG61FvQRP71W46y43gw8u7iD1Sp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zW52DvNsp2FOuPc0q3ZnKeiTNNG.png",
+      "background": "https://image.tmdb.org/t/p/w1280/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kJgMYKXKreT6Lg0yWMhT7PfMqXA.png",
       "director": [],
       "cast": [
-        "Billy Bob Thornton",
-        "Nina Arianda",
-        "Tania Raymonde",
-        "Diana Hopper",
-        "Bruce Dern",
-        "Brandon Scott",
-        "Geoffrey Arend",
-        "Clara Wong"
+        "Florence Pugh",
+        "Christopher Abbott",
+        "Mike Faist",
+        "Joseph Zada"
       ],
-      "rank": 8,
-      "id": "tt4687880",
-      "name": "Goliat",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jyVxrzsuMT1pzOWdpzhRffuko83.jpg",
-      "rating": 7.6,
-      "year": 2016,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Emily Lane regenta una tienda de adornos navideños en Fletcher’s Grove, un pequeño pueblo donde las fiestas son el gran acontecimiento del año. Cuando una galleta envenenada la vincula con un asesinato, Emily empieza a investigar por su cuenta para demostrar la inocencia de una amiga. Su habilidad para seguir pistas que otros pasan por alto despierta la curiosidad del detective local, Sam Wilner, que empieza a preguntarse de dónde ha sacado tanta experiencia.",
-      "genres": [
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/vaYLp15PBoLrJWWlTUvgKeB7dXw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2o5A8LbUbD1xvkGqtlF61AqIqfP.png",
-      "director": [],
-      "cast": [
-        "Sarah Drew",
-        "Peter Mooney",
-        "Sierra Marilyn Riley",
-        "Kylee Evans",
-        "Jean Yoon"
-      ],
-      "rank": 9,
-      "id": "tt32378211",
-      "name": "Asesinatos bajo el muérdago",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1hGsjry9s3FmeBDaikvIEK8M2Dl.jpg",
-      "rating": 6.8,
-      "year": 2024,
+      "rank": 7,
+      "id": "tt21097264",
+      "name": "Al este del Edén",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pPVwSNnIHiSmNzGUHMPGLRqMxW0.jpg",
+      "rating": 7.729,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -309,12 +242,76 @@
         "Jacob McCarthy",
         "Bobby Schofield"
       ],
-      "rank": 10,
+      "rank": 8,
       "id": "tt10405370",
       "name": "Los hombres del SAS",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nlE5W6jDig2Axb31c7D2hf8gpEK.jpg",
-      "rating": 7.807,
+      "rating": 7.792,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Familia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nI8uQAU8KFXYIIRz6jdL0pmC3eL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/j3mAw57sf2zI0RzBdcm2M9CEF1e.png",
+      "director": [],
+      "cast": [
+        "Walker Scobell",
+        "Leah Sava Jeffries",
+        "Aryan Simhadri",
+        "Charlie Bushnell",
+        "Tamara Smart",
+        "Levi Chrisopulos"
+      ],
+      "rank": 9,
+      "id": "tt12324366",
+      "name": "Percy Jackson y los dioses del Olimpo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
+      "rating": 7.3,
+      "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Serie que sigue la vida de Billy McBride, quien antes fue un abogado poderoso ahora es un abogado acabado y arruinado, que pasa más tiempo en el bar que en el juzgado. Un abogado brillante pero caído en desgracia que busca redención.  A lo largo de cuatro temporadas, se enfrenta en los tribunales a poderosas corporaciones, carteles e industrias intocables. Con la ayuda de un equipo peculiar, arriesga su vida para desenmascarar conspiraciones mortales y desafiar a un sistema legal corrupto. Es la lucha de David contra Goliat.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fG61FvQRP71W46y43gw8u7iD1Sp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dCvX9p8aGlPEFa14IlYA3zMEPl2.png",
+      "director": [],
+      "cast": [
+        "Billy Bob Thornton",
+        "Nina Arianda",
+        "Tania Raymonde",
+        "Diana Hopper",
+        "Bruce Dern",
+        "Brandon Scott",
+        "Geoffrey Arend",
+        "Clara Wong"
+      ],
+      "rank": 10,
+      "id": "tt4687880",
+      "name": "Goliat",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jyVxrzsuMT1pzOWdpzhRffuko83.jpg",
+      "rating": 7.594,
+      "year": 2016,
       "days": null,
       "trend": {
         "dir": "same",
@@ -323,5 +320,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-27T17:41:04.975Z"
+  "rankingUpdatedAt": "2026-12-28T21:41:05.476Z"
 }

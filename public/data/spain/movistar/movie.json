@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "movistar",
   "list": "movie",
-  "date": "202612272015",
+  "date": "202612290020",
   "entries": [
     {
       "artworkVersion": 4,
@@ -40,77 +40,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
-      "genres": [
-        "Comedia",
-        "Romance",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2VEffqCtADKcNFoYZp1kiJJmS8Y.png",
-      "runtime": "135 min",
-      "director": [
-        "Richard Curtis"
-      ],
-      "cast": [
-        "Hugh Grant",
-        "Alan Rickman",
-        "Emma Thompson",
-        "Liam Neeson",
-        "Martine McCutcheon",
-        "Colin Firth",
-        "Bill Nighy",
-        "Laura Linney"
-      ],
-      "rank": 2,
-      "id": "tt0314331",
-      "name": "Love Actually",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.098,
-      "year": 2003,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La apacible pero anodina vida de Francesca Johnson, un ama de casa que vive en una granja con su familia, se ve alterada con la llegada de Robert Kincaid, un veterano fotógrafo de la revista National Geographic, que visita el condado de Madison para fotografiar sus viejos puentes. Cuando Francesca invita a Robert a cenar, un amor verdadero y una pasión desconocida nacerá entre ellos.",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4TnGcUsyd6ixuLWHaaEG5BGkAIp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bexDCBOW8PiN5StVw0M2MWas0BZ.png",
-      "runtime": "135 min",
-      "director": [
-        "Clint Eastwood"
-      ],
-      "cast": [
-        "Meryl Streep",
-        "Clint Eastwood",
-        "Annie Corley",
-        "Victor Slezak",
-        "Jim Haynie",
-        "Sarah Zahn",
-        "Christopher Kroon",
-        "Phyllis Lyons"
-      ],
-      "rank": 3,
-      "id": "tt0112579",
-      "name": "Los puentes de Madison",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xjGrjvD94HvANtEurCXDxGkc0Gj.jpg",
-      "rating": 7.719,
-      "year": 1995,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
       "genres": [
         "Drama"
@@ -131,11 +60,11 @@
         "Raúl Prieto",
         "Pablo Gómez-Pando"
       ],
-      "rank": 4,
+      "rank": 2,
       "id": "tt33451014",
       "name": "El ser querido",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-      "rating": 7.08,
+      "rating": 7.085,
       "year": 2026,
       "days": null,
       "trend": {
@@ -165,12 +94,48 @@
         "Dreama Walker",
         "Brian Howe"
       ],
-      "rank": 5,
+      "rank": 3,
       "id": "tt1205489",
       "name": "Gran Torino",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7w54KRHdRokgXqxL59GKVau8e6l.jpg",
       "rating": 7.987,
       "year": 2008,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
+      "genres": [
+        "Comedia",
+        "Romance",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2VEffqCtADKcNFoYZp1kiJJmS8Y.png",
+      "runtime": "135 min",
+      "director": [
+        "Richard Curtis"
+      ],
+      "cast": [
+        "Hugh Grant",
+        "Alan Rickman",
+        "Emma Thompson",
+        "Liam Neeson",
+        "Martine McCutcheon",
+        "Colin Firth",
+        "Bill Nighy",
+        "Laura Linney"
+      ],
+      "rank": 4,
+      "id": "tt0314331",
+      "name": "Love Actually",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+      "rating": 7.098,
+      "year": 2003,
       "days": null,
       "trend": {
         "dir": "same",
@@ -200,7 +165,7 @@
         "Bo Svenson",
         "Boyd Gaines"
       ],
-      "rank": 6,
+      "rank": 5,
       "id": "tt0091187",
       "name": "El sargento de hierro",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kqahkdYsUJyp2XAw20qupebw5tS.jpg",
@@ -214,31 +179,67 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Una exploración íntima y conmovedora de la familia, los recuerdos y el poder reconciliador del arte.",
+      "description": "La apacible pero anodina vida de Francesca Johnson, un ama de casa que vive en una granja con su familia, se ve alterada con la llegada de Robert Kincaid, un veterano fotógrafo de la revista National Geographic, que visita el condado de Madison para fotografiar sus viejos puentes. Cuando Francesca invita a Robert a cenar, un amor verdadero y una pasión desconocida nacerá entre ellos.",
       "genres": [
-        "Drama"
+        "Drama",
+        "Romance"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/mDIMSMXFkOXUyQ2lnmeBu6kDUCH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6bcV5mfIfwU3vhKftAmNCahvH1h.png",
-      "runtime": "133 min",
+      "background": "https://image.tmdb.org/t/p/w1280/4TnGcUsyd6ixuLWHaaEG5BGkAIp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bexDCBOW8PiN5StVw0M2MWas0BZ.png",
+      "runtime": "135 min",
       "director": [
-        "Joachim Trier"
+        "Clint Eastwood"
       ],
       "cast": [
-        "Renate Reinsve",
-        "Stellan Skarsgård",
-        "Inga Ibsdotter Lilleaas",
-        "Elle Fanning",
-        "Anders Danielsen Lie",
-        "Jesper Christensen",
-        "Lena Endre",
-        "Cory Michael Smith"
+        "Meryl Streep",
+        "Clint Eastwood",
+        "Annie Corley",
+        "Victor Slezak",
+        "Jim Haynie",
+        "Sarah Zahn",
+        "Christopher Kroon",
+        "Phyllis Lyons"
+      ],
+      "rank": 6,
+      "id": "tt0112579",
+      "name": "Los puentes de Madison",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xjGrjvD94HvANtEurCXDxGkc0Gj.jpg",
+      "rating": 7.721,
+      "year": 1995,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La historia real de John Davidson. Diagnosticado con Tourette a los 15 años, señalado como loco por sus compañeros, luchó con una condición que pocos habían presenciado. Ya adulto, hizo campaña en favor del síndrome de Tourette .",
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fe6kkxaxn0mCU2gl1vfU44IYWsy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/94OyBY2Ldowi8BYjk9jrM3PM7xI.png",
+      "runtime": "120 min",
+      "director": [
+        "Kirk Jones"
+      ],
+      "cast": [
+        "Robert Aramayo",
+        "Maxine Peake",
+        "Peter Mullan",
+        "Shirley Henderson",
+        "Scott Ellis Watson",
+        "David Carlyle",
+        "Francesco Piacentini-Smith",
+        "Somerled Campbell"
       ],
       "rank": 7,
-      "id": "tt27714581",
-      "name": "Valor sentimental",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/s4a3hpTmws0mNLEn0BNBRiX5q3g.jpg",
-      "rating": 7.488,
+      "id": "tt31514146",
+      "name": "Incontrolable (I Swear)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zKv4nZRFg84yuBtnaY8MdNf67Zr.jpg",
+      "rating": 8.252,
       "year": 2025,
       "days": null,
       "trend": {
@@ -285,42 +286,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Ambientada en un Panem postapocalíptico, nos traslada varias décadas antes del comienzo de las aventuras de Katniss Everdeen. El joven Coriolanus Snow será el mentor de Lucy Gray Baird, la chica elegida para ser homenajeada del empobrecido Distrito 12. La joven sorprenderá a todos cantando en la ceremonia de apertura de los Décimos Juegos del Hambre en los que Snow intentará aprovecharse de su talento y encanto para sobrevivir.",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8GnWDLn2AhnmkQ7hlQ9NJUYobSS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1oxJNGQCEA1vw0nO0xWsqFU56nn.png",
-      "runtime": "157 min",
-      "director": [
-        "Francis Lawrence"
-      ],
-      "cast": [
-        "Tom Blyth",
-        "Rachel Zegler",
-        "Peter Dinklage",
-        "Jason Schwartzman",
-        "Hunter Schafer",
-        "Josh Rivera",
-        "Viola Davis",
-        "Fionnula Flanagan"
-      ],
-      "rank": 9,
-      "id": "tt10545296",
-      "name": "Los Juegos del Hambre: Balada de pájaros cantores y serpientes",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2vIK81ikjvdewSLmrwIg7AMoJIv.jpg",
-      "rating": 6.933,
-      "year": 2023,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Después de que su jefe, un industrial multimillonario, sea asesinado delante de él, Cole Reed se ve obligado a cargar con la culpa del crimen, lo que le obliga a huir mientras trabaja para descubrir una conspiración internacional.",
       "genres": [
         "Acción",
@@ -342,12 +307,49 @@
         "Adrian Lester",
         "Chaneil Kular"
       ],
-      "rank": 10,
+      "rank": 9,
       "id": "tt32338669",
       "name": "El motín",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5zmLk7K4wHWG68OlniFzrNrZjJE.jpg",
-      "rating": 7.49,
+      "rating": 7.482,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En la escarpada isla de Mema, donde vikingos y dragones han sido enemigos acérrimos durante generaciones, Hipo se desmarca desafiando siglos de tradición cuando entabla amistad con Desdentao, un temido dragón Furia Nocturna. Su insólito vínculo revela la verdadera naturaleza de los dragones y desafía los cimientos de la sociedad vikinga.",
+      "genres": [
+        "Fantasía",
+        "Familia",
+        "Acción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/7HqLLVjdjhXS0Qoz1SgZofhkIpE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mgCsc0k8GvgRC97XITQ6GNPM2uB.png",
+      "runtime": "125 min",
+      "director": [
+        "Dean DeBlois"
+      ],
+      "cast": [
+        "Mason Thames",
+        "Nico Parker",
+        "Gerard Butler",
+        "Nick Frost",
+        "Gabriel Howell",
+        "Julian Dennison",
+        "Bronwyn James",
+        "Harry Trevaldwyn"
+      ],
+      "rank": 10,
+      "id": "tt26743210",
+      "name": "Cómo entrenar a tu dragón",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9Zr7ZyiMpgMhhxJQi1tQJp9LGho.jpg",
+      "rating": 7.9,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -356,5 +358,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-27T17:41:04.975Z"
+  "rankingUpdatedAt": "2026-12-28T21:41:05.476Z"
 }

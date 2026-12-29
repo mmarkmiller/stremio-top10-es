@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "global",
   "list": "series",
-  "date": "202612272015",
+  "date": "202612290020",
   "entries": [
     {
       "artworkVersion": 4,
@@ -11,7 +11,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sYRC6gXSNHBeTkda5xTKHXBAVfp.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/AqnEbLfASD2fTcAxeO4Wmgm3e4Q.png",
       "director": [],
       "cast": [
@@ -28,7 +28,7 @@
       "id": "tt13918446",
       "name": "Harry Potter",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lD5kxwP2FjtHxYnEAGkVbCaUFkd.jpg",
-      "rating": 7.901,
+      "rating": 7.9,
       "year": 2026,
       "days": null,
       "trend": {
@@ -77,7 +77,7 @@
       "id": "tt31510819",
       "name": "Tierra de mafiosos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/eTPbSopejE9fQeloyJiBTOSFKKh.jpg",
-      "rating": 8.673,
+      "rating": 8.7,
       "year": 2025,
       "days": null,
       "trend": {
@@ -117,6 +117,39 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dKJeL6j6DQJWNFs08mK92V0IPGs.png",
+      "director": [],
+      "cast": [
+        "Stephen Graham",
+        "Liev Schreiber",
+        "Zazie Beetz",
+        "Chrissy Metz",
+        "Gary Carr",
+        "Rory Culkin",
+        "Poorna Jagannathan",
+        "Landon Valentin"
+      ],
+      "rank": 5,
+      "id": "tt26598805",
+      "name": "Nocturno",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
+      "rating": 7.493,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
       "genres": [
         "Misterio",
@@ -135,11 +168,11 @@
         "Louisa Krause",
         "Nnamdi Asomugha"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
-      "rating": 8.062,
+      "rating": 8.1,
       "year": 2026,
       "days": null,
       "trend": {
@@ -165,45 +198,12 @@
         "Samuel Arnold",
         "Bruno Gouery"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt8962124",
       "name": "Emily en París",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
-      "rating": 7.516,
+      "rating": 7.52,
       "year": 2020,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dKJeL6j6DQJWNFs08mK92V0IPGs.png",
-      "director": [],
-      "cast": [
-        "Stephen Graham",
-        "Liev Schreiber",
-        "Zazie Beetz",
-        "Chrissy Metz",
-        "Gary Carr",
-        "Rory Culkin",
-        "Poorna Jagannathan",
-        "Landon Valentin"
-      ],
-      "rank": 7,
-      "id": "tt26598805",
-      "name": "Nocturno",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
-      "rating": 7.515,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -227,7 +227,7 @@
       "id": "tt10166622",
       "name": "The Dropout: Auge y caída de Elizabeth Holmes",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qh325jz8pfSMbW88lzeg1Ikb7JK.jpg",
-      "rating": 7.396,
+      "rating": 7.395,
       "year": 2022,
       "days": null,
       "trend": {
@@ -237,31 +237,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
+      "description": "Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo.",
       "genres": [
-        "Action & Adventure",
-        "Familia",
-        "Drama"
+        "Drama",
+        "Crimen",
+        "Misterio"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/5rNWC2tOqDsvwq6sNHaNmCo39Ly.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/5ty90Joo554sp34iZgmR44Ec7zd.png",
+      "background": "https://image.tmdb.org/t/p/w1280/A5ec4TdP6rQlhp8nj6SZo7AtidT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/k5Z7K2XCSWDtcbHQauomI5rdWK8.png",
       "director": [],
       "cast": [
-        "Shahar Isaac",
-        "Elizabeth Tabish",
-        "Paras Patel",
-        "Noah James",
-        "George H. Xanthis",
-        "Joey Vahedi",
-        "Giavani Cairo",
-        "Jonathan Roumie"
+        "Carla Sehn",
+        "Kardo Razzazi",
+        "Charlie Gustafsson",
+        "Francisco Sobrado",
+        "Maxida Märak"
       ],
       "rank": 9,
-      "id": "tt5622316",
-      "name": "The Chosen (Los elegidos)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
-      "rating": 8.874,
-      "year": 2019,
+      "id": "tt23664162",
+      "name": "Los crímenes de Åre",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
+      "rating": 6.7,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -270,31 +267,26 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
+      "description": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
       "genres": [
-        "Misterio",
-        "Drama",
-        "Sci-Fi & Fantasy"
+        "Sci-Fi & Fantasy",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/q3UGWifvIpdey1T2efX4dSmbZpU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mvqhRHAzZKCVr24OIfK5LHJDSwU.png",
+      "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xrnSOdILRxW10kORaO0ynlEV4mm.png",
       "director": [],
       "cast": [
-        "Harold Perrineau",
-        "Catalina Sandino Moreno",
-        "Ricky He",
-        "David Alpay",
-        "Chloe Van Landschoot",
-        "Hannah Cheramy",
-        "Pegah Ghafoori",
-        "Simon Webster"
+        "Michelle Yeoh",
+        "Hunter Schafer",
+        "Dimitri Abold",
+        "Lewis Gribben"
       ],
       "rank": 10,
-      "id": "tt9813792",
-      "name": "From",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "rating": 8.482,
-      "year": 2022,
+      "id": "tt18224594",
+      "name": "Blade Runner 2099",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "rating": 6.6,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -303,5 +295,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-27T17:41:04.975Z"
+  "rankingUpdatedAt": "2026-12-28T21:41:05.476Z"
 }
