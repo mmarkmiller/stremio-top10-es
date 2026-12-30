@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "netflix",
   "list": "series",
-  "date": "202612292214",
+  "date": "202612302347",
   "entries": [
     {
       "artworkVersion": 4,
@@ -29,7 +29,7 @@
       "id": "tt9813792",
       "name": "From",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "rating": 8.48,
+      "rating": 8.479,
       "year": 2022,
       "days": null,
       "trend": {
@@ -61,7 +61,7 @@
       "id": "tt11041332",
       "name": "Yellowjackets",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
-      "rating": 7.425,
+      "rating": 7.428,
       "year": 2021,
       "days": null,
       "trend": {
@@ -91,8 +91,40 @@
       "id": "tt8962124",
       "name": "Emily en París",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
-      "rating": 7.52,
+      "rating": 7.515,
       "year": 2020,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
+      "genres": [
+        "Misterio",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nkiJKwDncYGcR5sfTKAmWXz2mGo.png",
+      "director": [],
+      "cast": [
+        "Kristina Bogic",
+        "Geena Meszaros",
+        "Sara Boustany",
+        "Jackson Kelly",
+        "Sofia Wylie",
+        "Shirley Chen",
+        "Louisa Krause",
+        "Nnamdi Asomugha"
+      ],
+      "rank": 4,
+      "id": "tt8014982",
+      "name": "El cuerpo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
+      "rating": 8.1,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -119,39 +151,12 @@
         "Geoffrey Arend",
         "Clara Wong"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt4687880",
       "name": "Goliat",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jyVxrzsuMT1pzOWdpzhRffuko83.jpg",
-      "rating": 7.594,
+      "rating": 7.6,
       "year": 2016,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "A comienzos del siglo XX, una mujer de espíritu independiente separa a dos hermanos y desencadena una historia que marcará a dos generaciones.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kJgMYKXKreT6Lg0yWMhT7PfMqXA.png",
-      "director": [],
-      "cast": [
-        "Florence Pugh",
-        "Christopher Abbott",
-        "Mike Faist",
-        "Joseph Zada"
-      ],
-      "rank": 5,
-      "id": "tt21097264",
-      "name": "Al este del Edén",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pPVwSNnIHiSmNzGUHMPGLRqMxW0.jpg",
-      "rating": 7.729,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -183,7 +188,7 @@
       "id": "tt10405370",
       "name": "Los hombres del SAS",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nlE5W6jDig2Axb31c7D2hf8gpEK.jpg",
-      "rating": 7.792,
+      "rating": 7.8,
       "year": 2022,
       "days": null,
       "trend": {
@@ -193,59 +198,24 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo.",
+      "description": "A comienzos del siglo XX, una mujer de espíritu independiente separa a dos hermanos y desencadena una historia que marcará a dos generaciones.",
       "genres": [
-        "Drama",
-        "Crimen",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/A5ec4TdP6rQlhp8nj6SZo7AtidT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/k5Z7K2XCSWDtcbHQauomI5rdWK8.png",
-      "director": [],
-      "cast": [
-        "Carla Sehn",
-        "Kardo Razzazi",
-        "Charlie Gustafsson",
-        "Francisco Sobrado",
-        "Maxida Märak"
-      ],
-      "rank": 7,
-      "id": "tt23664162",
-      "name": "Los crímenes de Åre",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
-      "rating": 6.7,
-      "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
-      "genres": [
-        "Misterio",
         "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nkiJKwDncYGcR5sfTKAmWXz2mGo.png",
+      "background": "https://image.tmdb.org/t/p/w1280/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kJgMYKXKreT6Lg0yWMhT7PfMqXA.png",
       "director": [],
       "cast": [
-        "Kristina Bogic",
-        "Geena Meszaros",
-        "Sara Boustany",
-        "Jackson Kelly",
-        "Sofia Wylie",
-        "Shirley Chen",
-        "Louisa Krause",
-        "Nnamdi Asomugha"
+        "Florence Pugh",
+        "Christopher Abbott",
+        "Mike Faist",
+        "Joseph Zada"
       ],
-      "rank": 8,
-      "id": "tt8014982",
-      "name": "El cuerpo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
-      "rating": 8.1,
+      "rank": 7,
+      "id": "tt21097264",
+      "name": "Al este del Edén",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pPVwSNnIHiSmNzGUHMPGLRqMxW0.jpg",
+      "rating": 7.73,
       "year": 2026,
       "days": null,
       "trend": {
@@ -273,12 +243,41 @@
         "Tamara Smart",
         "Levi Chrisopulos"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt12324366",
       "name": "Percy Jackson y los dioses del Olimpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
       "rating": 7.3,
       "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Tras conocer al secretario de Defensa, una heroica oficial de la Marina destapa un rastro de secretos que podrían vincularlo a una amenaza mundial.",
+      "genres": [
+        "War & Politics",
+        "Drama",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/abMj0IapWQkwcmIEN8EVAZkqNYJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sPehxroMGCSpcaGJbMgZCe7uCrA.png",
+      "director": [],
+      "cast": [
+        "Gugu Mbatha-Raw",
+        "Richard Madden",
+        "J. D. Pardo",
+        "Marcia Gay Harden"
+      ],
+      "rank": 9,
+      "id": "tt37433759",
+      "name": "Trinity",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "rating": 6.011,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -308,7 +307,7 @@
       "id": "tt27995113",
       "name": "Palomas negras",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
-      "rating": 7.076,
+      "rating": 7.1,
       "year": 2024,
       "days": null,
       "trend": {
@@ -318,5 +317,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-29T17:42:13.284Z"
+  "rankingUpdatedAt": "2026-12-30T21:40:27.097Z"
 }

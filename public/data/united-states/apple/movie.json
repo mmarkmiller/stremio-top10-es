@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "apple",
   "list": "movie",
-  "date": "202612292214",
+  "date": "202612302347",
   "entries": [
     {
       "artworkVersion": 4,
@@ -42,6 +42,42 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Flora es una madre soltera que no sabe qué hacer con Max, su hijo adolescente rebelde. Mientras intenta que no se meta en líos, da con una guitarra acústica destartalada y un músico de Los Ángeles venido a menos, y esta crispada familia de Dublín encuentra así la armonía.",
+      "genres": [
+        "Música",
+        "Comedia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/nV4nOG6ZCK8orRL7T5wXXgMdM0N.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6d3TG7W6xHFiVeTtLVMUEUibl5J.png",
+      "runtime": "97 min",
+      "director": [
+        "John Carney"
+      ],
+      "cast": [
+        "Eve Hewson",
+        "Orén Kinlan",
+        "Joseph Gordon-Levitt",
+        "Jack Reynor",
+        "Marcella Plunkett",
+        "Paul Reid",
+        "Don Wycherley",
+        "Amy Huberman"
+      ],
+      "rank": 3,
+      "id": "tt25471950",
+      "name": "Flora y su hijo Max",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/tGuVSc4U2uAkMqq6tAOT912pght.jpg",
+      "rating": 6.976,
+      "year": 2023,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
       "description": "Cuando un piloto de la Marina estadounidense en misión ultrasecreta durante la Guerra Fría queda atrapado tras las líneas enemigas, su única oportunidad de sobrevivir es aliarse con un excéntrico exagente del KGB.",
       "genres": [
         "Acción",
@@ -64,83 +100,12 @@
         "Wendy Crewson",
         "Louis Cancelmi"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt28014327",
       "name": "Mayday",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i3bkXZa5Ut1uuhKa0f0GmtXdLD3.jpg",
-      "rating": 7.7,
+      "rating": 7.725,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un hombre se embarca en una arriesgada expedición para, contra todo pronóstico, intentar cumplir el sueño de ser el primero en alcanzar la cima del Everest.",
-      "genres": [
-        "Drama",
-        "Historia",
-        "Aventura"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/6GXqVvL20Y0MpyVP30WoI2NPK69.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oGcjxm8gwgOgRvZ5TAsrCiwdLoS.png",
-      "runtime": "126 min",
-      "director": [
-        "Jennifer Peedom"
-      ],
-      "cast": [
-        "更登彭措",
-        "Tom Hiddleston",
-        "Willem Dafoe",
-        "Samdrup Dorje Lama",
-        "Bhuchung Kata",
-        "Johnny Flynn",
-        "Lhakpa Tsamchoe",
-        "Jampa Kalsang Tamang"
-      ],
-      "rank": 4,
-      "id": "tt6262770",
-      "name": "Tenzing",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5i3qw2aDNQP6SWl2hNQaiIoUYHE.jpg",
-      "rating": 8.1,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Fotógrafo por el día y superagente británico por la noche, Austin Powers es el espía más irreverente de los años 60. ¿Podrá detener al megalómano Doctor Villano antes de que se congele a sí mismo para revivir en los 90? Con la ayuda de su atractiva compinche Vanessa Kensington, se supone que sí.",
-      "genres": [
-        "Comedia",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/lrlwAECm1zdDBn5bolLJ5cxHZhc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/71IuWHXjoEPc5AlAb4U6aA9ShZ3.png",
-      "runtime": "95 min",
-      "director": [
-        "Jay Roach"
-      ],
-      "cast": [
-        "Mike Myers",
-        "Elizabeth Hurley",
-        "Michael York",
-        "Mimi Rogers",
-        "Robert Wagner",
-        "Seth Green",
-        "Fabiana Udenio",
-        "Mindy Sterling"
-      ],
-      "rank": 5,
-      "id": "tt0118655",
-      "name": "Austin Powers. Misterioso agente internacional",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6vUjqYh8hDh7pVIcdQySw3SN3SH.jpg",
-      "rating": 6.612,
-      "year": 1997,
       "days": null,
       "trend": {
         "dir": "same",
@@ -171,11 +136,11 @@
         "Patricia Clarkson",
         "Jackie Earle Haley"
       ],
-      "rank": 6,
+      "rank": 5,
       "id": "tt1130884",
       "name": "Shutter Island",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/56utveUWJwmG12YU7c2zKw6pbRZ.jpg",
-      "rating": 8.194,
+      "rating": 8.193,
       "year": 2010,
       "days": null,
       "trend": {
@@ -205,11 +170,11 @@
         "J.T. Walsh",
         "Kiefer Sutherland"
       ],
-      "rank": 7,
+      "rank": 6,
       "id": "tt0104257",
       "name": "Algunos hombres buenos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fPDeGYYHN3Un7xK3qrpXMSOp1t8.jpg",
-      "rating": 7.565,
+      "rating": 7.6,
       "year": 1992,
       "days": null,
       "trend": {
@@ -219,35 +184,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Charlie Brown está deprimido porque piensa que la navidad carece de sentido, ve a Lucy y Snoopy obsesionados con regalos y decoraciones, Schroeder obsesionado con la obra de navidad, y todos los demás concentrados en las tarjetas y cartas a santa, todo esto lo hace cuestionarse el verdadero significado de la navidad. Charlie se disgusta por ver como la festividad se ha convertido en un comercialismo total. Cuando los chicos se comprometen a dar a Charlie la tarea de seleccionar un árbol de navidad para la obra, el escoge uno feo y solitario, pero Linus con un conmovedor discurso logra hacer que todos comprendan el verdadero significado de la navidad.",
+      "description": "Fotógrafo por el día y superagente británico por la noche, Austin Powers es el espía más irreverente de los años 60. ¿Podrá detener al megalómano Doctor Villano antes de que se congele a sí mismo para revivir en los 90? Con la ayuda de su atractiva compinche Vanessa Kensington, se supone que sí.",
       "genres": [
-        "Animación",
-        "Familia",
         "Comedia",
-        "Película de TV"
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ucWnzjWWWd6CmRal8J3tWz6m1A7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qbyZ28xkHBltJns8pJ6Yd70EatL.png",
-      "runtime": "25 min",
+      "background": "https://image.tmdb.org/t/p/w1280/lrlwAECm1zdDBn5bolLJ5cxHZhc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/71IuWHXjoEPc5AlAb4U6aA9ShZ3.png",
+      "runtime": "95 min",
       "director": [
-        "Bill Melendez"
+        "Jay Roach"
       ],
       "cast": [
-        "Peter Robbins",
-        "Christopher Shea",
-        "Tracy Stratford",
-        "Cathy Steinberg",
-        "Chris Doran",
-        "Sally Dryer",
-        "Ann Altieri",
-        "Geoffrey Ornstein"
+        "Mike Myers",
+        "Elizabeth Hurley",
+        "Michael York",
+        "Mimi Rogers",
+        "Robert Wagner",
+        "Seth Green",
+        "Fabiana Udenio",
+        "Mindy Sterling"
       ],
-      "rank": 8,
-      "id": "tt0059026",
-      "name": "La Navidad de Charlie Brown",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9MIBIU9T12Gwc9mfo71tlvB5V7w.jpg",
-      "rating": 7.694,
-      "year": 1965,
+      "rank": 7,
+      "id": "tt0118655",
+      "name": "Austin Powers. Misterioso agente internacional",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6vUjqYh8hDh7pVIcdQySw3SN3SH.jpg",
+      "rating": 6.6,
+      "year": 1997,
       "days": null,
       "trend": {
         "dir": "same",
@@ -256,32 +219,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cada Nochebuena, el Fantasma de las Navidades Presentes elige un alma oscura para reformarla con una visita de los tres espíritus. Pero esta vez ha elegido al Scrooge equivocado. Clint Briggs le da la vuelta a las intenciones de su fantasmagórico invitado, hasta que Presente se empieza a replantear su propio pasado, presente y futuro.",
+      "description": "Un hombre se embarca en una arriesgada expedición para, contra todo pronóstico, intentar cumplir el sueño de ser el primero en alcanzar la cima del Everest.",
       "genres": [
-        "Comedia"
+        "Drama",
+        "Historia",
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/fHDvGGPFry65ou79WLi6JsjCZrM.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/61zZ9pmnnky7RtRR8lZzkJRYvTY.png",
-      "runtime": "127 min",
+      "background": "https://image.tmdb.org/t/p/w1280/6GXqVvL20Y0MpyVP30WoI2NPK69.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oGcjxm8gwgOgRvZ5TAsrCiwdLoS.png",
+      "runtime": "126 min",
       "director": [
-        "Sean Anders"
+        "Jennifer Peedom"
       ],
       "cast": [
-        "Will Ferrell",
-        "Ryan Reynolds",
-        "Octavia Spencer",
-        "Patrick Page",
-        "Sunita Mani",
-        "Loren G. Woods",
-        "Tracy Morgan",
-        "Joe Tippett"
+        "更登彭措",
+        "Tom Hiddleston",
+        "Willem Dafoe",
+        "Samdrup Dorje Lama",
+        "Bhuchung Kata",
+        "Johnny Flynn",
+        "Lhakpa Tsamchoe",
+        "Jampa Kalsang Tamang"
       ],
-      "rank": 9,
-      "id": "tt10999120",
-      "name": "El espíritu de la Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v32IbOmBVViSq1dML1Tt8jV0uIY.jpg",
-      "rating": 6.8,
-      "year": 2022,
+      "rank": 8,
+      "id": "tt6262770",
+      "name": "Tenzing",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5i3qw2aDNQP6SWl2hNQaiIoUYHE.jpg",
+      "rating": 8.059,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -310,12 +275,47 @@
         "Carl McDowell",
         "Parker Young"
       ],
-      "rank": 10,
+      "rank": 9,
       "id": "tt32213169",
       "name": "El camino del pequeño guerrero",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
-      "rating": 7.795,
+      "rating": 7.791,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Jack, un joven artista de origen humilde, y Rose, una muchacha de clase alta atrapada en un compromiso que no desea, se conocen durante la travesía inaugural del Titanic, el transatlántico más lujoso de su época. A pesar de las diferencias sociales que los separan, entre ambos surge una intensa historia de amor que cambiará sus vidas para siempre. Sin embargo, su felicidad se verá truncada cuando el barco choque contra un iceberg y comience a hundirse en las gélidas aguas del Atlántico. En medio del caos y la desesperación, Jack y Rose deberán luchar por sobrevivir mientras descubren el verdadero significado del amor, el sacrificio y la esperanza.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rzdPqYx7Um4FUZeD8wpXqjAUcEm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ce9WIzV5NkPWUxA4ZCQ3HWEhAEv.png",
+      "runtime": "194 min",
+      "director": [
+        "James Cameron"
+      ],
+      "cast": [
+        "Leonardo DiCaprio",
+        "Kate Winslet",
+        "Billy Zane",
+        "Kathy Bates",
+        "Frances Fisher",
+        "Gloria Stuart",
+        "Bill Paxton",
+        "Bernard Hill"
+      ],
+      "rank": 10,
+      "id": "tt0120338",
+      "name": "Titanic",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rBTJZrf5UWaxzg5YJd2eqpeaSvm.jpg",
+      "rating": 7.9,
+      "year": 1997,
       "days": null,
       "trend": {
         "dir": "same",
@@ -324,5 +324,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-29T17:42:13.284Z"
+  "rankingUpdatedAt": "2026-12-30T21:40:27.097Z"
 }

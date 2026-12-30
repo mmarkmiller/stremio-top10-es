@@ -2,8 +2,44 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202612292214",
+  "date": "202612302347",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Peter Parker vive completamente solo, apartado de las personas que más quiere y borrado de sus recuerdos. Dedicado por completo a su labor como Spider-Man, patrulla las calles de Nueva York intentando proteger una ciudad que ya no conoce su verdadera identidad. Sin embargo, el peso de la soledad y la responsabilidad comienza a pasarle factura, provocando una misteriosa transformación física que amenaza su propia vida. Mientras tanto, una inquietante oleada de crímenes anuncia la llegada de un nuevo y peligroso enemigo. Peter deberá enfrentarse a sus propios límites y descubrir hasta dónde está dispuesto a llegar para seguir siendo el héroe que la ciudad necesita.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/sYsaVy047cfGTLMfcRihee3ShnM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w1Tpr7E3K2Jht5v77tBjkKd2nmd.png",
+      "runtime": "145 min",
+      "director": [
+        "Destin Daniel Cretton"
+      ],
+      "cast": [
+        "Tom Holland",
+        "Sadie Sink",
+        "Tramell Tillman",
+        "Zendaya",
+        "Jacob Batalon",
+        "Jon Bernthal",
+        "Mark Ruffalo",
+        "Florence Pugh"
+      ],
+      "rank": 1,
+      "id": "tt22084616",
+      "name": "Spider-Man: Brand New Day",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+      "rating": 8.4,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
@@ -27,11 +63,11 @@
         "Matt Groove",
         "JB Tadena"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt36408401",
       "name": "Las nuevas desventuras de Cliff Booth",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
-      "rating": 7.361,
+      "rating": 7.275,
       "year": 2026,
       "days": null,
       "trend": {
@@ -64,11 +100,11 @@
         "Michelle Rodríguez",
         "Michael Chernus"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt18270542",
       "name": "Ray Gunn",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-      "rating": 7.867,
+      "rating": 7.843,
       "year": 2026,
       "days": null,
       "trend": {
@@ -99,7 +135,7 @@
         "Darin Toonder",
         "Anthony Pavone"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt37287335",
       "name": "Obsession",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
@@ -135,47 +171,12 @@
         "Glenn Close",
         "Julio Torres"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt35511966",
       "name": "La bola negra",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
-      "rating": 7.8,
+      "rating": 7.797,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En 1972, en plena Guerra Fría, el campeonato mundial de ajedrez cobró proporciones mediáticas y tintes políticos sin precedentes. El enfrentamiento en Reikjavik entre el mítico jugador norteamericano Bobby Fischer y el campeón soviético Boris Spassky fue más allá de la pura competición, calificándose como la \"Partida del Siglo\". El enfrentamiento entre ambos convierte el tablero de ajedrez en tablero geopolítico.",
-      "genres": [
-        "Suspense",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xJkWzH5PE94KevRysjIEF14s0Ws.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/a9o5tswJmzgu6fwCsK5t3svRAb5.png",
-      "runtime": "114 min",
-      "director": [
-        "Edward Zwick"
-      ],
-      "cast": [
-        "Tobey Maguire",
-        "Peter Sarsgaard",
-        "Liev Schreiber",
-        "Michael Stuhlbarg",
-        "Lily Rabe",
-        "Sophie Nélisse",
-        "Seamus Davey-Fitzpatrick",
-        "Conrad Pla"
-      ],
-      "rank": 5,
-      "id": "tt1596345",
-      "name": "El caso Fischer",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6InsdoWwQ6bEnxyGfMToCzOM1JD.jpg",
-      "rating": 6.755,
-      "year": 2015,
       "days": null,
       "trend": {
         "dir": "same",
@@ -244,8 +245,43 @@
       "id": "tt37803364",
       "name": "Un amor posible",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
-      "rating": 7.4,
+      "rating": 7.37,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En 1972, en plena Guerra Fría, el campeonato mundial de ajedrez cobró proporciones mediáticas y tintes políticos sin precedentes. El enfrentamiento en Reikjavik entre el mítico jugador norteamericano Bobby Fischer y el campeón soviético Boris Spassky fue más allá de la pura competición, calificándose como la \"Partida del Siglo\". El enfrentamiento entre ambos convierte el tablero de ajedrez en tablero geopolítico.",
+      "genres": [
+        "Suspense",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xJkWzH5PE94KevRysjIEF14s0Ws.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/a9o5tswJmzgu6fwCsK5t3svRAb5.png",
+      "runtime": "114 min",
+      "director": [
+        "Edward Zwick"
+      ],
+      "cast": [
+        "Tobey Maguire",
+        "Peter Sarsgaard",
+        "Liev Schreiber",
+        "Michael Stuhlbarg",
+        "Lily Rabe",
+        "Sophie Nélisse",
+        "Seamus Davey-Fitzpatrick",
+        "Conrad Pla"
+      ],
+      "rank": 8,
+      "id": "tt1596345",
+      "name": "El caso Fischer",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6InsdoWwQ6bEnxyGfMToCzOM1JD.jpg",
+      "rating": 6.755,
+      "year": 2015,
       "days": null,
       "trend": {
         "dir": "same",
@@ -276,7 +312,7 @@
         "Jojo Macari",
         "Con O'Neill"
       ],
-      "rank": 8,
+      "rank": 9,
       "id": "tt32547691",
       "name": "Tiempo de victoria",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rgqkieqbGyGPLaHRG2R9fgLtesc.jpg",
@@ -311,7 +347,7 @@
         "Eloise DeJoria",
         "Gregory Salata"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt0098627",
       "name": "Este muerto está muy vivo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wfUzRJTHGhVPeIdH9IDvJABZoc3.jpg",
@@ -322,42 +358,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Carol es una exprofesora viuda que ronda los 70 y que tras conocer a un joven en una piscina, inicia una relación amorosa.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/giuCeJI2QjEq4HK87bRnAu5R1Fc.jpg",
-      "runtime": "92 min",
-      "director": [
-        "Brett Haley"
-      ],
-      "cast": [
-        "Blythe Danner",
-        "Martin Starr",
-        "June Squibb",
-        "Rhea Perlman",
-        "Mary Kay Place",
-        "Sam Elliott",
-        "Malin Akerman",
-        "Aarti Mann"
-      ],
-      "rank": 10,
-      "id": "tt3236120",
-      "name": "Volverás en mis sueños",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dBN2Z525tklv9DSS3v7Tf7FWLoI.jpg",
-      "rating": 6.32,
-      "year": 2015,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-29T17:42:13.284Z"
+  "rankingUpdatedAt": "2026-12-30T21:40:27.097Z"
 }

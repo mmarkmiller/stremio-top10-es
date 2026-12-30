@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "skyshowtime",
   "list": "series",
-  "date": "202612292214",
+  "date": "202612302347",
   "entries": [
     {
       "artworkVersion": 4,
@@ -38,36 +38,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dncNg4ZWGOB9QEZql5ew7DfctGf.png",
-      "director": [],
-      "cast": [
-        "Samuel L. Jackson",
-        "Asa Germann",
-        "Kai Caster",
-        "Savanna Gann",
-        "Lilah Pate"
-      ],
-      "rank": 2,
-      "id": "tt37196475",
-      "name": "Frisco King",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "rating": 8.3,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
       "genres": [
         "Crimen",
@@ -87,12 +57,44 @@
         "Kadia Saraf",
         "Dominic Fumusa"
       ],
-      "rank": 3,
+      "rank": 2,
       "id": "tt33043892",
       "name": "Dexter: Resurrección",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "rating": 8.573,
+      "rating": 8.575,
       "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rT4wofiMisPvUq411oKw0PUp0iN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vss1gwHi0HuBHuA0yPyjqtFvSZy.png",
+      "director": [],
+      "cast": [
+        "Ella Purnell",
+        "Jon Pointing",
+        "Calam Lynch",
+        "Jeremy Swift",
+        "Leah Harvey",
+        "Tamsin Greig",
+        "Rish Shah",
+        "Taj Atwal"
+      ],
+      "rank": 3,
+      "id": "tt11218290",
+      "name": "Sweetpea",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
+      "rating": 7.46,
+      "year": 2024,
       "days": null,
       "trend": {
         "dir": "same",
@@ -134,30 +136,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Rhiannon Lewis no causa mucha impresión,la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?",
+      "description": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
       "genres": [
-        "Comedia",
-        "Drama"
+        "Crimen",
+        "Drama",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rT4wofiMisPvUq411oKw0PUp0iN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vss1gwHi0HuBHuA0yPyjqtFvSZy.png",
+      "background": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dncNg4ZWGOB9QEZql5ew7DfctGf.png",
       "director": [],
       "cast": [
-        "Ella Purnell",
-        "Jon Pointing",
-        "Calam Lynch",
-        "Jeremy Swift",
-        "Leah Harvey",
-        "Tamsin Greig",
-        "Rish Shah",
-        "Taj Atwal"
+        "Samuel L. Jackson",
+        "Asa Germann",
+        "Kai Caster",
+        "Savanna Gann",
+        "Lilah Pate"
       ],
       "rank": 5,
-      "id": "tt11218290",
-      "name": "Sweetpea",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
-      "rating": 7.462,
-      "year": 2024,
+      "id": "tt37196475",
+      "name": "Frisco King",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "rating": 8.3,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -166,29 +166,24 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Cruz Manuelos, una joven infante de marina ruda pero apasionada, es reclutada para unirse al Equipo Lioness Engagement de la CIA para ayudar a acabar con una organización terrorista desde adentro. Joe, el jefe de estación del programa Lioness, tiene la tarea de capacitar, administrar y liderar a sus agentes encubiertos.",
+      "description": "Una supuesta maldición perturba la relación de una pareja de recién casados que intentan concebir un hijo mientras coprotagonizan su nuevo y problemático programa de HGTV.",
       "genres": [
-        "Drama",
-        "War & Politics"
+        "Comedia",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/sa9vB0xb3OMU6iSMkig8RBbdESq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lA7omgva9tE3eKLmTFUdaSBwEfn.png",
+      "background": "https://image.tmdb.org/t/p/w1280/5oY2y5VYlpKC7xjMMAbkJRRtGzw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/57b7oZy9NLVdVImhIiZcbADhQLc.png",
       "director": [],
       "cast": [
-        "Zoe Saldaña",
-        "Laysla De Oliveira",
-        "Dave Annable",
-        "Jill Wagner",
-        "LaMonica Garrett",
-        "James Jordan",
-        "Génesis Rodríguez",
-        "Michael Kelly"
+        "Emma Stone",
+        "Nathan Fielder",
+        "Benny Safdie"
       ],
       "rank": 6,
-      "id": "tt13111078",
-      "name": "Operaciones Especiales: Lioness",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d0r0rxI9UjMVvD5Krc5oET2O0gU.jpg",
-      "rating": 8.268,
+      "id": "tt13623608",
+      "name": "La maldición",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k2qJPaGFdyFXEEJpwG5HrmeNpjv.jpg",
+      "rating": 6.442,
       "year": 2023,
       "days": null,
       "trend": {
@@ -253,35 +248,8 @@
       "id": "tt4236770",
       "name": "Yellowstone",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/peNC0eyc3TQJa6x4TdKcBPNP4t0.jpg",
-      "rating": 8.283,
+      "rating": 8.284,
       "year": 2018,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una supuesta maldición perturba la relación de una pareja de recién casados que intentan concebir un hijo mientras coprotagonizan su nuevo y problemático programa de HGTV.",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/5oY2y5VYlpKC7xjMMAbkJRRtGzw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/57b7oZy9NLVdVImhIiZcbADhQLc.png",
-      "director": [],
-      "cast": [
-        "Emma Stone",
-        "Nathan Fielder",
-        "Benny Safdie"
-      ],
-      "rank": 9,
-      "id": "tt13623608",
-      "name": "La maldición",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/k2qJPaGFdyFXEEJpwG5HrmeNpjv.jpg",
-      "rating": 6.442,
-      "year": 2023,
       "days": null,
       "trend": {
         "dir": "same",
@@ -306,7 +274,7 @@
         "Peter Jacobson",
         "Lo Mutuc"
       ],
-      "rank": 10,
+      "rank": 9,
       "id": "tt0412142",
       "name": "House",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3Cz7ySOQJmqiuTdrc6CY0r65yDI.jpg",
@@ -317,8 +285,33 @@
         "dir": "same",
         "delta": null
       }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El excéntrico agente del FBI Dale Cooper llega a Twin Peaks, una pequeña población montañosa, para investigar el brutal asesinato de la joven y bella Laura Palmer, la chica más popular del instituto de la localidad. Con la ayuda del sheriff del pueblo, el amable Harry S. Truman, el agente Cooper comienza a interrogar a los habitantes del pueblo y va descubriendo poco a poco que muchos de ellos esconden oscuros y misteriosos secretos.",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jdl9v9qnozlMAux1CRn0qAewlCM.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7FIVhfOPEjgb4Wver9Cfy9ETMTM.png",
+      "director": [],
+      "cast": [
+        "Kyle MacLachlan"
+      ],
+      "rank": 10,
+      "id": "tt0098936",
+      "name": "Twin Peaks",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lA9CNSdo50iQPZ8A2fyVpMvJZAf.jpg",
+      "rating": 8.335,
+      "year": 1990,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-29T17:42:13.284Z"
+  "rankingUpdatedAt": "2026-12-30T21:40:27.097Z"
 }

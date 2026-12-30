@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "prime",
   "list": "movie",
-  "date": "202612292214",
+  "date": "202612302347",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,7 @@
       "id": "tt34206385",
       "name": "Primetime",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-      "rating": 6.643,
+      "rating": 6.6,
       "year": 2026,
       "days": null,
       "trend": {
@@ -48,7 +48,7 @@
         "Suspense"
       ],
       "background": "https://image.tmdb.org/t/p/w1280/9qxyrJfjk577ym5WD6HCDmunoyO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/fG2vYehyvAyka220NGDUGeuabru.png",
+      "logo": "https://image.tmdb.org/t/p/w500/TCqyXwCZ6V6Nn3l9Xy1tgxj3Wf.png",
       "runtime": "117 min",
       "director": [
         "Michael Showalter"
@@ -67,7 +67,44 @@
       "id": "tt32261958",
       "name": "Verity. La sombra de un engaño",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5j1YUuamobLACkzlkzvWfNuzFNg.jpg",
-      "rating": 6.908,
+      "rating": 6.9,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
+      "runtime": "156 min",
+      "director": [
+        "Phil Lord",
+        "Christopher Miller"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Sandra Hüller",
+        "James Ortiz",
+        "Lionel Boyce",
+        "Milana Vayntrub",
+        "Ken Leung",
+        "Priya Kansara",
+        "Mia Soteriou"
+      ],
+      "rank": 3,
+      "id": "tt12042730",
+      "name": "Proyecto Salvación",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
+      "rating": 8.594,
       "year": 2026,
       "days": null,
       "trend": {
@@ -98,48 +135,12 @@
         "Josh Brolin",
         "Javier Bardem"
       ],
-      "rank": 3,
+      "rank": 4,
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.8,
+      "rating": 7.789,
       "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un equipo encubierto de agentes de élite viven en la sombra, tan cómodos manejando el poder y la influencia como armas automáticas y explosivos de gran potencia. Cuando un déspota roba una fortuna de mil millones de dólares, son enviados a recuperarla en lo que para cualquier otro sería una misión suicida. Lo que comienza como un atraco imposible empeora aún más y se convierte en una guerra total de estrategia, engaño y supervivencia.",
-      "genres": [
-        "Acción",
-        "Crimen",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oBft4BZeoDQzTT9ZGijClr76qvK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1z8Oxuowt9ntx5D1clLEsx76JFj.png",
-      "runtime": "97 min",
-      "director": [
-        "Guy Ritchie"
-      ],
-      "cast": [
-        "Henry Cavill",
-        "Jake Gyllenhaal",
-        "Eiza González",
-        "Carlos Bardem",
-        "Michael Vu",
-        "Fisher Stevens",
-        "Rosamund Pike",
-        "Mohammed Al Turki"
-      ],
-      "rank": 4,
-      "id": "tt27681354",
-      "name": "En la zona gris",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i8jvejucyFK1afDFJj6O9iJVbaX.jpg",
-      "rating": 7.5,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -173,7 +174,7 @@
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5rQu142ojSvZ2T14xrFZyhxjP8.jpg",
-      "rating": 8.146,
+      "rating": 8.1,
       "year": 2024,
       "days": null,
       "trend": {
@@ -183,34 +184,139 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
+      "description": "Un equipo encubierto de agentes de élite viven en la sombra, tan cómodos manejando el poder y la influencia como armas automáticas y explosivos de gran potencia. Cuando un déspota roba una fortuna de mil millones de dólares, son enviados a recuperarla en lo que para cualquier otro sería una misión suicida. Lo que comienza como un atraco imposible empeora aún más y se convierte en una guerra total de estrategia, engaño y supervivencia.",
       "genres": [
-        "Ciencia ficción",
-        "Aventura",
-        "Comedia"
+        "Acción",
+        "Crimen",
+        "Suspense"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
-      "runtime": "156 min",
+      "background": "https://image.tmdb.org/t/p/w1280/oBft4BZeoDQzTT9ZGijClr76qvK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1z8Oxuowt9ntx5D1clLEsx76JFj.png",
+      "runtime": "97 min",
       "director": [
-        "Phil Lord",
-        "Christopher Miller"
+        "Guy Ritchie"
       ],
       "cast": [
-        "Ryan Gosling",
-        "Sandra Hüller",
-        "James Ortiz",
-        "Lionel Boyce",
-        "Milana Vayntrub",
-        "Ken Leung",
-        "Priya Kansara",
-        "Mia Soteriou"
+        "Henry Cavill",
+        "Jake Gyllenhaal",
+        "Eiza González",
+        "Carlos Bardem",
+        "Michael Vu",
+        "Fisher Stevens",
+        "Rosamund Pike",
+        "Mohammed Al Turki"
       ],
       "rank": 6,
-      "id": "tt12042730",
-      "name": "Proyecto Salvación",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-      "rating": 8.594,
+      "id": "tt27681354",
+      "name": "En la zona gris",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/i8jvejucyFK1afDFJj6O9iJVbaX.jpg",
+      "rating": 7.456,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
+      "genres": [
+        "Aventura",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/unFarpNzmr8gKlvki8t7ELat2rs.png",
+      "runtime": "152 min",
+      "director": [
+        "Chris Columbus"
+      ],
+      "cast": [
+        "Daniel Radcliffe",
+        "Rupert Grint",
+        "Emma Watson",
+        "Richard Harris",
+        "Tom Felton",
+        "Alan Rickman",
+        "Robbie Coltrane",
+        "Maggie Smith"
+      ],
+      "rank": 7,
+      "id": "tt0241527",
+      "name": "Harry Potter y la piedra filosofal",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
+      "rating": 7.902,
+      "year": 2001,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Biopic de Marty Reisman, un buscavidas convertido en campeón de ping pong, desde que empezó a jugar por apuestas en Manhattan hasta ganar 22 títulos importantes y convertirse en el más veterano en ganar una competición nacional de deportes de raqueta, con 67 años.",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jBOhqsbzEL7Ks3NWy98iI7YDzBh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/AeAGHhjKFa3hWwfJKqnYxIIiogH.png",
+      "runtime": "150 min",
+      "director": [
+        "Josh Safdie"
+      ],
+      "cast": [
+        "Timothée Chalamet",
+        "Gwyneth Paltrow",
+        "Odessa A'zion",
+        "Kevin O'Leary",
+        "Tyler, The Creator",
+        "Fran Drescher",
+        "Abel Ferrara",
+        "Emory Cohen"
+      ],
+      "rank": 8,
+      "id": "tt32916440",
+      "name": "Marty Supreme",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mijSU0Rws3tBBbhdE5udxPSaZvF.jpg",
+      "rating": 7.351,
+      "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Latif, un sicario profundamente religioso, lucha por equilibrar el trabajo, la fe y su papel como padre. Tras la muerte de su esposa, emprende un viaje desesperado por Houston para proteger a sus hijos, enfrentándose tanto a las fuerzas que lo acorralan como a las creencias que amenazan con desmoronarse en su interior.",
+      "genres": [
+        "Crimen",
+        "Suspense",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yhONPgYSsEvEvFxbpzzcj9BANgM.png",
+      "runtime": "112 min",
+      "director": [
+        "Bassam Tariq"
+      ],
+      "cast": [
+        "Mahershala Ali",
+        "John Cho",
+        "Giancarlo Esposito",
+        "Abubakr Ali",
+        "Laith Nakli",
+        "Adia",
+        "Jahleel Kamara",
+        "Tiffany Boone"
+      ],
+      "rank": 9,
+      "id": "tt35856037",
+      "name": "Tu madre, tu madre, tu madre",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zEwF8jI7NSSdAMq2ryL5kbXgrwc.jpg",
+      "rating": 6.5,
       "year": 2026,
       "days": null,
       "trend": {
@@ -241,7 +347,7 @@
         "Nathan Fillion",
         "Mpho Koaho"
       ],
-      "rank": 7,
+      "rank": 10,
       "id": "tt6533240",
       "name": "El juego del asesino",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4J5KBjOrWbpIzOkShZ8cK08W1YL.jpg",
@@ -252,113 +358,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
-      "genres": [
-        "Aventura",
-        "Fantasía"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/unFarpNzmr8gKlvki8t7ELat2rs.png",
-      "runtime": "152 min",
-      "director": [
-        "Chris Columbus"
-      ],
-      "cast": [
-        "Daniel Radcliffe",
-        "Rupert Grint",
-        "Emma Watson",
-        "Richard Harris",
-        "Tom Felton",
-        "Alan Rickman",
-        "Robbie Coltrane",
-        "Maggie Smith"
-      ],
-      "rank": 8,
-      "id": "tt0241527",
-      "name": "Harry Potter y la piedra filosofal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
-      "rating": 7.902,
-      "year": 2001,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Walt Kowalski, un veterano de la guerra de Corea, es un obrero jubilado del sector del automóvil. Su máxima pasión es cuidar de su más preciado tesoro: un coche Gran Torino de 1972. Es un hombre inflexible y con una voluntad de hierro, al que le cuesta trabajo asimilar los cambios que se producen a su alrededor. Sin embargo, las circustancias harán que se vea obligado a replantearse sus ideas.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ArqV9diuIfxOBrWepxGv16zJfBC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/nk86Gr1SwoyKwBMNzR5sG5OGHGF.png",
-      "runtime": "112 min",
-      "director": [
-        "Clint Eastwood"
-      ],
-      "cast": [
-        "Clint Eastwood",
-        "Christopher Carley",
-        "Bee Vang",
-        "Ahney Her",
-        "Brian Haley",
-        "Geraldine Hughes",
-        "Dreama Walker",
-        "Brian Howe"
-      ],
-      "rank": 9,
-      "id": "tt1205489",
-      "name": "Gran Torino",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7w54KRHdRokgXqxL59GKVau8e6l.jpg",
-      "rating": 7.987,
-      "year": 2008,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
-      "genres": [
-        "Comedia",
-        "Romance",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2VEffqCtADKcNFoYZp1kiJJmS8Y.png",
-      "runtime": "135 min",
-      "director": [
-        "Richard Curtis"
-      ],
-      "cast": [
-        "Hugh Grant",
-        "Alan Rickman",
-        "Emma Thompson",
-        "Liam Neeson",
-        "Martine McCutcheon",
-        "Colin Firth",
-        "Bill Nighy",
-        "Laura Linney"
-      ],
-      "rank": 10,
-      "id": "tt0314331",
-      "name": "Love Actually",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
-      "rating": 7.098,
-      "year": 2003,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-29T17:42:13.284Z"
+  "rankingUpdatedAt": "2026-12-30T21:40:27.097Z"
 }

@@ -2,38 +2,8 @@
   "country": "spain",
   "key": "netflix",
   "list": "series",
-  "date": "202612292214",
+  "date": "202612302347",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/iW74tZ8y2qobdpt4J9UQ71sw8q7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/i4aN1Gwc30OUkP7aDbSmXDAUED0.png",
-      "director": [],
-      "cast": [
-        "Lily Collins",
-        "Philippine Leroy-Beaulieu",
-        "Ashley Park",
-        "Lucas Bravo",
-        "Samuel Arnold",
-        "Bruno Gouery"
-      ],
-      "rank": 1,
-      "id": "tt8962124",
-      "name": "Emily en París",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
-      "rating": 7.52,
-      "year": 2020,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
@@ -54,12 +24,42 @@
         "Louisa Krause",
         "Nnamdi Asomugha"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt8014982",
       "name": "El cuerpo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
       "rating": 8.1,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/iW74tZ8y2qobdpt4J9UQ71sw8q7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/i4aN1Gwc30OUkP7aDbSmXDAUED0.png",
+      "director": [],
+      "cast": [
+        "Lily Collins",
+        "Philippine Leroy-Beaulieu",
+        "Ashley Park",
+        "Lucas Bravo",
+        "Samuel Arnold",
+        "Bruno Gouery"
+      ],
+      "rank": 2,
+      "id": "tt8962124",
+      "name": "Emily en París",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
+      "rating": 7.515,
+      "year": 2020,
       "days": null,
       "trend": {
         "dir": "same",
@@ -88,8 +88,36 @@
       "id": "tt23664162",
       "name": "Los crímenes de Åre",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
-      "rating": 6.7,
+      "rating": 6.645,
       "year": 2025,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
+      "director": [],
+      "cast": [
+        "Ivan Massagué",
+        "Mónica López",
+        "Miquel Fernández",
+        "Carlos Cuevas",
+        "Joana Vilapuig"
+      ],
+      "rank": 4,
+      "id": "tt38483587",
+      "name": "Génesis",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
+      "rating": 6.85,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -116,11 +144,11 @@
         "Giancarlo Esposito",
         "Benedetta Porcaroli"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt13210838",
       "name": "The Gentlemen: La serie",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ia3jqovfKDRlIwbXjiWY6mKUA18.jpg",
-      "rating": 7.9,
+      "rating": 7.877,
       "year": 2024,
       "days": null,
       "trend": {
@@ -141,67 +169,12 @@
       "cast": [
         "Kathy Bates"
       ],
-      "rank": 5,
+      "rank": 6,
       "id": "tt26591147",
       "name": "Matlock",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nW0CEfL1u6JwTQ2wyEZbgMiClZl.jpg",
       "rating": 6.8,
       "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "A comienzos del siglo XX, una mujer de espíritu independiente separa a dos hermanos y desencadena una historia que marcará a dos generaciones.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kJgMYKXKreT6Lg0yWMhT7PfMqXA.png",
-      "director": [],
-      "cast": [
-        "Florence Pugh",
-        "Christopher Abbott",
-        "Mike Faist",
-        "Joseph Zada"
-      ],
-      "rank": 6,
-      "id": "tt21097264",
-      "name": "Al este del Edén",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pPVwSNnIHiSmNzGUHMPGLRqMxW0.jpg",
-      "rating": 7.729,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
-      "director": [],
-      "cast": [
-        "Ivan Massagué",
-        "Mónica López",
-        "Miquel Fernández",
-        "Carlos Cuevas",
-        "Joana Vilapuig"
-      ],
-      "rank": 7,
-      "id": "tt38483587",
-      "name": "Génesis",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
-      "rating": 6.85,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -227,11 +200,11 @@
         "Andrew Buchan",
         "Ella Lily Hyland"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt27995113",
       "name": "Palomas negras",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
-      "rating": 7.076,
+      "rating": 7.1,
       "year": 2024,
       "days": null,
       "trend": {
@@ -241,31 +214,30 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En el tranquilo pueblo de Pazos, Aniceto y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo, lo que le lleva al hospital a luchar por su vida. Elías, un sargento de la Guardia Civil, está convencido de que Aniceto es el autor del crimen.",
+      "description": "Samantha y Jay se olvidan de la precaución cuando convierten su finca recién heredada en un alojamiento y desayuno. Llámalo planes extraviados. El lugar no solo se está desmoronando, sino que también está habitado por espíritus de residentes anteriores, a quienes solo Samantha puede ver y escuchar.",
       "genres": [
-        "Drama",
-        "Crimen",
-        "Misterio"
+        "Comedia",
+        "Sci-Fi & Fantasy"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/93KTDcYWWcDmzayWig9qPKq5J9z.png",
+      "background": "https://image.tmdb.org/t/p/w1280/eUnYLiU9Nzy1116hiBRFvoy0ATf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9FpgF3S5QrbQWMGMHQZAVPVUC2I.png",
       "director": [],
       "cast": [
-        "Tristán Ulloa",
-        "Carlos Blanco",
-        "Fer Fraga",
-        "Miguel Borines",
-        "Marta Nieto",
-        "Verónica Sánchez",
-        "Fernando Guillén Cuervo",
-        "Nacho Fresneda"
+        "Rose McIver",
+        "Utkarsh Ambudkar",
+        "Brandon Scott Jones",
+        "Danielle Pinnock",
+        "Richie Moriarty",
+        "Asher Grodman",
+        "Rebecca Wisocky",
+        "Sheila Carrasco"
       ],
-      "rank": 9,
-      "id": "tt38707741",
-      "name": "El crimen de Pazos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nCUdwl7cOOC6sAFgQQghhAK3kSO.jpg",
-      "rating": 6.3,
-      "year": 2026,
+      "rank": 8,
+      "id": "tt11379026",
+      "name": "Fantasmas (US)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kFiJUxYDuFzvnVoWuTcapGgSJ0y.jpg",
+      "rating": 8.119,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -274,18 +246,65 @@
     },
     {
       "artworkVersion": 4,
+      "description": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece.",
       "genres": [
-        "Reality"
+        "Action & Adventure",
+        "Comedia",
+        "Animación"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/w48SR0nyXZRPFSETXdYKPMuuW9W.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4Mt7WHox67uJ1yErwTBFcV8KWgG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9gpPRqhgPzxdhvgixODD8ox2JkS.png",
       "director": [],
-      "cast": [],
+      "cast": [
+        "Mayumi Tanaka",
+        "Kazuya Nakai",
+        "Akemi Okamura",
+        "Kappei Yamaguchi",
+        "Hiroaki Hirata",
+        "Ikue Otani",
+        "Yuriko Yamaguchi",
+        "Kazuki Yao"
+      ],
+      "rank": 9,
+      "id": "tt0388629",
+      "name": "One Piece",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/revXibqFO4JrwmLe34MKth1GVrd.jpg",
+      "rating": 8.752,
+      "year": 1999,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "En el año 1937, las tropas japonesas han entrado en China, esto provocó una oleada de patriotismo. El novato agente Rouge sigue el desarrollo de Lan Yan Zhi durante su exposición a las dificultades.",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "War & Politics"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/dC2TfFvwZnqUbwefk8K7X5ZuWFi.jpg",
+      "director": [
+        "Yi Jun"
+      ],
+      "cast": [
+        "赵丽颖",
+        "陆毅",
+        "陶昕然",
+        "袁文康",
+        "Ye Feng",
+        "Ma Cancan",
+        "Ma Xi Mi",
+        "Wang Zichen"
+      ],
       "rank": 10,
-      "id": "tt38201907",
-      "name": "Six Kings Slam",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fv4ukkn6AxNfceNSoKexBw4b6xc.jpg",
-      "rating": 10,
-      "year": 2025,
+      "id": "tt6273102",
+      "name": "El agente novato Rouge",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/agiOI14740y3FCgUrtX5wmWxzJ3.jpg",
+      "rating": 5.6,
+      "year": 2016,
       "days": null,
       "trend": {
         "dir": "same",
@@ -294,5 +313,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-29T17:42:13.284Z"
+  "rankingUpdatedAt": "2026-12-30T21:40:27.097Z"
 }

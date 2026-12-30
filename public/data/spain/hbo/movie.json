@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "hbo",
   "list": "movie",
-  "date": "202612292214",
+  "date": "202612302347",
   "entries": [
     {
       "artworkVersion": 4,
@@ -31,7 +31,7 @@
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
-      "rating": 7.8,
+      "rating": 7.789,
       "year": 2021,
       "days": null,
       "trend": {
@@ -66,7 +66,7 @@
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5rQu142ojSvZ2T14xrFZyhxjP8.jpg",
-      "rating": 8.146,
+      "rating": 8.1,
       "year": 2024,
       "days": null,
       "trend": {
@@ -102,8 +102,43 @@
       "id": "tt33071426",
       "name": "El drama",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zgfBYGYCNcOZ51JDbr6tm45H8y0.jpg",
-      "rating": 6.9,
+      "rating": 6.928,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un ladrón irrumpe en un todoterreno de lujo y se da cuenta de que ha tropezado con una trampa compleja y mortal tendida por una misteriosa figura.",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/r4X2xRrWleVgx0kahP27xRmm3ia.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aPhsiHZUhrpCPsYt59sTYpkcg3F.png",
+      "runtime": "95 min",
+      "director": [
+        "David Yarovesky"
+      ],
+      "cast": [
+        "Bill Skarsgård",
+        "Anthony Hopkins",
+        "Ashley Cartwright",
+        "Michael Eklund",
+        "Navid Charkhi",
+        "Sofia Tesema",
+        "Emma Kombe",
+        "Gabrielle Walsh"
+      ],
+      "rank": 4,
+      "id": "tt26671996",
+      "name": "Blindado",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xIyIiJCss0HpychoUKFQYKiZiBH.jpg",
+      "rating": 6.206,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -133,46 +168,12 @@
         "Robbie Coltrane",
         "Maggie Smith"
       ],
-      "rank": 4,
+      "rank": 5,
       "id": "tt0241527",
       "name": "Harry Potter y la piedra filosofal",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
       "rating": 7.902,
       "year": 2001,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Frankie Dunn, después de haber entrenado y representado a los mejores púgiles, regenta un gimnasio con la ayuda de Scrap, un ex-boxeador que, además, es su único amigo. Frankie es un hombre solitario y adusto que se refugia desde hace años en la religión buscando una redención que no llega. Un día, entra en su gimnasio Maggie Fitzgerald, una voluntariosa chica que quiere boxear y que está dispuesta a luchar denodadamente para conseguirlo. Pero lo que más desea y necesita es que alguien crea en ella. Frankie la rechaza alegando que es demasiado mayor y que, además, él no entrena a chicas. Pero Maggie no se rinde y se machaca cada día en el gimnasio, con el único apoyo de Scrap. Finalmente, convencido de la inquebrantable determinación de Maggie, Frankie decide entrenarla.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oGMomeS7bE43eN8SGJUaKvQnmud.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tgKVn4ZCbHWc00BzShr9HsfTdGp.png",
-      "runtime": "132 min",
-      "director": [
-        "Clint Eastwood"
-      ],
-      "cast": [
-        "Clint Eastwood",
-        "Hilary Swank",
-        "Morgan Freeman",
-        "Jay Baruchel",
-        "Mike Colter",
-        "Lucia Rijker",
-        "Brían F. O'Byrne",
-        "Anthony Mackie"
-      ],
-      "rank": 5,
-      "id": "tt0405159",
-      "name": "Million Dollar Baby",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3mNb5EaO5HfgrxZGx917c8kNp6E.jpg",
-      "rating": 7.955,
-      "year": 2004,
       "days": null,
       "trend": {
         "dir": "same",
@@ -218,41 +219,6 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Justin Kemp, un hombre de familia, mientras forma parte de un jurado en un juicio por asesinato, se encuentra luchando con un serio dilema moral... uno que podría utilizar para influir en el veredicto del jurado y potencialmente condenar (o liberar) al asesino acusado.",
-      "genres": [
-        "Drama",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wHXyGLjYPm4bHNKFQPCfYWiTeSH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/vx0FLGf3CByoGbXNj4ES9xLF1ZN.png",
-      "runtime": "117 min",
-      "director": [
-        "Clint Eastwood"
-      ],
-      "cast": [
-        "Nicholas Hoult",
-        "Toni Collette",
-        "J.K. Simmons",
-        "Chris Messina",
-        "Gabriel Basso",
-        "Zoey Deutch",
-        "Cedric Yarbrough",
-        "Leslie Bibb"
-      ],
-      "rank": 7,
-      "id": "tt27403986",
-      "name": "Jurado Nº 2",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8GxazBs1iKffJHAdeyhD9jS1aOz.jpg",
-      "rating": 6.901,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
       "description": "Una extraña puerta aparece en el sótano de una tienda de muebles. Cuando el paciente de una terapeuta desaparece en una dimensión más allá de la realidad, ella deberá adentrarse en lo desconocido para intentar rescatarlo.",
       "genres": [
         "Terror",
@@ -275,11 +241,11 @@
         "Robert Bobroczkyi",
         "Ember Ambrose"
       ],
-      "rank": 8,
+      "rank": 7,
       "id": "tt26657236",
       "name": "Backrooms",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
-      "rating": 7,
+      "rating": 6.962,
       "year": 2026,
       "days": null,
       "trend": {
@@ -311,11 +277,11 @@
         "Hudson Meek",
         "Anne Gee Byrd"
       ],
-      "rank": 9,
+      "rank": 8,
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-      "rating": 6.902,
+      "rating": 6.895,
       "year": 2026,
       "days": null,
       "trend": {
@@ -325,34 +291,70 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
+      "description": "En un mundo postapocalíptico donde todo ha perdido su valor, los pocos supervivientes se guían por la ley del más fuerte. Sin aprecio por la vida, lo único que despierta un brutal interés es la gasolina, sinónimo de poder y objetivo de bandas armadas hasta los dientes y sin escrúpulos. En este contexto conoceremos la  historia de la arrebatadoramente despiadada, salvaje y joven Furiosa, quien cae en manos de una horda de motoristas y debe sobrevivir a muchas pruebas mientras reúne los medios para encontrar el camino de vuelta a casa. Precuela de 'Mad Max: Furia en la carretera' (2015).",
       "genres": [
-        "Aventura",
-        "Fantasía",
-        "Acción"
+        "Acción",
+        "Ciencia ficción",
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ua5EHfleb44L5hfHPs2BPqRAove.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/n8cEyo80daKMgkz89vfYo9PCJcs.png",
-      "runtime": "179 min",
+      "background": "https://image.tmdb.org/t/p/w1280/1sh2S5J7bTPu6LuOgS9gamkGs2J.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nhtoeOdgCKXPcHLtKQF7OREQOJu.png",
+      "runtime": "148 min",
       "director": [
-        "Peter Jackson"
+        "George Miller"
       ],
       "cast": [
-        "Elijah Wood",
-        "Ian McKellen",
-        "Viggo Mortensen",
-        "Sean Astin",
-        "Ian Holm",
-        "Liv Tyler",
-        "Christopher Lee",
-        "Sean Bean"
+        "Anya Taylor-Joy",
+        "Chris Hemsworth",
+        "Tom Burke",
+        "Alyla Browne",
+        "George Shevtsov",
+        "Lachy Hulme",
+        "John Howard",
+        "Angus Sampson"
+      ],
+      "rank": 9,
+      "id": "tt12037194",
+      "name": "Furiosa: De la saga Mad Max",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/tGHUlykWn9V2IIQ4ZaATIAq9VLB.jpg",
+      "rating": 7.435,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Las meticulosas habilidades de un talentoso afinador de pianos le llevan a descubrir una inesperada aptitud para abrir cajas fuertes, lo que pone su vida patas arriba.",
+      "genres": [
+        "Crimen",
+        "Romance",
+        "Música"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4JmGZIWUQfCGvxT1ueKeVz0707c.png",
+      "runtime": "109 min",
+      "director": [
+        "Daniel Roher"
+      ],
+      "cast": [
+        "Leo Woodall",
+        "Dustin Hoffman",
+        "ליאור רז",
+        "Havana Rose Liu",
+        "Tovah Feldshuh",
+        "Gil Cohen",
+        "Nissan Sakira",
+        "Alisen Richmond-Peck"
       ],
       "rank": 10,
-      "id": "tt0120737",
-      "name": "El señor de los anillos: La comunidad del anillo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
-      "rating": 8.454,
-      "year": 2001,
+      "id": "tt33296751",
+      "name": "Un talento único",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9cKbuFsddhNR6C8ZshNWqqVj3di.jpg",
+      "rating": 7.524,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -361,5 +363,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-29T17:42:13.284Z"
+  "rankingUpdatedAt": "2026-12-30T21:40:27.097Z"
 }
