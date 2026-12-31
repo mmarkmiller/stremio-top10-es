@@ -2,7 +2,7 @@
   "country": "spain",
   "key": "netflix",
   "list": "series",
-  "date": "202612302347",
+  "date": "202612312138",
   "entries": [
     {
       "artworkVersion": 4,
@@ -58,7 +58,7 @@
       "id": "tt8962124",
       "name": "Emily en París",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2xexlAAXCdRE9e3EG35oYlMHJq2.jpg",
-      "rating": 7.515,
+      "rating": 7.517,
       "year": 2020,
       "days": null,
       "trend": {
@@ -88,36 +88,8 @@
       "id": "tt23664162",
       "name": "Los crímenes de Åre",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
-      "rating": 6.645,
+      "rating": 6.6,
       "year": 2025,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
-      "director": [],
-      "cast": [
-        "Ivan Massagué",
-        "Mónica López",
-        "Miquel Fernández",
-        "Carlos Cuevas",
-        "Joana Vilapuig"
-      ],
-      "rank": 4,
-      "id": "tt38483587",
-      "name": "Génesis",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
-      "rating": 6.85,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -144,11 +116,11 @@
         "Giancarlo Esposito",
         "Benedetta Porcaroli"
       ],
-      "rank": 5,
+      "rank": 4,
       "id": "tt13210838",
       "name": "The Gentlemen: La serie",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ia3jqovfKDRlIwbXjiWY6mKUA18.jpg",
-      "rating": 7.877,
+      "rating": 7.876,
       "year": 2024,
       "days": null,
       "trend": {
@@ -158,85 +130,60 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Madeline Matlock se reincorpora a un prestigioso bufete de abogados, donde utiliza sus astutas tácticas para ganar casos y sacar a la luz irregularidades.",
+      "description": "Comedia animada que narra las aventuras de un científico loco Rick Sánchez, que regresa después de 20 años para vivir con su hija, su marido y sus hijos Morty y Summer.",
       "genres": [
-        "Drama",
-        "Crimen"
+        "Animación",
+        "Comedia",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/amYND1mIdCYEGVqKEH764W4HBtb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/c4xPGV0Q69BLgTHQLYrk5BWD2f1.png",
+      "background": "https://image.tmdb.org/t/p/w1280/uGy4DCmM33I7l86W7iCskNkvmLD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/wq3wqFLwwqnhG6DxmSji9ehLcx6.png",
       "director": [],
       "cast": [
-        "Kathy Bates"
+        "Chris Parnell",
+        "Spencer Grammer",
+        "Sarah Chalke",
+        "Ian Cardoni",
+        "Harry Belden"
+      ],
+      "rank": 5,
+      "id": "tt2861424",
+      "name": "Rick y Morty",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/arSWOHGl9uQvhDrWjgyl3aaypca.jpg",
+      "rating": 8.677,
+      "year": 2013,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Inspirado por las aventuras de Arsène Lupin, el ladrón de guante blanco Assane Diop se propone vengar la injusticia sufrida por su padre a manos de una familia rica.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/aY7zv2pfk9H0QxaaL3PBjvalbKQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/o01qTKBWHyYmXDaszRoDoKyA4Is.png",
+      "director": [],
+      "cast": [
+        "Omar Sy",
+        "Ludivine Sagnier",
+        "Antoine Gouy",
+        "Soufiane Guerrab",
+        "Shirine Boutella",
+        "Théo Christine",
+        "Laïka Blanc-Francard"
       ],
       "rank": 6,
-      "id": "tt26591147",
-      "name": "Matlock",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nW0CEfL1u6JwTQ2wyEZbgMiClZl.jpg",
-      "rating": 6.8,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cuando asesinan a su amante, una espía que lleva una doble vida como la esposa de un político acude a un viejo amigo para descubrir la verdad y vengarse.",
-      "genres": [
-        "Action & Adventure",
-        "Drama",
-        "Misterio",
-        "Crimen"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/hP5pMJfxbY9p72LgEY6j9qGidtE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/72KLqnmblntpDJ0GvvNiIzFgTD2.png",
-      "director": [],
-      "cast": [
-        "Keira Knightley",
-        "Ben Whishaw",
-        "Sarah Lancashire",
-        "Andrew Buchan",
-        "Ella Lily Hyland"
-      ],
-      "rank": 7,
-      "id": "tt27995113",
-      "name": "Palomas negras",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
-      "rating": 7.1,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Samantha y Jay se olvidan de la precaución cuando convierten su finca recién heredada en un alojamiento y desayuno. Llámalo planes extraviados. El lugar no solo se está desmoronando, sino que también está habitado por espíritus de residentes anteriores, a quienes solo Samantha puede ver y escuchar.",
-      "genres": [
-        "Comedia",
-        "Sci-Fi & Fantasy"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eUnYLiU9Nzy1116hiBRFvoy0ATf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9FpgF3S5QrbQWMGMHQZAVPVUC2I.png",
-      "director": [],
-      "cast": [
-        "Rose McIver",
-        "Utkarsh Ambudkar",
-        "Brandon Scott Jones",
-        "Danielle Pinnock",
-        "Richie Moriarty",
-        "Asher Grodman",
-        "Rebecca Wisocky",
-        "Sheila Carrasco"
-      ],
-      "rank": 8,
-      "id": "tt11379026",
-      "name": "Fantasmas (US)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kFiJUxYDuFzvnVoWuTcapGgSJ0y.jpg",
-      "rating": 8.119,
+      "id": "tt2531336",
+      "name": "Lupin",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/gZ2ocZUwqVetPz9AvVVhzrFrpPA.jpg",
+      "rating": 7.679,
       "year": 2021,
       "days": null,
       "trend": {
@@ -246,31 +193,26 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece.",
+      "description": "Génesis narra cómo el restaurante El Bulli, de los hermanos Adrià, pasó de ser un establecimiento discreto de la Costa Brava a convertirse en el mejor del mundo, situando la cocina catalana en el centro del mapa gastronómico global. Una historia que se centra en la revolución gastronómica sucedida en Cataluña y liderada por Ferran Adrià, en la obsesión por la cocina y el estallido del talento existente por parte de cocineros y cocineras catalanes.",
       "genres": [
-        "Action & Adventure",
-        "Comedia",
-        "Animación"
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/4Mt7WHox67uJ1yErwTBFcV8KWgG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9gpPRqhgPzxdhvgixODD8ox2JkS.png",
+      "background": "https://image.tmdb.org/t/p/w1280/ethh0YQo1eqQckP5EIWpK3xr5Wk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8EkD0JunqF4yTfiYHIffxalns5G.png",
       "director": [],
       "cast": [
-        "Mayumi Tanaka",
-        "Kazuya Nakai",
-        "Akemi Okamura",
-        "Kappei Yamaguchi",
-        "Hiroaki Hirata",
-        "Ikue Otani",
-        "Yuriko Yamaguchi",
-        "Kazuki Yao"
+        "Ivan Massagué",
+        "Mónica López",
+        "Miquel Fernández",
+        "Carlos Cuevas",
+        "Joana Vilapuig"
       ],
-      "rank": 9,
-      "id": "tt0388629",
-      "name": "One Piece",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/revXibqFO4JrwmLe34MKth1GVrd.jpg",
-      "rating": 8.752,
-      "year": 1999,
+      "rank": 7,
+      "id": "tt38483587",
+      "name": "Génesis",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/sy5GdXcDhcRA7cL8GMIqKSvFxqB.jpg",
+      "rating": 6.85,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -279,32 +221,87 @@
     },
     {
       "artworkVersion": 4,
-      "description": "En el año 1937, las tropas japonesas han entrado en China, esto provocó una oleada de patriotismo. El novato agente Rouge sigue el desarrollo de Lan Yan Zhi durante su exposición a las dificultades.",
+      "description": "Tras conocer al secretario de Defensa, una heroica oficial de la Marina destapa un rastro de secretos que podrían vincularlo a una amenaza mundial.",
       "genres": [
-        "Action & Adventure",
+        "War & Politics",
         "Drama",
-        "War & Politics"
+        "Crimen"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/dC2TfFvwZnqUbwefk8K7X5ZuWFi.jpg",
-      "director": [
-        "Yi Jun"
-      ],
+      "background": "https://image.tmdb.org/t/p/w1280/abMj0IapWQkwcmIEN8EVAZkqNYJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sPehxroMGCSpcaGJbMgZCe7uCrA.png",
+      "director": [],
       "cast": [
-        "赵丽颖",
-        "陆毅",
-        "陶昕然",
-        "袁文康",
-        "Ye Feng",
-        "Ma Cancan",
-        "Ma Xi Mi",
-        "Wang Zichen"
+        "Gugu Mbatha-Raw",
+        "Richard Madden",
+        "J. D. Pardo",
+        "Marcia Gay Harden"
+      ],
+      "rank": 8,
+      "id": "tt37433759",
+      "name": "Trinity",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "rating": 6.016,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una decisión tomada en China en los años 60 trasciende el tiempo y el espacio, obligando a unos científicos a afrontar la peor amenaza para la humanidad en el presente.",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Misterio",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kSh5AfkJ38UqjbUvFrPQlvKNU0v.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8qVlsEzmZcw7TsSOKy9r9Kt9reS.png",
+      "director": [],
+      "cast": [
+        "Jovan Adepo",
+        "Rosalind Chao",
+        "Liam Cunningham",
+        "Eiza González",
+        "Jess Hong",
+        "Marlo Kelly",
+        "Alex Sharp",
+        "Sea Shimooka"
+      ],
+      "rank": 9,
+      "id": "tt13016388",
+      "name": "El problema de los 3 cuerpos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6Dc9mMl083cVpNknWzALCw7JYPH.jpg",
+      "rating": 7.501,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "A comienzos del siglo XX, una mujer de espíritu independiente separa a dos hermanos y desencadena una historia que marcará a dos generaciones.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kJgMYKXKreT6Lg0yWMhT7PfMqXA.png",
+      "director": [],
+      "cast": [
+        "Florence Pugh",
+        "Christopher Abbott",
+        "Mike Faist",
+        "Joseph Zada"
       ],
       "rank": 10,
-      "id": "tt6273102",
-      "name": "El agente novato Rouge",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/agiOI14740y3FCgUrtX5wmWxzJ3.jpg",
-      "rating": 5.6,
-      "year": 2016,
+      "id": "tt21097264",
+      "name": "Al este del Edén",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pPVwSNnIHiSmNzGUHMPGLRqMxW0.jpg",
+      "rating": 7.7,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -313,5 +310,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-30T21:40:27.097Z"
+  "rankingUpdatedAt": "2026-12-31T17:44:15.91Z"
 }

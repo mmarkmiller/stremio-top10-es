@@ -2,36 +2,8 @@
   "country": "spain",
   "key": "prime",
   "list": "series",
-  "date": "202612302347",
+  "date": "202612312138",
   "entries": [
-    {
-      "artworkVersion": 4,
-      "description": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xrnSOdILRxW10kORaO0ynlEV4mm.png",
-      "director": [],
-      "cast": [
-        "Michelle Yeoh",
-        "Hunter Schafer",
-        "Dimitri Abold",
-        "Lewis Gribben"
-      ],
-      "rank": 1,
-      "id": "tt18224594",
-      "name": "Blade Runner 2099",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "rating": 6.582,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
     {
       "artworkVersion": 4,
       "description": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
@@ -52,12 +24,40 @@
         "Tyroe Muhafidin",
         "Daniel Weyman"
       ],
-      "rank": 2,
+      "rank": 1,
       "id": "tt7631058",
       "name": "El Señor de los Anillos: Los Anillos de Poder",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-      "rating": 7.221,
+      "rating": 7.22,
       "year": 2022,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xrnSOdILRxW10kORaO0ynlEV4mm.png",
+      "director": [],
+      "cast": [
+        "Michelle Yeoh",
+        "Hunter Schafer",
+        "Dimitri Abold",
+        "Lewis Gribben"
+      ],
+      "rank": 2,
+      "id": "tt18224594",
+      "name": "Blade Runner 2099",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "rating": 6.567,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -87,8 +87,66 @@
       "id": "tt5622316",
       "name": "The Chosen (Los elegidos)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
-      "rating": 8.9,
+      "rating": 8.874,
       "year": 2019,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Frank Reagan es el jefe del Departamento de Policía de Nueva York. El duro oficial dirige el cuerpo tan diplomáticamente como a su familia, una saga de policías marcada por la trágica pérdida del hijo mayor.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/goDtZCB5pFIuuSfYDvApe6iXTID.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ue2y61cR9NTlOdoD2oyCAFShVVF.png",
+      "director": [],
+      "cast": [
+        "Tom Selleck",
+        "Donnie Wahlberg",
+        "Bridget Moynahan",
+        "Will Estes",
+        "Len Cariou",
+        "Gregory Jbara",
+        "Abigail Hawk"
+      ],
+      "rank": 4,
+      "id": "tt1595859",
+      "name": "Familia de policías",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/c82lWgp2JDSoFjYhpbeS2TrOQtD.jpg",
+      "rating": 7.788,
+      "year": 2010,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El excéntrico Siegfried Farnon decide contratar al recién licenciado James Herriot como ayudante en su consulta veterinaria en Skaldale House, Darrowby, un pueblo ubicado en los valles de Yorkshire. Junto a ellos, encontramos a Tristan, el hermano pequeño de Siegfried; la adorable Helen, hija de un granjero de la zona; y la Sra. Hall, ama de llaves de la mansión. Recuerda sus nombres, porque te vas a enamorar de todos ellos.",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/jDBtipccngWA9UcSKoTMnMFz3PA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/q9xT37Z478pzKaOgwgy5hHe2Lqo.png",
+      "director": [],
+      "cast": [
+        "Nicholas Ralph",
+        "Samuel West",
+        "Anna Madeley"
+      ],
+      "rank": 5,
+      "id": "tt10590066",
+      "name": "Todas las criaturas grandes y pequeñas",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4OiygU4o0PAbUfVJlkj6qzsBN4L.jpg",
+      "rating": 8.128,
+      "year": 2020,
       "days": null,
       "trend": {
         "dir": "same",
@@ -110,11 +168,42 @@
         "Sonja Weißer",
         "Fedja van Huêt"
       ],
-      "rank": 4,
+      "rank": 6,
       "id": "tt27792190",
       "name": "Maxton Hall: Un mundo entre nosotros",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
       "rating": 8.3,
+      "year": 2024,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!",
+      "genres": [
+        "Reality"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xyg5Hv0H9B35jMIq3qk8RMx0q31.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4RmqA4r5EFzcBu6HdQb9HkgU0v6.png",
+      "director": [],
+      "cast": [
+        "Jimmy Donaldson",
+        "Chandler Hallow",
+        "Karl Jacobs",
+        "Nolan Hansen",
+        "Tareq Salameh",
+        "Mack Hopkins",
+        "Sean Klitzner",
+        "Jeffrey Randall Allen"
+      ],
+      "rank": 7,
+      "id": "tt31812476",
+      "name": "Beast Games",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1t8GJTiZXYUXfEvLlHRXrCUuuUc.jpg",
+      "rating": 7.3,
       "year": 2024,
       "days": null,
       "trend": {
@@ -141,7 +230,7 @@
         "Macarena Gómez",
         "Nacho Guerreros"
       ],
-      "rank": 5,
+      "rank": 8,
       "id": "tt0922037",
       "name": "La que se avecina",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/8LNRt280FXjHfAI2y3WxHuQ6iYx.jpg",
@@ -155,154 +244,61 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El excéntrico Siegfried Farnon decide contratar al recién licenciado James Herriot como ayudante en su consulta veterinaria en Skaldale House, Darrowby, un pueblo ubicado en los valles de Yorkshire. Junto a ellos, encontramos a Tristan, el hermano pequeño de Siegfried; la adorable Helen, hija de un granjero de la zona; y la Sra. Hall, ama de llaves de la mansión. Recuerda sus nombres, porque te vas a enamorar de todos ellos.",
+      "description": "Tras un siglo de aparente paz, un titán colosal rompe las murallas que protegían a la humanidad, desatando una nueva masacre. Eren Jaeger y el Cuerpo de Exploradores lucharán para recuperar su mundo y enfrentar la amenaza titán.",
       "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/jDBtipccngWA9UcSKoTMnMFz3PA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/q9xT37Z478pzKaOgwgy5hHe2Lqo.png",
-      "director": [],
-      "cast": [
-        "Nicholas Ralph",
-        "Samuel West",
-        "Anna Madeley"
-      ],
-      "rank": 6,
-      "id": "tt10590066",
-      "name": "Todas las criaturas grandes y pequeñas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4OiygU4o0PAbUfVJlkj6qzsBN4L.jpg",
-      "rating": 8.128,
-      "year": 2020,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El comandante James Reece quiere venganza, mientras investiga las misteriosas fuerzas que hay tras la muerte de todo su pelotón. Ya lejos de la estructura jerárquica del ejército, Reece aplica las lecciones que aprendió durante casi dos décadas de guerra para cazar a los responsables.",
-      "genres": [
-        "Action & Adventure",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/eqLwFXX0R7U0crdgQcj0Rxjb9uc.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pRDKGS4LEQChq08GXneiJkuG2O5.png",
-      "director": [],
-      "cast": [
-        "Chris Pratt",
-        "Constance Wu",
-        "Tom Hopper",
-        "Dar Salim",
-        "Ольга Куриленко",
-        "Yul Vazquez",
-        "Costa Ronin",
-        "Jeremy Bobb"
-      ],
-      "rank": 7,
-      "id": "tt11743610",
-      "name": "LA LISTA FINAL",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mrdpavkKMA5tySLaYk1UplTvQQp.jpg",
-      "rating": 7.984,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En 1998, en Valladolid, Nines, un ama de casa de una familia conservadora, se hace cargo del negocio familiar (el videoclub Dorothy) después de que su marido caiga en coma tras sufrir un atropello. Con la ayuda de la curtida dependiente Chon y del cinéfilo asexual Agus, logra reconducir el negocio en declive hacia un videoclub de cine X.",
-      "genres": [
-        "Comedia"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/tCFk0d9zCyulQwpmFAGTHRfMG7a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pLkp02Hmoxd69UO7p20G8oVYYXr.png",
-      "director": [],
-      "cast": [
-        "Malena Alterio",
-        "Álvaro Mel",
-        "Celia Morán",
-        "Aina Picarolo",
-        "Chani Martín",
-        "David Castillo",
-        "Celia de Molina",
-        "Albert Baró"
-      ],
-      "rank": 8,
-      "id": "tt32974250",
-      "name": "Cochinas",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/mwHiEXTdby9chLpuNrWGSUt8C8p.jpg",
-      "rating": 7,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Lucy se despierta todas las noches con visiones aterradoras exactamente a las 3:33 am: la hora del diablo. Cuando el nombre de Lucy se relaciona inexplicablemente con una serie de brutales asesinatos en el área, las respuestas que la han eludido todos estos años finalmente se enfocarán.",
-      "genres": [
-        "Misterio",
-        "Crimen",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/31XWoLd3AHW6MLy9i2DSbFZOPuH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6lpHkRGwOjCSyK3P7RvT1djtOhI.png",
-      "director": [],
-      "cast": [
-        "Jessica Raine",
-        "Peter Capaldi",
-        "Nikesh Patel",
-        "Phil Dunster",
-        "Benjamin Chivers",
-        "Talia Walker Bassols",
-        "Rhiannon Harper-Rafferty"
-      ],
-      "rank": 9,
-      "id": "tt14379784",
-      "name": "La hora del diablo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dlpWn4myksmqq5wolzHmdlKgUjI.jpg",
-      "rating": 7.2,
-      "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "En 1258, ante la inminente derrota tras casi 30 años de guerra contra los mongoles, el emperador de Goryeo ordena recuperar la Joya Sagrada de Avalokitesvara. Una unidad de élite parte en busca de esta última esperanza, atravesando tierras desoladas mientras elude a las fuerzas mongolas. Al llegar al continente, se encuentran un Goryeo devastado y pronto los persigue la unidad mongola más letal.",
-      "genres": [
-        "Drama",
+        "Animación",
+        "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/18jssjUnqEb91SBuQmFZcAGj9kF.png",
-      "director": [
-        "정대윤"
-      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bLtSl4iFuA7EZ4FkwrczrDNqHrp.png",
+      "director": [],
       "cast": [
-        "Ahn Bo-hyun",
-        "Lee Sung-min",
-        "Claudia Kim",
-        "Ha Yoon-kyung",
-        "Yoon Kyun-sang",
-        "Bae Jung-nam",
-        "손우현",
-        "강말금"
+        "Yuki Kaji",
+        "Marina Inoue",
+        "Hiro Shimono",
+        "Natsuki Hanae",
+        "Ayane Sakura",
+        "Kisho Taniyama",
+        "Yui Ishikawa",
+        "Yoshimasa Hosoya"
+      ],
+      "rank": 9,
+      "id": "tt2560140",
+      "name": "Ataque a los Titanes",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yFPQ4JhhirnCVe2UIKGMYX7TOGZ.jpg",
+      "rating": 8.692,
+      "year": 2013,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cuando el exagente de la Policía Militar Jack Reacher es detenido por un asesinato que no ha cometido, se ve envuelto en una mortífera conspiración llena de policías corruptos, empresarios dudosos y políticos intrigantes. Armado solo con su ingenio, debe averiguar qué pasa en Margrave, Georgia. La primera temporada de Reacher se basa en Zona peligrosa, el superventas internacional de Lee Child.",
+      "genres": [
+        "Action & Adventure",
+        "Crimen"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/wrhLyiY7ksW0fQCqNpa52qiOAH8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2YkCVT6opPxKh2ogEqxVrCiFgsr.png",
+      "director": [],
+      "cast": [
+        "Alan Ritchson",
+        "Agnez Mo",
+        "Sydelle Noel",
+        "Anggun",
+        "Christopher Rodriguez Marquette",
+        "Kevin Corrigan"
       ],
       "rank": 10,
-      "id": "tt41939482",
-      "name": "Joya sagrada",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
-      "rating": 6.9,
-      "year": 2026,
+      "id": "tt9288030",
+      "name": "Reacher",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6iuVqg86hJPwTWAO1TDWKLxjgn4.jpg",
+      "rating": 8.121,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -311,5 +307,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-30T21:40:27.097Z"
+  "rankingUpdatedAt": "2026-12-31T17:44:15.91Z"
 }

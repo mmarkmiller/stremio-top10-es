@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "netflix",
   "list": "movie",
-  "date": "202612302347",
+  "date": "202612312138",
   "entries": [
     {
       "artworkVersion": 4,
@@ -32,7 +32,7 @@
       "id": "tt22084616",
       "name": "Spider-Man: Brand New Day",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-      "rating": 8.4,
+      "rating": 8.393,
       "year": 2026,
       "days": null,
       "trend": {
@@ -67,7 +67,7 @@
       "id": "tt36408401",
       "name": "Las nuevas desventuras de Cliff Booth",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bu9aPZIKEvMbdGnFvC3XCMsC7JJ.jpg",
-      "rating": 7.275,
+      "rating": 7.25,
       "year": 2026,
       "days": null,
       "trend": {
@@ -104,7 +104,7 @@
       "id": "tt18270542",
       "name": "Ray Gunn",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qSQsLCVSl3vRJhb3rOHr91eD8Z4.jpg",
-      "rating": 7.843,
+      "rating": 7.811,
       "year": 2026,
       "days": null,
       "trend": {
@@ -139,7 +139,7 @@
       "id": "tt37287335",
       "name": "Obsession",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
-      "rating": 8.128,
+      "rating": 8.1,
       "year": 2026,
       "days": null,
       "trend": {
@@ -175,7 +175,41 @@
       "id": "tt35511966",
       "name": "La bola negra",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
-      "rating": 7.797,
+      "rating": 7.788,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Un trabajador despedido y su esposa se cruzan con una documentalista y su pareja, y se enfrentan a sus deseos ocultos.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/kPbyLj2OyjojqvR1jfK1VvXzabg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pnhZXqn9ZCB1J89pPqZBpeQVIa6.png",
+      "runtime": "165 min",
+      "director": [
+        "Lee Chang-dong"
+      ],
+      "cast": [
+        "전도연",
+        "설경구",
+        "조인성",
+        "Cho Yeo-jeong",
+        "조유리",
+        "최민",
+        "정섶",
+        "강창권"
+      ],
+      "rank": 6,
+      "id": "tt37803364",
+      "name": "Un amor posible",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
+      "rating": 7.367,
       "year": 2026,
       "days": null,
       "trend": {
@@ -207,46 +241,12 @@
         "Julia Butters",
         "Austin Butler"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt7131622",
       "name": "Érase una vez en… Hollywood",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/vKSyaptSA7zZ9H8mSfaDnvyQl9k.jpg",
       "rating": 7.419,
       "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un trabajador despedido y su esposa se cruzan con una documentalista y su pareja, y se enfrentan a sus deseos ocultos.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kPbyLj2OyjojqvR1jfK1VvXzabg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pnhZXqn9ZCB1J89pPqZBpeQVIa6.png",
-      "runtime": "165 min",
-      "director": [
-        "Lee Chang-dong"
-      ],
-      "cast": [
-        "전도연",
-        "설경구",
-        "조인성",
-        "Cho Yeo-jeong",
-        "조유리",
-        "최민",
-        "정섶",
-        "강창권"
-      ],
-      "rank": 7,
-      "id": "tt37803364",
-      "name": "Un amor posible",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
-      "rating": 7.37,
-      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -326,33 +326,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Dos jóvenes empleados de una compañía de seguros, Larry y Richard, se van a la costa a pasar tranquilamente el primer lunes de septiembre, el Día del Trabajo. Larry y Richard se han comportado como empleados modélicos, y han descubierto un importante plan en el que se pensaba realizar un importante desfalco en la empresa donde trabajan. El director de la compañía, Bernie Lomax, les recompensa invitándoles a una casa que posee en Hampton, una zona muy lujosa de la costa de Long Island. Bernie sería el anfitrión ideal... si no fuera por un pequeño detalle: está muerto.",
+      "description": "Ambientada en un pueblo costero de Florida, Gifted cuenta la historia de Frank Adler, un hombre soltero que cría a su sobrina Mary tras el fallecimiento de su madre. La niña tiene una gran habilidad para las matemáticas y su abuela Evelyn lo sabe bien. Mientras que su tío intenta que la vida de la pequeña sea lo más normal posible y que disfrute de su infancia, Evelyn tiene otros planes para ella. Como consecuencia, Frank se verá obligado a luchar desesperadamente por su custodia.",
       "genres": [
-        "Comedia",
-        "Crimen"
+        "Drama",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/xbGROemZqyVYrIlMOHKqmV2qmG0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ke8luS62c2Kxe9BeixbsxBos5dQ.png",
-      "runtime": "98 min",
+      "background": "https://image.tmdb.org/t/p/w1280/dkfY3oWQUqKwPSYVRmeZCBG6Z8j.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hp45qkyQarPjkgueiLXSTH0jT6m.png",
+      "runtime": "101 min",
       "director": [
-        "Ted Kotcheff"
+        "Marc Webb"
       ],
       "cast": [
-        "Andrew McCarthy",
-        "Jonathan Silverman",
-        "Catherine Mary Stewart",
-        "Terry Kiser",
-        "Don Calfa",
-        "Catherine Parks",
-        "Eloise DeJoria",
-        "Gregory Salata"
+        "Chris Evans",
+        "Mckenna Grace",
+        "Lindsay Duncan",
+        "Jenny Slate",
+        "Octavia Spencer",
+        "Glenn Plummer",
+        "John Finn",
+        "Kelly Collins Lintz"
       ],
       "rank": 10,
-      "id": "tt0098627",
-      "name": "Este muerto está muy vivo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wfUzRJTHGhVPeIdH9IDvJABZoc3.jpg",
-      "rating": 6.426,
-      "year": 1989,
+      "id": "tt4481414",
+      "name": "Un don excepcional",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wVPGBiFx8y20tac8ayS2HANZ9aB.jpg",
+      "rating": 7.976,
+      "year": 2017,
       "days": null,
       "trend": {
         "dir": "same",
@@ -361,5 +361,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-30T21:40:27.097Z"
+  "rankingUpdatedAt": "2026-12-31T17:44:15.91Z"
 }
