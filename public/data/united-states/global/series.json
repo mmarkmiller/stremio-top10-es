@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "global",
   "list": "series",
-  "date": "202612312138",
+  "date": "202701012152",
   "entries": [
     {
       "artworkVersion": 4,
@@ -28,7 +28,52 @@
       "id": "tt13918446",
       "name": "Harry Potter",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lD5kxwP2FjtHxYnEAGkVbCaUFkd.jpg",
-      "rating": 7.91,
+      "rating": 7.861,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Estudio crítico de la historia del cine basado en el libro homónimo. Comparada a las \"Histoire(s) du Cinema\" de Jean Luc Godard, Cousins aborda visualmente la historia del cine desde su creación hasta nuestros días a través de 15 episodios y cientos de fragmentos cinematográficos desde la creación del cine hasta el último \"blockbuster\" norteamericano. En ellos encontramos decenas de entrevistas con los principales maestros de nuestro tiempo. Un documental producido por Film 4 para Gran Bretaña. Ha sido emitido con éxito en Reino Unido a través de Channel 4, y fue estrenado íntegro en el Festival de Toronto, además de haber sido proyectado en el MoMA de Nueva York.",
+      "genres": [
+        "Documental"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5ZV8kYvo5LfFmTtNGI3wJ2W6lGC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/u8avJh5ruTRzkYTDgrcajVbVoFh.png",
+      "director": [
+        "Mark Cousins"
+      ],
+      "cast": [
+        "Mark Cousins",
+        "Mario Cordova"
+      ],
+      "rank": 2,
+      "id": "tt2044056",
+      "name": "La historia del cine: una odisea",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aRwDa2xEgbFVH3KGWT5tj07icV5.jpg",
+      "rating": 7.712,
+      "year": 2011,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Adrián lleva cinco años levantando una empresa con Clara y Siena, sus amigas de la infancia. Pero cuando Julián, el nuevo asistente, se atribuye sus logros y lo difama con fotos falsas, ellas le creen a él. Hasta lo obligan a beber recién operado. Adrián vende sus acciones y se va. Mientras descubre en Viviana el amor y la confianza que tanto necesitaba, la empresa pierde clientes. Cuando Clara y Siena descubren la verdad, ¿será demasiado tarde para recuperarlo?",
+      "genres": [],
+      "director": [],
+      "cast": [],
+      "rank": 3,
+      "id": "tmdb:346031",
+      "name": "El día que lo perdimos",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/1JJoEXiuVTZESHTX31DUJ7jN04f.jpg",
+      "rating": null,
       "year": 2026,
       "days": null,
       "trend": {
@@ -57,11 +102,11 @@
         "Pegah Ghafoori",
         "Simon Webster"
       ],
-      "rank": 2,
+      "rank": 4,
       "id": "tt9813792",
       "name": "From",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "rating": 8.5,
+      "rating": 8.478,
       "year": 2022,
       "days": null,
       "trend": {
@@ -71,25 +116,51 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Estudio crítico de la historia del cine basado en el libro homónimo. Comparada a las \"Histoire(s) du Cinema\" de Jean Luc Godard, Cousins aborda visualmente la historia del cine desde su creación hasta nuestros días a través de 15 episodios y cientos de fragmentos cinematográficos desde la creación del cine hasta el último \"blockbuster\" norteamericano. En ellos encontramos decenas de entrevistas con los principales maestros de nuestro tiempo. Un documental producido por Film 4 para Gran Bretaña. Ha sido emitido con éxito en Reino Unido a través de Channel 4, y fue estrenado íntegro en el Festival de Toronto, además de haber sido proyectado en el MoMA de Nueva York.",
+      "description": "Sigue los acontecimientos de \"Orgullo y prejuicio\" desde el punto de vista de Mary Bennet, antes de que la historia parta para seguir a Mary en su viaje a Londres y al Distrito de los Lagos. La hermana olvidada de la gran familia Bennet vive una aventura romántica en la Inglaterra de la época de la Regencia.",
       "genres": [
-        "Documental"
+        "Drama",
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/5ZV8kYvo5LfFmTtNGI3wJ2W6lGC.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/u8avJh5ruTRzkYTDgrcajVbVoFh.png",
-      "director": [
-        "Mark Cousins"
-      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pDViyIzszABM1dxkWm8V39ZrjBG.png",
+      "director": [],
       "cast": [
-        "Mark Cousins",
-        "Mario Cordova"
+        "Ella Bruccoleri",
+        "Dónal Finn",
+        "Laurie Davidson"
       ],
-      "rank": 3,
-      "id": "tt2044056",
-      "name": "La historia del cine: una odisea",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/aRwDa2xEgbFVH3KGWT5tj07icV5.jpg",
-      "rating": 7.712,
-      "year": 2011,
+      "rank": 5,
+      "id": "tt37022512",
+      "name": "La Otra Hermana Bennet",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6ZLBXn4LoMaySsCrzxFwWUfHZlZ.jpg",
+      "rating": 8.3,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Serie de televisión especializada en el género de la ciencia-ficción. Fue creada por su narrador y anfitrión, Rod Serling, y cada episodio recrea un relato de fantasía, terror, suspense o ciencia ficción, a menudo rematado por un final sorprendente.",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Misterio",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fg5GcstgP9H8OCNS0MjOMp6MH8R.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4xJR8vKOczmaIYZ7BbWlEApqR0m.png",
+      "director": [],
+      "cast": [
+        "Rod Serling"
+      ],
+      "rank": 6,
+      "id": "tt0052520",
+      "name": "La dimensión desconocida",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hCkoDjeFF3G619EQ58vCkYoIPsB.jpg",
+      "rating": 8.518,
+      "year": 1959,
       "days": null,
       "trend": {
         "dir": "same",
@@ -112,42 +183,12 @@
         "Martin Short",
         "Selena Gómez"
       ],
-      "rank": 4,
+      "rank": 7,
       "id": "tt11691774",
       "name": "Solo asesinatos en el edificio",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/AaQuoyvGkAH9RpL3QWxLRswpoVl.jpg",
-      "rating": 8.388,
+      "rating": 8.387,
       "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oQdXUfGQPL0iobmtD4hUMvTQXEL.png",
-      "director": [],
-      "cast": [
-        "Owen Wilson",
-        "Peter Dager",
-        "Lilli Kay",
-        "Mariana Treviño",
-        "Timothy Olyphant",
-        "Marc Maron"
-      ],
-      "rank": 5,
-      "id": "tt31710249",
-      "name": "Sticks: Cracks del golf",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
-      "rating": 7.432,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -173,7 +214,7 @@
         "Yvonne Strahovski",
         "Zavior Phillips"
       ],
-      "rank": 6,
+      "rank": 8,
       "id": "tt15203646",
       "name": "Mono malo",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
@@ -187,25 +228,28 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Sigue los acontecimientos de \"Orgullo y prejuicio\" desde el punto de vista de Mary Bennet, antes de que la historia parta para seguir a Mary en su viaje a Londres y al Distrito de los Lagos. La hermana olvidada de la gran familia Bennet vive una aventura romántica en la Inglaterra de la época de la Regencia.",
+      "description": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
       "genres": [
-        "Drama",
-        "Comedia"
+        "Comedia",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pDViyIzszABM1dxkWm8V39ZrjBG.png",
+      "background": "https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oQdXUfGQPL0iobmtD4hUMvTQXEL.png",
       "director": [],
       "cast": [
-        "Ella Bruccoleri",
-        "Dónal Finn",
-        "Laurie Davidson"
+        "Owen Wilson",
+        "Peter Dager",
+        "Lilli Kay",
+        "Mariana Treviño",
+        "Timothy Olyphant",
+        "Marc Maron"
       ],
-      "rank": 7,
-      "id": "tt37022512",
-      "name": "La Otra Hermana Bennet",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6ZLBXn4LoMaySsCrzxFwWUfHZlZ.jpg",
-      "rating": 8.3,
-      "year": 2026,
+      "rank": 9,
+      "id": "tt31710249",
+      "name": "Sticks: Cracks del golf",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
+      "rating": 7.447,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -233,74 +277,12 @@
         "Poorna Jagannathan",
         "Landon Valentin"
       ],
-      "rank": 8,
+      "rank": 10,
       "id": "tt26598805",
       "name": "Nocturno",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
-      "rating": 7.516,
+      "rating": 7.529,
       "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
-      "genres": [
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/t9gfV0eM9nWqJ4vMey4CSYFiqmZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
-      "director": [],
-      "cast": [
-        "Melanie Lynskey",
-        "Tawny Cypress",
-        "Sophie Nélisse",
-        "Jasmin Savoy Brown",
-        "Sophie Thatcher",
-        "Sammi Hanratty",
-        "Warren Kole",
-        "Courtney Eaton"
-      ],
-      "rank": 9,
-      "id": "tt11041332",
-      "name": "Yellowjackets",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
-      "rating": 7.4,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Recién salido de la facultad de derecho, Rudy Baylor se enfrenta al magnate de los tribunales Leo Drummond y a su novia, Sarah. Rudy, junto con su jefe, Bruiser, y su desaliñado asistente legal, Deck, destapa dos conspiraciones relacionadas con la misteriosa muerte del hijo de su cliente.",
-      "genres": [
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/tA7z1jlb5iY3m3mDBM1FiMfQ6AO.png",
-      "director": [],
-      "cast": [
-        "Milo Callaghan",
-        "Lana Parrilla",
-        "Madison Iseman",
-        "P.J. Byrne",
-        "Merle Dandridge",
-        "Karen Bryson"
-      ],
-      "rank": 10,
-      "id": "tt6151526",
-      "name": "Legítima defensa",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
-      "rating": 7.8,
-      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -309,5 +291,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-31T17:44:15.91Z"
+  "rankingUpdatedAt": "2027-01-01T17:43:52.516Z"
 }

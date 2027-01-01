@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "hbo",
   "list": "series",
-  "date": "202612312138",
+  "date": "202701012152",
   "entries": [
     {
       "artworkVersion": 4,
@@ -28,7 +28,7 @@
       "id": "tt13918446",
       "name": "Harry Potter",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/lD5kxwP2FjtHxYnEAGkVbCaUFkd.jpg",
-      "rating": 7.91,
+      "rating": 7.861,
       "year": 2026,
       "days": null,
       "trend": {
@@ -59,7 +59,7 @@
       "id": "tt4406178",
       "name": "La edad dorada",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
-      "rating": 7.7,
+      "rating": 7.729,
       "year": 2022,
       "days": null,
       "trend": {
@@ -90,7 +90,7 @@
       "id": "tt31938062",
       "name": "The Pitt",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-      "rating": 8.71,
+      "rating": 8.7,
       "year": 2025,
       "days": null,
       "trend": {
@@ -119,8 +119,126 @@
       "id": "tt33270224",
       "name": "Cupertino",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/70AhJpOqU2oKyQF2paJA764CSje.jpg",
-      "rating": 5.8,
+      "rating": 5.818,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Las aventuras de seis jóvenes neoyorquinos unidos por una divertida amistad. Entre el amor, el trabajo y la familia, comparten sus alegrías y preocupaciones en el Central Perk, su café favorito.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yk1Xj2CdDYtRZfFIDWSvWIXU7WS.png",
+      "director": [],
+      "cast": [
+        "Jennifer Aniston",
+        "Courteney Cox",
+        "Lisa Kudrow",
+        "Matt LeBlanc",
+        "Matthew Perry",
+        "David Schwimmer"
+      ],
+      "rank": 5,
+      "id": "tt0108778",
+      "name": "Friends",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg",
+      "rating": 8.4,
+      "year": 1994,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Schitt's Creek es una comedia creada por el actor y comico Eugene Levy (American Pie Doce fuera de casa) que sigue los avatares de los Rose Una familia de ricos que pierde todo su dinero después de que su gerente de negocios sea condenado por fraude y ellos despojados de sus posesiones para pagar las deudas Lo único que les ha dejado el gobierno es una localidad llamada Schitt's Creek que el padre de familia Johnny Rose compro como una broma para su hijo No les queda otra que alojarse alli para empezar de cero rodeados de lo que consideran gente maleducada grosera y analfabeta presionados por un alcalde de lo mas extravagante Mientras intentan adaptarse a un entorno hostil y desconocido pronto se dan cuenta de que los verdaderos bichos raros del pueblo podrían ser ellos.",
+      "genres": [
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ftNmVV8LuNVmtB8mzoUTucozVKE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1VUHjXi1kaw58X2e53lWqSltjQ6.png",
+      "director": [],
+      "cast": [
+        "Eugene Levy",
+        "Catherine O'Hara",
+        "Dan Levy",
+        "Annie Murphy",
+        "Emily Hampshire",
+        "Chris Elliott",
+        "Jennifer Robertson",
+        "Noah Reid"
+      ],
+      "rank": 6,
+      "id": "tt3526078",
+      "name": "Schitt's Creek",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/iRfSzrPS5VYWQv7KVSEg2BZZL6C.jpg",
+      "rating": 7.809,
+      "year": 2015,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cormoran Strike es un veterano de guerra que se convierte en detective privado y trabaja en una pequeña oficina en la calle Denmark de Londres, a pesar de tener heridas psicológicas y físicas. La experiencia de Cormoran como investigador de la Sección de Investigación Especial es importante en la resolución de los casos que han eludido a la policía por algún tiempo. Contará con la ayuda de su asistente de confianza Robin Ellacott.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/fWhFqdQ4dTrz0pZRRx7hbYFyj1y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
+      "director": [],
+      "cast": [
+        "Tom Burke",
+        "Holliday Grainger"
+      ],
+      "rank": 7,
+      "id": "tt4276618",
+      "name": "Cormoran Strike (C.B. Strike)",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg",
+      "rating": 7.3,
+      "year": 2017,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "El drama trata de una de las agencias de publicidad más prestigiosas de Nueva York a principios de los años sesenta, y se enfoca en el misterioso pero talentoso Donald Draper.",
+      "genres": [
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/xK4mVHb3eI9fVdYogVEoVBaoIAv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yHQLEQ9LHqilyEK65yFIiWLiATp.png",
+      "director": [],
+      "cast": [
+        "Jon Hamm",
+        "Elisabeth Moss",
+        "Vincent Kartheiser",
+        "January Jones",
+        "Christina Hendricks",
+        "Aaron Staton",
+        "Rich Sommer",
+        "Kiernan Shipka"
+      ],
+      "rank": 8,
+      "id": "tt0804503",
+      "name": "Mad Men",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
+      "rating": 8.12,
+      "year": 2007,
       "days": null,
       "trend": {
         "dir": "same",
@@ -147,102 +265,12 @@
         "Frank Grillo",
         "Robert Patrick"
       ],
-      "rank": 5,
+      "rank": 9,
       "id": "tt13146488",
       "name": "El Pacificador",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/t7NakS7qZekeXSocv6jcyd5on7A.jpg",
       "rating": 8.174,
       "year": 2022,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Los supervivientes de una devastadora pandemia tratan de reconstruir sus vidas tras haber perdido todo lo que tenían.",
-      "genres": [
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/wJLDeUl7QT6Gs3YnIGQQ5K380r3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wS0xiX0835hiPY5JzDkJPIQkpM1.png",
-      "director": [],
-      "cast": [
-        "Mackenzie Davis",
-        "Himesh Patel",
-        "Matilda Lawler",
-        "David Wilmot",
-        "Nabhaan Rizwan",
-        "Daniel Zovatto",
-        "Philippine Velge",
-        "Lori Petty"
-      ],
-      "rank": 6,
-      "id": "tt10574236",
-      "name": "Estación Once",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/552rtld6iGDbYQtqZG9mLKNY1Az.jpg",
-      "rating": 7.048,
-      "year": 2021,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El drama trata de una de las agencias de publicidad más prestigiosas de Nueva York a principios de los años sesenta, y se enfoca en el misterioso pero talentoso Donald Draper.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xK4mVHb3eI9fVdYogVEoVBaoIAv.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yHQLEQ9LHqilyEK65yFIiWLiATp.png",
-      "director": [],
-      "cast": [
-        "Jon Hamm",
-        "Elisabeth Moss",
-        "Vincent Kartheiser",
-        "January Jones",
-        "Christina Hendricks",
-        "Aaron Staton",
-        "Rich Sommer",
-        "Kiernan Shipka"
-      ],
-      "rank": 7,
-      "id": "tt0804503",
-      "name": "Mad Men",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
-      "rating": 8.12,
-      "year": 2007,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cormoran Strike es un veterano de guerra que se convierte en detective privado y trabaja en una pequeña oficina en la calle Denmark de Londres, a pesar de tener heridas psicológicas y físicas. La experiencia de Cormoran como investigador de la Sección de Investigación Especial es importante en la resolución de los casos que han eludido a la policía por algún tiempo. Contará con la ayuda de su asistente de confianza Robin Ellacott.",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/fWhFqdQ4dTrz0pZRRx7hbYFyj1y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9ONcNmurvxOVLPijrxfWaacYIZQ.png",
-      "director": [],
-      "cast": [
-        "Tom Burke",
-        "Holliday Grainger"
-      ],
-      "rank": 8,
-      "id": "tt4276618",
-      "name": "Cormoran Strike (C.B. Strike)",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/wRpWm3d9tGVZc7YoptGBFDFIAB1.jpg",
-      "rating": 7.3,
-      "year": 2017,
       "days": null,
       "trend": {
         "dir": "same",
@@ -267,7 +295,7 @@
         "Janelle James",
         "William Stanford Davis"
       ],
-      "rank": 9,
+      "rank": 10,
       "id": "tt14218830",
       "name": "Colegio Abbott",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Wzg87NuYttqYqZKLbQMtQXKy6o.jpg",
@@ -278,40 +306,8 @@
         "dir": "same",
         "delta": null
       }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "The Wire (Bajo escucha) es una aclamada serie de televisión creada por David Simon que retrata de forma realista y cruda el narcotráfico, la policía y la sociedad de la ciudad de Baltimore.",
-      "genres": [
-        "Crimen",
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/oggnxmvofLtGQvXsO9bAFyCj3p6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/msw3zs6tZpARYKRbbNdL4gO8LRV.png",
-      "director": [],
-      "cast": [
-        "Dominic West",
-        "Lance Reddick",
-        "Sonja Sohn",
-        "Wendell Pierce",
-        "Michael Kenneth Williams",
-        "Deirdre Lovejoy",
-        "Andre Royo",
-        "John Doman"
-      ],
-      "rank": 10,
-      "id": "tt0306414",
-      "name": "Bajo escucha",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v5m7os416ER2a9dTE0M017KqRmZ.jpg",
-      "rating": 8.648,
-      "year": 2002,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-31T17:44:15.91Z"
+  "rankingUpdatedAt": "2027-01-01T17:43:52.516Z"
 }

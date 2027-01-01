@@ -2,8 +2,43 @@
   "country": "united-states",
   "key": "disney",
   "list": "movie",
-  "date": "202612312138",
+  "date": "202701012152",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "Faltan dos días para la llegada del año 2000 y las calles de Los Ángeles están abarrotadas de gente. Lenny, que ha sido expulsado de la Brigada Antivicio, se dedica a la captación de clientes para venderles unos clips que reproducen las vivencias de otras personas.",
+      "genres": [
+        "Ciencia ficción",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/zSFuvi6fIPT8CHpH1KMG25T2Iub.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ycwsvsEmBDuRUQRmQ1y1JMHz9rY.png",
+      "runtime": "145 min",
+      "director": [
+        "Kathryn Bigelow"
+      ],
+      "cast": [
+        "Ralph Fiennes",
+        "Angela Bassett",
+        "Juliette Lewis",
+        "Tom Sizemore",
+        "Michael Wincott",
+        "Vincent D'Onofrio",
+        "Glenn Plummer",
+        "Brigitte Bako"
+      ],
+      "rank": 1,
+      "id": "tt0114558",
+      "name": "Días extraños",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/5PrbWUAkjQOPWUMrkRpLOORIB1z.jpg",
+      "rating": 7.036,
+      "year": 1995,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
@@ -27,48 +62,12 @@
         "Angela Goethals",
         "Devin Ratray"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt0099785",
       "name": "Solo en casa",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
       "rating": 7.494,
       "year": 1990,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man.",
-      "genres": [
-        "Acción",
-        "Aventura",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/14QbnygCuTO0vl7CAFmPf1fgZfV.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iTssYtQcC9fk9AiENAgisXjUmJ5.png",
-      "runtime": "148 min",
-      "director": [
-        "Jon Watts"
-      ],
-      "cast": [
-        "Tom Holland",
-        "Andrew Garfield",
-        "Tobey Maguire",
-        "Zendaya",
-        "Benedict Cumberbatch",
-        "Jacob Batalon",
-        "Jon Favreau",
-        "Jamie Foxx"
-      ],
-      "rank": 2,
-      "id": "tt10872600",
-      "name": "Spider-Man: No Way Home",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/accAPImdjUwgNgocDNWXCGFEcvL.jpg",
-      "rating": 7.941,
-      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -113,36 +112,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "El clásico 'Cuento de Navidad' de Charles Dickens brilla con humor y fantasía en las manos de los siempre divertidos Teleñecos. Michael Caine da vida al avaro Mr. Scrooge, en una excelente interpretación que sin embargo no se caracteriza por su buen humor. La noche de navidad los fantasmas visitan a Scrooge y lo transportan a su pasado, presente y futuro, ofreciéndole un panorama muy poco alentador...",
+      "description": "Peter Parker es desenmascarado y por tanto no es capaz de separar su vida normal de los enormes riesgos que conlleva ser un súper héroe. Cuando pide ayuda a Doctor Strange, los riesgos pasan a ser aún más peligrosos, obligándole a descubrir lo que realmente significa ser Spider-Man.",
       "genres": [
-        "Música",
-        "Comedia",
-        "Familia",
-        "Fantasía",
-        "Drama"
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/gdAieWpwsDRTvJWeXivJHHoH5aa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/stHnESdmczdULSmcm7iCP99bFUO.png",
-      "runtime": "86 min",
+      "background": "https://image.tmdb.org/t/p/w1280/14QbnygCuTO0vl7CAFmPf1fgZfV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iTssYtQcC9fk9AiENAgisXjUmJ5.png",
+      "runtime": "148 min",
       "director": [
-        "Brian Henson"
+        "Jon Watts"
       ],
       "cast": [
-        "Michael Caine",
-        "Dave Goelz",
-        "Steve Whitmire",
-        "Jerry Nelson",
-        "Frank Oz",
-        "David Rudman",
-        "Don Austen",
-        "Jessica Fox"
+        "Tom Holland",
+        "Andrew Garfield",
+        "Tobey Maguire",
+        "Zendaya",
+        "Benedict Cumberbatch",
+        "Jacob Batalon",
+        "Jon Favreau",
+        "Jamie Foxx"
       ],
       "rank": 4,
-      "id": "tt0104940",
-      "name": "Los Teleñecos en Cuento de Navidad",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uhkXuYx2V8epfkoS9CzoPsFNAH.jpg",
-      "rating": 7.484,
-      "year": 1992,
+      "id": "tt10872600",
+      "name": "Spider-Man: No Way Home",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/accAPImdjUwgNgocDNWXCGFEcvL.jpg",
+      "rating": 7.941,
+      "year": 2021,
       "days": null,
       "trend": {
         "dir": "same",
@@ -151,34 +148,70 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Un grupo de supervillanos poco convencional es reclutado para hacer misiones para el gobierno: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de verse atrapados en una trampa mortal urdida por Valentina Allegra de Fontaine, estos marginados deben embarcarse en una peligrosa misión que les obligará a enfrentarse a los recovecos más oscuros de su pasado.",
+      "description": "Después de buscar fortuna durante cinco años, Westley retorna a su tierra para casarse con su amada, la bella Buttercup, a la que había jurado amor eterno. Sin embargo, para recuperarla habrá de enfrentarse a Vizzini y sus esbirros. Una vez derrotados éstos, tendrá que superar el peor de los obstáculos: el príncipe Humperdinck pretende desposar a la desdichada Buttercup, pese a que ella no lo ama, ya que sigue enamorada de Westley.",
       "genres": [
-        "Acción",
-        "Ciencia ficción",
+        "Fantasía",
+        "Comedia",
+        "Romance",
         "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4sUkCkcG4MPBEJLC7OAhRwKir2.png",
-      "runtime": "127 min",
+      "background": "https://image.tmdb.org/t/p/w1280/aQ2ZbNqIaecoQsryNe33UmDtms.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qXFpMxTlPJ7kztOPCAAiPOSjL1V.png",
+      "runtime": "98 min",
       "director": [
-        "Jake Schreier"
+        "Rob Reiner"
       ],
       "cast": [
-        "Florence Pugh",
-        "Sebastian Stan",
-        "Julia Louis-Dreyfus",
-        "Lewis Pullman",
-        "David Harbour",
-        "Wyatt Russell",
-        "Hannah John-Kamen",
-        "Ольга Куриленко"
+        "Cary Elwes",
+        "Robin Wright",
+        "Mandy Patinkin",
+        "Chris Sarandon",
+        "Christopher Guest",
+        "Wallace Shawn",
+        "André Roussimoff",
+        "Fred Savage"
       ],
       "rank": 5,
-      "id": "tt20969586",
-      "name": "Thunderbolts*",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yDWU8YyFkPnlVY627QXPvct8bz9.jpg",
-      "rating": 7.3,
-      "year": 2025,
+      "id": "tt0093779",
+      "name": "La princesa prometida",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/nHDpaLB6gMKyD8hMtSthtV7yPt9.jpg",
+      "rating": 7.712,
+      "year": 1987,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Lucy es una joven taquillera del metro con poca suerte en el amor. Su sueño es salir con Peter, un guapo ejecutivo que todos los días coge el metro sin fijarse en ella. Un día Peter tiene un accidente en el metro y, aunque Lucy le salva la vida, queda en estado de coma. Cuando va a visitarlo al hospital, y los familiares de Peter creen que ella es su prometida, Lucy no se atreve a decirles la verdad. La situación se complica porque Jack, el hermano de Peter, empieza a sospechar que Lucy no es la novia de su hermano.",
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/tIckkIsb5aDvu4W9kQ19Yfxc7Ow.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/m4fZuAElOuo6LaRP2LwdmjEsEE.png",
+      "runtime": "100 min",
+      "director": [
+        "Jon Turteltaub"
+      ],
+      "cast": [
+        "Sandra Bullock",
+        "Bill Pullman",
+        "Peter Gallagher",
+        "Peter Boyle",
+        "Jack Warden",
+        "Glynis Johns",
+        "Micole Mercurio",
+        "Jason Bernard"
+      ],
+      "rank": 6,
+      "id": "tt0114924",
+      "name": "Mientras dormías",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/uBKNw0PPwJJi2gMP526UDeNELg.jpg",
+      "rating": 7.052,
+      "year": 1995,
       "days": null,
       "trend": {
         "dir": "same",
@@ -209,11 +242,11 @@
         "Tim Curry",
         "Devin Ratray"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt0104431",
       "name": "Solo en casa 2: Perdido en Nueva York",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
-      "rating": 6.818,
+      "rating": 6.819,
       "year": 1992,
       "days": null,
       "trend": {
@@ -223,34 +256,73 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Los juguetes de Bonnie se enfrentan a otra amenaza cuando la niña recibe una tableta llamada Lilypad, la cual absorbe toda su atención y pone en peligro el juego tradicional. Todos deben unirse para competir contra la tecnología y recuperar su lugar.",
+      "description": "El clásico 'Cuento de Navidad' de Charles Dickens brilla con humor y fantasía en las manos de los siempre divertidos Teleñecos. Michael Caine da vida al avaro Mr. Scrooge, en una excelente interpretación que sin embargo no se caracteriza por su buen humor. La noche de navidad los fantasmas visitan a Scrooge y lo transportan a su pasado, presente y futuro, ofreciéndole un panorama muy poco alentador...",
       "genres": [
-        "Animación",
-        "Familia",
+        "Música",
         "Comedia",
-        "Aventura"
+        "Familia",
+        "Fantasía",
+        "Drama"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/coyHrYHD2xHhDoYD6o4uwoJ2o7b.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/dpQ5yGNLRjEPh0mpX5iEYjqGEIJ.png",
-      "runtime": "102 min",
+      "background": "https://image.tmdb.org/t/p/w1280/gdAieWpwsDRTvJWeXivJHHoH5aa.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/stHnESdmczdULSmcm7iCP99bFUO.png",
+      "runtime": "86 min",
       "director": [
-        "Andrew Stanton"
+        "Brian Henson"
       ],
       "cast": [
-        "Joan Cusack",
-        "Tom Hanks",
-        "Tim Allen",
-        "Conan O'Brien",
-        "Scarlett Spears",
-        "Greta Lee",
-        "Shelby Rabara",
-        "Mykal-Michelle Harris"
+        "Michael Caine",
+        "Dave Goelz",
+        "Steve Whitmire",
+        "Jerry Nelson",
+        "Frank Oz",
+        "David Rudman",
+        "Don Austen",
+        "Jessica Fox"
       ],
-      "rank": 7,
-      "id": "tt29355505",
-      "name": "Toy Story 5",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/pTjZfbFVWUIwUM5OzX3LVh84ejU.jpg",
-      "rating": 8.177,
+      "rank": 8,
+      "id": "tt0104940",
+      "name": "Los Teleñecos en Cuento de Navidad",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uhkXuYx2V8epfkoS9CzoPsFNAH.jpg",
+      "rating": 7.479,
+      "year": 1992,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una amante de los animales aprovecha la oportunidad de utilizar una tecnología que coloca su conciencia en un castor robótico, descubriendo misterios dentro del mundo animal que van más allá de lo que podría haber imaginado.",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Comedia",
+        "Familia",
+        "Ciencia ficción"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/2RrLuIfIzGWWIH8IAEo6o0IYHmx.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gsD5xIliP0YFfjXETFInVvNuIVL.png",
+      "runtime": "104 min",
+      "director": [
+        "Daniel Chong"
+      ],
+      "cast": [
+        "Piper Curda",
+        "Bobby Moynihan",
+        "Jon Hamm",
+        "Kathy Najimy",
+        "Dave Franco",
+        "Eduardo Franco",
+        "Aparna Nancherla",
+        "Tom Law"
+      ],
+      "rank": 9,
+      "id": "tt26443616",
+      "name": "Hoppers",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/hJRMZZv1WUKWMYQ73VB8hdFq8tq.jpg",
+      "rating": 8.081,
       "year": 2026,
       "days": null,
       "trend": {
@@ -260,109 +332,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Stanley Yelnats (palíndromo) es un joven que va a parar a un campo de trabajo juvenil por un delito que no ha cometido. La guardiana del campo obliga a los chicos a cavar grandes hoyos en un lago seco. Alega que, aunque esa actividad parezca inútil, contribuye a forjar el carácter; en realidad lo que ocurre es que está buscando un legendario tesoro.",
-      "genres": [
-        "Aventura",
-        "Drama",
-        "Western"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/xwWu52tKrm6uCqRl4Yfy7iYIV9B.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/esCROSsxoSEdPUurVvBlk0ieyWR.png",
-      "runtime": "117 min",
-      "director": [
-        "Andrew Davis"
-      ],
-      "cast": [
-        "Shia LaBeouf",
-        "Sigourney Weaver",
-        "Jon Voight",
-        "Patricia Arquette",
-        "Tim Blake Nelson",
-        "Dulé Hill",
-        "Henry Winkler",
-        "Nathan Davis"
-      ],
-      "rank": 8,
-      "id": "tt0311289",
-      "name": "La maldición de los hoyos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/Ou4nPomqTN9VythZ8MzhXzk5OW.jpg",
-      "rating": 6.9,
-      "year": 2003,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Un apático Wade Wilson se afana en la vida civil tras dejar atrás sus días como Deadpool, un mercenario moralmente flexible. Pero cuando su mundo natal se enfrenta a una amenaza existencial, Wade debe volver a vestirse a regañadientes con un Lobezno aún más reacio a ayudar.",
+      "description": "Un grupo de supervillanos poco convencional es reclutado para hacer misiones para el gobierno: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de verse atrapados en una trampa mortal urdida por Valentina Allegra de Fontaine, estos marginados deben embarcarse en una peligrosa misión que les obligará a enfrentarse a los recovecos más oscuros de su pasado.",
       "genres": [
         "Acción",
-        "Comedia",
-        "Ciencia ficción"
+        "Ciencia ficción",
+        "Aventura"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/dvBCdCohwWbsP5qAaglOXagDMtk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9mAPpTbG0GinS9WaBFTW8llRqo7.png",
-      "runtime": "128 min",
+      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4sUkCkcG4MPBEJLC7OAhRwKir2.png",
+      "runtime": "127 min",
       "director": [
-        "Shawn Levy"
+        "Jake Schreier"
       ],
       "cast": [
-        "Ryan Reynolds",
-        "Hugh Jackman",
-        "Emma Corrin",
-        "Matthew Macfadyen",
-        "Dafne Keen",
-        "Jon Favreau",
-        "Morena Baccarin",
-        "Rob Delaney"
-      ],
-      "rank": 9,
-      "id": "tt6263850",
-      "name": "Deadpool y Lobezno",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9TFSqghEHrlBMRR63yTx80Orxva.jpg",
-      "rating": 7.576,
-      "year": 2024,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Miles Morales regresa en una nueva aventura a través del Multiverso, donde volverá a encontrarse con Gwen Stacy y conocerá a un extraordinario equipo formado por diferentes versiones de Spider-Man. Juntos deberán enfrentarse a una poderosa amenaza que pone en peligro todas las realidades. Sin embargo, las diferencias sobre cómo afrontar el peligro llevarán a Miles a cuestionar las decisiones de sus compañeros y a tomar su propio camino. Ante la difícil elección de proteger el Multiverso o salvar a las personas que más quiere, el joven héroe tendrá que demostrar su valentía y descubrir qué significa realmente ser Spider-Man.",
-      "genres": [
-        "Animación",
-        "Acción",
-        "Aventura",
-        "Ciencia ficción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/4HodYYKEIsGOdinkGi2Ucz6X9i0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bJUykqWBzpE7qYfmPsdMAKNa3Ap.png",
-      "runtime": "140 min",
-      "director": [
-        "Justin K. Thompson",
-        "Kemp Powers",
-        "Joaquim Dos Santos"
-      ],
-      "cast": [
-        "Shameik Moore",
-        "Hailee Steinfeld",
-        "Oscar Isaac",
-        "Brian Tyree Henry",
-        "Luna Lauren Vélez",
-        "Jake Johnson",
-        "Jason Schwartzman",
-        "Issa Rae"
+        "Florence Pugh",
+        "Sebastian Stan",
+        "Julia Louis-Dreyfus",
+        "Lewis Pullman",
+        "David Harbour",
+        "Wyatt Russell",
+        "Hannah John-Kamen",
+        "Ольга Куриленко"
       ],
       "rank": 10,
-      "id": "tt9362722",
-      "name": "Spider-Man: Cruzando el Multiverso",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/37WcNMgNOMxdhT87MFl7tq7FM1.jpg",
-      "rating": 8.3,
-      "year": 2023,
+      "id": "tt20969586",
+      "name": "Thunderbolts*",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/yDWU8YyFkPnlVY627QXPvct8bz9.jpg",
+      "rating": 7.273,
+      "year": 2025,
       "days": null,
       "trend": {
         "dir": "same",
@@ -371,5 +368,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-31T17:44:15.91Z"
+  "rankingUpdatedAt": "2027-01-01T17:43:52.516Z"
 }

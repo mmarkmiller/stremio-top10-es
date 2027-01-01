@@ -2,7 +2,7 @@
   "country": "united-states",
   "key": "hbo",
   "list": "movie",
-  "date": "202612312138",
+  "date": "202701012152",
   "entries": [
     {
       "artworkVersion": 4,
@@ -28,8 +28,43 @@
       "id": "tt14173636",
       "name": "La invitación",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/21JnfyCARiRkms9AZHtTXiZKbIj.jpg",
-      "rating": 7.183,
+      "rating": 7.179,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Film que comprende varias historias que tienen lugar entre Nochevieja y Año Nuevo: la de un hombre hospitalizado que vive sus últimos días, la de un hombre que odia las fiestas navideñas, la de una mujer de negocios que trata de alcanzar sus propósitos antes de que acabe el año, y la de una mujer que produce un espectáculo en el Time Square de Manhattan.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/lLmzNUEiul6TY7fKLL7Xgvjw9n6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pyd0Y1Lh2Wo3XXHj4huuxE2xsff.png",
+      "runtime": "113 min",
+      "director": [
+        "Garry Marshall"
+      ],
+      "cast": [
+        "Hilary Swank",
+        "Michelle Pfeiffer",
+        "Zac Efron",
+        "Robert De Niro",
+        "Halle Berry",
+        "Jessica Biel",
+        "Seth Meyers",
+        "Til Schweiger"
+      ],
+      "rank": 2,
+      "id": "tt1598822",
+      "name": "Noche de fin de año",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/w3JPU3Ye9cgndBzZzI03VOuohTH.jpg",
+      "rating": 5.886,
+      "year": 2011,
       "days": null,
       "trend": {
         "dir": "same",
@@ -59,12 +94,48 @@
         "Josh Brolin",
         "Javier Bardem"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt1160419",
       "name": "Dune",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
       "rating": 7.788,
       "year": 2021,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Una pareja, en los días previos a su boda, se enfrenta a una crisis cuando unas inesperadas revelaciones desbaratan lo que uno de ellos creía saber sobre el otro.",
+      "genres": [
+        "Romance",
+        "Comedia",
+        "Drama"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rw1WmxUvmbwRsbAX12m6toIg04j.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3fiYjPPJFtfBSdrwg25Mr9MXWUT.png",
+      "runtime": "105 min",
+      "director": [
+        "Kristoffer Borgli"
+      ],
+      "cast": [
+        "Zendaya",
+        "Robert Pattinson",
+        "Alana Haim",
+        "Mamoudou Athie",
+        "Hailey Benton Gates",
+        "Sydney Lemmon",
+        "Hannah Gross",
+        "Anna Baryshnikov"
+      ],
+      "rank": 4,
+      "id": "tt33071426",
+      "name": "El drama",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zgfBYGYCNcOZ51JDbr6tm45H8y0.jpg",
+      "rating": 6.9,
+      "year": 2026,
       "days": null,
       "trend": {
         "dir": "same",
@@ -94,11 +165,11 @@
         "Florence Pugh",
         "Dave Bautista"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt15239678",
       "name": "Dune: Parte dos",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/d5rQu142ojSvZ2T14xrFZyhxjP8.jpg",
-      "rating": 8.147,
+      "rating": 8.146,
       "year": 2024,
       "days": null,
       "trend": {
@@ -130,11 +201,11 @@
         "Hudson Meek",
         "Anne Gee Byrd"
       ],
-      "rank": 4,
+      "rank": 6,
       "id": "tt27165187",
       "name": "El final de Oak Street",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
-      "rating": 6.894,
+      "rating": 6.892,
       "year": 2026,
       "days": null,
       "trend": {
@@ -166,7 +237,7 @@
         "Robert Bobroczkyi",
         "Ember Ambrose"
       ],
-      "rank": 5,
+      "rank": 7,
       "id": "tt26657236",
       "name": "Backrooms",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ur2yYTVGPkEDmLdoQ1Obm2RKXuU.jpg",
@@ -180,34 +251,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Una pareja, en los días previos a su boda, se enfrenta a una crisis cuando unas inesperadas revelaciones desbaratan lo que uno de ellos creía saber sobre el otro.",
+      "description": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
       "genres": [
-        "Romance",
-        "Comedia",
-        "Drama"
+        "Aventura",
+        "Fantasía",
+        "Acción"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rw1WmxUvmbwRsbAX12m6toIg04j.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3fiYjPPJFtfBSdrwg25Mr9MXWUT.png",
-      "runtime": "105 min",
+      "background": "https://image.tmdb.org/t/p/w1280/ua5EHfleb44L5hfHPs2BPqRAove.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n8cEyo80daKMgkz89vfYo9PCJcs.png",
+      "runtime": "179 min",
       "director": [
-        "Kristoffer Borgli"
+        "Peter Jackson"
       ],
       "cast": [
-        "Zendaya",
-        "Robert Pattinson",
-        "Alana Haim",
-        "Mamoudou Athie",
-        "Hailey Benton Gates",
-        "Sydney Lemmon",
-        "Hannah Gross",
-        "Anna Baryshnikov"
+        "Elijah Wood",
+        "Ian McKellen",
+        "Viggo Mortensen",
+        "Sean Astin",
+        "Ian Holm",
+        "Liv Tyler",
+        "Christopher Lee",
+        "Sean Bean"
       ],
-      "rank": 6,
-      "id": "tt33071426",
-      "name": "El drama",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/zgfBYGYCNcOZ51JDbr6tm45H8y0.jpg",
-      "rating": 6.928,
-      "year": 2026,
+      "rank": 8,
+      "id": "tt0120737",
+      "name": "El señor de los anillos: La comunidad del anillo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
+      "rating": 8.454,
+      "year": 2001,
       "days": null,
       "trend": {
         "dir": "same",
@@ -237,11 +308,11 @@
         "Michael Jibrin",
         "Rich Sommer"
       ],
-      "rank": 7,
+      "rank": 9,
       "id": "tt33095251",
       "name": "Tony",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
-      "rating": 7.2,
+      "rating": 7.167,
       "year": 2026,
       "days": null,
       "trend": {
@@ -251,105 +322,34 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Ambientada a finales del siglo XIX, cuenta la historia de dos fareros que trabajan juntos en una misteriosa isla perdida de Nueva Inglaterra.",
-      "genres": [
-        "Drama",
-        "Fantasía",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/tNE9HGcFOH8EpCmzO7XCYwqguI0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xrVr8vjJNV7nAx0zZioDDjtUpHD.png",
-      "runtime": "109 min",
-      "director": [
-        "Robert Eggers"
-      ],
-      "cast": [
-        "Robert Pattinson",
-        "Willem Dafoe",
-        "Valeriia Karaman",
-        "Logan Hawkes",
-        "Kyla Nicolle",
-        "Shaun Clarke",
-        "Pierre Richard",
-        "Preston Hudson"
-      ],
-      "rank": 8,
-      "id": "tt7984734",
-      "name": "El faro",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/atwJGO4Ks8k9aUcGN968YFvnwbB.jpg",
-      "rating": 7.5,
-      "year": 2019,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Harry Potter es un huérfano que vive con sus desagradables tíos, los Dursley, y su repelente primo Dudley. Se acerca su undécimo cumpleaños y tiene pocas esperanzas de recibir algún regalo, ya que nunca nadie se acuerda de él. Sin embargo, pocos días antes de su cumpleaños, una serie de misteriosas cartas dirigidas a él y escritas con una estridente tinta verde rompen la monotonía de su vida: Harry es un mago y sus padres también lo eran.",
+      "description": "Cuando el joven Alan Parrish descubre un misterioso juego de mesa, no se da cuenta de sus inimaginables poderes hasta que, por arte de magia, es transportado ante los ojos de su amiga Sarah a las salvajes junglas de Jumanji. Al cabo de 26 años, es liberado del juego por dos niños que no sospechan nada. Alan se reencuentra con Sarah y, junto a Judy y Peter, intentan burlar las poderosas fuerzas del juego antes de que sea demasiado tarde.",
       "genres": [
         "Aventura",
-        "Fantasía"
+        "Fantasía",
+        "Familia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/unFarpNzmr8gKlvki8t7ELat2rs.png",
-      "runtime": "152 min",
+      "background": "https://image.tmdb.org/t/p/w1280/qSxeCfWUUyht9hZgaaYmtPtTkw2.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fLql26sxSt0lwVdKUujzPWBL3H6.png",
+      "runtime": "104 min",
       "director": [
-        "Chris Columbus"
+        "Joe Johnston"
       ],
       "cast": [
-        "Daniel Radcliffe",
-        "Rupert Grint",
-        "Emma Watson",
-        "Richard Harris",
-        "Tom Felton",
-        "Alan Rickman",
-        "Robbie Coltrane",
-        "Maggie Smith"
-      ],
-      "rank": 9,
-      "id": "tt0241527",
-      "name": "Harry Potter y la piedra filosofal",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/3MKK7vAJLtSkBTABMTjxf6TOCo3.jpg",
-      "rating": 7.902,
-      "year": 2001,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Una francotiradora del ejército utiliza sus habilidades para proteger a su hija de un escuadrón de máquinas asesinas que escapó de una base militar secreta, mientras unos mercenarios intentan contenerla.",
-      "genres": [
-        "Acción",
-        "Terror",
-        "Suspense"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3DTlZqXyNPcl5A6116r1ZCo7Plc.png",
-      "runtime": "92 min",
-      "director": [
-        "Adam Wingard"
-      ],
-      "cast": [
-        "Adria Arjona",
-        "Dan Stevens",
-        "Eric Wareheim",
-        "Reginald VelJohnson",
-        "Michael Biehn",
-        "Blake Kennedy",
-        "Alex Pereira",
-        "Drew Starkey"
+        "Robin Williams",
+        "Kirsten Dunst",
+        "Bradley Pierce",
+        "Bonnie Hunt",
+        "Jonathan Hyde",
+        "Bebe Neuwirth",
+        "David Alan Grier",
+        "Adam Hann-Byrd"
       ],
       "rank": 10,
-      "id": "tt32268691",
-      "name": "Aniquilación",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/bKq74yT1Gca4JCd7E6IAHPLWBg0.jpg",
-      "rating": 5.847,
-      "year": 2026,
+      "id": "tt0113497",
+      "name": "Jumanji",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/m67M2wXLKblJLuJlvF7qaGrGfCa.jpg",
+      "rating": 7.249,
+      "year": 1995,
       "days": null,
       "trend": {
         "dir": "same",
@@ -358,5 +358,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-31T17:44:15.91Z"
+  "rankingUpdatedAt": "2027-01-01T17:43:52.516Z"
 }

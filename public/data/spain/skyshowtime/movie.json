@@ -2,8 +2,43 @@
   "country": "spain",
   "key": "skyshowtime",
   "list": "movie",
-  "date": "202612312138",
+  "date": "202701012152",
   "entries": [
+    {
+      "artworkVersion": 4,
+      "description": "El anhelo romántico desesperado de un chico por su amor platónico de toda la vida desencadena un siniestro hechizo: Nikki se vuelve irracionalmente obsesiva hasta convertirse en la sombra de Bear. Una fantasía aparentemente inofensiva que se convertirá en una perturbadora pesadilla.",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2y6qVk9YIPxTzO43anxUQ9iTuh4.png",
+      "runtime": "109 min",
+      "director": [
+        "Curry Barker"
+      ],
+      "cast": [
+        "Michael Johnston",
+        "Inde Navarrette",
+        "Cooper Tomlinson",
+        "Megan Lawless",
+        "Andy Richter",
+        "Haley Fitzgerald",
+        "Darin Toonder",
+        "Anthony Pavone"
+      ],
+      "rank": 1,
+      "id": "tt37287335",
+      "name": "Obsession",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
+      "rating": 8.124,
+      "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
     {
       "artworkVersion": 4,
       "description": "Descubre la poderosa historia de amor que inspiró la creación de Hamlet, la intemporal obra maestra de Shakespeare.  La historia de Agnes, la esposa de William Shakespeare, en su lucha por superar la tragedia familiar que irrumpe en su vida. Una historia con el telón de fondo de la creación de una de las más conocidas e importantes obras de Shakespeare, 'Hamlet'.",
@@ -27,11 +62,11 @@
         "Olivia Lynes",
         "Justine Mitchell"
       ],
-      "rank": 1,
+      "rank": 2,
       "id": "tt14905854",
       "name": "Hamnet",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/qXF968t2LfHZJ8Zrq2NgMGNomnE.jpg",
-      "rating": 7.736,
+      "rating": 7.738,
       "year": 2025,
       "days": null,
       "trend": {
@@ -62,12 +97,48 @@
         "Larenz Tate",
         "Laura Harrier"
       ],
-      "rank": 2,
+      "rank": 3,
       "id": "tt11378946",
       "name": "Michael",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2uK36ujoDXOfNiJ5Yp3raVprB51.jpg",
-      "rating": 8.501,
+      "rating": 8.499,
       "year": 2026,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Forrest Gump es un chico con deficiencias mentales no muy profundas y con alguna incapacidad motora que, a pesar de todo, llegará a convertirse, entre otras cosas, en un héroe durante la Guerra del Vietnam. Su persistencia y bondad le llevarán a conseguir una gran fortuna, ser objeto del clamor popular y a codearse con las más altas esferas sociales y políticas del país. Siempre sin olvidar a Jenny, su gran amor desde que era niño.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/ghgfzbEV7kbpbi1O8eIILKVXEA8.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/as10mpHSWebQVXwMbwQfWYfR27F.png",
+      "runtime": "142 min",
+      "director": [
+        "Robert Zemeckis"
+      ],
+      "cast": [
+        "Tom Hanks",
+        "Robin Wright",
+        "Gary Sinise",
+        "Mykelti Williamson",
+        "Sally Field",
+        "Sam Anderson",
+        "Geoffrey Blake",
+        "Peter Dobson"
+      ],
+      "rank": 4,
+      "id": "tt0109830",
+      "name": "Forrest Gump",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/oiqKEhEfxl9knzWXvWecJKN3aj6.jpg",
+      "rating": 8.46,
+      "year": 1994,
       "days": null,
       "trend": {
         "dir": "same",
@@ -97,11 +168,11 @@
         "Rufus Sewell",
         "Miffy Englefield"
       ],
-      "rank": 3,
+      "rank": 5,
       "id": "tt0457939",
       "name": "The Holiday (Vacaciones)",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/jGFqZ4bCAYaNZKHQKBZcTyrH1EV.jpg",
-      "rating": 7.096,
+      "rating": 7.097,
       "year": 2006,
       "days": null,
       "trend": {
@@ -111,68 +182,33 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
-      "genres": [
-        "Drama"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/bpV8wn48s82au37QyUJ51S7X2Vf.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ckzfDl27l5UThXy1GUO5G3PQmlq.png",
-      "runtime": "126 min",
-      "director": [
-        "Gus Van Sant"
-      ],
-      "cast": [
-        "Matt Damon",
-        "Robin Williams",
-        "Ben Affleck",
-        "Stellan Skarsgård",
-        "Minnie Driver",
-        "Casey Affleck",
-        "Cole Hauser",
-        "Vik Sahay"
-      ],
-      "rank": 4,
-      "id": "tt0119217",
-      "name": "El indomable Will Hunting",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
-      "rating": 8.2,
-      "year": 1997,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "La trama de la película gira en torno a un joven llamado Tim Lake. El protagonista y su familia tienen el curioso don de poder viajar a través del tiempo. Al descubrir esta cualidad, Tim empieza a beneficiarse de ello para cambiar diferentes aspectos de su vida. Se enamora de una chica, Mary, a la que conoce tras transladarse a vivir a Londres por motivos de trabajo. Su historia de amor se verá beneficiada gracias al don de Tim, sin embargo, el protagonista no tardará en darse cuenta de que su habilidad no es capaz de ampararle en algunos problemas y cuestiones familiares.",
+      "description": "Ambientada en Los Angeles durante los años 20, cuenta una historia de ambición y excesos desmesurados que recorre la ascensión y caída de múltiples personajes durante una época de desenfrenada decadencia y depravación en los albores de Hollywood.",
       "genres": [
         "Drama",
-        "Romance",
-        "Fantasía"
+        "Comedia"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/rc1IUET1dg6GUAwyhcjBIpZtzGW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mrBcBP9Uc8h1USzJoYwgPBT3FFX.png",
-      "runtime": "123 min",
+      "background": "https://image.tmdb.org/t/p/w1280/oCKZAdUROqdlTcUOstqJ1gM8JQt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7BbmApmo068fbJIDN6yZSf2EYlT.png",
+      "runtime": "189 min",
       "director": [
-        "Richard Curtis"
+        "Damien Chazelle"
       ],
       "cast": [
-        "Domhnall Gleeson",
-        "Rachel McAdams",
-        "Bill Nighy",
-        "Tom Hollander",
+        "Diego Calva",
         "Margot Robbie",
-        "Lydia Wilson",
-        "Lindsay Duncan",
-        "Richard Cordery"
+        "Brad Pitt",
+        "Jovan Adepo",
+        "Jean Smart",
+        "J.C. Currais",
+        "Jimmy Ortega",
+        "Marcos A. Ferraez"
       ],
-      "rank": 5,
-      "id": "tt2194499",
-      "name": "Una cuestión de tiempo",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dsop3YIrZJvDBwwCLplsB9PFuTQ.jpg",
-      "rating": 7.896,
-      "year": 2013,
+      "rank": 6,
+      "id": "tt10640346",
+      "name": "Babylon",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/9bHTq4XfYpAZcgzTLoPAElMytMj.jpg",
+      "rating": 7.333,
+      "year": 2022,
       "days": null,
       "trend": {
         "dir": "same",
@@ -203,7 +239,7 @@
         "Marissa Bode",
         "Colman Domingo"
       ],
-      "rank": 6,
+      "rank": 7,
       "id": "tt19847976",
       "name": "Wicked Parte II",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/xBfI3jboJ8zGXpoerp8Xk9ku9JN.jpg",
@@ -239,7 +275,7 @@
         "Joseph Gilgun",
         "Isaach de Bankolé"
       ],
-      "rank": 7,
+      "rank": 8,
       "id": "tt1618442",
       "name": "El último cazador de brujas",
       "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/7fwK5selQxZ7XVNBAPdewDjCfCp.jpg",
@@ -253,110 +289,70 @@
     },
     {
       "artworkVersion": 4,
-      "description": "Tras encontrar su lugar en el Reino Champiñón, Mario y Luigi disfrutan de una tranquila vida junto a la princesa Peach y sus amigos. Sin embargo, una misteriosa llamada de auxilio relacionada con el pasado secreto de Peach los llevará a embarcarse en una nueva aventura mucho más peligrosa de lo esperado. Junto a sus inseparables aliados, los hermanos deberán recorrer mundos desconocidos y galaxias lejanas, donde conocerán nuevos personajes y se enfrentarán a amenazas que ponen en peligro el equilibrio de varios universos. Una emocionante aventura llena de acción, humor y sorpresas en la que la valentía, la amistad y el trabajo en equipo serán fundamentales para salvarlo todo.",
+      "description": "La trama de la película gira en torno a un joven llamado Tim Lake. El protagonista y su familia tienen el curioso don de poder viajar a través del tiempo. Al descubrir esta cualidad, Tim empieza a beneficiarse de ello para cambiar diferentes aspectos de su vida. Se enamora de una chica, Mary, a la que conoce tras transladarse a vivir a Londres por motivos de trabajo. Su historia de amor se verá beneficiada gracias al don de Tim, sin embargo, el protagonista no tardará en darse cuenta de que su habilidad no es capaz de ampararle en algunos problemas y cuestiones familiares.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Fantasía"
+      ],
+      "background": "https://image.tmdb.org/t/p/w1280/rc1IUET1dg6GUAwyhcjBIpZtzGW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mrBcBP9Uc8h1USzJoYwgPBT3FFX.png",
+      "runtime": "123 min",
+      "director": [
+        "Richard Curtis"
+      ],
+      "cast": [
+        "Domhnall Gleeson",
+        "Rachel McAdams",
+        "Bill Nighy",
+        "Tom Hollander",
+        "Margot Robbie",
+        "Lydia Wilson",
+        "Lindsay Duncan",
+        "Richard Cordery"
+      ],
+      "rank": 9,
+      "id": "tt2194499",
+      "name": "Una cuestión de tiempo",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dsop3YIrZJvDBwwCLplsB9PFuTQ.jpg",
+      "rating": 7.896,
+      "year": 2013,
+      "days": null,
+      "trend": {
+        "dir": "same",
+        "delta": null
+      }
+    },
+    {
+      "artworkVersion": 4,
+      "description": "Cada año, en Navidad, los lugareños perturban su pacífica soledad con celebraciones cada vez más desmesuradas, luminosas y ruidosas. Cuando los Quién declaran que ese año van a preparar una Navidad el triple de grande, el Grinch se da cuenta de que solo hay un modo de recuperar algo de paz y silencio: robar la Navidad. Para ello, decide hacerse pasar por Santa Claus en Nochebuena, haciéndose con un reno muy peculiar para tirar de su trineo. Mientras tanto, en Villa Quién, una dulce niña llamada Cindy-Lou, desbordante de espíritu navideño, planea con sus amigos atrapar a Papá Noel durante su visita en Nochebuena para darle las gracias por ayudar a su trabajadora madre. Sin embargo, a medida que se acerca la noche mágica, sus buenas intenciones amenazan con chocar con las del Grinch, mucho más perversas.",
       "genres": [
         "Familia",
         "Comedia",
-        "Aventura",
-        "Fantasía",
-        "Animación"
+        "Fantasía"
       ],
-      "background": "https://image.tmdb.org/t/p/w1280/9Z2uDYXqJrlmePznQQJhL6d92Rq.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/6iBGJAaGKJ0xDhsnowxKDROLqyK.png",
-      "runtime": "98 min",
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qSCic3CZeAJXs9Wg2HKV668Cqwd.png",
+      "runtime": "105 min",
       "director": [
-        "Michael Jelenic",
-        "Aaron Horvath"
+        "Ron Howard"
       ],
       "cast": [
-        "Chris Pratt",
-        "Charlie Day",
-        "Anya Taylor-Joy",
-        "Jack Black",
-        "Keegan-Michael Key",
-        "Benny Safdie",
-        "Donald Glover",
-        "Glen Powell"
-      ],
-      "rank": 8,
-      "id": "tt28650488",
-      "name": "Super Mario Galaxy la película",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/cyrJXK2w5JMV1fpoOnkH17sjUBk.jpg",
-      "rating": 8.124,
-      "year": 2026,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "El veterano de la Guerra de Vietnam ahora cazador Llewellyn Moss descubre por casualidad una sangrienta escena en algún lugar de la frontera entre Texas y México, mientras estaba cazando algunos animales en el árido paisaje. Se trata de un negocio que se cerró mal entre contrabandistas de drogas y algunos hombres locales de la zona, provocando la muerte de varios de ellos. Además de los cuerpos y paquetes de heroína, Llewellyn descubre en una maleta algo más de dos millones de dólares. Cuando Llewellyn toma la maleta con el dinero, provoca una reacción en cadena de catastrófica violencia y una carrera sangrienta de los que quieren darle caza.",
-      "genres": [
-        "Crimen",
-        "Suspense",
-        "Western"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/kd9jFTTabg4xJpHDgxY0h8F9BzG.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zlBQtRXKCGmyqcVMNFYLw1eLPfd.png",
-      "runtime": "122 min",
-      "director": [
-        "Joel Coen",
-        "Ethan Coen"
-      ],
-      "cast": [
-        "Javier Bardem",
-        "Tommy Lee Jones",
-        "Josh Brolin",
-        "Woody Harrelson",
-        "Kelly Macdonald",
-        "Garret Dillahunt",
-        "Tess Harper",
-        "Barry Corbin"
-      ],
-      "rank": 9,
-      "id": "tt0477348",
-      "name": "No es país para viejos",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/x9sQnOXhvec93L6cfWMGIx7BS4h.jpg",
-      "rating": 7.953,
-      "year": 2007,
-      "days": null,
-      "trend": {
-        "dir": "same",
-        "delta": null
-      }
-    },
-    {
-      "artworkVersion": 4,
-      "description": "Cinco años después de los eventos de \"Dominion\", la ecología del planeta ha demostrado ser insoportable para los dinosaurios, donde los pocos que quedan viven aislados en las regiones ecuatoriales. Zora Bennett es contratada para dirigir a un equipo de especialistas cuyo objetivo es conseguir el material genético de las tres criaturas más grandes, las cuales tienen en su ADN la clave para fabricar un medicamento que aportará grandes beneficios a la humanidad. Pero la operación se cruzará con una familia cuyo barco volcó y todos acabarán en una isla prohibida ocupada por dinosaurios de numerosas especies, donde tendrán que hacer lo imposible para sobrevivir.",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura",
-        "Acción"
-      ],
-      "background": "https://image.tmdb.org/t/p/w1280/peAzdLKtT6VDWIfPQO9LJD1NCG4.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/aSdhD1eDGbWN0sd6IedxFBEY4cc.png",
-      "runtime": "133 min",
-      "director": [
-        "Gareth Edwards"
-      ],
-      "cast": [
-        "Scarlett Johansson",
-        "Mahershala Ali",
-        "Jonathan Bailey",
-        "Rupert Friend",
-        "Manuel García-Rulfo",
-        "Luna Blaise",
-        "David Iacono",
-        "Audrina Miranda"
+        "Jim Carrey",
+        "Taylor Momsen",
+        "Jeffrey Tambor",
+        "Christine Baranski",
+        "Bill Irwin",
+        "Molly Shannon",
+        "Clint Howard",
+        "Josh Ryan Evans"
       ],
       "rank": 10,
-      "id": "tt31036941",
-      "name": "Jurassic World: El renacer",
-      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/2sbGd7kDhMicDkT097FR9a2JyGU.jpg",
-      "rating": 6.226,
-      "year": 2025,
+      "id": "tt0170016",
+      "name": "El Grinch",
+      "tmdbPosterUrl": "https://image.tmdb.org/t/p/w780/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg",
+      "rating": 6.79,
+      "year": 2000,
       "days": null,
       "trend": {
         "dir": "same",
@@ -365,5 +361,5 @@
     }
   ],
   "rankingSource": "justwatch",
-  "rankingUpdatedAt": "2026-12-31T17:44:15.91Z"
+  "rankingUpdatedAt": "2027-01-01T17:43:52.516Z"
 }
